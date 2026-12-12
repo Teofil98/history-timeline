@@ -1,0 +1,522 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import Ajv2020, { type ErrorObject, type ValidateFunction } from 'ajv/dist/2020.js';
+import addFormats from 'ajv-formats';
+import { ROOT, SCHEMAS } from './paths';
+import { walk } from './fsutil';
+import type { Corpus, Issue } from './content';
+import type { Completeness, EntryFM, PersonFM } from './types';
+import { extractLinks, splitSections, wordCount } from './markdown';
+import { isHistYear, toAstro, type HistDate } from '../../src/util/years';
+
+/** Required "## " headings per entry type (PLAN.md 11.2), enforced for full/partial entries. */
+export const REQUIRED_SECTIONS: Record<string, string[]> = {
+  ruler: [
+    'Overview',
+    'Background and rise to power',
+    'Reign and domestic politics',
+    'Wars and foreign policy',
+    'Economy, finance and coinage',
+    'Law and administration',
+    'Building and culture',
+    'Religion',
+    'Family and succession',
+    'Death',
+    'Legacy and historiography',
+    'Sources and reliability',
+  ],
+  war: [
+    'Overview',
+    'Causes',
+    'Belligerents and leaders',
+    'Course of the war',
+    'Economy of the war',
+    'Outcome and treaty',
+    'Consequences',
+    'Sources and reliability',
+  ],
+  battle: ['Overview', 'Context', 'Forces', 'The battle', 'Aftermath', 'Sources and reliability'],
+  siege: ['Overview', 'Context', 'Forces', 'The siege', 'Aftermath', 'Sources and reliability'],
+  period: [
+    'Overview',
+    'Political developments',
+    'Society and economy',
+    'Culture and religion',
+    'Key figures',
+    'End of the period',
+    'Sources and reliability',
+  ],
+};
+REQUIRED_SECTIONS.dynasty = REQUIRED_SECTIONS.period!;
+REQUIRED_SECTIONS.overview = REQUIRED_SECTIONS.period!;
+
+/** Tier B person entries (PLAN.md 20.2). */
+export const PERSON_B_SECTIONS = [
+  'Overview',
+  'Life and career',
+  'Role in events',
+  'Offices held',
+  'Death',
+  'Legacy',
+  'Sources and reliability',
+];
+
+const PLACEHOLDER_RE = /\b(TODO|TBD|FIXME|XXX|lorem ipsum)\b/i;
+
+function compareDates(a: HistDate, b: HistDate): number {
+  const d = toAstro(a.year) - toAstro(b.year);
+  if (d !== 0) return d;
+  return (a.month ?? 0) * 40 + (a.day ?? 0) - ((b.month ?? 0) * 40 + (b.day ?? 0));
+}
+
+function formatAjvError(e: ErrorObject): string {
+  const where = e.instancePath || '(root)';
+  if (e.keyword === 'additionalProperties')
+    return `${where}: unknown field "${(e.params as { additionalProperty: string }).additionalProperty}"`;
+  if (e.keyword === 'enum')
+    return `${where}: must be one of ${(e.params as { allowedValues: unknown[] }).allowedValues.join(', ')}`;
+  return `${where}: ${e.message}`;
+}
+
+export function createAjv(schemaDir = SCHEMAS): { get: (name: string) => ValidateFunction } {
+  const ajv = new Ajv2020({ allErrors: true, strict: false });
+  addFormats(ajv);
+  for (const f of walk(schemaDir, (p) => p.endsWith('.schema.json'))) {
+    ajv.addSchema(JSON.parse(fs.readFileSync(f, 'utf8')));
+  }
+  return {
+    get(name: string) {
+      const fn = ajv.getSchema(`https://history-timeline.local/schemas/${name}.schema.json`);
+      if (!fn) throw new Error(`Schema not found: ${name}`);
+      return fn;
+    },
+  };
+}
+
+export interface ValidationResult {
+  issues: Issue[];
+  errors: number;
+  warnings: number;
+}
+
+export function validateCorpus(
+  corpus: Corpus,
+  opts: { root?: string; schemaDir?: string } = {},
+): ValidationResult {
+  const root = opts.root ?? ROOT;
+  const issues: Issue[] = [...corpus.issues];
+  const err = (file: string, message: string) => issues.push({ level: 'error', file, message });
+  const warn = (file: string, message: string) => issues.push({ level: 'warning', file, message });
+  const ajv = createAjv(opts.schemaDir);
+
+  const check = (schema: string, file: string, data: unknown): boolean => {
+    const fn = ajv.get(schema);
+    if (fn(data)) return true;
+    // oneOf errors are noisy: report the most specific ones.
+    const errs = (fn.errors ?? []).filter((e) => e.keyword !== 'oneOf' && e.keyword !== 'if');
+    for (const e of errs.slice(0, 8)) err(file, `schema: ${formatAjvError(e)}`);
+    if (errs.length === 0) err(file, 'schema: does not match any allowed shape');
+    return false;
+  };
+
+  // ---------- schema validation ----------
+  if (corpus.lanes) check('lanes', corpus.lanes.file, corpus.lanes.data);
+  if (corpus.tags) check('vocabulary', corpus.tags.file, corpus.tags.data);
+  if (corpus.roles) check('vocabulary', corpus.roles.file, corpus.roles.data);
+  for (const o of corpus.offices) check('offices', o.file, o.data);
+  for (const e of corpus.entries) check('entry', e.file, e.data);
+  for (const p of corpus.people) check('person', p.file, p.data);
+  for (const r of corpus.references) check('reference', r.file, r.data);
+  for (const f of corpus.fiction) check('fiction', f.file, f.data);
+  for (const mf of corpus.markerFiles) check('markers', mf.file, mf.data);
+  for (const s of corpus.stories) check('story', s.file, s.data);
+  for (const k of corpus.keyframes) check('keyframe', k.file, k.data);
+
+  // ---------- id registries ----------
+  const registry = <I extends { file: string; data: { id?: unknown } }>(
+    items: I[],
+    what: string,
+  ) => {
+    const map = new Map<string, I>();
+    for (const it of items) {
+      const id = it.data?.id;
+      if (typeof id !== 'string') continue;
+      const prev = map.get(id);
+      if (prev) err(it.file, `Duplicate ${what} id "${id}" (also in ${prev.file})`);
+      else map.set(id, it);
+    }
+    return map;
+  };
+
+  const lanesData = corpus.lanes?.data;
+  const groups = new Set((lanesData?.groups ?? []).map((g) => g.id));
+  const lanes = registry(
+    (lanesData?.lanes ?? []).map((l) => ({ file: corpus.lanes!.file, data: l })),
+    'lane',
+  );
+  const tags = new Set((corpus.tags?.data ?? []).map((t) => t.id));
+  const roles = new Set((corpus.roles?.data ?? []).map((r) => r.id));
+  const entries = registry(corpus.entries, 'entry');
+  const people = registry(corpus.people, 'person');
+  const references = registry(corpus.references, 'reference');
+  const fiction = registry(corpus.fiction, 'fiction');
+  const markers = registry(corpus.markers, 'marker');
+  registry(corpus.stories, 'story');
+  // References and fiction share one namespace so an id can never be ambiguous.
+  for (const [id, f] of fiction)
+    if (references.has(id)) err(f.file, `Id "${id}" is used in both references and fiction.`);
+  // Entries and people are linked by different syntaxes, but a shared id would confuse search and deep links.
+  for (const [id, p] of people)
+    if (entries.has(id)) err(p.file, `Person id "${id}" is also an entry id.`);
+
+  const offices = new Map<string, string>(); // "lane/office" → file
+  for (const of of corpus.offices) {
+    if (of.data?.lane && !lanes.has(of.data.lane)) err(of.file, `Unknown lane "${of.data.lane}"`);
+    for (const o of of.data?.offices ?? []) {
+      const key = `${of.data.lane}/${o.id}`;
+      if (offices.has(key)) err(of.file, `Duplicate office "${key}"`);
+      offices.set(key, of.file);
+    }
+  }
+
+  const keyframeSet = new Set(corpus.keyframes.map((k) => `${k.lane}/${k.year}`));
+
+  // ---------- lanes ----------
+  for (const [id, l] of lanes) {
+    const lane = l.data;
+    if (!groups.has(lane.group)) err(l.file, `Lane "${id}": unknown group "${lane.group}"`);
+    if (lane.overviewEntry && !entries.has(lane.overviewEntry))
+      err(l.file, `Lane "${id}": overviewEntry "${lane.overviewEntry}" not found`);
+    for (const s of lane.successors ?? [])
+      if (!lanes.has(s)) err(l.file, `Lane "${id}": successor lane "${s}" not found`);
+    if (
+      lane.end &&
+      isHistYear(lane.start?.year) &&
+      isHistYear(lane.end.year) &&
+      compareDates(lane.start, lane.end) > 0
+    )
+      err(l.file, `Lane "${id}": start is after end`);
+  }
+
+  // ---------- shared reference/fiction citation checks ----------
+  const checkCites = (
+    file: string,
+    refs: { ref: string }[] | undefined,
+    fic: { ref: string }[] | undefined,
+  ) => {
+    for (const c of refs ?? []) {
+      if (references.has(c.ref)) continue;
+      if (fiction.has(c.ref))
+        err(
+          file,
+          `references: "${c.ref}" is a FICTION item; list it under fiction:, never references:`,
+        );
+      else err(file, `references: "${c.ref}" not found in content/references/`);
+    }
+    for (const c of fic ?? []) {
+      if (fiction.has(c.ref)) continue;
+      if (references.has(c.ref))
+        err(
+          file,
+          `fiction: "${c.ref}" is a REFERENCE item; list it under references:, not fiction:`,
+        );
+      else err(file, `fiction: "${c.ref}" not found in content/fiction/`);
+    }
+  };
+
+  const checkBodyText = (
+    file: string,
+    body: string | undefined,
+    completeness: Completeness | undefined,
+  ) => {
+    const text = (body ?? '').trim();
+    if (completeness === 'planned' && text)
+      err(
+        file,
+        'completeness is "planned" but the file has body text. Set completeness to brief/partial/full.',
+      );
+    if (text && PLACEHOLDER_RE.test(text))
+      err(
+        file,
+        `Placeholder text found (${PLACEHOLDER_RE.exec(text)![0]}). Write "Little is known." with a reason instead.`,
+      );
+    for (const link of extractLinks(text)) {
+      if (link.kind === 'p' && !people.has(link.id))
+        err(file, `[[p:${link.id}]] does not resolve to a person`);
+      if (link.kind === 'e' && !entries.has(link.id))
+        err(file, `[[e:${link.id}]] does not resolve to an entry`);
+    }
+  };
+
+  const checkSections = (file: string, body: string | undefined, required: string[]) => {
+    const present = new Set(splitSections(body ?? '').map((s) => s.title.trim().toLowerCase()));
+    const missing = required.filter((h) => !present.has(h.toLowerCase()));
+    if (missing.length)
+      err(file, `Missing required sections: ${missing.map((m) => `"## ${m}"`).join(', ')}`);
+  };
+
+  // ---------- entries ----------
+  for (const [id, e] of entries) {
+    const d: EntryFM = e.data;
+    const f = e.file;
+    if (!lanes.has(d.lane)) err(f, `Unknown lane "${d.lane}"`);
+    const dir = path.basename(path.dirname(f));
+    if (dir !== d.lane && dir !== 'threads')
+      warn(f, `Entry is in folder "${dir}" but its lane is "${d.lane}"`);
+    for (const t of d.tags ?? [])
+      if (!tags.has(t)) err(f, `Unknown tag "${t}" (add it to content/tags.yaml first)`);
+
+    if (
+      d.start &&
+      d.end &&
+      isHistYear(d.start.year) &&
+      isHistYear(d.end.year) &&
+      compareDates(d.start, d.end) > 0
+    )
+      err(f, 'start is after end');
+    if (
+      d.born &&
+      d.died &&
+      isHistYear(d.born.year) &&
+      isHistYear(d.died.year) &&
+      compareDates(d.born, d.died) > 0
+    )
+      err(f, 'born is after died');
+
+    if (d.parent) {
+      const p = entries.get(d.parent);
+      if (!p) err(f, `parent "${d.parent}" not found`);
+      else {
+        if (p.data.lane !== d.lane) err(f, `parent "${d.parent}" is in another lane`);
+        const ps = p.data.start,
+          pe = p.data.end;
+        if (
+          ps &&
+          d.start &&
+          isHistYear(ps.year) &&
+          isHistYear(d.start.year) &&
+          compareDates(d.start, ps) < 0
+        )
+          warn(f, `starts before its parent "${d.parent}"`);
+        if (
+          pe &&
+          d.end &&
+          isHistYear(pe.year) &&
+          isHistYear(d.end.year) &&
+          compareDates(d.end, pe) > 0
+        )
+          warn(f, `ends after its parent "${d.parent}"`);
+      }
+    }
+
+    if (d.person) {
+      const p = people.get(d.person);
+      if (!p) err(f, `person "${d.person}" not found`);
+      else if (p.data.entry !== id)
+        warn(f, `person "${d.person}" does not point back to this entry (entry: ${id})`);
+    }
+
+    const l = d.links;
+    for (const k of ['predecessor', 'successor'] as const)
+      if (l?.[k] && !entries.has(l[k]!)) err(f, `links.${k} "${l[k]}" not found`);
+    for (const r of l?.related ?? []) if (!entries.has(r)) err(f, `links.related "${r}" not found`);
+    for (const c of l?.crossovers ?? []) {
+      if (!lanes.has(c.lane)) err(f, `crossover lane "${c.lane}" not found`);
+      const ce = entries.get(c.entry);
+      if (!ce) err(f, `crossover entry "${c.entry}" not found`);
+      else if (ce.data.lane !== c.lane)
+        err(f, `crossover entry "${c.entry}" is not in lane "${c.lane}"`);
+    }
+    for (const m of d.markers ?? []) if (!markers.has(m)) err(f, `marker "${m}" not found`);
+    if (d.keyframe !== undefined && !keyframeSet.has(`${d.lane}/${d.keyframe}`))
+      err(
+        f,
+        `keyframe ${d.keyframe} not found (expected geo/keyframes/${d.lane}/${d.keyframe}.geojson)`,
+      );
+
+    checkCites(f, d.references, d.fiction);
+    checkBodyText(f, e.body, d.completeness);
+    if (d.summary && PLACEHOLDER_RE.test(d.summary)) err(f, 'Placeholder text in summary');
+
+    const required = REQUIRED_SECTIONS[d.type];
+    if (d.completeness === 'full' || d.completeness === 'partial') {
+      if (required) checkSections(f, e.body, required);
+      else checkSections(f, e.body, ['Overview', 'Sources and reliability']);
+    } else if (d.completeness === 'brief') {
+      checkSections(f, e.body, ['Overview']);
+      const wc = wordCount(e.body ?? '');
+      if (wc < 150 || wc > 400) warn(f, `brief entry has ${wc} words (target 150–400)`);
+    }
+  }
+
+  // ---------- people ----------
+  const personIds = (p: PersonFM) =>
+    [
+      p.family?.father,
+      p.family?.mother,
+      p.family?.adoptiveFather,
+      ...(p.family?.spouses ?? []),
+      ...(p.family?.children ?? []),
+      ...(p.family?.siblings ?? []),
+      ...(p.family?.adoptedChildren ?? []),
+      ...(p.relations ?? []).map((r) => r.person),
+      ...(p.offices ?? []).map((o) => o.colleague),
+    ].filter((x): x is string => typeof x === 'string');
+
+  for (const [id, pr] of people) {
+    const p = pr.data;
+    const f = pr.file;
+    if (!lanes.has(p.lane)) err(f, `Unknown lane "${p.lane}"`);
+    for (const r of p.roles ?? [])
+      if (!roles.has(r)) err(f, `Unknown role "${r}" (add it to content/roles.yaml first)`);
+    for (const t of p.tags ?? []) if (!tags.has(t)) err(f, `Unknown tag "${t}"`);
+    if (
+      p.born &&
+      p.died &&
+      isHistYear(p.born.year) &&
+      isHistYear(p.died.year) &&
+      compareDates(p.born, p.died) > 0
+    )
+      err(f, 'born is after died');
+    for (const ref of personIds(p))
+      if (!people.has(ref)) err(f, `person "${ref}" (family/relations/colleague) not found`);
+    for (const o of p.offices ?? []) {
+      if (!lanes.has(o.lane)) err(f, `office lane "${o.lane}" not found`);
+      if (!offices.has(`${o.lane}/${o.office}`))
+        err(f, `office "${o.office}" is not defined in content/offices/${o.lane}.yaml`);
+      if (
+        o.end !== undefined &&
+        isHistYear(o.start) &&
+        isHistYear(o.end) &&
+        toAstro(o.start) > toAstro(o.end)
+      )
+        err(f, `office "${o.office}": start after end`);
+    }
+    for (const d of p.deeds ?? [])
+      if (d.entry && !entries.has(d.entry)) err(f, `deed entry "${d.entry}" not found`);
+    for (const b of p.places?.battles ?? [])
+      if (!entries.has(b) && !markers.has(b))
+        err(f, `places.battles "${b}" is neither an entry nor a marker`);
+    if (p.image?.file && !fs.existsSync(path.join(root, p.image.file)))
+      err(f, `image file "${p.image.file}" not found`);
+    checkCites(f, p.references, p.fiction);
+
+    const isIndex = f.includes('#');
+    if (p.tier === 'D' && !isIndex)
+      err(f, 'Tier D records belong in content/people/<lane>/index-*.yaml');
+    if (p.tier !== 'D' && isIndex) err(f, `Tier ${p.tier} people need their own Markdown file`);
+    if (p.tier === 'A') {
+      if (!p.entry) err(f, 'Tier A person needs "entry:" pointing to their full entry');
+      else if (!entries.has(p.entry)) err(f, `entry "${p.entry}" not found`);
+      else if (entries.get(p.entry)!.data.person !== id)
+        warn(f, `entry "${p.entry}" does not point back (person: ${id})`);
+    }
+    if (p.summary && PLACEHOLDER_RE.test(p.summary)) err(f, 'Placeholder text in summary');
+    if (!isIndex) {
+      checkBodyText(f, pr.body, p.completeness);
+      if (p.completeness !== 'planned') {
+        const wc = wordCount(pr.body ?? '');
+        if (p.tier === 'B') {
+          if (p.completeness === 'full' || p.completeness === 'partial')
+            checkSections(f, pr.body, PERSON_B_SECTIONS);
+          if (wc < 400 || wc > 1500)
+            warn(f, `Tier B person entry has ${wc} words (target 400–1500)`);
+        }
+        if (p.tier === 'C' && (wc < 50 || wc > 250))
+          warn(f, `Tier C card has ${wc} words (target 50–250)`);
+      }
+    }
+  }
+
+  // ---------- catalogs ----------
+  for (const [, it] of fiction) {
+    if (it.data.content?.pornographic !== false)
+      err(it.file, 'Fiction item must have content.pornographic: false (PLAN.md 12.2)');
+  }
+  for (const [, it] of [...references, ...fiction]) {
+    const pc = it.data.periodCovered;
+    if (pc && isHistYear(pc.start) && isHistYear(pc.end) && toAstro(pc.start) > toAstro(pc.end))
+      err(it.file, 'periodCovered: start after end');
+  }
+
+  // ---------- markers ----------
+  for (const [, m] of markers) {
+    const d = m.data;
+    if (d.lane && !lanes.has(d.lane)) err(m.file, `Unknown lane "${d.lane}"`);
+    if (d.entry && !entries.has(d.entry)) err(m.file, `entry "${d.entry}" not found`);
+    for (const t of d.tags ?? []) if (!tags.has(t)) err(m.file, `Unknown tag "${t}"`);
+    for (const [side, ids] of Object.entries(d.commanders ?? {}))
+      for (const pid of ids)
+        if (!people.has(pid)) err(m.file, `commander "${pid}" (${side}) not found`);
+    for (const c of d.capitalOf ?? [])
+      if (!lanes.has(c.lane)) err(m.file, `capitalOf lane "${c.lane}" not found`);
+    if (
+      d.start &&
+      d.end &&
+      isHistYear(d.start.year) &&
+      isHistYear(d.end.year) &&
+      compareDates(d.start, d.end) > 0
+    )
+      err(m.file, 'start is after end');
+  }
+
+  // ---------- stories ----------
+  for (const s of corpus.stories) {
+    const d = s.data;
+    if (!lanes.has(d.lane)) err(s.file, `Unknown lane "${d.lane}"`);
+    const seen = new Set<string>();
+    for (const c of d.chapters ?? []) {
+      if (!entries.has(c.entry)) err(s.file, `chapter entry "${c.entry}" not found`);
+      if (seen.has(c.entry)) warn(s.file, `chapter entry "${c.entry}" appears twice`);
+      seen.add(c.entry);
+    }
+    for (const x of d.endings?.successors ?? [])
+      if (!lanes.has(x)) err(s.file, `successor lane "${x}" not found`);
+  }
+
+  // ---------- keyframes ----------
+  for (const k of corpus.keyframes) {
+    if (!lanes.has(k.lane)) err(k.file, `Keyframe folder "${k.lane}" is not a lane id`);
+    const feats =
+      (k.data as { features?: { properties?: { year?: number; lane?: string } }[] }).features ?? [];
+    for (const ft of feats) {
+      if (ft.properties?.year !== undefined && ft.properties.year !== k.year)
+        err(k.file, `feature year ${ft.properties.year} does not match file name ${k.year}`);
+    }
+  }
+
+  // ---------- snapshot-border lane mapping ----------
+  if (corpus.laneMapping) {
+    const lmFile = corpus.laneMapping.file;
+    const seenNames = new Map<string, string>();
+    for (const [lane, names] of Object.entries(corpus.laneMapping.data ?? {})) {
+      if (!lanes.has(lane)) err(lmFile, `Unknown lane "${lane}"`);
+      if (!Array.isArray(names)) {
+        err(lmFile, `"${lane}" must be a list of polygon names`);
+        continue;
+      }
+      for (const n of names) {
+        if (corpus.basemapNames && !corpus.basemapNames.has(n))
+          err(lmFile, `"${n}" (${lane}) is not a historical-basemaps polygon name`);
+        const prev = seenNames.get(n);
+        if (prev) err(lmFile, `"${n}" is mapped to both "${prev}" and "${lane}"`);
+        seenNames.set(n, lane);
+      }
+    }
+  }
+
+  const errors = issues.filter((i) => i.level === 'error').length;
+  return { issues, errors, warnings: issues.length - errors };
+}
+
+export function printIssues(
+  result: ValidationResult,
+  out: (s: string) => void = console.log,
+): void {
+  const byFile = new Map<string, Issue[]>();
+  for (const i of result.issues) byFile.set(i.file, [...(byFile.get(i.file) ?? []), i]);
+  for (const [file, list] of [...byFile].sort(([a], [b]) => a.localeCompare(b))) {
+    out(file);
+    for (const i of list) out(`  ${i.level === 'error' ? 'ERROR  ' : 'warning'} ${i.message}`);
+  }
+}
