@@ -1,0 +1,38 @@
+# Maps historical-basemaps polygon names (NAME property) to lane ids (PLAN.md 7.2).
+# Exact, case-sensitive matches. The full list of names is in historical-basemaps/names.txt.
+# Unmapped polygons are drawn in a neutral colour and open no lane.
+# This is a first pass covering the main states per lane; extend it as lanes are written (M3).
+# Hand-made keyframes (geo/keyframes/<lane>/) take priority over these polygons for their lane.
+
+rome: ["Rome", "Roman Republic", "Roman Empire", "Rome (Constantinus)", "Rome (Diocletianus)", "Rome (Galerius)", "Rome (Maximian)"]
+byzantium: ["Byzantine Empire", "Eastern Roman Empire"]
+carthage: ["Carthage", "Carthaginian Empire"]
+egypt: ["Egypt", "Ptolemaic Kingdom", "Mamluke Sultanate"]
+mesopotamia: ["Ur", "Assyria", "Babylonia", "Elam"]
+anatolia-levant: ["Hittites", "Israel"]
+persia: ["Achaemenid Empire", "Parthia", "Parthian Empire", "Sasanian Empire", "Sasanian dependencies", "Safavid Empire", "Persia", "Iran"]
+greece: ["Minoan", "Greek city-states", "Greek colonies", "Macedon and Hellenic League", "Macedonia", "Seleucid Kingdom", "Greece"]
+islamic-world: ["Umayyad Caliphate", "Abbasid Caliphate", "Fatimid Caliphate", "Caliphate of Córdoba", "Seljuk Empire", "Seljuk Caliphate"]
+ottomans: ["Ottoman Empire", "Ottoman Sultanate", "Turkey"]
+france: ["Franks", "Frankish Kingdom", "Carolingian Empire", "France"]
+britain: ["Wessex", "England", "England and Ireland", "United Kingdom", "United Kingdom of Great Britain and Ireland"]
+germany: ["Holy Roman Empire", "Prussia", "German Empire", "Germany", "Austria", "Austrian Empire", "Austria Hungary"]
+iberia: ["Visigothic Kingdom", "Castile", "Spain", "Portugal"]
+italy: ["Ostrogoths", "Lombard duchies", "Lombard principalities", "Papal States", "Venice", "Italy"]
+scandinavia: ["Denmark", "Denmark-Norway", "Norway", "Sweden", "Sweden–Norway"]
+russia: ["Kievan Rus", "Russia", "Russian Empire"]
+eastern-europe: ["Bulgars", "Bulgaria", "Hungary", "Poland", "Poland-Lithuania", "Lithuania"]
+steppe: ["Scythians", "Xiongnu", "Southern Xiongnu", "Huns", "Hunnic Empire", "Göktürks", "Khazars", "Mongol Empire", "Golden Horde", "Ilkhanate", "Timurid Empire", "Timurid Emirates"]
+india: ["Indus valley civilization", "Mauryan Empire", "Kushan Empire", "Kushan Principalities", "Gupta Empire", "Chola", "Chola Empire", "Cholas", "Vijayanagara", "Mughal Empire", "Maratha", "Maratha Confederacy", "British Raj", "India"]
+china: ["Zhou states", "Qin", "Han", "Han Empire", "Jin", "Jin Empire", "Sui Empire", "Tang Empire", "Song Empire", "Ming Empire", "Ming Chinese Empire", "Qing Empire", "China"]
+japan: ["Yamato", "Japan", "Japan (Warring States)"]
+korea: ["Silla", "Goryeo", "Korea"]
+southeast-asia: ["Khmer Empire", "Srivijaya Empire", "Ayutthaya"]
+nubia: ["Kush", "Kushites", "Meroe"]
+ethiopia: ["Axum", "Ethiopia"]
+west-africa: ["Ghana", "Mali", "Songhai", "Kanem", "Kanem-Bornu", "Benin", "Oyo", "Asante", "Sokoto Caliphate"]
+east-southern-africa: ["Zimbabwe", "Zulu", "Zululand"]
+mesoamerica: ["Olmec", "Teotihuacan", "Maya", "Maya city-states", "Maya states", "Maya chiefdoms and states", "Aztec Empire"]
+andes: ["Wari", "Chimú", "Chimú Empire", "Inca Empire"]
+north-america: ["United States", "United States of America"]
+latin-america: ["Mexico"]
