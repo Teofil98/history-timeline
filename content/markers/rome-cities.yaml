@@ -1,0 +1,11 @@
+- id: city-rome
+  type: city
+  title: Rome
+  lane: rome
+  start: { year: -753, dating: traditional }
+  location: { lon: 12.4917, lat: 41.8899, confidence: high, pleiades: "423025" }
+  capitalOf:
+    - { lane: rome, start: -753 }
+  entry: rome-overview
+  source: "Pleiades 423025 (Roma)"
+  tags: [urbanization]

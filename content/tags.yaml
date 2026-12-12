@@ -1,0 +1,30 @@
+# Controlled topic vocabulary (PLAN.md 9.3). Every entry needs at least one tag.
+# New tags: add here with a one-line description and log them in DECISIONS.md.
+- { id: politics, label: Politics, description: "Power, factions, institutions and political events." }
+- { id: succession, label: Succession, description: "How power passed from one ruler or regime to the next." }
+- { id: civil-war, label: Civil war, description: "Armed conflict within a state." }
+- { id: warfare, label: Warfare, description: "Wars, campaigns, battles and sieges." }
+- { id: military-reform, label: Military reform, description: "Changes to how armies were recruited, paid, organized or equipped." }
+- { id: diplomacy, label: Diplomacy, description: "Treaties, alliances, embassies and client relationships." }
+- { id: economy, label: Economy, description: "Production, prices, public finance and economic policy in general." }
+- { id: money, label: Money, description: "Coinage, currency, debasement and inflation." }
+- { id: taxation, label: Taxation, description: "Taxes, tribute, tax-farming and fiscal reform." }
+- { id: trade, label: Trade, description: "Commerce and trade routes, local and long-distance." }
+- { id: agriculture, label: Agriculture, description: "Farming, food supply and rural life." }
+- { id: land-reform, label: Land reform, description: "Redistribution or regulation of land ownership and use." }
+- { id: slavery, label: Slavery, description: "Slavery, the slave trade and unfree labour." }
+- { id: law, label: Law, description: "Legislation, legal codes, courts and jurists." }
+- { id: administration, label: Administration, description: "Government machinery, provinces, bureaucracy." }
+- { id: religion, label: Religion, description: "Cults, churches, religious policy and persecution." }
+- { id: philosophy-ideas, label: Philosophy and ideas, description: "Philosophy, political thought and intellectual history." }
+- { id: science-technology, label: Science and technology, description: "Discoveries, inventions and engineering." }
+- { id: building-architecture, label: Building and architecture, description: "Construction programmes, monuments and infrastructure." }
+- { id: art-literature, label: Art and literature, description: "Literature, visual arts, music and patronage." }
+- { id: disease-plague, label: Disease and plague, description: "Epidemics and their effects." }
+- { id: climate-environment, label: Climate and environment, description: "Climate change, natural disasters and environmental history." }
+- { id: migration, label: Migration, description: "Movements of peoples." }
+- { id: urbanization, label: Urbanization, description: "Cities, their growth and decline." }
+- { id: women, label: Women, description: "Women's lives, status and influence." }
+- { id: exploration, label: Exploration, description: "Voyages and expeditions of discovery." }
+- { id: colonialism, label: Colonialism, description: "Colonies, colonial empires and their consequences." }
+- { id: revolution, label: Revolution, description: "Revolutions and the overthrow of regimes." }

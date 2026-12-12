@@ -1,0 +1,14 @@
+id: cornell-beginnings-of-rome
+kind: book
+category: scholarly
+title: "The Beginnings of Rome: Italy and Rome from the Bronze Age to the Punic Wars (c. 1000–264 BC)"
+authors: ["T. J. Cornell"]
+year: 1995
+edition: "Routledge, 1995"
+isbn: "0415015960"
+link: "https://openlibrary.org/works/OL3521665W"
+note: "The standard scholarly account of early Rome, weighing archaeology against the literary tradition."
+verified: { date: "2026-12-12", method: "Open Library work record (author, title, 1995, Routledge, ISBN)" }
+language: en
+tags: [politics, warfare, administration]
+periodCovered: { start: -1000, end: -264 }

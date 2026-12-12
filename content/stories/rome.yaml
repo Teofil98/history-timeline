@@ -1,0 +1,8 @@
+id: rome
+title: "Rome, from the founding to the fall of the West"
+lane: rome
+chapters:
+  - entry: rome-overview
+  - entry: rome-romulus
+endings:
+  successors: [byzantium, italy, france, iberia]

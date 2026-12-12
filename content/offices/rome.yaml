@@ -1,0 +1,40 @@
+# Roman offices. Office-holders are listed on person records (people/rome/), not here,
+# so each holding is written once. The Offices view builds year-by-year lists from them.
+lane: rome
+offices:
+  - id: king
+    name: King (rex)
+    description: "Ruler of Rome in the regal period; by tradition elected for life by the people on the Senate's proposal."
+    period: { start: -753, end: -509 }
+    listed: true
+    completeness: planned
+  - id: consul
+    name: Consul
+    description: "The two chief annual magistrates of the Republic, holding civil and military command (imperium). Kept under the Empire as a mostly honorific office."
+    period: { start: -509, end: 541 }
+    holdersPerYear: 2
+    listed: true
+    completeness: planned
+    completenessNote: "No bulk import (owner's decision, 2026-12-12). Consuls are added by hand as they come up in the text."
+  - id: dictator
+    name: Dictator
+    description: "Emergency magistrate with supreme authority, normally limited to six months."
+    period: { start: -501, end: -44 }
+    listed: true
+    completeness: planned
+  - id: censor
+    name: Censor
+    description: "Pair of magistrates elected roughly every five years to conduct the census, review the Senate's membership and let public contracts."
+    period: { start: -443, end: -22 }
+    listed: true
+    completeness: planned
+  - id: praetor
+    name: Praetor
+    description: "Magistrate ranking below the consuls, responsible chiefly for justice and later for provincial commands."
+    period: { start: -366, end: 476 }
+    completeness: planned
+  - id: tribune-of-the-plebs
+    name: Tribune of the plebs
+    description: "Officer elected by the plebeians to protect them against magistrates, with a veto over most acts of state."
+    period: { start: -494, end: 476 }
+    completeness: planned

@@ -1,0 +1,43 @@
+# Controlled role/office vocabulary for people (PLAN.md 20.6). Shown as trait-style icons.
+- { id: ruler, label: Ruler, description: "King, emperor or other sovereign." }
+- { id: co-ruler, label: Co-ruler, description: "Shared sovereign power with another ruler." }
+- { id: usurper, label: Usurper, description: "Claimed power without being recognized as legitimate." }
+- { id: heir, label: Heir, description: "Designated successor." }
+- { id: consul, label: Consul, description: "Held the Roman consulship." }
+- { id: dictator, label: Dictator, description: "Held the Roman dictatorship." }
+- { id: censor, label: Censor, description: "Held the Roman censorship." }
+- { id: praetor, label: Praetor, description: "Held the Roman praetorship." }
+- { id: tribune, label: Tribune, description: "Tribune of the plebs or military tribune." }
+- { id: senator, label: Senator, description: "Member of a senate or council of state." }
+- { id: governor, label: Governor, description: "Governed a province or region." }
+- { id: prefect, label: Prefect, description: "Held a prefecture (e.g. praetorian, urban, Egypt)." }
+- { id: client-king, label: Client king, description: "Ruled a kingdom dependent on a greater power." }
+- { id: local-lord, label: Local lord, description: "Satrap, duke, daimyo, emir or other regional lord." }
+- { id: general, label: General, description: "Commanded armies." }
+- { id: admiral, label: Admiral, description: "Commanded fleets." }
+- { id: soldier, label: Soldier, description: "Notable as a soldier or officer." }
+- { id: rebel, label: Rebel, description: "Led or joined a revolt." }
+- { id: diplomat, label: Diplomat, description: "Negotiator or envoy." }
+- { id: jurist, label: Jurist, description: "Legal scholar or lawgiver." }
+- { id: writer, label: Writer, description: "Author of literary or other works." }
+- { id: historian, label: Historian, description: "Wrote history." }
+- { id: poet, label: Poet, description: "Wrote poetry." }
+- { id: philosopher, label: Philosopher, description: "Philosopher or thinker." }
+- { id: scientist, label: Scientist, description: "Mathematician, astronomer or natural philosopher." }
+- { id: physician, label: Physician, description: "Doctor or medical writer." }
+- { id: architect, label: Architect, description: "Architect or engineer." }
+- { id: builder, label: Builder, description: "Patron of major building works." }
+- { id: reformer, label: Reformer, description: "Drove major reforms." }
+- { id: religious-leader, label: Religious leader, description: "Bishop, pope, caliph, high priest or founder of a movement." }
+- { id: saint, label: Saint, description: "Venerated as a saint." }
+- { id: martyr, label: Martyr, description: "Died for their faith or cause." }
+- { id: heretic, label: Heretic, description: "Condemned as heretical by a religious authority." }
+- { id: priest, label: Priest or priestess, description: "Held a priesthood." }
+- { id: empress-queen, label: Empress or queen, description: "Consort or ruling empress/queen." }
+- { id: noblewoman, label: Noblewoman, description: "Woman of high status, influential in her own right." }
+- { id: merchant, label: Merchant, description: "Trader or financier." }
+- { id: slave-freedman, label: Slave or freedman, description: "Enslaved or formerly enslaved." }
+- { id: gladiator, label: Gladiator, description: "Fought as a gladiator." }
+- { id: foreign-ruler, label: Foreign ruler, description: "Ruler of a power outside this lane." }
+- { id: foreign-general, label: Foreign general, description: "Commander of a power outside this lane." }
+- { id: legendary, label: Legendary, description: "Known only from tradition; historicity doubtful." }

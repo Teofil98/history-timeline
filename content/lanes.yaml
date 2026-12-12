@@ -1,0 +1,73 @@
+# Lane groups and civilization lanes (PLAN.md 6.3, 10.3, Section 14).
+# Years: historical numbering, no year 0. Omit `end` for lanes that continue to today.
+# completeness (PLAN.md 11.4): full | partial | brief | planned.
+# Lane dates are approximate frames for drawing; entries carry the precise dates.
+
+groups:
+  - { id: global, name: "Global / Prehistory", order: 10 }
+  - { id: mediterranean-near-east, name: "Mediterranean & Near East", order: 20 }
+  - { id: europe, name: "Europe", order: 30 }
+  - { id: steppe-central-asia, name: "Steppe & Central Asia", order: 40 }
+  - { id: south-asia, name: "South Asia", order: 50 }
+  - { id: east-asia, name: "East Asia", order: 60 }
+  - { id: southeast-asia, name: "Southeast Asia", order: 70 }
+  - { id: africa, name: "Africa", order: 80 }
+  - { id: americas, name: "Americas", order: 90 }
+  - { id: oceania, name: "Oceania", order: 100 }
+
+lanes:
+  # Global
+  - { id: prehistory, name: "Human origins & prehistory", group: global, color: "#8A7F6A", order: 10, start: { year: -300000, approx: true }, end: { year: -3200, approx: true }, completeness: planned }
+  - { id: world, name: "World events", group: global, color: "#6B7A8F", order: 20, start: { year: 1492 }, completeness: planned }
+
+  # Mediterranean & Near East
+  - { id: mesopotamia, name: "Mesopotamia", group: mediterranean-near-east, color: "#B08D57", order: 10, start: { year: -4000, approx: true }, end: { year: -539 }, completeness: planned }
+  - { id: egypt, name: "Egypt", group: mediterranean-near-east, color: "#D4A72C", order: 20, start: { year: -3100, approx: true }, completeness: planned, completenessNote: "Stub lane in Drop 1 so crossovers to Ptolemaic Egypt resolve." }
+  - { id: anatolia-levant, name: "Anatolia & Levant", group: mediterranean-near-east, color: "#8C6D3F", order: 30, start: { year: -1650, approx: true }, end: { year: -546 }, completeness: planned }
+  - { id: carthage, name: "Carthage", group: mediterranean-near-east, color: "#7E3F98", order: 40, start: { year: -814, dating: traditional }, end: { year: -146 }, stub: true, completeness: planned, completenessNote: "Stub lane in Drop 1 so crossovers from Rome resolve." }
+  - { id: persia, name: "Persia / Iran", group: mediterranean-near-east, color: "#2E8B57", order: 50, start: { year: -550 }, stub: true, completeness: planned, completenessNote: "Stub lane in Drop 1 so crossovers to Parthia resolve." }
+  - { id: greece, name: "Greece", group: mediterranean-near-east, color: "#3A6EA5", order: 60, start: { year: -3000, approx: true }, completeness: planned }
+  - { id: rome, name: "Rome", group: mediterranean-near-east, color: "#B22222", order: 70, start: { year: -753, dating: traditional }, end: { year: 476 }, overviewEntry: rome-overview, successors: [byzantium, italy, france, iberia], completeness: planned, completenessNote: "To be written in full depth in Drops 1 and 2." }
+  - { id: byzantium, name: "Byzantium", group: mediterranean-near-east, color: "#6A1B9A", order: 80, start: { year: 330 }, end: { year: 1453 }, successors: [ottomans], completeness: planned }
+  - { id: islamic-world, name: "Islamic world", group: mediterranean-near-east, color: "#1B7F4C", order: 90, start: { year: 610, approx: true }, end: { year: 1517 }, completeness: planned }
+  - { id: ottomans, name: "Ottoman Empire / Turkey", group: mediterranean-near-east, color: "#2F6F4F", order: 100, start: { year: 1299, approx: true }, completeness: planned }
+
+  # Europe
+  - { id: france, name: "Franks / France", group: europe, color: "#2B4C9B", order: 10, start: { year: 481 }, completeness: planned }
+  - { id: britain, name: "Britain / England", group: europe, color: "#C0392B", order: 20, start: { year: 450, approx: true }, completeness: planned }
+  - { id: germany, name: "Holy Roman Empire / Germany / Central Europe", group: europe, color: "#5D5D5D", order: 30, start: { year: 936 }, completeness: planned }
+  - { id: iberia, name: "Iberia", group: europe, color: "#C9A227", order: 40, start: { year: 415, approx: true }, completeness: planned }
+  - { id: italy, name: "Italy (post-Roman)", group: europe, color: "#3C8D5A", order: 50, start: { year: 476 }, completeness: planned }
+  - { id: scandinavia, name: "Scandinavia / Vikings", group: europe, color: "#4A7FA7", order: 60, start: { year: 793 }, completeness: planned }
+  - { id: russia, name: "Russia", group: europe, color: "#7A9E3B", order: 70, start: { year: 862, dating: traditional }, completeness: planned }
+  - { id: eastern-europe, name: "Eastern Europe / Balkans", group: europe, color: "#A0522D", order: 80, start: { year: 681 }, completeness: planned }
+
+  # Steppe & Central Asia
+  - { id: steppe, name: "Steppe & Central Asia", group: steppe-central-asia, color: "#9C7A3C", order: 10, start: { year: -800, approx: true }, completeness: planned }
+
+  # South Asia
+  - { id: india, name: "South Asia", group: south-asia, color: "#E07B39", order: 10, start: { year: -3300, approx: true }, completeness: planned }
+
+  # East Asia
+  - { id: china, name: "China", group: east-asia, color: "#D9443A", order: 10, start: { year: -2070, dating: traditional }, completeness: planned }
+  - { id: japan, name: "Japan", group: east-asia, color: "#C2185B", order: 20, start: { year: -14000, approx: true }, completeness: planned }
+  - { id: korea, name: "Korea", group: east-asia, color: "#3F51B5", order: 30, start: { year: -2333, dating: traditional }, completeness: planned }
+
+  # Southeast Asia
+  - { id: southeast-asia, name: "Southeast Asia", group: southeast-asia, color: "#00897B", order: 10, start: { year: 100, approx: true }, completeness: planned }
+
+  # Africa
+  - { id: nubia, name: "Nubia / Kush", group: africa, color: "#8D6E63", order: 10, start: { year: -2500, approx: true }, end: { year: 350, approx: true }, completeness: planned }
+  - { id: ethiopia, name: "Aksum / Ethiopia", group: africa, color: "#689F38", order: 20, start: { year: 100, approx: true }, completeness: planned }
+  - { id: west-africa, name: "West Africa", group: africa, color: "#F9A825", order: 30, start: { year: 300, approx: true }, end: { year: 1903 }, completeness: planned }
+  - { id: east-southern-africa, name: "East & Southern Africa", group: africa, color: "#AD7A2B", order: 40, start: { year: 800, approx: true }, end: { year: 1897 }, completeness: planned }
+  - { id: africa-modern, name: "Modern Africa", group: africa, color: "#5D8A3A", order: 50, start: { year: 1500, approx: true }, completeness: planned }
+
+  # Americas
+  - { id: mesoamerica, name: "Mesoamerica", group: americas, color: "#00838F", order: 10, start: { year: -1600, approx: true }, end: { year: 1521 }, completeness: planned }
+  - { id: andes, name: "Andes", group: americas, color: "#B5651D", order: 20, start: { year: -3000, approx: true }, end: { year: 1572 }, completeness: planned }
+  - { id: north-america, name: "North America", group: americas, color: "#455A64", order: 30, start: { year: -14000, approx: true }, completeness: planned }
+  - { id: latin-america, name: "Latin America (modern)", group: americas, color: "#7CB342", order: 40, start: { year: 1492 }, completeness: planned }
+
+  # Oceania
+  - { id: oceania, name: "Oceania", group: oceania, color: "#0277BD", order: 10, start: { year: -60000, approx: true }, completeness: planned }
