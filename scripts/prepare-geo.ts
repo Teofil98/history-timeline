@@ -1,16 +1,31 @@
 /*
  * npm run prepare-geo — download and simplify geodata (developer tool; the outputs are committed).
  *
- *   Natural Earth (public domain)            → geo/base/*.topo.json
+ *   Natural Earth vectors (public domain)    → geo/base/*.topo.json
  *   aourednik/historical-basemaps (GPL-3.0)  → geo/historical-basemaps/<year>.topo.json + index.json
+ *   Natural Earth I shaded relief (PD)       → geo/relief/<level>/<col>_<row>.webp, pre-projected
+ *                                              into the map's world space (src/map/projection.ts)
  *
- * Raw downloads are cached in geo/.cache (gitignored). Pass --refresh to download again.
+ * Raw downloads are cached in geo/.cache (gitignored). Flags:
+ *   --refresh        download again
+ *   --only=<part>    run one part: vectors | basemaps | relief
  */
 import fs from 'node:fs';
 import path from 'node:path';
 // @ts-expect-error mapshaper ships no type declarations
 import mapshaper from 'mapshaper';
+import AdmZip from 'adm-zip';
+import sharp from 'sharp';
 import { GEO } from './lib/paths';
+import {
+  RELIEF_BASE,
+  RELIEF_DETAIL_REGION,
+  RELIEF_MAX_LEVEL,
+  RELIEF_TILE,
+  WORLD_W,
+  makeProjection,
+  reliefLevelSize,
+} from '../src/map/projection';
 
 const CACHE = path.join(GEO, '.cache');
 const REFRESH = process.argv.includes('--refresh');
@@ -114,6 +129,101 @@ async function historicalBasemaps(): Promise<void> {
   );
 }
 
-await naturalEarth();
-await historicalBasemaps();
+async function relief(): Promise<void> {
+  console.log('Shaded relief tiles');
+  const zip = await download(
+    'https://naciscdn.org/naturalearth/10m/raster/NE1_HR_LC_SR_W.zip',
+    path.join(CACHE, 'relief', 'NE1_HR_LC_SR_W.zip'),
+  );
+  const tif = path.join(CACHE, 'relief', 'NE1_HR_LC_SR_W.tif');
+  if (!fs.existsSync(tif)) {
+    const entry = new AdmZip(zip).getEntries().find((e) => e.entryName.endsWith('.tif'));
+    if (!entry) throw new Error('No .tif in the relief zip');
+    fs.writeFileSync(tif, entry.getData());
+  }
+  sharp.cache(false);
+  const out = path.join(GEO, 'relief');
+  fs.rmSync(out, { recursive: true, force: true });
+  const proj = makeProjection();
+
+  // World-space bounding box of the detail region (sampled along its edges).
+  const r = RELIEF_DETAIL_REGION;
+  const edge: [number, number][] = [];
+  for (let i = 0; i <= 20; i++) {
+    const lon = r.west + ((r.east - r.west) * i) / 20;
+    const lat = r.south + ((r.north - r.south) * i) / 20;
+    edge.push([lon, r.south], [lon, r.north], [r.west, lat], [r.east, lat]);
+  }
+  const pts = edge.map((ll) => proj(ll)!);
+  const detail = {
+    x0: Math.min(...pts.map((p) => p[0])), x1: Math.max(...pts.map((p) => p[0])),
+    y0: Math.min(...pts.map((p) => p[1])), y1: Math.max(...pts.map((p) => p[1])),
+  };
+
+  const index: { level: number; width: number; height: number; cols: number; rows: number; tiles: string[] }[] = [];
+  for (let level = 0; level <= RELIEF_MAX_LEVEL; level++) {
+    const { width, height, cols, rows } = reliefLevelSize(level);
+    // Pre-shrink the source so sampling never skips pixels (no aliasing at low levels).
+    const ew = Math.min(21600, Math.round(width * 1.3));
+    const eh = Math.round(ew / 2);
+    const { data: src } = await sharp(tif, { limitInputPixels: false })
+      .resize(ew, eh, { kernel: 'lanczos3' })
+      .removeAlpha()
+      .raw()
+      .toBuffer({ resolveWithObject: true });
+    const unit = WORLD_W / width; // world units per tile pixel
+    const tiles: string[] = [];
+    for (let row = 0; row < rows; row++) {
+      for (let col = 0; col < cols; col++) {
+        const wx0 = col * RELIEF_TILE * unit, wy0 = row * RELIEF_TILE * unit;
+        const wx1 = wx0 + RELIEF_TILE * unit, wy1 = wy0 + RELIEF_TILE * unit;
+        if (level === RELIEF_MAX_LEVEL && (wx1 < detail.x0 || wx0 > detail.x1 || wy1 < detail.y0 || wy0 > detail.y1)) continue;
+        const buf = Buffer.alloc(RELIEF_TILE * RELIEF_TILE * 4);
+        let any = false;
+        for (let y = 0; y < RELIEF_TILE; y++) {
+          for (let x = 0; x < RELIEF_TILE; x++) {
+            const wx = wx0 + (x + 0.5) * unit, wy = wy0 + (y + 0.5) * unit;
+            if (wy > height * unit) continue;
+            const ll = proj.invert!([wx, wy]);
+            if (!ll || !Number.isFinite(ll[0])) continue;
+            const back = proj(ll);
+            if (!back || Math.abs(back[0] - wx) > unit || Math.abs(back[1] - wy) > unit) continue; // outside the globe
+            // Bilinear sample from the equirectangular source.
+            const sx = ((ll[0] + 180) / 360) * ew - 0.5;
+            const sy = ((90 - ll[1]) / 180) * eh - 0.5;
+            const ix = Math.max(0, Math.min(ew - 2, Math.floor(sx)));
+            const iy = Math.max(0, Math.min(eh - 2, Math.floor(sy)));
+            const fx = Math.min(1, Math.max(0, sx - ix)), fy = Math.min(1, Math.max(0, sy - iy));
+            const o = (y * RELIEF_TILE + x) * 4;
+            for (let c = 0; c < 3; c++) {
+              const p00 = src[(iy * ew + ix) * 3 + c]!, p10 = src[(iy * ew + ix + 1) * 3 + c]!;
+              const p01 = src[((iy + 1) * ew + ix) * 3 + c]!, p11 = src[((iy + 1) * ew + ix + 1) * 3 + c]!;
+              buf[o + c] = Math.round(p00 * (1 - fx) * (1 - fy) + p10 * fx * (1 - fy) + p01 * (1 - fx) * fy + p11 * fx * fy);
+            }
+            buf[o + 3] = 255;
+            any = true;
+          }
+        }
+        if (!any) continue;
+        const file = path.join(out, String(level), `${col}_${row}.webp`);
+        fs.mkdirSync(path.dirname(file), { recursive: true });
+        await sharp(buf, { raw: { width: RELIEF_TILE, height: RELIEF_TILE, channels: 4 } })
+          .webp({ quality: level >= 3 ? 72 : 80, alphaQuality: 60, effort: 5 })
+          .toFile(file);
+        tiles.push(`${col}_${row}`);
+      }
+    }
+    index.push({ level, width, height, cols, rows, tiles });
+    console.log(`  level ${level}: ${tiles.length} tiles (${width}×${height})`);
+  }
+  fs.writeFileSync(
+    path.join(out, 'index.json'),
+    JSON.stringify({ source: 'Natural Earth I with Shaded Relief, Land Cover and Water (10m), public domain', tile: RELIEF_TILE, base: RELIEF_BASE, levels: index }),
+  );
+}
+
+const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7);
+if (!only || only === 'vectors') await naturalEarth();
+if (!only || only === 'basemaps') await historicalBasemaps();
+if (!only || only === 'relief') await relief();
 console.log('✓ Geodata prepared.');
