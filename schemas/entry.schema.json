@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/entry.schema.json",
+  "title": "Entry frontmatter (content/entries/<lane>/*.md)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "lane", "type", "title", "start", "importance", "tags", "completeness", "confidence"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "lane": { "$ref": "common.schema.json#/$defs/id" },
+    "type": {
+      "enum": ["overview", "ruler", "period", "dynasty", "war", "battle", "siege", "event", "person", "city", "work", "concept", "economy", "institution"]
+    },
+    "subtype": { "type": "string" },
+    "title": { "type": "string", "minLength": 1 },
+    "altNames": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "start": { "$ref": "common.schema.json#/$defs/histDate" },
+    "end": { "$ref": "common.schema.json#/$defs/histDate" },
+    "born": { "$ref": "common.schema.json#/$defs/histDate" },
+    "died": { "$ref": "common.schema.json#/$defs/histDate" },
+    "parent": { "$ref": "common.schema.json#/$defs/id" },
+    "person": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "For ruler/person entries: the person record this entry is about."
+    },
+    "importance": { "$ref": "common.schema.json#/$defs/importance" },
+    "tags": { "allOf": [{ "$ref": "common.schema.json#/$defs/tagList" }, { "minItems": 1 }] },
+    "summary": { "type": "string" },
+    "mapView": { "$ref": "common.schema.json#/$defs/mapView" },
+    "keyframe": { "$ref": "common.schema.json#/$defs/histYear" },
+    "markers": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "uniqueItems": true },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "predecessor": { "$ref": "common.schema.json#/$defs/id" },
+        "successor": { "$ref": "common.schema.json#/$defs/id" },
+        "related": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "uniqueItems": true },
+        "crossovers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["lane", "entry", "year", "label"],
+            "properties": {
+              "lane": { "$ref": "common.schema.json#/$defs/id" },
+              "entry": { "$ref": "common.schema.json#/$defs/id" },
+              "year": { "$ref": "common.schema.json#/$defs/histYear" },
+              "label": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "references": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/referenceCite" } },
+    "fiction": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/fictionCite" } },
+    "completeness": { "$ref": "common.schema.json#/$defs/completeness" },
+    "completenessNote": { "type": "string" },
+    "confidence": { "$ref": "common.schema.json#/$defs/confidence" }
+  }
+}

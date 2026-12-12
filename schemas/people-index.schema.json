@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/people-index.schema.json",
+  "title": "Tier D index file (content/people/<lane>/index-*.yaml)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["records"],
+  "properties": {
+    "description": { "type": "string" },
+    "records": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          { "$ref": "person.schema.json" },
+          { "properties": { "tier": { "const": "D" } } }
+        ]
+      }
+    }
+  }
+}

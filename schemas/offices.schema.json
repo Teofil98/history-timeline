@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/offices.schema.json",
+  "title": "Office definitions (content/offices/<lane>.yaml). Holders are listed on person records.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["lane", "offices"],
+  "properties": {
+    "lane": { "$ref": "common.schema.json#/$defs/id" },
+    "offices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "description", "completeness"],
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "period": { "$ref": "common.schema.json#/$defs/period" },
+          "holdersPerYear": { "type": "integer", "minimum": 1, "description": "e.g. 2 for the ordinary consuls; used to estimate list coverage." },
+          "listed": { "type": "boolean", "description": "Shown as a year-by-year list in the Offices view." },
+          "completeness": { "$ref": "common.schema.json#/$defs/completeness" },
+          "completenessNote": { "type": "string" }
+        }
+      }
+    }
+  }
+}

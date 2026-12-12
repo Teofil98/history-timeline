@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/fiction.schema.json",
+  "title": "Fiction catalog item (content/fiction/{novels,films,games}/*.yaml)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "title", "year", "accuracy", "accuracyNote", "content", "note", "verified", "language"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "kind": { "enum": ["novel", "film", "tv-series", "game"] },
+    "title": { "type": "string" },
+    "year": { "$ref": "common.schema.json#/$defs/histYear" },
+    "endYear": { "$ref": "common.schema.json#/$defs/histYear" },
+    "authors": { "type": "array", "items": { "type": "string" } },
+    "translator": { "type": "string" },
+    "series": { "type": "string" },
+    "director": { "type": "string" },
+    "creator": { "type": "string" },
+    "network": { "type": "string" },
+    "seasons": { "type": "integer", "minimum": 1 },
+    "developer": { "type": "string" },
+    "publisher": { "type": "string" },
+    "platforms": { "type": "array", "items": { "type": "string" } },
+    "accuracy": { "enum": ["authentic", "mixed", "loose", "fantastical"] },
+    "accuracyNote": { "type": "string", "minLength": 5 },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pornographic", "checkedWith"],
+      "properties": {
+        "rating": { "type": "string" },
+        "pornographic": { "const": false, "description": "Owner's rule: pornographic works are rejected (PLAN.md 12.2)." },
+        "checkedWith": { "type": "string" }
+      }
+    },
+    "link": { "type": "string", "format": "uri" },
+    "note": { "type": "string", "minLength": 5 },
+    "verified": { "$ref": "common.schema.json#/$defs/verified" },
+    "language": { "const": "en" },
+    "tags": { "$ref": "common.schema.json#/$defs/tagList" },
+    "periodCovered": { "$ref": "common.schema.json#/$defs/period" }
+  },
+  "allOf": [
+    { "if": { "properties": { "kind": { "const": "novel" } } }, "then": { "required": ["authors"] } },
+    { "if": { "properties": { "kind": { "const": "film" } } }, "then": { "required": ["director"] } },
+    { "if": { "properties": { "kind": { "const": "tv-series" } } }, "then": { "required": ["creator"] } },
+    { "if": { "properties": { "kind": { "const": "game" } } }, "then": { "required": ["developer", "platforms"] } }
+  ]
+}

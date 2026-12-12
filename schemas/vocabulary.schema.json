@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/vocabulary.schema.json",
+  "title": "Controlled vocabulary (content/tags.yaml, content/roles.yaml)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "label", "description"],
+    "properties": {
+      "id": { "$ref": "common.schema.json#/$defs/id" },
+      "label": { "type": "string" },
+      "description": { "type": "string" },
+      "icon": { "type": "string" }
+    }
+  }
+}

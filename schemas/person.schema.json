@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/person.schema.json",
+  "title": "Person (Tier A/B/C frontmatter in content/people/<lane>/*.md; Tier D records in index-*.yaml)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "lane", "tier", "importance", "name", "gender", "roles", "confidence"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "lane": { "$ref": "common.schema.json#/$defs/id" },
+    "type": { "const": "person" },
+    "tier": { "enum": ["A", "B", "C", "D"] },
+    "importance": { "$ref": "common.schema.json#/$defs/importance" },
+    "entry": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "Tier A: the full entry in content/entries that is about this person."
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "displayName": { "type": "string" },
+    "disambiguation": { "type": "string", "description": "e.g. \"(236–183 BC)\" or \"consul 205 BC\"" },
+    "nameParts": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "praenomen": { "type": "string" },
+        "nomen": { "type": "string" },
+        "cognomen": { "type": "string" },
+        "agnomen": { "type": "string" },
+        "given": { "type": "string" },
+        "family": { "type": "string" }
+      }
+    },
+    "altNames": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "born": { "$ref": "common.schema.json#/$defs/histDate" },
+    "died": { "$ref": "common.schema.json#/$defs/histDate" },
+    "floruit": { "$ref": "common.schema.json#/$defs/period" },
+    "gender": { "enum": ["male", "female", "unknown"] },
+    "roles": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "uniqueItems": true },
+    "offices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["office", "lane", "start"],
+        "properties": {
+          "office": { "$ref": "common.schema.json#/$defs/id" },
+          "lane": { "$ref": "common.schema.json#/$defs/id" },
+          "start": { "$ref": "common.schema.json#/$defs/histYear" },
+          "end": { "$ref": "common.schema.json#/$defs/histYear" },
+          "approx": { "type": "boolean" },
+          "province": { "type": "string" },
+          "colleague": { "$ref": "common.schema.json#/$defs/id" },
+          "suffect": { "type": "boolean" },
+          "iteration": { "type": "integer", "minimum": 1 },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "family": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "father": { "$ref": "common.schema.json#/$defs/id" },
+        "mother": { "$ref": "common.schema.json#/$defs/id" },
+        "spouses": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" } },
+        "children": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" } },
+        "siblings": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" } },
+        "adoptiveFather": { "$ref": "common.schema.json#/$defs/id" },
+        "adoptedChildren": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" } }
+      }
+    },
+    "epithet": { "type": ["string", "null"] },
+    "house": { "$ref": "common.schema.json#/$defs/id" },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type", "person"],
+        "properties": {
+          "type": { "enum": ["ally", "rival", "enemy", "mentor", "protege", "friend", "lover", "patron", "client"] },
+          "person": { "$ref": "common.schema.json#/$defs/id" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "deeds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label"],
+        "properties": {
+          "label": { "type": "string" },
+          "entry": { "$ref": "common.schema.json#/$defs/id" }
+        }
+      }
+    },
+    "places": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "born": { "type": "string" },
+        "died": { "type": "string" },
+        "bornAt": { "$ref": "common.schema.json#/$defs/lonLat" },
+        "diedAt": { "$ref": "common.schema.json#/$defs/lonLat" },
+        "governed": { "type": "array", "items": { "type": "string" } },
+        "battles": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" } }
+      }
+    },
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "kind", "caption", "source", "author", "license", "verified"],
+      "properties": {
+        "file": { "type": "string", "pattern": "^assets/portraits/.+\\.webp$" },
+        "kind": { "enum": ["bust", "statue", "coin", "fresco", "mosaic", "relief", "painting", "engraving", "photograph", "later-imaginary"] },
+        "caption": { "type": "string" },
+        "source": { "type": "string", "format": "uri" },
+        "author": { "type": "string" },
+        "license": { "enum": ["Public domain", "CC0", "CC BY 2.0", "CC BY 2.5", "CC BY 3.0", "CC BY 4.0", "CC BY-SA 2.0", "CC BY-SA 2.5", "CC BY-SA 3.0", "CC BY-SA 4.0"] },
+        "verified": { "$ref": "common.schema.json#/$defs/verified" }
+      }
+    },
+    "silhouette": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "culture": { "type": "string" },
+        "period": { "type": "string" },
+        "role": { "type": "string" }
+      }
+    },
+    "ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "re": { "type": "string" },
+        "pir": { "type": "string" },
+        "plre": { "type": "string" },
+        "dprr": { "type": "string" },
+        "wikidata": { "type": "string", "pattern": "^Q\\d+$" }
+      }
+    },
+    "summary": {
+      "type": "string",
+      "description": "Short prose (1–3 sentences). Used by Tier D records, which have no Markdown body."
+    },
+    "tags": { "$ref": "common.schema.json#/$defs/tagList" },
+    "references": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/referenceCite" } },
+    "fiction": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/fictionCite" } },
+    "completeness": { "$ref": "common.schema.json#/$defs/completeness" },
+    "confidence": { "$ref": "common.schema.json#/$defs/confidence" },
+    "sources": { "type": "array", "items": { "type": "string" } }
+  }
+}

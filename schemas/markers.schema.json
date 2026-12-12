@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/markers.schema.json",
+  "title": "Map markers (content/markers/*.yaml)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "type", "title", "source", "tags"],
+    "properties": {
+      "id": { "$ref": "common.schema.json#/$defs/id" },
+      "type": { "enum": ["battle", "siege", "city", "route", "monument"] },
+      "title": { "type": "string" },
+      "lane": { "$ref": "common.schema.json#/$defs/id" },
+      "date": { "$ref": "common.schema.json#/$defs/histDate" },
+      "start": { "$ref": "common.schema.json#/$defs/histDate" },
+      "end": { "$ref": "common.schema.json#/$defs/histDate" },
+      "location": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["lon", "lat", "confidence"],
+        "properties": {
+          "lon": { "type": "number", "minimum": -180, "maximum": 180 },
+          "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+          "confidence": { "enum": ["high", "medium", "low"] },
+          "pleiades": { "type": "string", "pattern": "^\\d+$" },
+          "note": { "type": "string" }
+        }
+      },
+      "waypoints": {
+        "type": "array",
+        "minItems": 2,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["coord"],
+          "properties": {
+            "coord": { "$ref": "common.schema.json#/$defs/lonLat" },
+            "date": { "$ref": "common.schema.json#/$defs/histDate" },
+            "label": { "type": "string" }
+          }
+        }
+      },
+      "sides": { "type": "array", "items": { "type": "string" } },
+      "commanders": {
+        "type": "object",
+        "additionalProperties": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" } },
+        "description": "Side name → person ids."
+      },
+      "strength": { "type": "object", "additionalProperties": { "type": "string" } },
+      "outcome": { "type": "string" },
+      "duration": { "type": "string" },
+      "capitalOf": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["lane", "start"],
+          "properties": {
+            "lane": { "$ref": "common.schema.json#/$defs/id" },
+            "start": { "$ref": "common.schema.json#/$defs/histYear" },
+            "end": { "$ref": "common.schema.json#/$defs/histYear" }
+          }
+        }
+      },
+      "entry": { "$ref": "common.schema.json#/$defs/id" },
+      "source": { "type": "string", "minLength": 3 },
+      "tags": { "$ref": "common.schema.json#/$defs/tagList" }
+    },
+    "allOf": [
+      { "if": { "properties": { "type": { "const": "route" } } }, "then": { "required": ["waypoints"] }, "else": { "required": ["location"] } },
+      { "if": { "properties": { "type": { "enum": ["battle"] } } }, "then": { "required": ["date"] } }
+    ]
+  }
+}

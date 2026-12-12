@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/common.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Lowercase kebab-case id, unique across its catalog."
+    },
+    "histYear": {
+      "type": "integer",
+      "not": { "const": 0 },
+      "minimum": -10000000,
+      "maximum": 10000000,
+      "description": "Historical year, no year 0: -753 = 753 BC, 117 = AD 117."
+    },
+    "histDate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["year"],
+      "properties": {
+        "year": { "$ref": "#/$defs/histYear" },
+        "month": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "day": { "type": "integer", "minimum": 1, "maximum": 31 },
+        "approx": { "type": "boolean" },
+        "dating": { "enum": ["traditional"] },
+        "display": { "type": "string", "minLength": 1 }
+      },
+      "dependentRequired": { "day": ["month"] }
+    },
+    "completeness": {
+      "enum": ["full", "partial", "brief", "planned"],
+      "description": "How far this item is from full depth (PLAN.md 11.4)."
+    },
+    "confidence": { "enum": ["high", "medium", "low", "legendary", "unverified"] },
+    "importance": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "tagList": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/id" },
+      "uniqueItems": true
+    },
+    "lonLat": {
+      "type": "array",
+      "prefixItems": [
+        { "type": "number", "minimum": -180, "maximum": 180 },
+        { "type": "number", "minimum": -90, "maximum": 90 }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "mapView": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["center", "zoom"],
+      "properties": {
+        "center": { "$ref": "#/$defs/lonLat" },
+        "zoom": { "type": "number", "minimum": 0.5, "maximum": 20 }
+      }
+    },
+    "verified": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["date", "method"],
+      "properties": {
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "method": { "type": "string", "minLength": 3 }
+      }
+    },
+    "referenceCite": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ref"],
+      "properties": {
+        "ref": { "$ref": "#/$defs/id" },
+        "passage": { "type": "string" },
+        "episode": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    },
+    "fictionCite": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ref"],
+      "properties": {
+        "ref": { "$ref": "#/$defs/id" },
+        "note": { "type": "string" }
+      }
+    },
+    "period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start", "end"],
+      "properties": {
+        "start": { "$ref": "#/$defs/histYear" },
+        "end": { "$ref": "#/$defs/histYear" }
+      }
+    }
+  }
+}

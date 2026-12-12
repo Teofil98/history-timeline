@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/reference.schema.json",
+  "title": "Non-fiction catalog item (content/references/{books,documentaries,videos}/*.yaml)",
+  "type": "object",
+  "required": ["id", "kind", "title", "year", "note", "verified", "language"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "kind": { "enum": ["book", "documentary", "video"] },
+    "title": { "type": "string" },
+    "year": { "$ref": "common.schema.json#/$defs/histYear" },
+    "link": { "type": "string", "format": "uri" },
+    "note": { "type": "string", "minLength": 5 },
+    "verified": { "$ref": "common.schema.json#/$defs/verified" },
+    "language": { "const": "en" },
+    "tags": { "$ref": "common.schema.json#/$defs/tagList" },
+    "periodCovered": { "$ref": "common.schema.json#/$defs/period" }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "kind": { "const": "book" },
+        "category": { "enum": ["ancient", "scholarly", "popular"] },
+        "authors": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "edition": { "type": "string" },
+        "isbn": { "type": "string" },
+        "translator": { "type": ["string", "null"] },
+        "freeOnline": { "type": ["string", "null"], "format": "uri" },
+        "id": true, "title": true, "year": true, "link": true, "note": true, "verified": true, "language": true, "tags": true, "periodCovered": true
+      },
+      "required": ["category", "authors"],
+      "additionalProperties": false
+    },
+    {
+      "properties": {
+        "kind": { "const": "documentary" },
+        "format": { "enum": ["film", "series", "episode"] },
+        "docudrama": { "type": "boolean" },
+        "broadcaster": { "type": "string" },
+        "presenter": { "type": "string" },
+        "director": { "type": "string" },
+        "episodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["n", "title"],
+            "properties": { "n": { "type": "integer" }, "title": { "type": "string" }, "year": { "type": "integer" } }
+          }
+        },
+        "runtime": { "type": "string" },
+        "whereToWatch": { "type": "string" },
+        "id": true, "title": true, "year": true, "link": true, "note": true, "verified": true, "language": true, "tags": true, "periodCovered": true
+      },
+      "required": ["format", "docudrama", "broadcaster"],
+      "additionalProperties": false
+    },
+    {
+      "properties": {
+        "kind": { "const": "video" },
+        "format": { "enum": ["youtube-video", "youtube-playlist", "youtube-channel", "lecture-course", "podcast"] },
+        "creator": { "type": "string" },
+        "length": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "embed": { "type": "boolean" },
+        "academic": { "type": "boolean" },
+        "id": true, "title": true, "year": true, "link": true, "note": true, "verified": true, "language": true, "tags": true, "periodCovered": true
+      },
+      "required": ["format", "creator", "url"],
+      "additionalProperties": false
+    }
+  ]
+}
