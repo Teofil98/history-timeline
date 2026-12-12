@@ -1,0 +1,104 @@
+<script lang="ts">
+  import { onMount } from 'svelte';
+  import { app, SPEED_RATES } from '../state/app.svelte';
+  import { tToU, uToT, T_MAX } from '../timeline/scale';
+  import { formatYear } from '../util/years';
+  import Icon from '../ui/Icon.svelte';
+
+  const DECADE_VIEW = 15; // timeline units; playback drops to speed 1 inside this zoom
+
+  onMount(() => {
+    let last = performance.now();
+    let raf = 0;
+    const frame = (now: number) => {
+      const dt = Math.min(0.1, (now - last) / 1000);
+      last = now;
+      if (app.playing) {
+        if (app.viewU1 - app.viewU0 <= DECADE_VIEW && app.speed > 1) app.speed = 1;
+        const rate = SPEED_RATES[app.speed - 1] ?? 1;
+        const next = uToT(tToU(app.t) + rate * dt);
+        if (next >= T_MAX - 0.01) {
+          app.setT(T_MAX - 0.01);
+          app.playing = false;
+        } else app.setT(next);
+      }
+      raf = requestAnimationFrame(frame);
+    };
+    raf = requestAnimationFrame(frame);
+    return () => cancelAnimationFrame(raf);
+  });
+</script>
+
+<div class="speed frame" role="group" aria-label="Play and speed">
+  <button class="play" onclick={() => (app.playing = !app.playing)} title={app.playing ? 'Pause (Space)' : 'Play (Space)'} aria-pressed={app.playing}>
+    <Icon name={app.playing ? 'pause' : 'play'} size={16} />
+  </button>
+  <div class="right">
+    <div class="date display">{formatYear(app.year)}</div>
+    <div class="pips" role="radiogroup" aria-label="Speed">
+      {#each [1, 2, 3, 4, 5] as s (s)}
+        <button
+          class:on={s <= app.speed}
+          onclick={() => (app.speed = s)}
+          role="radio"
+          aria-checked={app.speed === s}
+          title="Speed {s}: {SPEED_RATES[s - 1]} years per second (+/−)"
+          aria-label="Speed {s}"
+        ></button>
+      {/each}
+    </div>
+  </div>
+</div>
+
+<style>
+  .speed {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.35rem 0.6rem 0.35rem 0.4rem;
+  }
+  .play {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #f3d98a, #9c7429 70%);
+    border: 1px solid #3a2a12;
+    color: #2a1d0b;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .right {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .date {
+    font-size: 1rem;
+    color: var(--text);
+    min-width: 7.5rem;
+    text-align: center;
+  }
+  .pips {
+    display: flex;
+    gap: 3px;
+    justify-content: center;
+  }
+  .pips button {
+    width: 18px;
+    height: 7px;
+    padding: 0;
+    border: 1px solid #5c4824;
+    background: #241c12;
+    cursor: pointer;
+    transform: skewX(-20deg);
+  }
+  .pips button.on {
+    background: linear-gradient(180deg, #f0cf74, #a7802f);
+  }
+</style>

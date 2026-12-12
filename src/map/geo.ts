@@ -1,0 +1,294 @@
+/**
+ * Geodata for the map: loads base layers, border snapshots and hand-made keyframes, and turns
+ * them into Path2D objects in the fixed world space (see projection.ts). Results are cached.
+ */
+import { geoPath } from 'd3-geo';
+import { feature } from 'topojson-client';
+import polygonClipping, { type MultiPolygon as PCMulti, type Polygon as PCPoly } from 'polygon-clipping';
+import type { Topology, GeometryCollection } from 'topojson-specification';
+import type { Feature, FeatureCollection, Geometry, MultiPolygon, Polygon, Position } from 'geojson';
+import { loadJson } from '../data/load';
+import { data } from '../data/store.svelte';
+import { makeProjection } from './projection';
+import { toAstro } from '../util/years';
+
+export const projection = makeProjection();
+const pathString = geoPath(projection);
+
+export interface Box {
+  x0: number;
+  y0: number;
+  x1: number;
+  y1: number;
+}
+
+export interface MapFeature {
+  key: string;
+  name: string;
+  lane?: string;
+  status?: string; // keyframes: core | province | client | ally | breakaway
+  province?: string;
+  confidence?: string;
+  path: Path2D;
+  box: Box;
+  area: number; // world units², of the projected outline
+  rings: [number, number][][]; // projected outer rings (for labels)
+  geometry: Polygon | MultiPolygon;
+}
+
+export interface LabelGeom {
+  text: string;
+  lane?: string;
+  /** Quadratic Bézier in world space. */
+  p0: [number, number];
+  c: [number, number];
+  p1: [number, number];
+  size: number; // font size in world units
+  mapped: boolean;
+}
+
+function boxOf(rings: [number, number][][]): Box {
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  for (const r of rings) for (const [x, y] of r) {
+    if (x < x0) x0 = x;
+    if (y < y0) y0 = y;
+    if (x > x1) x1 = x;
+    if (y > y1) y1 = y;
+  }
+  return { x0, y0, x1, y1 };
+}
+
+function ringArea(r: [number, number][]): number {
+  let a = 0;
+  for (let i = 0, j = r.length - 1; i < r.length; j = i++) a += (r[j]![0] + r[i]![0]) * (r[j]![1] - r[i]![1]);
+  return Math.abs(a / 2);
+}
+
+function projectRing(ring: Position[]): [number, number][] {
+  const out: [number, number][] = [];
+  for (const p of ring) {
+    const q = projection([p[0]!, p[1]!]);
+    if (q) out.push([q[0], q[1]]);
+  }
+  return out;
+}
+
+export function toMapFeature(f: Feature<Geometry>, key: string, props: Partial<MapFeature>): MapFeature | null {
+  const g = f.geometry;
+  if (!g || (g.type !== 'Polygon' && g.type !== 'MultiPolygon')) return null;
+  const d = pathString(f);
+  if (!d) return null;
+  const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+  const rings = polys.map((p) => projectRing(p[0] ?? [])).filter((r) => r.length > 2);
+  const area = rings.reduce((s, r) => s + ringArea(r), 0);
+  return { key, name: props.name ?? '', path: new Path2D(d), box: boxOf(rings), area, rings, geometry: g, ...props };
+}
+
+// ---------- base layers ----------
+
+export interface BaseLayers {
+  land: Path2D;
+  landDetail: Path2D | null;
+  lakes: Path2D;
+  rivers: { path: Path2D; rank: number }[];
+}
+
+let basePromise: Promise<BaseLayers> | null = null;
+
+function topoFeatures(topo: Topology): FeatureCollection {
+  const key = Object.keys(topo.objects)[0]!;
+  return feature(topo, topo.objects[key] as GeometryCollection) as FeatureCollection;
+}
+
+export function loadBase(): Promise<BaseLayers> {
+  basePromise ??= (async () => {
+    const [land, lakes, rivers, land10] = await Promise.all([
+      loadJson<Topology>('geo/base/land-50m.topo.json'),
+      loadJson<Topology>('geo/base/lakes-50m.topo.json'),
+      loadJson<Topology>('geo/base/rivers-50m.topo.json'),
+      loadJson<Topology>('geo/base/land-10m.topo.json').catch(() => null),
+    ]);
+    const riverFeatures = topoFeatures(rivers).features;
+    return {
+      land: new Path2D(pathString(topoFeatures(land)) ?? ''),
+      landDetail: land10 ? new Path2D(pathString(topoFeatures(land10)) ?? '') : null,
+      lakes: new Path2D(pathString(topoFeatures(lakes)) ?? ''),
+      rivers: riverFeatures.map((f) => ({
+        path: new Path2D(pathString(f) ?? ''),
+        rank: Number((f.properties as { scalerank?: number } | null)?.scalerank ?? 5),
+      })),
+    };
+  })();
+  return basePromise;
+}
+
+// ---------- border snapshots (historical-basemaps) ----------
+
+const snapshotCache = new Map<number, Promise<MapFeature[]>>();
+
+/** The latest snapshot not after t (or the earliest one), with its year. */
+export function snapshotFor(t: number): number | null {
+  const years = data.basemaps?.years ?? [];
+  if (!years.length) return null;
+  let best = years[0]!.year;
+  for (const y of years) if (toAstro(y.year) <= t) best = y.year;
+  return best;
+}
+
+export function loadSnapshot(year: number): Promise<MapFeature[]> {
+  let p = snapshotCache.get(year);
+  if (!p) {
+    const entry = data.basemaps?.years.find((y) => y.year === year);
+    p = entry
+      ? loadJson<Topology>(`geo/historical-basemaps/${entry.file}`).then((topo) =>
+          topoFeatures(topo)
+            .features.map((f, i) => {
+              const props = (f.properties ?? {}) as { NAME?: string | null; SUBJECTO?: string | null; PARTOF?: string | null };
+              const name = props.NAME ?? '';
+              const lane = data.laneOfPolygon.get(name) ?? (props.SUBJECTO ? data.laneOfPolygon.get(props.SUBJECTO) : undefined);
+              return toMapFeature(f, `s${year}:${i}`, { name, lane });
+            })
+            .filter((x): x is MapFeature => x !== null),
+        )
+      : Promise.resolve([]);
+    snapshotCache.set(year, p);
+  }
+  return p;
+}
+
+// ---------- hand-made keyframes ----------
+
+const keyframeCache = new Map<string, Promise<MapFeature[]>>();
+
+/** The keyframe year in force for a lane at t: the latest one not after t, within the lane's life. */
+export function keyframeFor(lane: string, t: number): number | null {
+  const l = data.laneById.get(lane);
+  if (l?.end && t >= toAstro(l.end.year) + 1) return null;
+  let best: number | null = null;
+  for (const k of data.keyframes) if (k.lane === lane && toAstro(k.year) <= t) best = k.year;
+  return best;
+}
+
+export function lanesWithKeyframes(): string[] {
+  return [...new Set(data.keyframes.map((k) => k.lane))];
+}
+
+export function loadKeyframe(lane: string, year: number): Promise<MapFeature[]> {
+  const id = `${lane}/${year}`;
+  let p = keyframeCache.get(id);
+  if (!p) {
+    const k = data.keyframes.find((x) => x.lane === lane && x.year === year);
+    p = k
+      ? loadJson<FeatureCollection>(k.file).then((fc) =>
+          fc.features
+            .map((f, i) => {
+              const pr = (f.properties ?? {}) as { label?: string; status?: string; province?: string; confidence?: string };
+              return toMapFeature(f, `k${id}:${i}`, {
+                name: pr.label ?? '',
+                lane,
+                status: pr.status,
+                province: pr.province,
+                confidence: pr.confidence,
+              });
+            })
+            .filter((x): x is MapFeature => x !== null),
+        )
+      : Promise.resolve([]);
+    keyframeCache.set(id, p);
+  }
+  return p;
+}
+
+/** Gained and lost territory between two keyframes (core + province + breakaway only). */
+export function diffTerritory(before: MapFeature[], after: MapFeature[]): { gained: Path2D | null; lost: Path2D | null } {
+  const solid = (fs: MapFeature[]): PCMulti =>
+    fs
+      .filter((f) => f.status !== 'client' && f.status !== 'ally')
+      .flatMap((f) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates as PCPoly] : (f.geometry.coordinates as PCPoly[])));
+  try {
+    const a = solid(before);
+    const b = solid(after);
+    const toPath = (mp: PCMulti): Path2D | null => {
+      if (!mp.length) return null;
+      const d = pathString({ type: 'MultiPolygon', coordinates: mp as Position[][][] });
+      return d ? new Path2D(d) : null;
+    };
+    const unionA = a.length ? polygonClipping.union(a[0]!, ...a.slice(1)) : [];
+    const unionB = b.length ? polygonClipping.union(b[0]!, ...b.slice(1)) : [];
+    const gained = unionB.length ? (unionA.length ? polygonClipping.difference(unionB, unionA) : unionB) : [];
+    const lost = unionA.length ? (unionB.length ? polygonClipping.difference(unionA, unionB) : unionA) : [];
+    return { gained: toPath(gained), lost: toPath(lost) };
+  } catch {
+    return { gained: null, lost: null };
+  }
+}
+
+// ---------- curved territory labels ----------
+
+/**
+ * Fit a gentle arc along the principal axis of a territory (PCA of its largest ring).
+ * Font size is chosen so the text fits both the length and the thickness of the shape.
+ */
+export function labelFor(text: string, features: MapFeature[], mapped: boolean, lane?: string): LabelGeom | null {
+  let ring: [number, number][] | null = null;
+  let best = 0;
+  for (const f of features) for (const r of f.rings) {
+    const a = ringArea(r);
+    if (a > best) {
+      best = a;
+      ring = r;
+    }
+  }
+  if (!ring || best <= 0) return null;
+  let cx = 0, cy = 0;
+  for (const [x, y] of ring) {
+    cx += x;
+    cy += y;
+  }
+  cx /= ring.length;
+  cy /= ring.length;
+  let sxx = 0, syy = 0, sxy = 0;
+  for (const [x, y] of ring) {
+    sxx += (x - cx) ** 2;
+    syy += (y - cy) ** 2;
+    sxy += (x - cx) * (y - cy);
+  }
+  const angle = 0.5 * Math.atan2(2 * sxy, sxx - syy);
+  let ux = Math.cos(angle), uy = Math.sin(angle);
+  if (ux < 0) {
+    ux = -ux;
+    uy = -uy;
+  }
+  // Keep labels near horizontal, like painted maps: clamp the tilt to ±35°.
+  const tilt = Math.atan2(uy, ux);
+  const maxTilt = (35 * Math.PI) / 180;
+  if (Math.abs(tilt) > maxTilt) {
+    const tt = Math.sign(tilt) * maxTilt;
+    ux = Math.cos(tt);
+    uy = Math.sin(tt);
+  }
+  const vx = -uy, vy = ux;
+  let min = Infinity, max = -Infinity, pmin = Infinity, pmax = -Infinity;
+  for (const [x, y] of ring) {
+    const a = (x - cx) * ux + (y - cy) * uy;
+    const b = (x - cx) * vx + (y - cy) * vy;
+    min = Math.min(min, a);
+    max = Math.max(max, a);
+    pmin = Math.min(pmin, b);
+    pmax = Math.max(pmax, b);
+  }
+  const len = (max - min) * 0.72;
+  const thick = pmax - pmin;
+  const chars = Math.max(3, text.length);
+  const size = Math.min(thick * 0.42, (len / chars) * 1.35);
+  if (!(size > 0)) return null;
+  const mid = (min + max) / 2;
+  const ox = cx + ux * mid, oy = cy + uy * mid;
+  const p0: [number, number] = [ox - (ux * len) / 2, oy - (uy * len) / 2];
+  const p1: [number, number] = [ox + (ux * len) / 2, oy + (uy * len) / 2];
+  // Bow upwards (toward smaller y) a little.
+  const bow = Math.min(thick * 0.18, len * 0.08);
+  const sign = vy > 0 ? -1 : 1;
+  const c: [number, number] = [ox + vx * bow * sign, oy + vy * bow * sign];
+  return { text, lane, p0, c, p1, size, mapped };
+}

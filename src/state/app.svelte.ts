@@ -1,0 +1,280 @@
+/**
+ * Central app state (Svelte 5 runes). Time is kept as a continuous astronomical value `t`
+ * (see util/years.ts) so playback and scrubbing are smooth; `year` is the historical year.
+ */
+import { fromAstro, toAstro, type HistYear } from '../util/years';
+import { clampT, T_MAX, T_MIN } from '../timeline/scale';
+
+export type Mode = 'explore' | 'story';
+export type MapMode = 'political' | 'terrain' | 'story' | 'markers' | 'people';
+
+export interface CharWindow {
+  key: number;
+  personId: string;
+  x: number;
+  y: number;
+}
+
+export interface Filters {
+  types: string[]; // empty = all
+  tags: string[]; // entries must have any of these (empty = all)
+  hasDocumentary: boolean;
+  hasFilm: boolean;
+  hasGame: boolean;
+  hideFiction: boolean;
+  markerWindow: number; // ± years point markers stay visible
+}
+
+interface Persisted {
+  panelWidth: number;
+  panelCollapsed: boolean;
+  readingMode: boolean;
+  drawerOpen: boolean;
+  drawerHeight: number;
+  outlinerOpen: boolean;
+  collapsedGroups: string[];
+  hiddenLanes: string[];
+  laneOrder: string[];
+  peopleLanes: string[]; // lanes whose People sub-lane is expanded
+  speed: number;
+  pinnedPeople: string[];
+  pinnedEntries: string[];
+  filters: Filters;
+}
+
+const STORAGE_KEY = 'history-timeline:v1';
+
+const defaults: Persisted = {
+  panelWidth: 600,
+  panelCollapsed: false,
+  readingMode: false,
+  drawerOpen: true,
+  drawerHeight: 240,
+  outlinerOpen: true,
+  collapsedGroups: [],
+  hiddenLanes: [],
+  laneOrder: [],
+  peopleLanes: [],
+  speed: 2,
+  pinnedPeople: [],
+  pinnedEntries: [],
+  filters: {
+    types: [],
+    tags: [],
+    hasDocumentary: false,
+    hasFilm: false,
+    hasGame: false,
+    hideFiction: false,
+    markerWindow: 5,
+  },
+};
+
+function load(): Persisted {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return structuredClone(defaults);
+    const p = JSON.parse(raw) as Partial<Persisted>;
+    return { ...structuredClone(defaults), ...p, filters: { ...defaults.filters, ...(p.filters ?? {}) } };
+  } catch {
+    return structuredClone(defaults);
+  }
+}
+
+const saved = load();
+
+class AppState {
+  /** Continuous astronomical time. */
+  t = $state(toAstro(-753) + 0.5);
+  playing = $state(false);
+  speed = $state(saved.speed);
+
+  mode = $state<Mode>('explore');
+  mapMode = $state<MapMode>('political');
+
+  // Reading panel with its own back/forward history.
+  entryId = $state<string | null>(null);
+  panelHistory = $state<string[]>([]);
+  panelIndex = $state(-1);
+  panelWidth = $state(saved.panelWidth);
+  panelCollapsed = $state(saved.panelCollapsed);
+  readingMode = $state(saved.readingMode);
+  /** Section to scroll to after the entry renders. */
+  pendingSection = $state<string | null>(null);
+
+  // Story mode.
+  storyId = $state<string | null>(null);
+  chapter = $state(0);
+  returnStack = $state<{ storyId: string; chapter: number }[]>([]);
+  storyEventOpen = $state(false);
+
+  // Floating windows and overlays.
+  windows = $state<CharWindow[]>([]);
+  searchOpen = $state(false);
+  helpOpen = $state(false);
+  peopleOpen = $state(false);
+  /** Preset for the People browser (e.g. from a "+N more" chip). */
+  peopleQuery = $state<{ lane?: string; from?: number; to?: number } | null>(null);
+  /** Lane preselected in the Offices view. */
+  officesLane = $state<string | null>(null);
+  officesOpen = $state(false);
+  filtersOpen = $state(false);
+  markerCard = $state<string | null>(null);
+
+  // Layout.
+  drawerOpen = $state(saved.drawerOpen);
+  drawerHeight = $state(saved.drawerHeight);
+  outlinerOpen = $state(saved.outlinerOpen);
+  collapsedGroups = $state<string[]>(saved.collapsedGroups);
+  hiddenLanes = $state<string[]>(saved.hiddenLanes);
+  /** Lane ids in the reader's preferred order (lanes not listed keep their default order). */
+  laneOrder = $state<string[]>(saved.laneOrder);
+  peopleLanes = $state<string[]>(saved.peopleLanes);
+
+  pinnedPeople = $state<string[]>(saved.pinnedPeople);
+  pinnedEntries = $state<string[]>(saved.pinnedEntries);
+  filters = $state<Filters>(saved.filters);
+
+  /** Visible window of the timeline in scale units (see timeline/scale.ts); set by the strip. */
+  viewU0 = $state(0);
+  viewU1 = $state(1);
+
+  /** True once the URL hash present at startup has been applied (routing writes only after that). */
+  routeReady = $state(false);
+
+  /** Map fly-to requests; the map watches this. */
+  flyTo = $state<{ center: [number, number]; zoom: number; seq: number } | null>(null);
+
+  get year(): HistYear {
+    return fromAstro(this.t);
+  }
+
+  setYear(y: HistYear): void {
+    this.t = clampT(toAstro(y) + 0.5);
+  }
+
+  setT(t: number): void {
+    this.t = clampT(t);
+  }
+
+  stepYears(n: number): void {
+    this.setT(Math.floor(this.t) + 0.5 + n);
+  }
+
+  openEntry(id: string, opts: { keepHistory?: boolean; section?: string } = {}): void {
+    if (this.entryId === id && !opts.section) {
+      this.panelCollapsed = false;
+      return;
+    }
+    if (!opts.keepHistory) {
+      const h = this.panelHistory.slice(0, this.panelIndex + 1);
+      h.push(id);
+      this.panelHistory = h.slice(-100);
+      this.panelIndex = this.panelHistory.length - 1;
+    }
+    this.entryId = id;
+    this.pendingSection = opts.section ?? null;
+    this.panelCollapsed = false;
+  }
+
+  panelBack(): void {
+    if (this.panelIndex > 0) {
+      this.panelIndex--;
+      this.entryId = this.panelHistory[this.panelIndex]!;
+    }
+  }
+
+  panelForward(): void {
+    if (this.panelIndex < this.panelHistory.length - 1) {
+      this.panelIndex++;
+      this.entryId = this.panelHistory[this.panelIndex]!;
+    }
+  }
+
+  private nextKey = 1;
+
+  openPerson(personId: string, near?: { x: number; y: number }): void {
+    const existing = this.windows.find((w) => w.personId === personId);
+    if (existing) {
+      // Bring to front.
+      this.windows = [...this.windows.filter((w) => w !== existing), existing];
+      return;
+    }
+    const n = this.windows.length;
+    const x = near ? Math.min(near.x + 24, window.innerWidth - 460) : window.innerWidth / 2 - 210 + n * 28;
+    const y = near ? Math.min(Math.max(near.y - 40, 60), window.innerHeight - 560) : 90 + n * 28;
+    this.windows = [...this.windows, { key: this.nextKey++, personId, x: Math.max(10, x), y: Math.max(60, y) }];
+  }
+
+  closeWindow(key: number): void {
+    this.windows = this.windows.filter((w) => w.key !== key);
+  }
+
+  focusWindow(key: number): void {
+    const w = this.windows.find((x) => x.key === key);
+    if (w && this.windows[this.windows.length - 1] !== w) this.windows = [...this.windows.filter((x) => x !== w), w];
+  }
+
+  /** Esc: close the topmost thing. Returns false if nothing was open. */
+  closeTopmost(): boolean {
+    if (this.searchOpen) return !(this.searchOpen = false);
+    if (this.helpOpen) return !(this.helpOpen = false);
+    if (this.storyEventOpen) return !(this.storyEventOpen = false);
+    if (this.markerCard) return !(this.markerCard = null);
+    if (this.windows.length) {
+      this.windows = this.windows.slice(0, -1);
+      return true;
+    }
+    if (this.filtersOpen) return !(this.filtersOpen = false);
+    if (this.officesOpen) return !(this.officesOpen = false);
+    if (this.peopleOpen) return !(this.peopleOpen = false);
+    if (this.readingMode) return !(this.readingMode = false);
+    return false;
+  }
+
+  togglePinPerson(id: string): void {
+    this.pinnedPeople = this.pinnedPeople.includes(id)
+      ? this.pinnedPeople.filter((x) => x !== id)
+      : [...this.pinnedPeople, id];
+  }
+
+  togglePinEntry(id: string): void {
+    this.pinnedEntries = this.pinnedEntries.includes(id)
+      ? this.pinnedEntries.filter((x) => x !== id)
+      : [...this.pinnedEntries, id];
+  }
+
+  requestFlyTo(center: [number, number], zoom: number): void {
+    this.flyTo = { center, zoom, seq: (this.flyTo?.seq ?? 0) + 1 };
+  }
+
+  persist(): void {
+    const p: Persisted = {
+      panelWidth: this.panelWidth,
+      panelCollapsed: this.panelCollapsed,
+      readingMode: this.readingMode,
+      drawerOpen: this.drawerOpen,
+      drawerHeight: this.drawerHeight,
+      outlinerOpen: this.outlinerOpen,
+      collapsedGroups: this.collapsedGroups,
+      hiddenLanes: this.hiddenLanes,
+      laneOrder: this.laneOrder,
+      peopleLanes: this.peopleLanes,
+      speed: this.speed,
+      pinnedPeople: this.pinnedPeople,
+      pinnedEntries: this.pinnedEntries,
+      filters: this.filters,
+    };
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(p));
+    } catch {
+      /* storage full or disabled: layout just isn't remembered */
+    }
+  }
+}
+
+export const app = new AppState();
+
+/** Playback rates in timeline units per second for speeds 1–5 (see DECISIONS.md). */
+export const SPEED_RATES = [1, 5, 20, 50, 200] as const;
+
+export { T_MIN, T_MAX };
