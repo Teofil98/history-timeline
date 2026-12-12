@@ -1,0 +1,7 @@
+node_modules
+dist
+public/data
+geo
+content
+PLAN.md
+package-lock.json
