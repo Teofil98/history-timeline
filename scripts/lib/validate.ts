@@ -123,6 +123,7 @@ export function validateCorpus(
   if (corpus.lanes) check('lanes', corpus.lanes.file, corpus.lanes.data);
   if (corpus.tags) check('vocabulary', corpus.tags.file, corpus.tags.data);
   if (corpus.roles) check('vocabulary', corpus.roles.file, corpus.roles.data);
+  if (corpus.glossary) check('glossary', corpus.glossary.file, corpus.glossary.data);
   for (const o of corpus.offices) check('offices', o.file, o.data);
   for (const e of corpus.entries) check('entry', e.file, e.data);
   for (const p of corpus.people) check('person', p.file, p.data);
@@ -156,6 +157,11 @@ export function validateCorpus(
   );
   const tags = new Set((corpus.tags?.data ?? []).map((t) => t.id));
   const roles = new Set((corpus.roles?.data ?? []).map((r) => r.id));
+  const terms = new Set<string>();
+  for (const g of corpus.glossary?.data ?? []) {
+    if (terms.has(g.id)) err(corpus.glossary!.file, `Duplicate glossary id "${g.id}"`);
+    terms.add(g.id);
+  }
   const entries = registry(corpus.entries, 'entry');
   const people = registry(corpus.people, 'person');
   const references = registry(corpus.references, 'reference');
@@ -483,6 +489,12 @@ export function validateCorpus(
       if (ft.properties?.year !== undefined && ft.properties.year !== k.year)
         err(k.file, `feature year ${ft.properties.year} does not match file name ${k.year}`);
     }
+  }
+
+  // ---------- glossary ----------
+  for (const g of corpus.glossary?.data ?? []) {
+    if (g.entry && !entries.has(g.entry)) err(corpus.glossary!.file, `"${g.id}": entry "${g.entry}" not found`);
+    if (PLACEHOLDER_RE.test(g.definition ?? '')) err(corpus.glossary!.file, `"${g.id}": placeholder text`);
   }
 
   // ---------- snapshot-border lane mapping ----------

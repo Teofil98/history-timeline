@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/glossary.schema.json",
+  "title": "Glossary of terms shown as tooltips (content/glossary.yaml); linked from text as [[t:id]]",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "term", "definition"],
+    "properties": {
+      "id": { "$ref": "common.schema.json#/$defs/id" },
+      "term": { "type": "string" },
+      "language": { "enum": ["latin", "greek", "etruscan", "punic", "english", "other"] },
+      "definition": { "type": "string", "minLength": 10, "description": "One to three sentences; may use [[p:]], [[e:]] links." },
+      "entry": { "$ref": "common.schema.json#/$defs/id" }
+    }
+  }
+}

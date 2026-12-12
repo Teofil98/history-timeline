@@ -7,6 +7,7 @@ import { walk } from './fsutil';
 import type {
   CatalogItem,
   EntryFM,
+  GlossaryTerm,
   LanesFile,
   Marker,
   OfficesFile,
@@ -38,6 +39,7 @@ export interface Corpus {
   lanes: Loaded<LanesFile> | null;
   tags: Loaded<VocabItem[]> | null;
   roles: Loaded<VocabItem[]> | null;
+  glossary: Loaded<GlossaryTerm[]> | null;
   offices: Loaded<OfficesFile>[];
   entries: Loaded<EntryFM>[];
   people: Loaded<PersonFM>[];
@@ -106,6 +108,9 @@ export function loadCorpus(contentDir = CONTENT, geoDir = GEO): Corpus {
     lanes: opt<LanesFile>('lanes.yaml'),
     tags: opt<VocabItem[]>('tags.yaml'),
     roles: opt<VocabItem[]>('roles.yaml'),
+    glossary: fs.existsSync(path.join(contentDir, 'glossary.yaml'))
+      ? readYaml<GlossaryTerm[]>(path.join(contentDir, 'glossary.yaml'), issues)
+      : null,
     offices: [],
     entries: [],
     people: [],

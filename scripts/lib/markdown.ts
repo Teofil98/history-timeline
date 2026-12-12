@@ -6,11 +6,14 @@ import type { MarkdownIt as MarkdownItInstance, StateInline } from 'markdown-it'
  *   [[p:person-id]]            person, shown with the person's display name
  *   [[p:person-id|Scipio]]     person, custom text
  *   [[e:entry-id]] / [[e:entry-id|text]]   another entry
+ *   [[t:term-id]] / [[t:term-id|text]]     a glossary term (content/glossary.yaml), shown as a tooltip
  */
-export const LINK_RE = /\[\[(p|e):([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]\n]+))?\]\]/g;
+export const LINK_RE = /\[\[(p|e|t):([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]\n]+))?\]\]/g;
+
+export type LinkKind = 'p' | 'e' | 't';
 
 export interface LinkRef {
-  kind: 'p' | 'e';
+  kind: LinkKind;
   id: string;
   text?: string;
 }
@@ -18,12 +21,12 @@ export interface LinkRef {
 export function extractLinks(md: string): LinkRef[] {
   const out: LinkRef[] = [];
   for (const m of md.matchAll(LINK_RE)) {
-    out.push({ kind: m[1] as 'p' | 'e', id: m[2]!, text: m[3] });
+    out.push({ kind: m[1] as LinkKind, id: m[2]!, text: m[3] });
   }
   return out;
 }
 
-export type NameResolver = (kind: 'p' | 'e', id: string) => string | undefined;
+export type NameResolver = (kind: LinkKind, id: string) => string | undefined;
 
 export function createRenderer(resolve: NameResolver): MarkdownItInstance {
   // Raw HTML is disabled: content is Markdown only. The browser sanitizes again (DOMPurify).
@@ -32,16 +35,17 @@ export function createRenderer(resolve: NameResolver): MarkdownItInstance {
   md.inline.ruler.before('link', 'wiki_link', (state: StateInline, silent: boolean) => {
     const src = state.src.slice(state.pos);
     if (!src.startsWith('[[')) return false;
-    const m = /^\[\[(p|e):([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]\n]+))?\]\]/.exec(src);
+    const m = /^\[\[(p|e|t):([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]\n]+))?\]\]/.exec(src);
     if (!m) return false;
     if (!silent) {
-      const kind = m[1] as 'p' | 'e';
+      const kind = m[1] as LinkKind;
       const id = m[2]!;
       const text = m[3] ?? resolve(kind, id) ?? id;
+      const attr = ({ p: ['person', 'person-link'], e: ['entry', 'entry-link'], t: ['term', 'term-link'] } as const)[kind];
       const open = state.push('link_open', 'a', 1);
-      open.attrSet('href', kind === 'p' ? `#person=${id}` : `#entry=${id}`);
-      open.attrSet('class', kind === 'p' ? 'person-link' : 'entry-link');
-      open.attrSet(kind === 'p' ? 'data-person' : 'data-entry', id);
+      open.attrSet('href', `#${attr[0]}=${id}`);
+      open.attrSet('class', attr[1]);
+      open.attrSet(`data-${attr[0]}`, id);
       const t = state.push('text', '', 0);
       t.content = text;
       state.push('link_close', 'a', -1);

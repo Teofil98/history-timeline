@@ -164,6 +164,10 @@ export function buildContent(): boolean {
   writeJson(path.join(OUT, 'tags.json'), corpus.tags!.data);
   writeJson(path.join(OUT, 'roles.json'), corpus.roles!.data);
   writeJson(
+    path.join(OUT, 'glossary.json'),
+    (corpus.glossary?.data ?? []).map((g) => ({ ...g, html: md.renderInline(g.definition) })),
+  );
+  writeJson(
     path.join(OUT, 'offices.json'),
     corpus.offices.map((o) => o.data),
   );
@@ -206,8 +210,14 @@ export function buildContent(): boolean {
       fs.copyFileSync(f, dest);
     }
   }
-  const lm = path.join(GEO, 'lane-mapping.yaml');
-  if (fs.existsSync(lm)) fs.copyFileSync(lm, path.join(OUT, 'geo', 'lane-mapping.yaml'));
+  if (corpus.laneMapping) writeJson(path.join(OUT, 'geo', 'lane-mapping.json'), corpus.laneMapping.data);
+  // Portraits (downloaded, resized WebP; credits live on the person records).
+  const portraits = path.join(ROOT, 'assets', 'portraits');
+  for (const f of walk(portraits, (p) => p.endsWith('.webp'))) {
+    const dest = path.join(OUT, 'portraits', path.relative(portraits, f));
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    fs.copyFileSync(f, dest);
+  }
 
   writeJson(MANIFEST, {
     builtAt: new Date().toISOString(),

@@ -172,3 +172,11 @@ export interface Story {
   chapters: { entry: string; bridge?: string; year?: number }[];
   endings?: { successors?: string[] };
 }
+
+export interface GlossaryTerm {
+  id: string;
+  term: string;
+  language?: string;
+  definition: string;
+  entry?: string;
+}
