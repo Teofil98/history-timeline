@@ -1,0 +1,65 @@
+# Decisions
+
+Implementation decisions made while building the project, as `PLAN.md` §18 asks. Each one gives the date, the decision, the reason and the alternatives considered. Owner decisions are recorded in `PLAN.md` §2 and §19; this file covers the agent's choices.
+
+## 2026-12-12 — M0 Foundations
+
+### Stack and tooling
+- **UI framework: Svelte 5** (runes), on Vite 8 + TypeScript.
+  *Why:* the interface needs many stateful floating windows (reading panel, character windows, ledgers, tooltips). Svelte compiles to small, fast code without a virtual DOM and keeps components short.
+  *Alternatives:* vanilla TypeScript (too much hand-written DOM bookkeeping for this many windows); Preact (fine, but more runtime and boilerplate for the same result).
+- **Fonts:** Cinzel (display) and EB Garamond (body), both SIL Open Font License, bundled through the `@fontsource` packages, so they work offline.
+- **Scripts run with `tsx`**, so they are TypeScript without a separate compile step.
+- **Playwright is deferred to M1.** It needs a browser download, and M0 has no UI to test yet. The M0 screenshot check used the system's headless Chromium.
+- **Lint and format:** ESLint (flat config, typescript-eslint, eslint-plugin-svelte) and Prettier. Content and geodata are excluded from formatting.
+- **`markdown-it` bundles its own types** (v15), so `@types/markdown-it` is not installed.
+
+### Running locally
+- **`npm start`** runs `scripts/start.ts`, plain Node so it behaves the same on Windows and Linux. It (1) rebuilds `public/data` if anything in `content/`, `schemas/`, `geo/`, `scripts/` or the year utilities changed (compared by content hash), (2) rebuilds `dist/` if the app or the data changed, then (3) serves `dist/` with `vite preview` and opens the browser.
+- **Ports:** `npm start` uses **4173**; `npm run dev` uses **5173**. If a port is taken, Vite moves to the next free one and prints it.
+- **`public/data/` is gitignored** (owner's decision). `npm start`, `npm run dev` and `npm run build` all regenerate it.
+- **License id:** `GPL-3.0-only` in `package.json`, matching the owner's "GPL-3.0". The full text is in `LICENSE`.
+
+### Years and dates
+- **Prehistory uses BC** (owner's decision). Numbers of 10,000 and above get a thousands separator ("10,000 BC", "c. 300,000 BC"); smaller ones don't ("3000 BC"), following common style.
+- **A typed "-44" means 44 BC** (historical numbering, matching the data), not the astronomical year −44.
+- **Continuous timeline positions use astronomical numbering** (`toAstro`/`fromAstro` in `src/util/years.ts`), so scrubbing and scale maths are plain subtraction. Only display and data use historical years.
+- **Traditional dates** render as "753 BC (traditional date)".
+
+### Content format
+- **YAML is parsed with the YAML 1.2 core schema**, also for Markdown frontmatter. Dates like `2026-12-12` stay strings, and `no`/`yes` stay strings.
+- **Link syntax:** `[[p:person-id]]` or `[[p:person-id|text]]` for people, and `[[e:entry-id]]` or `[[e:entry-id|text]]` for entries. The validator fails the build on links that don't resolve. Raw HTML in Markdown is disabled; the browser sanitizes again with DOMPurify.
+- **Tier A people have two files:** the person record (`content/people/<lane>/`) with `entry:`, and the full entry (`content/entries/<lane>/`) with `person:`. The validator checks that each points to the other. This keeps one person model for the character window while long entries stay with the other entries.
+- **Office-holders are listed on person records, not in the office files.** `content/offices/<lane>.yaml` defines the offices; the Offices view builds year-by-year lists from the people's `offices:`. Each holding is written once. `holdersPerYear` lets the app show list coverage (e.g. "140 of ~1,000 consuls").
+- **Tier D records** live in `content/people/<lane>/index-*.yaml`, with an optional `summary` field for the short prose the owner asked for.
+- **References and fiction share one id namespace**, so an id can never be ambiguous. Entries and people may not share an id either.
+- **Routes are markers** (`type: route` with `waypoints:` in YAML) rather than separate GeoJSON files, so all markers validate the same way. The app turns them into lines.
+- **Keyframe files are named by signed year:** `geo/keyframes/rome/-753.geojson`, `geo/keyframes/rome/117.geojson`.
+
+### Schema additions beyond the plan's examples
+- **Entry types** add `overview`, `economy` and `institution` (for lane overviews, the economy entries and "how the Republic worked").
+- **`completeness` / `completenessNote`** on entries, people, lanes and offices (owner's rule, `PLAN.md` §11.4).
+- **`confidence: unverified`**, for imported or not yet checked records (§20.7).
+- **Roles** add `builder`, `reformer`, `martyr` (named in §6.8) and `legendary` (for figures like Romulus). Role ids are kebab-case, so "priest/priestess" is `priest`, "empress/queen" is `empress-queen`, and "slave/freedman" is `slave-freedman`.
+- **Keyframe features** carry `status: core | province | client | ally | breakaway`, which drives the lighter fills for allies and clients (§7.3) and the three blocs of AD 271.
+
+### Validation rules (how the plan's rules are enforced)
+- **Required sections** (§11.2) are enforced for `full` and `partial` entries. Ruler headings are: Overview · Background and rise to power · Reign and domestic politics · Wars and foreign policy · Economy, finance and coinage · Law and administration · Building and culture · Religion · Family and succession · Death · Legacy and historiography · Sources and reliability. Sieges use "The siege" instead of "The battle". Lane overviews use the period headings.
+- **`brief` entries** need an Overview, and the validator warns outside 150–400 words.
+- **`planned` entries and people must have no body text.** They exist so the timeline can show the gap.
+- **Placeholder text** (TODO, TBD, FIXME, XXX, lorem ipsum) fails the build anywhere in content.
+- **Word-count targets** are warnings, not errors (Tier C 50–250, Tier B 400–1,500).
+- **A child entry that runs outside its parent's span** is a warning, not an error (co-emperors and usurpers really do this).
+
+### Lanes
+- **36 lanes in 10 groups, following `PLAN.md` §14.** All are `completeness: planned` for now. Lane start/end dates are approximate drawing frames; entries carry the precise dates.
+- **Dynasties stay inside their region's lane:** Parthia and the Sasanians are in `persia`, and Ptolemaic Egypt is in `egypt`. Crossovers therefore point to `lane: persia` / `lane: egypt`, not to separate `parthia` lanes as in the plan's example. `carthage`, `egypt` and `persia` are marked as stub lanes for Drop 1.
+- **"Modern Africa"** is its own lane (`africa-modern`), because §14 lists it as a separate block.
+- **Open:** Drop 2 needs crossovers to Dacia, the Goths and the Vandals, which have no lane in §14. I'll ask the owner before M2 whether to add lanes for them or to treat them as entries in other lanes.
+
+### Geodata
+- **Natural Earth** (public domain): 50m land, lakes (scalerank ≤ 3) and rivers (scalerank ≤ 5) for the world view, plus 10m land for zooming in. Simplified with mapshaper into TopoJSON in `geo/base/` (1.2 MB).
+- **historical-basemaps** (GPL-3.0): the 54 snapshots listed in the dataset's `index.json` (from 123,000 BC to AD 2010), simplified to 12% into `geo/historical-basemaps/<year>.topo.json` (6.2 MB in total). Five files in the repository are not in its index (1871, 1872, 1873, 1879, 2012) and are skipped for now. The dataset's year `-1` is read as 1 BC.
+- **Only simplified outputs are committed.** Raw downloads sit in `geo/.cache/` (gitignored), and `npm run prepare-geo` reproduces everything.
+- **`geo/lane-mapping.yaml`** maps 163 polygon names to lanes, a first pass over the main states of each lane, to be extended in M3. The validator checks that every name exists in the dataset and is mapped only once.
+- **The shaded-relief raster is deferred to M1**, where the painted map look is built.
