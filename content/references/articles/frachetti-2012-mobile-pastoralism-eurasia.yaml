@@ -1,0 +1,15 @@
+id: frachetti-2012-mobile-pastoralism-eurasia
+kind: article
+category: review
+title: "Multiregional emergence of mobile pastoralism and nonuniform institutional complexity across Eurasia"
+authors: ["Michael D. Frachetti"]
+year: 2012
+journal: "Current Anthropology"
+doi: "10.1086/663692"
+openAccess: true
+link: "https://doi.org/10.1086/663692"
+note: "Argues that herding spread across Eurasia through several regions and an 'Inner Asian Mountain Corridor' in the 3rd millennium BC, linking the steppe, Central Asia and China."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [migration, trade, agriculture]
+periodCovered: { start: -3500, end: -1500 }

@@ -1,0 +1,15 @@
+id: allen-ancient-egyptian-pyramid-texts
+kind: book
+category: ancient
+title: "The Ancient Egyptian Pyramid Texts"
+authors: ["Ancient Egyptian priests"]
+year: -2350
+edition: "Writings from the Ancient World 23, Society of Biblical Literature, 2005, trans. James P. Allen; 2nd edition 2015"
+translator: "James P. Allen"
+isbn: "9781589831827"
+link: "https://openlibrary.org/works/OL19279518W"
+note: "Complete translation of the spells carved inside the pyramids of Unas (c. 2350 BC) and the 6th Dynasty kings and queens, the oldest religious texts of Egypt, arranged pyramid by pyramid."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (SBL 2005; Brill co-edition)" }
+language: en
+tags: [religion]
+periodCovered: { start: -2350, end: -2150 }

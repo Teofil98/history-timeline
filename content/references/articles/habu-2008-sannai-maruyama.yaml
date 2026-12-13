@@ -1,0 +1,15 @@
+id: habu-2008-sannai-maruyama
+kind: article
+category: research
+title: "Growth and decline in complex hunter-gatherer societies: a case study from the Jomon period Sannai Maruyama site, Japan"
+authors: ["Junko Habu"]
+year: 2008
+journal: "Antiquity"
+doi: "10.1017/S0003598X00097234"
+openAccess: false
+link: "https://doi.org/10.1017/S0003598X00097234"
+note: "Traces 1,500 years at Sannai-Maruyama (3900–2300 BC), one of the largest Jōmon settlements, showing growth to a peak and then decline rather than steady rise in complexity."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -3900, end: -2300 }

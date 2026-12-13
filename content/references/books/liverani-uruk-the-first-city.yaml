@@ -1,0 +1,15 @@
+id: liverani-uruk-the-first-city
+kind: book
+category: scholarly
+title: "Uruk: The First City"
+authors: ["Mario Liverani"]
+year: 2006
+edition: "Ed. and trans. Zainab Bahrani and Marc Van De Mieroop, Equinox, 2006 (Italian original 1998)"
+translator: "Zainab Bahrani and Marc Van De Mieroop"
+isbn: "9781845531935"
+link: "https://openlibrary.org/works/OL607778W"
+note: "A short, influential essay on how Uruk became the first city in the late 4th millennium BC: temple households, rations, accounting and the first writing. Academic but brief."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Laterza 1998; Equinox 2006 English edition, ed. Bahrani and Van De Mieroop)" }
+language: en
+tags: [urbanization, economy, administration]
+periodCovered: { start: -4000, end: -3000 }

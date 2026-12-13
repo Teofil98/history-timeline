@@ -1,0 +1,14 @@
+id: kenoyer-ancient-cities-indus-valley
+kind: book
+category: scholarly
+title: "Ancient Cities of the Indus Valley Civilization"
+authors: ["Jonathan Mark Kenoyer"]
+year: 1998
+edition: "Oxford University Press and American Institute of Pakistan Studies, 1998"
+isbn: "9780195779400"
+link: "https://openlibrary.org/works/OL2324031W"
+note: "A richly illustrated introduction by a Harappa excavator: the rise of Indus cities, Mohenjo-daro and Harappa, crafts, trade, seals and script, and the decline. Accessible and authoritative."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (OUP/AIPS 1998)" }
+language: en
+tags: [archaeology, urbanization, trade]
+periodCovered: { start: -7000, end: -1300 }

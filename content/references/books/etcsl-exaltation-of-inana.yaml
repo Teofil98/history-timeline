@@ -1,0 +1,15 @@
+id: etcsl-exaltation-of-inana
+kind: book
+category: ancient
+title: "The Exaltation of Inana (Inana B)"
+authors: ["Enheduanna (attributed)"]
+year: -2250
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section4/tr4072.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section4/tr4072.htm"
+note: "Hymn to the goddess Inana attributed to Enheduanna, daughter of Sargon of Akkad and high priestess of the moon god at Ur, often called the first named author. She speaks in the first person of her expulsion from Ur during a revolt. Known from Old Babylonian copies. ETCSL composition 4.07.2."
+verified: { date: "2026-12-13", method: "ETCSL translation page opened (c.4.07.2); ETCSL home page (Oxford, funding ended 2006, site maintained)" }
+language: en
+tags: [religion, women, art-literature]
+periodCovered: { start: -2300, end: -2250 }

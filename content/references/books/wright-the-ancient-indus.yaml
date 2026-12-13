@@ -1,0 +1,14 @@
+id: wright-the-ancient-indus
+kind: book
+category: scholarly
+title: "The Ancient Indus: Urbanism, Economy, and Society"
+authors: ["Rita P. Wright"]
+year: 2009
+edition: "Case Studies in Early Societies, Cambridge University Press, 2009"
+isbn: "9780521576529"
+link: "https://openlibrary.org/works/OL9609317W"
+note: "A university-level study of the Indus civilization's cities, rural economy, crafts and trade, comparing it with Mesopotamia and Egypt. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP, Case Studies in Early Societies)" }
+language: en
+tags: [archaeology, urbanization, economy]
+periodCovered: { start: -7000, end: -1300 }

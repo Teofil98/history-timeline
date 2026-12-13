@@ -1,0 +1,15 @@
+id: nova-this-old-pyramid
+kind: documentary
+format: episode
+docudrama: false
+title: "This Old Pyramid"
+year: 1992
+broadcaster: "PBS (NOVA)"
+runtime: "90 min"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.tvmaze.com/episodes/222252/nova-20x06-this-old-pyramid"
+note: "Egyptologist Mark Lehner and stonemason Roger Hopkins build a small pyramid near Giza to test how Old Kingdom builders quarried, moved and set the stones. Older but still a good practical introduction."
+verified: { date: "2026-12-13", method: "TVmaze NOVA episode page (season 20, 4 Nov 1992, 90 min, synopsis naming Lehner and Hopkins)" }
+language: en
+tags: [building-architecture, science-technology]
+periodCovered: { start: -2700, end: -2500 }

@@ -1,0 +1,14 @@
+id: allan-shape-of-the-turtle
+kind: book
+category: scholarly
+title: "The Shape of the Turtle: Myth, Art, and Cosmos in Early China"
+authors: ["Sarah Allan"]
+year: 1991
+edition: "State University of New York Press, 1991"
+isbn: "9780791404607"
+link: "https://openlibrary.org/works/OL3298851W"
+note: "A study of early Chinese myth, including the Xia and Yu the Great as a mythic counterpart of the Shang. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (SUNY Press 1991)" }
+language: en
+tags: [religion, art-literature]
+periodCovered: { start: -2100, end: -1046 }

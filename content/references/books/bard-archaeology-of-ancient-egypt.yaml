@@ -1,0 +1,14 @@
+id: bard-archaeology-of-ancient-egypt
+kind: book
+category: scholarly
+title: "An Introduction to the Archaeology of Ancient Egypt"
+authors: ["Kathryn A. Bard"]
+year: 2007
+edition: "Blackwell, 2007; 2nd edition Wiley Blackwell, 2015"
+isbn: "9781405111485"
+link: "https://openlibrary.org/works/OL3584208W"
+note: "A university textbook surveying Egyptian archaeology period by period, with full chapters on the Predynastic (Naqada), the formation of the state, and the Old Kingdom pyramids and First Intermediate Period. Academic but clear."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Blackwell 2007, ISBN 9781405111485)" }
+language: en
+tags: [archaeology, building-architecture]
+periodCovered: { start: -5000, end: -30 }

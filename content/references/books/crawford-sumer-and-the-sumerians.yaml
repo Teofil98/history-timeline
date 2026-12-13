@@ -1,0 +1,14 @@
+id: crawford-sumer-and-the-sumerians
+kind: book
+category: scholarly
+title: "Sumer and the Sumerians"
+authors: ["Harriet Crawford"]
+year: 1991
+edition: "2nd edition, Cambridge University Press, 2004"
+isbn: "9780521533386"
+link: "https://openlibrary.org/works/OL250485W"
+note: "An archaeological introduction to southern Mesopotamia from the Ubaid to the end of Ur III: cities, temples, palaces, graves (including the Royal Cemetery of Ur), crafts and trade. Concise, academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 1991; 2nd ed. 2004)" }
+language: en
+tags: [archaeology, urbanization, religion, trade]
+periodCovered: { start: -5000, end: -2000 }

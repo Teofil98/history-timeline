@@ -1,0 +1,15 @@
+id: westenholz-legends-kings-of-akkade
+kind: book
+category: ancient
+title: "Legends of the Kings of Akkade: The Texts"
+authors: ["Anonymous Mesopotamian scribes"]
+year: -1800
+edition: "Mesopotamian Civilizations 7, ed. and trans. Joan Goodnick Westenholz, Eisenbrauns, 1997"
+translator: "Joan Goodnick Westenholz"
+isbn: "9780931464850"
+link: "https://openlibrary.org/works/OL3346826W"
+note: "Edition and English translation of the later legends about Sargon and Naram-Sin (Sargon's birth legend, the 'King of Battle', the Cuthean Legend and others), with commentary on how Mesopotamians remembered the first empire."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Eisenbrauns 1997)" }
+language: en
+tags: [politics, art-literature]
+periodCovered: { start: -2334, end: -2154 }

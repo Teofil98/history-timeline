@@ -1,0 +1,14 @@
+id: steadman-mcmahon-oxford-handbook-ancient-anatolia
+kind: book
+category: scholarly
+title: "The Oxford Handbook of Ancient Anatolia (10,000–323 BCE)"
+authors: ["Sharon R. Steadman (ed.)", "Gregory McMahon (ed.)"]
+year: 2011
+edition: "Oxford University Press, 2011"
+isbn: "9780195376142"
+link: "https://openlibrary.org/works/OL16211292W"
+note: "The standard reference on ancient Anatolia, with chapters on the Chalcolithic and Early Bronze Age, Troy, and site essays including Frangipane on Arslantepe. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (OUP 2011, ISBN 9780195376142); Crossref chapter record for Frangipane, 'Arslantepe-Malatya'" }
+language: en
+tags: [archaeology, urbanization, trade]
+periodCovered: { start: -10000, end: -323 }

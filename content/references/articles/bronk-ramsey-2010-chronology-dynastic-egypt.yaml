@@ -1,0 +1,15 @@
+id: bronk-ramsey-2010-chronology-dynastic-egypt
+kind: article
+category: research
+title: "Radiocarbon-based chronology for dynastic Egypt"
+authors: ["Christopher Bronk Ramsey", "Michael W. Dee", "Joanne M. Rowland", "et al."]
+year: 2010
+journal: "Science"
+doi: "10.1126/science.1189395"
+openAccess: false
+link: "https://doi.org/10.1126/science.1189395"
+note: "211 radiocarbon dates on short-lived plant material from named reigns, modelled with reign lengths, place the start of Djoser's reign between 2691 and 2625 BC, earlier than some historical estimates. Useful for dating the pyramid age."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, succession]
+periodCovered: { start: -2700, end: -1000 }

@@ -1,0 +1,14 @@
+id: chang-archaeology-of-ancient-china
+kind: book
+category: scholarly
+title: "The Archaeology of Ancient China"
+authors: ["Kwang-chih Chang"]
+year: 1963
+edition: "4th edition, Yale University Press, 1986"
+isbn: "9780300037845"
+link: "https://openlibrary.org/works/OL5261705W"
+note: "The classic English synthesis of Chinese prehistory to the Shang, including the 'Longshanoid' cultures. Classic; dated in places, replaced by Liu and Chen."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Yale 1963; 4th ed. 1986)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -10000, end: -1046 }

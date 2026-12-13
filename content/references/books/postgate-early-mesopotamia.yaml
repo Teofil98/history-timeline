@@ -1,0 +1,14 @@
+id: postgate-early-mesopotamia
+kind: book
+category: scholarly
+title: "Early Mesopotamia: Society and Economy at the Dawn of History"
+authors: ["J. N. Postgate"]
+year: 1992
+edition: "Routledge, 1992; revised paperback 1994"
+isbn: "9780415110327"
+link: "https://openlibrary.org/works/OL3960461W"
+note: "A thematic account of how Sumerian and Akkadian society worked c. 3000–1500 BC: cities, temples and palaces, land, trade, law, kingship and writing, built from the cuneiform record. Academic but readable."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Routledge 1992; paperback ISBN 9780415110327)" }
+language: en
+tags: [economy, administration, law, urbanization]
+periodCovered: { start: -3500, end: -1500 }

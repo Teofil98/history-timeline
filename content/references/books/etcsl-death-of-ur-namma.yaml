@@ -1,0 +1,15 @@
+id: etcsl-death-of-ur-namma
+kind: book
+category: ancient
+title: "The Death of Ur-Namma (Ur-Namma A)"
+authors: ["Anonymous Sumerian scribes"]
+year: -2090
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr2411.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr2411.htm"
+note: "Poem on the death of Ur-Namma, founder of the Third Dynasty of Ur, apparently killed in battle, and his journey to the underworld. ETCSL composition 2.4.1.1."
+verified: { date: "2026-12-13", method: "ETCSL translation page opened (c.2.4.1.1); ETCSL home page (Oxford, funding ended 2006, site maintained)" }
+language: en
+tags: [politics, religion]
+periodCovered: { start: -2112, end: -2095 }

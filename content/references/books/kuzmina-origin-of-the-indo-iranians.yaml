@@ -1,0 +1,14 @@
+id: kuzmina-origin-of-the-indo-iranians
+kind: book
+category: scholarly
+title: "The Origin of the Indo-Iranians"
+authors: ["Elena E. Kuz'mina"]
+year: 2007
+edition: "Leiden Indo-European Etymological Dictionary Series 3, Brill, 2007, ed. J. P. Mallory"
+isbn: "9789004160545"
+link: "https://doi.org/10.1163/ej.9789004160545.i-763"
+note: "A huge survey of Bronze Age steppe archaeology (Andronovo, Sintashta and their neighbours) by a leading Russian archaeologist, arguing that these cultures were the early Indo-Iranians. Academic; dense."
+verified: { date: "2026-12-13", method: "Crossref record for the Brill book (DOI 10.1163/ej.9789004160545.i-763, 2007) and chapter records (ed. J. P. Mallory)" }
+language: en
+tags: [migration, archaeology]
+periodCovered: { start: -2500, end: -1000 }

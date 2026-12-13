@@ -1,0 +1,15 @@
+id: cullen-2000-akkadian-collapse-deep-sea
+kind: article
+category: research
+title: "Climate change and the collapse of the Akkadian empire: Evidence from the deep sea"
+authors: ["H. M. Cullen", "P. B. deMenocal", "et al."]
+year: 2000
+journal: "Geology"
+doi: "10.1130/0091-7613(2000)28<379:CCATCO>2.0.CO;2"
+openAccess: false
+link: "https://doi.org/10.1130/0091-7613(2000)28%3C379:CCATCO%3E2.0.CO;2"
+note: "A sediment core from the Gulf of Oman shows a sharp rise in wind-blown Mesopotamian dust about 4,200 years ago, supporting a severe drought at the time the Akkadian empire collapsed."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -2300, end: -1900 }

@@ -1,0 +1,14 @@
+id: dickinson-aegean-bronze-age
+kind: book
+category: scholarly
+title: "The Aegean Bronze Age"
+authors: ["Oliver Dickinson"]
+year: 1994
+edition: "Cambridge World Archaeology, Cambridge University Press, 1994"
+isbn: "9780521456647"
+link: "https://openlibrary.org/works/OL3903024W"
+note: "A thematic survey of the Bronze Age Aegean (Crete, the Cyclades and mainland Greece): settlement, economy, crafts, burial and religion, including the Early Bronze Age cultures. Academic; dated in places."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 1994)" }
+language: en
+tags: [archaeology, trade]
+periodCovered: { start: -3100, end: -1050 }

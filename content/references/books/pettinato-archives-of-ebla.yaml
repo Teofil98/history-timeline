@@ -1,0 +1,14 @@
+id: pettinato-archives-of-ebla
+kind: book
+category: popular
+title: "The Archives of Ebla: An Empire Inscribed in Clay"
+authors: ["Giovanni Pettinato"]
+year: 1981
+edition: "Doubleday, 1981"
+isbn: "9780385131520"
+link: "https://openlibrary.org/works/OL583498W"
+note: "The first epigrapher's popular account of the Ebla tablets. Classic but dated, and his early claims (biblical links, a great Eblaite empire) were rejected by later scholars; use with Matthiae."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Doubleday 1981)" }
+language: en
+tags: [archaeology, administration, trade]
+periodCovered: { start: -2400, end: -2300 }

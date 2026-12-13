@@ -1,0 +1,14 @@
+id: pauketat-oxford-handbook-north-american-archaeology
+kind: book
+category: scholarly
+title: "The Oxford Handbook of North American Archaeology"
+authors: ["Timothy R. Pauketat (ed.)"]
+year: 2012
+edition: "Oxford University Press, 2012"
+isbn: "9780195380118"
+link: "https://openlibrary.org/works/OL15921409W"
+note: "Multi-author reference on the archaeology of North America, including chapters on Archaic hunter-gatherers of the Eastern Woodlands and early mound building. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (ISBN 9780195380118); Crossref record for the Oxford Handbooks Online edition (published 10 Feb 2012)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -13000, end: 1600 }

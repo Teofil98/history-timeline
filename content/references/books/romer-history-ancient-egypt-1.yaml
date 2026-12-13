@@ -1,0 +1,14 @@
+id: romer-history-ancient-egypt-1
+kind: book
+category: popular
+title: "A History of Ancient Egypt: From the First Farmers to the Great Pyramid"
+authors: ["John Romer"]
+year: 2012
+edition: "Allen Lane, 2012; Penguin, 2013"
+isbn: "9780141399713"
+link: "https://openlibrary.org/works/OL20052777W"
+note: "First volume of a narrative history, from Neolithic farmers through Naqada and the first kings to Khufu's pyramid, built closely on the archaeology. Popular; opinionated."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Allen Lane/Penguin 2012–13)" }
+language: en
+tags: [archaeology, politics]
+periodCovered: { start: -5000, end: -2500 }

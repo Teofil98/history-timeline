@@ -1,0 +1,15 @@
+id: dee-2013-chronology-early-egypt
+kind: article
+category: research
+title: "An absolute chronology for early Egypt using radiocarbon dating and Bayesian statistical modelling"
+authors: ["Michael Dee", "David Wengrow", "Andrew Shortland", "Alice Stevenson", "et al."]
+year: 2013
+journal: "Proceedings of the Royal Society A"
+doi: "10.1098/rspa.2013.0395"
+openAccess: true
+link: "https://doi.org/10.1098/rspa.2013.0395"
+note: "Radiocarbon dates modelled with Bayesian statistics show that the Egyptian state formed faster than thought, and give dates for the First Dynasty kings from Aha (c. 3100 BC) onward."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [politics, archaeology]
+periodCovered: { start: -3800, end: -2900 }

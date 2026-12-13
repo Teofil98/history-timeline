@@ -1,0 +1,15 @@
+id: he-2018-taosi-urbanization
+kind: article
+category: review
+title: "Taosi: An archaeological example of urbanization as a political center in prehistoric China"
+authors: ["Nu He"]
+year: 2018
+journal: "Archaeological Research in Asia"
+doi: "10.1016/j.ara.2017.03.001"
+openAccess: true
+link: "https://doi.org/10.1016/j.ara.2017.03.001"
+note: "The Taosi excavator argues that this walled Longshan city in southern Shanxi (2300–1900 BC) was the capital of an early state, with palaces, elite tombs and an observation platform he interprets as an astronomical observatory."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [urbanization, politics, science-technology]
+periodCovered: { start: -2300, end: -1900 }

@@ -1,0 +1,14 @@
+id: steinkeller-history-texts-art-early-babylonia
+kind: book
+category: scholarly
+title: "History, Texts and Art in Early Babylonia: Three Essays"
+authors: ["Piotr Steinkeller"]
+year: 2017
+edition: "Studies in Ancient Near Eastern Records 15, De Gruyter, 2017"
+isbn: "9781501513305"
+link: "https://openlibrary.org/works/OL25707198W"
+note: "Three essays by a leading Sumerologist on early Babylonian kingship, the Sumerian King List and the art and ideology of the Akkadian kings. Specialist."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (De Gruyter 2017)" }
+language: en
+tags: [politics, art-literature]
+periodCovered: { start: -3000, end: -2000 }

@@ -1,0 +1,14 @@
+id: wilkinson-rise-and-fall-ancient-egypt
+kind: book
+category: popular
+title: "The Rise and Fall of Ancient Egypt"
+authors: ["Toby Wilkinson"]
+year: 2010
+edition: "Bloomsbury, 2010"
+isbn: "9781408810026"
+link: "https://openlibrary.org/works/OL21457531W"
+note: "A narrative history of pharaonic Egypt for general readers; part I covers the unification, the early kings and the Old Kingdom pyramid age. Readable; stresses royal power and coercion."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Bloomsbury 2010)" }
+language: en
+tags: [politics, religion]
+periodCovered: { start: -3100, end: -30 }

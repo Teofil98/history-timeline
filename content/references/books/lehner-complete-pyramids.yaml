@@ -1,0 +1,14 @@
+id: lehner-complete-pyramids
+kind: book
+category: popular
+title: "The Complete Pyramids"
+authors: ["Mark Lehner"]
+year: 1997
+edition: "Thames & Hudson, 1997"
+isbn: "9780500285473"
+link: "https://openlibrary.org/works/OL2757039W"
+note: "An illustrated guide to every Egyptian pyramid and how they were built, from Djoser's Step Pyramid and Sneferu's experiments to Khufu, Khafre and Menkaure. Authoritative and accessible."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Thames & Hudson 1997)" }
+language: en
+tags: [building-architecture, archaeology, religion]
+periodCovered: { start: -2700, end: -1550 }

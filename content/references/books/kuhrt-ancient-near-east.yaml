@@ -1,0 +1,14 @@
+id: kuhrt-ancient-near-east
+kind: book
+category: scholarly
+title: "The Ancient Near East, c. 3000–330 BC"
+authors: ["Amélie Kuhrt"]
+year: 1995
+edition: "Routledge History of the Ancient World, 2 vols, Routledge, 1995"
+isbn: "9780415013536"
+link: "https://openlibrary.org/works/OL3518307W"
+note: "A detailed scholarly history of the whole Near East (Mesopotamia, Egypt, Anatolia, the Levant, Iran) quoting many sources in translation. Volume 1, chapters 1–2, covers Sumer, Akkad and Ur III. Academic; very full."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Routledge 1995, 2 vols)" }
+language: en
+tags: [politics, administration, warfare]
+periodCovered: { start: -3000, end: -330 }

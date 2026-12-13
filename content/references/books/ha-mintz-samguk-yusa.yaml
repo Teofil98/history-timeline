@@ -1,0 +1,14 @@
+id: ha-mintz-samguk-yusa
+kind: book
+category: ancient
+title: "Samguk Yusa: Legends and History of the Three Kingdoms of Ancient Korea"
+authors: ["Iryeon"]
+year: 1281
+edition: "Yonsei University Press, 1972, trans. Tae-Hung Ha and Grafton K. Mintz"
+translator: "Tae-Hung Ha and Grafton K. Mintz"
+link: "https://openlibrary.org/works/OL11188544W"
+note: "A Buddhist monk's collection of Korean history and legend compiled c. 1281. Its first section has the oldest surviving telling of the Dangun myth, the founding of Gojoseon in a year equivalent to 2333 BC. Legend, written 3,500 years after the supposed events."
+verified: { date: "2026-12-13", method: "Open Library edition record (Yonsei University Press, 1972)" }
+language: en
+tags: [religion, politics]
+periodCovered: { start: -2333, end: 936 }

@@ -1,0 +1,15 @@
+id: gray-2009-pacific-settlement-languages
+kind: article
+category: research
+title: "Language phylogenies reveal expansion pulses and pauses in Pacific settlement"
+authors: ["Russell D. Gray", "Alexei J. Drummond", "Simon J. Greenhill"]
+year: 2009
+journal: "Science"
+doi: "10.1126/science.1166858"
+openAccess: false
+link: "https://doi.org/10.1126/science.1166858"
+note: "A Bayesian family tree of 400 Austronesian languages places the family's origin in Taiwan about 5,230 years ago and shows bursts of expansion separated by pauses."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [migration, exploration]
+periodCovered: { start: -3200, end: 1200 }

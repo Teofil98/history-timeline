@@ -1,0 +1,14 @@
+id: kaner-power-of-dogu
+kind: book
+category: scholarly
+title: "The Power of Dogu: Ceramic Figures from Ancient Japan"
+authors: ["Simon Kaner (ed.)"]
+year: 2009
+edition: "British Museum Press, 2009 (exhibition catalogue)"
+isbn: "9780714124643"
+link: "https://openlibrary.org/works/OL19369320W"
+note: "Catalogue of the British Museum's 2009 exhibition of Jōmon clay figurines (dogū), with essays on Jōmon society, ritual and the meaning of the figures. Illustrated, scholarly."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (British Museum Press 2009)" }
+language: en
+tags: [archaeology, religion, art-literature]
+periodCovered: { start: -13000, end: -400 }

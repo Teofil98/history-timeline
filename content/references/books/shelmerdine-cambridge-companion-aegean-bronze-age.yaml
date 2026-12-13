@@ -1,0 +1,14 @@
+id: shelmerdine-cambridge-companion-aegean-bronze-age
+kind: book
+category: scholarly
+title: "The Cambridge Companion to the Aegean Bronze Age"
+authors: ["Cynthia W. Shelmerdine (ed.)"]
+year: 2008
+edition: "Cambridge University Press, 2008"
+isbn: "9780521891271"
+link: "https://openlibrary.org/works/OL8544056W"
+note: "Multi-author introduction with separate chapters on the Early Bronze Age of Crete, the Cyclades and the Greek mainland, followed by Minoan and Mycenaean palaces. Academic but accessible."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 2008)" }
+language: en
+tags: [archaeology, trade, art-literature]
+periodCovered: { start: -3100, end: -1050 }

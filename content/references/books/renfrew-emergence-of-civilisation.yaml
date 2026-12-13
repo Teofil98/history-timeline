@@ -1,0 +1,14 @@
+id: renfrew-emergence-of-civilisation
+kind: book
+category: scholarly
+title: "The Emergence of Civilisation: The Cyclades and the Aegean in the Third Millennium BC"
+authors: ["Colin Renfrew"]
+year: 1972
+edition: "Methuen, 1972; reissued Oxbow Books, 2011"
+isbn: "9780416164800"
+link: "https://openlibrary.org/works/OL526684W"
+note: "A landmark study of the Early Bronze Age Aegean, arguing that farming, metallurgy, craft and trade grew together into a civilization in the Cyclades and Crete. Classic; dated in places."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Methuen 1972; Oxbow 2011 reissue)" }
+language: en
+tags: [archaeology, trade, economy]
+periodCovered: { start: -3200, end: -2000 }

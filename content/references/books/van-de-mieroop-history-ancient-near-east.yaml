@@ -1,0 +1,14 @@
+id: van-de-mieroop-history-ancient-near-east
+kind: book
+category: scholarly
+title: "A History of the Ancient Near East, ca. 3000–323 BC"
+authors: ["Marc Van De Mieroop"]
+year: 2004
+edition: "3rd edition, Wiley Blackwell, 2015 (1st edition Blackwell, 2004)"
+isbn: "9781118718162"
+link: "https://openlibrary.org/works/OL21105133W"
+note: "The standard one-volume political history of Mesopotamia and its neighbours from the first cities to Alexander. Part I covers the Uruk phenomenon, Early Dynastic city-states, the Akkadian empire and the Ur III state. Clear and readable textbook."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (1st ed. Blackwell; 3rd ed. Wiley 2015, ISBN 9781118718162); retailer and library listings of the 3rd edition" }
+language: en
+tags: [politics, urbanization, warfare, administration]
+periodCovered: { start: -3400, end: -323 }

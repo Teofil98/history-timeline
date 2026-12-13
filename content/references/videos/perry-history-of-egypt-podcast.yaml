@@ -1,0 +1,14 @@
+id: perry-history-of-egypt-podcast
+kind: video
+format: podcast
+title: "The History of Egypt Podcast"
+year: 2013
+creator: "Dominic Perry"
+length: "250+ episodes (2013–)"
+url: "https://www.egyptianhistorypodcast.com/"
+academic: false
+note: "Narrative podcast by an Egyptologist, reign by reign. Episodes 1–26 (2013–14) cover unification, Djoser and Imhotep, Sneferu, Khufu and the Great Pyramid, the diary of Merer, Pepy II and the First Intermediate Period. Free."
+verified: { date: "2026-12-13", method: "Official podcast RSS feed (episode titles and dates: ep. 1 'The Two Lands', 1 Jan 2013; ep. 26e, April 2014); Apple Podcasts listing (Dominic Perry)" }
+language: en
+tags: [politics, religion]
+periodCovered: { start: -3100, end: -1070 }

@@ -1,0 +1,14 @@
+id: parpola-deciphering-the-indus-script
+kind: book
+category: scholarly
+title: "Deciphering the Indus Script"
+authors: ["Asko Parpola"]
+year: 1994
+edition: "Cambridge University Press, 1994"
+isbn: "9780521430791"
+link: "https://openlibrary.org/works/OL4309646W"
+note: "A major study of the Indus signs and inscriptions and the case for a Dravidian language behind them. Academic; the script remains undeciphered and his readings are not accepted by all."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 1994)" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -2600, end: -1900 }

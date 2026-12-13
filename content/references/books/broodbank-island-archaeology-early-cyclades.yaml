@@ -1,0 +1,14 @@
+id: broodbank-island-archaeology-early-cyclades
+kind: book
+category: scholarly
+title: "An Island Archaeology of the Early Cyclades"
+authors: ["Cyprian Broodbank"]
+year: 2000
+edition: "Cambridge University Press, 2000"
+isbn: "9780521528443"
+link: "https://openlibrary.org/works/OL8323918W"
+note: "Prize-winning study of the Early Bronze Age Cyclades: island networks, longboats, and the rise of trading centres such as Chalandriani on Syros. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 2000)" }
+language: en
+tags: [archaeology, trade, exploration]
+periodCovered: { start: -5000, end: -2000 }

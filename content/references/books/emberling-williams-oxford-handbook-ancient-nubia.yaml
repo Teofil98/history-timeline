@@ -1,0 +1,14 @@
+id: emberling-williams-oxford-handbook-ancient-nubia
+kind: book
+category: scholarly
+title: "The Oxford Handbook of Ancient Nubia"
+authors: ["Geoff Emberling (ed.)", "Bruce Beyer Williams (ed.)"]
+year: 2021
+edition: "Oxford University Press, 2021"
+isbn: "9780190496272"
+link: "https://openlibrary.org/works/OL25763082W"
+note: "The current reference work on ancient Nubia, with chapters by specialists on the A-Group, the C-Group, Kerma and Kerma's relations with Egypt, as well as later Kush. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (OUP 2021, ISBN 9780190496272)" }
+language: en
+tags: [archaeology, politics]
+periodCovered: { start: -8000, end: 1500 }

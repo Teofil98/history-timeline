@@ -1,0 +1,15 @@
+id: etcsl-gudea-cylinders
+kind: book
+category: ancient
+title: "The Building of Ningirsu's Temple (Gudea Cylinders A and B)"
+authors: ["Gudea of Lagash (royal composition)"]
+year: -2125
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr217.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr217.htm"
+note: "The longest surviving Sumerian literary text, written on two clay cylinders now in the Louvre: Gudea, ruler of Lagash c. 2125 BC, dreams of the god Ningirsu and builds his temple, the Eninnu, at Girsu. ETCSL composition 2.1.7."
+verified: { date: "2026-12-13", method: "ETCSL translation page opened (c.2.1.7); ETCSL home page (Oxford, funding ended 2006, site maintained)" }
+language: en
+tags: [religion, building-architecture]
+periodCovered: { start: -2140, end: -2110 }

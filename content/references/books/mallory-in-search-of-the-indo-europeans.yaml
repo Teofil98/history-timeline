@@ -1,0 +1,14 @@
+id: mallory-in-search-of-the-indo-europeans
+kind: book
+category: scholarly
+title: "In Search of the Indo-Europeans: Language, Archaeology and Myth"
+authors: ["J. P. Mallory"]
+year: 1989
+edition: "Thames & Hudson, 1989"
+isbn: "9780500276167"
+link: "https://openlibrary.org/works/OL4209313W"
+note: "The standard introduction to the Indo-European problem, weighing linguistic and archaeological evidence and favouring a Pontic-Caspian steppe homeland. Classic; predates ancient DNA."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Thames & Hudson 1989)" }
+language: en
+tags: [migration, archaeology]
+periodCovered: { start: -4500, end: -1000 }

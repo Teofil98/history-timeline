@@ -1,0 +1,14 @@
+id: sallaberger-schrakamp-arcane-history-philology
+kind: book
+category: scholarly
+title: "History & Philology (ARCANE III)"
+authors: ["Walther Sallaberger (ed.)", "Ingo Schrakamp (ed.)"]
+year: 2015
+edition: "Associated Regional Chronologies for the Ancient Near East and the Eastern Mediterranean, vol. 3, Brepols, 2015"
+isbn: "9782503534947"
+link: "https://openlibrary.org/works/OL27828054W"
+note: "The specialist reference on the chronology of 3rd-millennium Mesopotamia and Syria: king lists, year names and synchronisms from Early Dynastic to Ur III, with a long synthesis by the editors. Highly technical."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Brepols 2015)" }
+language: en
+tags: [politics, succession]
+periodCovered: { start: -3000, end: -2000 }

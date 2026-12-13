@@ -1,0 +1,15 @@
+id: fall-of-civilizations-sumerians
+kind: video
+format: youtube-video
+title: "8. The Sumerians – Fall of the First Cities"
+year: 2020
+creator: "Fall of Civilizations (Paul Cooper)"
+length: "2 h 28 min"
+url: "https://www.youtube.com/watch?v=d2lJUOv0hLA"
+embed: true
+academic: false
+note: "Long, atmospheric narrative history of Sumer from Uruk to the fall of Ur III, with readings from ancient texts. Well researched and sourced, but a storyteller's account, not a lecture."
+verified: { date: "2026-12-13", method: "YouTube oEmbed for the official Fall of Civilizations channel (title, channel); video page (published 16 Aug 2020, 8,869 s)" }
+language: en
+tags: [urbanization, politics, climate-environment]
+periodCovered: { start: -4000, end: -2000 }

@@ -1,0 +1,14 @@
+id: podany-ancient-near-east-vsi
+kind: book
+category: popular
+title: "The Ancient Near East: A Very Short Introduction"
+authors: ["Amanda H. Podany"]
+year: 2013
+edition: "Very Short Introductions, Oxford University Press, 2013"
+isbn: "9780195377996"
+link: "https://openlibrary.org/works/OL17494732W"
+note: "A compact introduction to the ancient Near East from the first cities to the Persians, with chapters on Uruk, the Early Dynastic city-states, Akkad and Ur III. Introductory."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (OUP VSI 2013)" }
+language: en
+tags: [politics, urbanization]
+periodCovered: { start: -3500, end: -539 }

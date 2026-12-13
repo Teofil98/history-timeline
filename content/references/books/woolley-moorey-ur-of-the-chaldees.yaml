@@ -1,0 +1,14 @@
+id: woolley-moorey-ur-of-the-chaldees
+kind: book
+category: popular
+title: "Ur 'of the Chaldees': A Revised and Updated Edition of Sir Leonard Woolley's Excavations at Ur"
+authors: ["Leonard Woolley", "P. R. S. Moorey (reviser)"]
+year: 1929
+edition: "Revised edition by P. R. S. Moorey, Herbert Press / Cornell University Press, 1982 (Woolley's original 1929)"
+isbn: "9780801415180"
+link: "https://openlibrary.org/works/OL1526138W"
+note: "The excavator's own account of Ur, including the Royal Cemetery with its death pits and the ziggurat of Ur-Namma, updated by Moorey. Classic; Woolley's 'Flood' and some interpretations are dated."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Woolley 1929; Moorey revision, Cornell 1982, ISBN 9780801415180)" }
+language: en
+tags: [archaeology, religion, urbanization]
+periodCovered: { start: -3000, end: -500 }

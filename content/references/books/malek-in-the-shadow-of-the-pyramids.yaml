@@ -1,0 +1,14 @@
+id: malek-in-the-shadow-of-the-pyramids
+kind: book
+category: popular
+title: "In the Shadow of the Pyramids: Egypt during the Old Kingdom"
+authors: ["Jaromír Málek"]
+year: 1986
+edition: "Orbis / University of Oklahoma Press, 1986"
+isbn: "9780806120270"
+link: "https://openlibrary.org/works/OL2658969W"
+note: "An illustrated account of Old Kingdom Egypt: kings, officials, tombs and daily life from Djoser to the end of the 6th Dynasty. Readable; dated in places."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (University of Oklahoma Press 1986)" }
+language: en
+tags: [administration, religion]
+periodCovered: { start: -2686, end: -2160 }

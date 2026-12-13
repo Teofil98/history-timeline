@@ -1,0 +1,15 @@
+id: crash-course-ancient-egypt
+kind: video
+format: youtube-video
+title: "Ancient Egypt: Crash Course World History #4"
+year: 2012
+creator: "CrashCourse"
+length: "12 min"
+url: "https://www.youtube.com/watch?v=Z3Wvw6BivVI"
+embed: true
+academic: false
+note: "John Green on the Nile, pharaohs, pyramids and Egyptian religion across the Old, Middle and New Kingdoms. Simplified and jokey."
+verified: { date: "2026-12-13", method: "YouTube oEmbed for the official CrashCourse channel (title, channel); video page (published 16 Feb 2012, 715 s)" }
+language: en
+tags: [religion, politics]
+periodCovered: { start: -3100, end: -30 }

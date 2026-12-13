@@ -1,0 +1,15 @@
+id: edzard-rime-3-1-gudea
+kind: book
+category: ancient
+title: "Gudea and His Dynasty"
+authors: ["Gudea and the rulers of Lagash (royal inscriptions)"]
+year: -2125
+edition: "The Royal Inscriptions of Mesopotamia, Early Periods 3/1, ed. and trans. Dietz Otto Edzard, University of Toronto Press, 1997"
+translator: "Dietz Otto Edzard"
+isbn: "9780802041876"
+link: "https://openlibrary.org/works/OL1389671W"
+note: "Standard edition with English translation of the inscriptions of the Second Dynasty of Lagash, above all Gudea's statues and building cylinders. Specialist."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (University of Toronto Press 1997, RIME 3/1)" }
+language: en
+tags: [religion, building-architecture]
+periodCovered: { start: -2200, end: -2100 }

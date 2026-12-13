@@ -1,0 +1,22 @@
+id: bbc-story-of-india
+kind: documentary
+format: series
+docudrama: false
+title: "The Story of India"
+year: 2007
+broadcaster: "BBC Two; PBS (US)"
+presenter: "Michael Wood"
+episodes:
+  - { n: 1, title: "Beginnings", year: 2007 }
+  - { n: 2, title: "The Power of Ideas", year: 2007 }
+  - { n: 3, title: "Spice Routes and Silk Roads", year: 2007 }
+  - { n: 4, title: "Ages of Gold", year: 2007 }
+  - { n: 5, title: "The Meeting of Two Oceans", year: 2007 }
+  - { n: 6, title: "Freedom", year: 2007 }
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.tvmaze.com/shows/24201/the-story-of-india-with-michael-wood"
+note: "Six-part history of India. Episode 1, 'Beginnings', covers the first migrations, the lost Indus cities in Pakistan and Bronze Age discoveries in Turkmenistan, ending with the Vedic age."
+verified: { date: "2026-12-13", method: "TVmaze show and episode pages (BBC Two, 24 Aug – 28 Sept 2007, episode titles, synopsis of episode 1)" }
+language: en
+tags: [archaeology, migration, urbanization]
+periodCovered: { start: -50000, end: 2007 }

@@ -1,0 +1,14 @@
+id: wilkinson-early-dynastic-egypt
+kind: book
+category: scholarly
+title: "Early Dynastic Egypt"
+authors: ["Toby A. H. Wilkinson"]
+year: 1999
+edition: "Routledge, 1999; paperback 2001"
+isbn: "9780415260114"
+link: "https://openlibrary.org/works/OL1698104W"
+note: "A detailed study of Egypt's first two dynasties (c. 3000–2686 BC): the unification, Narmer and the first kings, administration, kingship ideology, the economy and the royal tombs at Abydos and Saqqara. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Routledge 1999; paperback 2001, ISBN 9780415260114)" }
+language: en
+tags: [politics, administration, archaeology]
+periodCovered: { start: -3200, end: -2686 }

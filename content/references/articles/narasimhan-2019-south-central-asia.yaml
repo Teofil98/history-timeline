@@ -1,0 +1,15 @@
+id: narasimhan-2019-south-central-asia
+kind: article
+category: research
+title: "The formation of human populations in South and Central Asia"
+authors: ["Vagheesh M. Narasimhan", "Nick Patterson", "Priya Moorjani", "et al."]
+year: 2019
+journal: "Science"
+doi: "10.1126/science.aat7487"
+openAccess: true
+link: "https://doi.org/10.1126/science.aat7487"
+note: "A study of 523 ancient genomes from Iran, Central Asia, the steppe and South Asia: it covers the Oxus (BMAC) people, Indus-related individuals found in Central Asia and the spread of steppe ancestry south in the 2nd millennium BC."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [migration, archaeology]
+periodCovered: { start: -5000, end: -500 }

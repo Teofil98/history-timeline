@@ -1,0 +1,15 @@
+id: balme-2018-dingo-madura-cave
+kind: article
+category: research
+title: "New dates on dingo bones from Madura Cave provide oldest firm evidence for arrival of the species in Australia"
+authors: ["Jane Balme", "Sue O'Connor", "Stewart Fallon"]
+year: 2018
+journal: "Scientific Reports"
+doi: "10.1038/s41598-018-28324-x"
+openAccess: true
+link: "https://doi.org/10.1038/s41598-018-28324-x"
+note: "Direct radiocarbon dates on dingo bones from the Nullarbor Plain show dingoes reached Australia by about 3,300–3,100 years ago."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [migration, archaeology, climate-environment]
+periodCovered: { start: -1500, end: -1100 }

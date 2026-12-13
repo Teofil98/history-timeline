@@ -1,0 +1,14 @@
+id: potts-archaeology-of-elam
+kind: book
+category: scholarly
+title: "The Archaeology of Elam: Formation and Transformation of an Ancient Iranian State"
+authors: ["D. T. Potts"]
+year: 1999
+edition: "Cambridge World Archaeology, Cambridge University Press, 1999 (2nd edition 2016)"
+isbn: "9780521564960"
+link: "https://openlibrary.org/works/OL1967253W"
+note: "The standard account of Elam in south-west Iran, from Susa and the Proto-Elamite period through Awan, Shimashki and the wars with Akkad and Ur. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 1999, Cambridge World Archaeology)" }
+language: en
+tags: [archaeology, politics, warfare]
+periodCovered: { start: -4000, end: -330 }

@@ -1,0 +1,15 @@
+id: lamberg-karlovsky-2002-indo-iranians
+kind: article
+category: review
+title: "Archaeology and language: the Indo-Iranians"
+authors: ["C. C. Lamberg-Karlovsky"]
+year: 2002
+journal: "Current Anthropology"
+doi: "10.1086/324130"
+openAccess: true
+link: "https://doi.org/10.1086/324130"
+note: "A critical review of the claims that the Andronovo steppe culture and the Bactria–Margiana (Oxus) complex were Indo-Iranian; argues no archaeological evidence ties either to a language."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [migration, archaeology]
+periodCovered: { start: -2500, end: -1000 }

@@ -1,0 +1,15 @@
+id: haas-creamer-ruiz-2004-norte-chico
+kind: article
+category: research
+title: "Dating the Late Archaic occupation of the Norte Chico region in Peru"
+authors: ["Jonathan Haas", "Winifred Creamer", "Alvaro Ruiz"]
+year: 2004
+journal: "Nature"
+doi: "10.1038/nature03146"
+openAccess: false
+link: "https://doi.org/10.1038/nature03146"
+note: "Radiocarbon dates from many sites in the Pativilca, Fortaleza and Supe valleys show that the Norte Chico region had numerous large monumental centres between about 3000 and 1800 BC, not just Caral."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -3000, end: -1800 }

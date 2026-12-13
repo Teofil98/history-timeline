@@ -1,0 +1,14 @@
+id: kriwaczek-babylon
+kind: book
+category: popular
+title: "Babylon: Mesopotamia and the Birth of Civilization"
+authors: ["Paul Kriwaczek"]
+year: 2010
+edition: "Atlantic Books, 2010; Thomas Dunne Books, 2012"
+isbn: "9781250000071"
+link: "https://openlibrary.org/works/OL16509817W"
+note: "A lively narrative history of Mesopotamia from Eridu and Uruk through Sargon, Ur III and Hammurabi to the fall of Babylon. Popular; simplifies some debates."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Atlantic 2010; St. Martin's/Thomas Dunne)" }
+language: en
+tags: [urbanization, politics]
+periodCovered: { start: -5000, end: -539 }

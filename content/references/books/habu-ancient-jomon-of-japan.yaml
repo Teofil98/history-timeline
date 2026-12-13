@@ -1,0 +1,14 @@
+id: habu-ancient-jomon-of-japan
+kind: book
+category: scholarly
+title: "Ancient Jomon of Japan"
+authors: ["Junko Habu"]
+year: 2004
+edition: "Case Studies in Early Societies, Cambridge University Press, 2004"
+isbn: "9780521776707"
+link: "https://openlibrary.org/works/OL8326533W"
+note: "The standard English study of the Jōmon hunter-gatherers of Japan: chronology, pottery, settlement, subsistence and the large Middle Jōmon site of Sannai-Maruyama. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 2004)" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -14000, end: -300 }

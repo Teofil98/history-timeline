@@ -1,0 +1,14 @@
+id: joseph-early-indians
+kind: book
+category: popular
+title: "Early Indians: The Story of Our Ancestors and Where We Came From"
+authors: ["Tony Joseph"]
+year: 2018
+edition: "Juggernaut, 2018"
+isbn: "9789386228987"
+link: "https://openlibrary.org/works/OL20689711W"
+note: "A journalist's account of the genetic history of South Asia, including the Rakhigarhi genome, the Harappan population and later steppe ancestry. Popular; based on the 2018–19 genetics papers."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Juggernaut 2018)" }
+language: en
+tags: [migration, archaeology]
+periodCovered: { start: -65000, end: -500 }

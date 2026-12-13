@@ -1,0 +1,14 @@
+id: leick-mesopotamia-invention-of-the-city
+kind: book
+category: popular
+title: "Mesopotamia: The Invention of the City"
+authors: ["Gwendolyn Leick"]
+year: 2001
+edition: "Allen Lane, 2001; Penguin, 2002"
+isbn: "9780140265743"
+link: "https://openlibrary.org/works/OL3961855W"
+note: "A popular history told through ten cities, from Eridu and Uruk to Akkad and Ur, then Babylon. Readable and well informed."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Allen Lane 2001; Penguin 2002)" }
+language: en
+tags: [urbanization, religion]
+periodCovered: { start: -5000, end: -500 }

@@ -1,0 +1,14 @@
+id: cline-oxford-handbook-bronze-age-aegean
+kind: book
+category: scholarly
+title: "The Oxford Handbook of the Bronze Age Aegean"
+authors: ["Eric H. Cline (ed.)"]
+year: 2010
+edition: "Oxford University Press, 2010"
+isbn: "9780195365504"
+link: "https://openlibrary.org/works/OL18662813W"
+note: "A large reference work with chapters on the Early Bronze Age of Crete, the Cyclades and the mainland, as well as later Minoan and Mycenaean topics. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (OUP 2010)" }
+language: en
+tags: [archaeology, trade]
+periodCovered: { start: -3100, end: -1050 }

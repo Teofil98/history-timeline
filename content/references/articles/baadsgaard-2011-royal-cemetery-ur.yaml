@@ -1,0 +1,15 @@
+id: baadsgaard-2011-royal-cemetery-ur
+kind: article
+category: research
+title: "Human sacrifice and intentional corpse preservation in the Royal Cemetery of Ur"
+authors: ["Aubrey Baadsgaard", "Janet Monge", "Samantha Cox", "Richard L. Zettler"]
+year: 2011
+journal: "Antiquity"
+doi: "10.1017/S0003598X00067417"
+openAccess: false
+link: "https://doi.org/10.1017/S0003598X00067417"
+note: "CT scans of skulls from the 'death pits' of the Royal Cemetery of Ur (c. 2500 BC) show the attendants were killed by blows to the head, not by poison as Woolley thought, and their bodies were treated with heat and mercury to preserve them for display."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, religion]
+periodCovered: { start: -2600, end: -2450 }

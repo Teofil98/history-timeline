@@ -1,0 +1,15 @@
+id: shady-haas-creamer-2001-dating-caral
+kind: article
+category: research
+title: "Dating Caral, a preceramic site in the Supe Valley on the central coast of Peru"
+authors: ["Ruth Shady Solis", "Jonathan Haas", "Winifred Creamer"]
+year: 2001
+journal: "Science"
+doi: "10.1126/science.1059519"
+openAccess: false
+link: "https://doi.org/10.1126/science.1059519"
+note: "Radiocarbon dates showing that Caral's platform mounds, sunken plazas and town were built from about 2600 BC, making it one of the oldest cities in the Americas. Caral is one of 18 large preceramic sites in the Supe Valley."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, urbanization, building-architecture]
+periodCovered: { start: -2600, end: -2000 }

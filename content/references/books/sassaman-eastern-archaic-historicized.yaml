@@ -1,0 +1,14 @@
+id: sassaman-eastern-archaic-historicized
+kind: book
+category: scholarly
+title: "The Eastern Archaic, Historicized"
+authors: ["Kenneth E. Sassaman"]
+year: 2010
+edition: "AltaMira Press, 2010"
+isbn: "9780759119901"
+link: "https://openlibrary.org/works/OL18557201W"
+note: "A rethinking of the Archaic hunter-gatherers of eastern North America as people with history, events and monuments, including early mound complexes such as Watson Brake. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (AltaMira 2010)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -8000, end: -1000 }

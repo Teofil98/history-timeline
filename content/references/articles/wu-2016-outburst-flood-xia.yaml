@@ -1,0 +1,15 @@
+id: wu-2016-outburst-flood-xia
+kind: article
+category: research
+title: "Outburst flood at 1920 BCE supports historicity of China's Great Flood and the Xia dynasty"
+authors: ["Qinglong Wu", "Zhijun Zhao", "Li Liu", "et al."]
+year: 2016
+journal: "Science"
+doi: "10.1126/science.aaf0842"
+openAccess: false
+link: "https://doi.org/10.1126/science.aaf0842"
+note: "Proposes that a landslide dam on the upper Yellow River broke c. 1920 BC, causing a huge flood that may lie behind the legend of Yu the Great and the start of the Xia. Its dating and conclusions have been challenged."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, politics]
+periodCovered: { start: -2000, end: -1800 }

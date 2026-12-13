@@ -1,0 +1,15 @@
+id: crash-course-mesopotamia
+kind: video
+format: youtube-video
+title: "Mesopotamia: Crash Course World History #3"
+year: 2012
+creator: "CrashCourse"
+length: "12 min"
+url: "https://www.youtube.com/watch?v=sohXPx_XZ6Y"
+embed: true
+academic: false
+note: "John Green on Sumerian cities, writing, Sargon's empire and Hammurabi. Simplified and jokey."
+verified: { date: "2026-12-13", method: "YouTube oEmbed for the official CrashCourse channel (title, channel); video page (published 9 Feb 2012, 726 s)" }
+language: en
+tags: [urbanization, politics]
+periodCovered: { start: -3500, end: -1750 }

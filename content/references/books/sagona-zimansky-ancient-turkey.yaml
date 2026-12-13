@@ -1,0 +1,14 @@
+id: sagona-zimansky-ancient-turkey
+kind: book
+category: scholarly
+title: "Ancient Turkey"
+authors: ["Antonio Sagona", "Paul Zimansky"]
+year: 2009
+edition: "Routledge World Archaeology, Routledge, 2009"
+isbn: "9780415481236"
+link: "https://openlibrary.org/works/OL4868585W"
+note: "A one-volume archaeological history of Anatolia from the Palaeolithic to the Iron Age; chapters on the Early Bronze Age cover Troy, Alaca Höyük's royal tombs and the Arslantepe sequence. Academic textbook."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Routledge 2009)" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -10000, end: -550 }

@@ -1,0 +1,15 @@
+id: lichtheim-ancient-egyptian-literature-1
+kind: book
+category: ancient
+title: "Ancient Egyptian Literature, Volume I: The Old and Middle Kingdoms"
+authors: ["Ancient Egyptian authors"]
+year: -2300
+edition: "University of California Press, 1973 (reissued 2006), trans. Miriam Lichtheim"
+translator: "Miriam Lichtheim"
+isbn: "9780520248427"
+link: "https://openlibrary.org/works/OL1227704W"
+note: "Standard anthology in translation. The Old Kingdom section includes tomb autobiographies such as that of Weni, Harkhuf's journeys to Yam in Nubia (with the letter of the boy-king Pepi II), Pyramid Texts excerpts and the Instruction of Ptahhotep."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (UC Press 1973)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -2600, end: -1650 }

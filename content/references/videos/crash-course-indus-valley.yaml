@@ -1,0 +1,15 @@
+id: crash-course-indus-valley
+kind: video
+format: youtube-video
+title: "Indus Valley Civilization: Crash Course World History #2"
+year: 2012
+creator: "CrashCourse"
+length: "10 min"
+url: "https://www.youtube.com/watch?v=n7ndRwqJYDM"
+embed: true
+academic: false
+note: "John Green's quick introduction to the Indus cities, their planning, trade and undeciphered script. Simplified; a good first video."
+verified: { date: "2026-12-13", method: "YouTube oEmbed for the official CrashCourse channel (title, channel); video page (published 2 Feb 2012, 575 s)" }
+language: en
+tags: [urbanization, trade]
+periodCovered: { start: -3300, end: -1300 }

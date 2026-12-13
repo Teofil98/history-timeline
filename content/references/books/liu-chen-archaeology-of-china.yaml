@@ -1,0 +1,14 @@
+id: liu-chen-archaeology-of-china
+kind: book
+category: scholarly
+title: "The Archaeology of China: From the Late Paleolithic to the Early Bronze Age"
+authors: ["Li Liu", "Xingcan Chen"]
+year: 2012
+edition: "Cambridge World Archaeology, Cambridge University Press, 2012"
+isbn: "9780521643108"
+link: "https://openlibrary.org/works/OL16471519W"
+note: "The standard English synthesis of Chinese archaeology up to the Shang, with chapters on the Longshan period, Liangzhu, Taosi and the debate over Erlitou and the Xia. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 2012); Crossref record for the Cambridge Core edition (30 April 2012)" }
+language: en
+tags: [archaeology, urbanization, agriculture]
+periodCovered: { start: -20000, end: -1000 }

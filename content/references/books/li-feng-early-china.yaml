@@ -1,0 +1,14 @@
+id: li-feng-early-china
+kind: book
+category: scholarly
+title: "Early China: A Social and Cultural History"
+authors: ["Li Feng"]
+year: 2013
+edition: "Cambridge University Press, 2013"
+isbn: "9780521719810"
+link: "https://openlibrary.org/works/OL25689464W"
+note: "A university textbook on China from the Neolithic to the Han; early chapters cover the Longshan transition, the Xia question, Erlitou and the Shang. Clear and academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 2013)" }
+language: en
+tags: [politics, archaeology]
+periodCovered: { start: -7000, end: 220 }

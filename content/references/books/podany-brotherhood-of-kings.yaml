@@ -1,0 +1,14 @@
+id: podany-brotherhood-of-kings
+kind: book
+category: popular
+title: "Brotherhood of Kings: How International Relations Shaped the Ancient Near East"
+authors: ["Amanda H. Podany"]
+year: 2010
+edition: "Oxford University Press, 2010"
+isbn: "9780195313987"
+link: "https://openlibrary.org/works/OL15532957W"
+note: "Popular history of ancient Near Eastern diplomacy; the opening chapters cover the Lagash–Umma border treaty and the letters and treaties of Ebla and Mari in the 24th century BC. Readable and scholarly."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (OUP 2010)" }
+language: en
+tags: [diplomacy, politics]
+periodCovered: { start: -2500, end: -1200 }

@@ -1,0 +1,14 @@
+id: emberling-nubia-ancient-kingdoms-of-africa
+kind: book
+category: popular
+title: "Nubia: Ancient Kingdoms of Africa"
+authors: ["Geoff Emberling"]
+year: 2011
+edition: "Institute for the Study of the Ancient World, New York University, 2011 (exhibition catalogue)"
+isbn: "9780615481029"
+link: "https://openlibrary.org/works/OL16802121W"
+note: "Short exhibition catalogue with a historical overview of Nubia from the A-Group through Kerma to Napata and Meroe, and archive photographs of Reisner's excavations. Accessible."
+verified: { date: "2026-12-13", method: "Open Library edition record (ISBN 9780615481029); WorldCat record; ISAW exhibition page (11 March – 12 June 2011)" }
+language: en
+tags: [archaeology, politics]
+periodCovered: { start: -3800, end: 350 }

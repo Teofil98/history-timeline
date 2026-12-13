@@ -1,0 +1,15 @@
+id: matthiae-ebla-archaeology-and-history
+kind: book
+category: scholarly
+title: "Ebla: Archaeology and History"
+authors: ["Paolo Matthiae"]
+year: 2021
+edition: "Cities of the Ancient World, Routledge, 2021, trans. Richard Bates, Mattia Bilardello and Anita Weston"
+translator: "Richard Bates, Mattia Bilardello and Anita Weston"
+isbn: "9781138850651"
+link: "https://openlibrary.org/works/OL611502W"
+note: "The excavator's history of Ebla in Syria: the Early Bronze Age royal palace and its archive of some 17,000 tablet pieces (c. 2400–2300 BC), its destruction, and the later Middle Bronze city. Academic."
+verified: { date: "2026-12-13", method: "Crossref record for the Routledge edition (DOI 10.4324/9781315724607, online 21 Sept 2020; translators listed); Open Library work record" }
+language: en
+tags: [archaeology, politics, trade]
+periodCovered: { start: -3000, end: -1600 }

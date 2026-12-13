@@ -1,0 +1,15 @@
+id: etcsl-cursing-of-agade
+kind: book
+category: ancient
+title: "The Cursing of Agade"
+authors: ["Anonymous Sumerian scribes"]
+year: -2000
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr215.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr215.htm"
+note: "A Sumerian poem explaining the fall of the Akkadian empire: Naram-Sin sacks Enlil's temple, the Ekur at Nippur, and the gods send the Gutians to ruin Agade. A literary judgment written generations later, not an eyewitness account. ETCSL composition 2.1.5."
+verified: { date: "2026-12-13", method: "ETCSL translation page opened (c.2.1.5); ETCSL home page (Oxford, funding ended 2006, site maintained)" }
+language: en
+tags: [religion, politics, warfare]
+periodCovered: { start: -2250, end: -2150 }

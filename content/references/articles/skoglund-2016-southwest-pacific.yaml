@@ -1,0 +1,15 @@
+id: skoglund-2016-southwest-pacific
+kind: article
+category: research
+title: "Genomic insights into the peopling of the Southwest Pacific"
+authors: ["Pontus Skoglund", "Cosimo Posth", "Kendra Sirak", "et al."]
+year: 2016
+journal: "Nature"
+doi: "10.1038/nature19844"
+openAccess: true
+link: "https://doi.org/10.1038/nature19844"
+note: "Ancient genomes from Lapita-culture burials in Vanuatu and Tonga (c. 3000–2500 years ago) show East Asian ancestry with little Papuan admixture: the first Remote Oceanians came from the Austronesian expansion."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [migration, archaeology]
+periodCovered: { start: -1100, end: -500 }

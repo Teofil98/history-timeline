@@ -1,0 +1,14 @@
+id: kohl-making-of-bronze-age-eurasia
+kind: book
+category: scholarly
+title: "The Making of Bronze Age Eurasia"
+authors: ["Philip L. Kohl"]
+year: 2007
+edition: "Cambridge World Archaeology, Cambridge University Press, 2007"
+isbn: "9780521130158"
+link: "https://openlibrary.org/works/OL21020087W"
+note: "An archaeological survey of the Caucasus, the steppes and Central Asia in the 4th–2nd millennia BC: Maikop, Yamnaya, metallurgy, the Bactria–Margiana (Oxus) civilization and Sintashta. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 2007)" }
+language: en
+tags: [archaeology, trade, migration]
+periodCovered: { start: -4000, end: -1500 }

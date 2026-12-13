@@ -1,0 +1,14 @@
+id: arriaza-beyond-death-chinchorro
+kind: book
+category: scholarly
+title: "Beyond Death: The Chinchorro Mummies of Ancient Chile"
+authors: ["Bernardo T. Arriaza"]
+year: 1995
+edition: "Smithsonian Institution Press, 1995"
+isbn: "9781560985129"
+link: "https://openlibrary.org/works/OL3514377W"
+note: "The standard English book on the Chinchorro fishing people of the Atacama coast, who made the world's oldest artificial mummies from c. 5000 BC. Academic but accessible."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Smithsonian 1995)" }
+language: en
+tags: [archaeology, religion]
+periodCovered: { start: -7000, end: -1500 }

@@ -1,0 +1,14 @@
+id: lyonnet-dubova-world-of-the-oxus-civilization
+kind: book
+category: scholarly
+title: "The World of the Oxus Civilization"
+authors: ["Bertille Lyonnet (ed.)", "Nadezhda A. Dubova (ed.)"]
+year: 2020
+edition: "Routledge Worlds, Routledge, 2020"
+isbn: "9781138722873"
+link: "https://openlibrary.org/works/OL20736071W"
+note: "The current reference on the Oxus civilization (Bactria–Margiana Archaeological Complex) of Turkmenistan, Uzbekistan and Afghanistan c. 2400–1600 BC: Gonur, its palaces, burials, crafts and contacts with Iran and the Indus. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Routledge 2020); Crossref chapter records (DOI prefix 10.4324/9781315193359)" }
+language: en
+tags: [archaeology, urbanization, trade]
+periodCovered: { start: -2500, end: -1500 }

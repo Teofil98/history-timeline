@@ -1,0 +1,15 @@
+id: nova-riddles-of-the-sphinx
+kind: documentary
+format: episode
+docudrama: false
+title: "Riddles of the Sphinx"
+year: 2010
+broadcaster: "PBS (NOVA)"
+runtime: "60 min"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.pbs.org/wgbh/nova/sphinx/about.html"
+note: "NOVA follows Mark Lehner and Zahi Hawass on who carved the Great Sphinx and why; the evidence points to Khafre's builders, using the quarry and the Sphinx Temple."
+verified: { date: "2026-12-13", method: "TVmaze NOVA episode page (season 37, 19 Jan 2010); PBS NOVA 'Riddles of the Sphinx' site and transcript listing (via search)" }
+language: en
+tags: [building-architecture, archaeology, religion]
+periodCovered: { start: -2570, end: -2540 }

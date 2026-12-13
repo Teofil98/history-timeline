@@ -1,0 +1,15 @@
+id: lee-2002-chronology-early-chinese-history
+kind: article
+category: review
+title: "Building the chronology of early Chinese history"
+authors: ["Yun Kuen Lee"]
+year: 2002
+journal: "Asian Perspectives"
+doi: "10.1353/asi.2002.0006"
+openAccess: false
+link: "https://doi.org/10.1353/asi.2002.0006"
+note: "A critical review of the government-sponsored Xia–Shang–Zhou Chronology Project (results released 2000), which dated the Xia to 2070–1600 BC, and of the methods and debates behind its dates."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [politics, archaeology]
+periodCovered: { start: -2100, end: -841 }

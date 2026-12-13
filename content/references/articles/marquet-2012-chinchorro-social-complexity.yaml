@@ -1,0 +1,15 @@
+id: marquet-2012-chinchorro-social-complexity
+kind: article
+category: research
+title: "Emergence of social complexity among coastal hunter-gatherers in the Atacama Desert of northern Chile"
+authors: ["Pablo A. Marquet", "Calogero M. Santoro", "Claudio Latorre", "et al."]
+year: 2012
+journal: "Proceedings of the National Academy of Sciences"
+doi: "10.1073/pnas.1116724109"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1116724109"
+note: "Links the rise of Chinchorro artificial mummification (from c. 5000 BC) to wetter conditions that let coastal populations grow."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, religion, climate-environment]
+periodCovered: { start: -7000, end: -1500 }

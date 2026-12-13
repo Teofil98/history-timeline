@@ -1,0 +1,15 @@
+id: meggers-evans-estrada-1965-valdivia
+kind: article
+category: research
+title: "Early Formative Period of coastal Ecuador: the Valdivia and Machalilla phases"
+authors: ["Betty J. Meggers", "Clifford Evans", "Emilio Estrada"]
+year: 1965
+journal: "Smithsonian Contributions to Anthropology"
+doi: "10.5479/si.00810223.1.1"
+openAccess: false
+link: "https://doi.org/10.5479/si.00810223.1.1"
+note: "The classic excavation report defining the Valdivia culture of coastal Ecuador, among the earliest pottery makers in the Americas (from c. 3800 BC). Dated: its claim that Valdivia pottery came from Jōmon Japan has been rejected."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -3800, end: -1500 }

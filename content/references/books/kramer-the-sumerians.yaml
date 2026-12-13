@@ -1,0 +1,14 @@
+id: kramer-the-sumerians
+kind: book
+category: scholarly
+title: "The Sumerians: Their History, Culture, and Character"
+authors: ["Samuel Noah Kramer"]
+year: 1963
+edition: "University of Chicago Press, 1963"
+isbn: "9780226452388"
+link: "https://openlibrary.org/works/OL8469935W"
+note: "A classic portrait of Sumerian civilization by a pioneer of Sumerian literature: history, cities, religion, literature, law and education. Readable; dated in places."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (University of Chicago Press 1963)" }
+language: en
+tags: [religion, art-literature, law]
+periodCovered: { start: -3500, end: -1750 }

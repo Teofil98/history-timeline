@@ -1,0 +1,16 @@
+id: mahfouz-rhadopis-of-nubia
+kind: novel
+title: "Rhadopis of Nubia"
+authors: ["Naguib Mahfouz"]
+year: 1943
+translator: "Anthony Calderbank"
+publisher: "American University in Cairo Press (English edition 2003)"
+accuracy: loose
+accuracyNote: "Set under a 6th-Dynasty king Merenre II at the end of the Old Kingdom, but built on a Greek legend about a courtesan; the translator notes Mahfouz freely mixes places and people."
+content: { pornographic: false, checkedWith: "Open Library edition record; publisher description; mainstream literary novel" }
+link: "https://openlibrary.org/works/OL1599721W"
+note: "A young pharaoh's love for a beautiful courtesan sets him against the priests in the last days of the Old Kingdom."
+verified: { date: "2026-12-13", method: "Open Library work and edition record (AUC Press 2003); Wikipedia and library catalogue records (Arabic 1943, trans. Anthony Calderbank)" }
+language: en
+tags: [politics, religion, women]
+periodCovered: { start: -2190, end: -2180 }

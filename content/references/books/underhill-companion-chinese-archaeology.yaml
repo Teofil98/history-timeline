@@ -1,0 +1,14 @@
+id: underhill-companion-chinese-archaeology
+kind: book
+category: scholarly
+title: "A Companion to Chinese Archaeology"
+authors: ["Anne P. Underhill (ed.)"]
+year: 2013
+edition: "Wiley-Blackwell, 2013"
+isbn: "9781444335293"
+link: "https://openlibrary.org/works/OL20875689W"
+note: "Multi-author reference with regional chapters on the Longshan period, Liangzhu, Taosi and Erlitou. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Wiley-Blackwell 2013)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -10000, end: -200 }

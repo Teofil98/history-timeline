@@ -1,0 +1,22 @@
+id: bbc-ancient-worlds
+kind: documentary
+format: series
+docudrama: false
+title: "Ancient Worlds"
+year: 2010
+broadcaster: "BBC Two"
+presenter: "Richard Miles"
+episodes:
+  - { n: 1, title: "Come Together", year: 2010 }
+  - { n: 2, title: "The Age of Iron", year: 2010 }
+  - { n: 3, title: "The Greek Thing", year: 2010 }
+  - { n: 4, title: "Return of the King", year: 2010 }
+  - { n: 5, title: "The Republic of Virtue", year: 2010 }
+  - { n: 6, title: "City of Man, City of God", year: 2010 }
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.tvmaze.com/shows/23834/ancient-worlds"
+note: "Historian Richard Miles on the rise of civilization from the first cities to Rome. Episode 1, 'Come Together', starts in Uruk, the 'mother of all cities', and moves through Syria, Egypt, Anatolia and Greece in the Bronze Age."
+verified: { date: "2026-12-13", method: "TVmaze show and episode pages (BBC Two, 10 Nov – 15 Dec 2010, episode titles and synopses); TheTVDB listing" }
+language: en
+tags: [urbanization, politics]
+periodCovered: { start: -4000, end: 476 }

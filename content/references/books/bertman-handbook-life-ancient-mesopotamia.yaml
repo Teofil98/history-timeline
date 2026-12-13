@@ -1,0 +1,14 @@
+id: bertman-handbook-life-ancient-mesopotamia
+kind: book
+category: popular
+title: "Handbook to Life in Ancient Mesopotamia"
+authors: ["Stephen Bertman"]
+year: 2003
+edition: "Facts On File, 2003; Oxford University Press paperback, 2005"
+isbn: "9780195183641"
+link: "https://openlibrary.org/works/OL2709130W"
+note: "A topical reference for general readers: geography, history, rulers, religion, writing, economy and daily life, with a chronology of Sumerian and Akkadian kings."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Facts On File; OUP paperback ISBN 9780195183641)" }
+language: en
+tags: [religion, economy]
+periodCovered: { start: -5000, end: -539 }

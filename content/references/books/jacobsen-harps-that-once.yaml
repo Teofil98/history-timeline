@@ -1,0 +1,15 @@
+id: jacobsen-harps-that-once
+kind: book
+category: ancient
+title: "The Harps That Once…: Sumerian Poetry in Translation"
+authors: ["Anonymous Sumerian poets"]
+year: -2100
+edition: "Yale University Press, 1987, trans. Thorkild Jacobsen"
+translator: "Thorkild Jacobsen"
+isbn: "9780300072785"
+link: "https://openlibrary.org/works/OL5146035W"
+note: "A classic verse translation of major Sumerian poems, including the Gudea cylinders, the Lament for Ur, the Curse of Agade and royal hymns. Translations are interpretive; dated in places."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Yale 1987)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -2600, end: -1700 }

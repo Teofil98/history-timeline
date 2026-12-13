@@ -1,0 +1,15 @@
+id: weiss-1993-third-millennium-collapse
+kind: article
+category: research
+title: "The genesis and collapse of third millennium north Mesopotamian civilization"
+authors: ["Harvey Weiss", "Marie-Agnès Courty", "et al."]
+year: 1993
+journal: "Science"
+doi: "10.1126/science.261.5124.995"
+openAccess: false
+link: "https://doi.org/10.1126/science.261.5124.995"
+note: "Excavations at Tell Leilan in Syria: the classic argument that an abrupt drying around 2200 BC (the '4.2 kiloyear event') emptied the northern plains and helped bring down the Akkadian empire. Influential; the climate–collapse link is still debated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, urbanization, archaeology]
+periodCovered: { start: -2600, end: -1900 }

@@ -1,0 +1,15 @@
+id: shinde-2019-harappan-genome
+kind: article
+category: research
+title: "An ancient Harappan genome lacks ancestry from steppe pastoralists or Iranian farmers"
+authors: ["Vasant Shinde", "Vagheesh M. Narasimhan", "Nadin Rohland", "et al."]
+year: 2019
+journal: "Cell"
+doi: "10.1016/j.cell.2019.08.048"
+openAccess: true
+link: "https://doi.org/10.1016/j.cell.2019.08.048"
+note: "The first genome from an Indus civilization burial, a woman from Rakhigarhi (c. 2800–2300 BC): her ancestry mixes a distinct Iranian-related lineage and South Asian hunter-gatherers, with no steppe ancestry."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -2800, end: -2300 }

@@ -1,0 +1,15 @@
+id: etcsl-sumerian-king-list
+kind: book
+category: ancient
+title: "The Sumerian King List"
+authors: ["Anonymous Sumerian scribes"]
+year: -2100
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm"
+note: "A list of the cities that held 'kingship' and their kings, from before the Flood to the Isin dynasty, with impossibly long early reigns. It names Etana, Gilgamesh, Sargon of Akkad and the Gutian and Ur III kings. First drafted under Ur III or Isin; a political document, not a reliable chronology. ETCSL composition 2.1.1."
+verified: { date: "2026-12-13", method: "ETCSL translation page opened (c.2.1.1); ETCSL home page (Oxford, funding ended 2006, site maintained)" }
+language: en
+tags: [politics, succession]
+periodCovered: { start: -2900, end: -1800 }

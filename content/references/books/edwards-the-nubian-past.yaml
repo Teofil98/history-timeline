@@ -1,0 +1,14 @@
+id: edwards-the-nubian-past
+kind: book
+category: scholarly
+title: "The Nubian Past: An Archaeology of the Sudan"
+authors: ["David N. Edwards"]
+year: 2004
+edition: "Routledge, 2004"
+isbn: "9780415369879"
+link: "https://openlibrary.org/works/OL658579W"
+note: "An archaeological history of Nubia from prehistory to the medieval kingdoms, with chapters on the A-Group and C-Group and the rise of the Kerma state. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Routledge 2004)" }
+language: en
+tags: [archaeology, politics, trade]
+periodCovered: { start: -8000, end: 1500 }

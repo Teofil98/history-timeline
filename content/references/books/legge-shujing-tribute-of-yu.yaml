@@ -1,0 +1,15 @@
+id: legge-shujing-tribute-of-yu
+kind: book
+category: ancient
+title: "The Shoo King (Book of Documents): The Tribute of Yu"
+authors: ["Anonymous Zhou-era authors"]
+year: -400
+edition: "The Chinese Classics, vol. III, trans. James Legge, 1865"
+translator: "James Legge"
+freeOnline: "https://ctext.org/shang-shu/tribute-of-yu"
+link: "https://openlibrary.org/works/OL1151031W"
+note: "'Yu Gong', the chapter of the Book of Documents that describes Yu the Great dividing the land into nine provinces after taming the flood. Probably written in the Warring States period, long after the events it describes. Legge's 19th-century translation is old but free."
+verified: { date: "2026-12-13", method: "Open Library work record for Legge's Chinese Classics; Chinese Text Project page for the chapter with Legge's translation" }
+language: en
+tags: [politics, climate-environment]
+periodCovered: { start: -2100, end: -1600 }

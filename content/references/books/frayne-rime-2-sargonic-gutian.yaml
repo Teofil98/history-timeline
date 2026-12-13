@@ -1,0 +1,15 @@
+id: frayne-rime-2-sargonic-gutian
+kind: book
+category: ancient
+title: "Sargonic and Gutian Periods (2334–2113 BC)"
+authors: ["Kings of Akkad and Gutium (royal inscriptions)"]
+year: -2300
+edition: "The Royal Inscriptions of Mesopotamia, Early Periods 2, ed. and trans. Douglas Frayne, University of Toronto Press, 1993"
+translator: "Douglas Frayne"
+isbn: "9780802005939"
+link: "https://openlibrary.org/works/OL1672673W"
+note: "Standard edition with English translation of the inscriptions of Sargon, Rimush, Manishtushu, Naram-Sin and their successors, and the few Gutian rulers. Sargon's victory over Lugalzagesi and Naram-Sin's deification are here. Specialist."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (University of Toronto Press 1993, RIME 2)" }
+language: en
+tags: [politics, warfare]
+periodCovered: { start: -2334, end: -2113 }

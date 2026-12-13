@@ -1,0 +1,14 @@
+id: robinson-indus-lost-civilizations
+kind: book
+category: popular
+title: "The Indus: Lost Civilizations"
+authors: ["Andrew Robinson"]
+year: 2015
+edition: "Lost Civilizations, Reaktion Books, 2015"
+isbn: "9781780235028"
+link: "https://openlibrary.org/works/OL25735553W"
+note: "A short, readable introduction to the Indus civilization: its discovery, cities, trade with Mesopotamia, the undeciphered script and theories of decline. Popular."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Reaktion 2015)" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -3300, end: -1300 }

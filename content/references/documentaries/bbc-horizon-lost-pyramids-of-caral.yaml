@@ -1,0 +1,14 @@
+id: bbc-horizon-lost-pyramids-of-caral
+kind: documentary
+format: episode
+docudrama: false
+title: "The Lost Pyramids of Caral"
+year: 2002
+broadcaster: "BBC Two (Horizon)"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.tvmaze.com/episodes/214969/horizon-2002-01-31-the-lost-pyramids-of-caral"
+note: "Horizon on Ruth Shady's excavations at Caral in Peru, a city of platform mounds and plazas as old as Egypt's pyramids, and on why civilization arose there. Narrated by John Shrapnel."
+verified: { date: "2026-12-13", method: "TVmaze Horizon episode page (31 Jan 2002); TheTVDB Horizon 2002 season listing; archived BBC Horizon programme page" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -3000, end: -1800 }

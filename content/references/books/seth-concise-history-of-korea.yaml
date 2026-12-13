@@ -1,0 +1,14 @@
+id: seth-concise-history-of-korea
+kind: book
+category: popular
+title: "A Concise History of Korea: From Antiquity to the Present"
+authors: ["Michael J. Seth"]
+year: 2006
+edition: "Rowman & Littlefield, 2006; 3rd edition 2019"
+isbn: "9781538128985"
+link: "https://openlibrary.org/works/OL8442432W"
+note: "A readable general history of Korea; chapter 1 covers prehistory, the Jeulmun and Mumun periods, Gojoseon and the Dangun myth. Introductory."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Rowman & Littlefield 2006 and later editions)" }
+language: en
+tags: [politics]
+periodCovered: { start: -40000, end: 2020 }

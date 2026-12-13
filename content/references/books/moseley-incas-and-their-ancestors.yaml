@@ -1,0 +1,14 @@
+id: moseley-incas-and-their-ancestors
+kind: book
+category: scholarly
+title: "The Incas and Their Ancestors: The Archaeology of Peru"
+authors: ["Michael E. Moseley"]
+year: 1992
+edition: "Thames & Hudson, 1992; revised edition 2001"
+isbn: "9780500282779"
+link: "https://openlibrary.org/works/OL8264675W"
+note: "A classic survey of Andean archaeology from the first settlers to the Incas; it discusses the Late Preceramic coastal monuments of the Supe and other valleys and the maritime foundations of Andean civilization. Accessible; dated in places."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Thames & Hudson 1992; rev. ed.)" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -12000, end: 1532 }

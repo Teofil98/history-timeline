@@ -1,0 +1,15 @@
+id: blust-austronesian-languages
+kind: book
+category: scholarly
+title: "The Austronesian Languages"
+authors: ["Robert Blust"]
+year: 2009
+edition: "Revised edition, Asia-Pacific Linguistics Open Access Monographs A-PL 008, Australian National University, 2013 (1st edition Pacific Linguistics, 2009)"
+isbn: "9781922185075"
+freeOnline: "https://openresearch-repository.anu.edu.au/handle/1885/10191"
+link: "https://openlibrary.org/works/OL4950959W"
+note: "The reference description of the Austronesian language family, with chapters on its subgrouping and the homeland in Taiwan and the expansion through Island Southeast Asia and the Pacific. Specialist; the revised edition is free under CC BY."
+verified: { date: "2026-12-13", method: "ANU Open Research repository record (rev. ed. 2013, A-PL 008, CC BY 4.0, handle 1885/10191); Open Library work record (2009)" }
+language: en
+tags: [migration]
+periodCovered: { start: -4000, end: 1500 }

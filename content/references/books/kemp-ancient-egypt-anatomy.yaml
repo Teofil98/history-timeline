@@ -1,0 +1,14 @@
+id: kemp-ancient-egypt-anatomy
+kind: book
+category: scholarly
+title: "Ancient Egypt: Anatomy of a Civilization"
+authors: ["Barry J. Kemp"]
+year: 1989
+edition: "3rd edition, Routledge, 2018 (1st edition 1989)"
+isbn: "9780415827263"
+link: "https://openlibrary.org/works/OL4630024W"
+note: "A classic analysis of how the Egyptian state worked: ideology, bureaucracy, towns, pyramid-building communities and the economy, with much on the early state and the Old Kingdom. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Routledge 1989; 2nd ed. 2005; 3rd ed. 2018, ISBN 9780415827263)" }
+language: en
+tags: [administration, economy, religion, urbanization]
+periodCovered: { start: -4000, end: -1070 }

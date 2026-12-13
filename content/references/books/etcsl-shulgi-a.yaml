@@ -1,0 +1,15 @@
+id: etcsl-shulgi-a
+kind: book
+category: ancient
+title: "A Praise Poem of Shulgi (Shulgi A)"
+authors: ["Anonymous Sumerian court poet (Ur III)"]
+year: -2070
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr24201.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr24201.htm"
+note: "A royal hymn in which Shulgi of Ur (c. 2094–2047 BC) boasts of running from Nippur to Ur and back in a single day; a key example of Ur III royal propaganda. ETCSL composition 2.4.2.01."
+verified: { date: "2026-12-13", method: "ETCSL translation page opened (c.2.4.2.01); ETCSL home page (Oxford, funding ended 2006, site maintained)" }
+language: en
+tags: [politics, art-literature]
+periodCovered: { start: -2094, end: -2047 }

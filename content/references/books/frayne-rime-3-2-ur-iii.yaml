@@ -1,0 +1,15 @@
+id: frayne-rime-3-2-ur-iii
+kind: book
+category: ancient
+title: "Ur III Period (2112–2004 BC)"
+authors: ["Kings of Ur (royal inscriptions)"]
+year: -2100
+edition: "The Royal Inscriptions of Mesopotamia, Early Periods 3/2, ed. and trans. Douglas Frayne, University of Toronto Press, 1997"
+translator: "Douglas Frayne"
+isbn: "9780802041982"
+link: "https://openlibrary.org/works/OL1672674W"
+note: "Standard edition with English translation of the royal inscriptions of Ur-Namma, Shulgi, Amar-Sin, Shu-Sin and Ibbi-Sin. Specialist."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (University of Toronto Press 1997, RIME 3/2)" }
+language: en
+tags: [politics, building-architecture]
+periodCovered: { start: -2112, end: -2004 }

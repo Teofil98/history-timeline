@@ -1,0 +1,15 @@
+id: lazaridis-2017-minoans-mycenaeans
+kind: article
+category: research
+title: "Genetic origins of the Minoans and Mycenaeans"
+authors: ["Iosif Lazaridis", "Alissa Mittnik", "Nick Patterson", "et al."]
+year: 2017
+journal: "Nature"
+doi: "10.1038/nature23310"
+openAccess: true
+link: "https://doi.org/10.1038/nature23310"
+note: "Ancient genomes show Minoans and Mycenaeans were genetically similar, mostly descended from Neolithic Aegean farmers with extra ancestry related to the Caucasus and Iran; Mycenaeans also had some steppe-related ancestry."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [migration, archaeology]
+periodCovered: { start: -2900, end: -1100 }

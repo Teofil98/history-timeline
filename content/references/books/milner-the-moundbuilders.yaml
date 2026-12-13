@@ -1,0 +1,14 @@
+id: milner-the-moundbuilders
+kind: book
+category: scholarly
+title: "The Moundbuilders: Ancient Peoples of Eastern North America"
+authors: ["George R. Milner"]
+year: 2004
+edition: "Thames & Hudson, 2004; 2nd edition 2021"
+isbn: "9780500284681"
+link: "https://openlibrary.org/works/OL1859024W"
+note: "An illustrated account of the mound-building cultures of eastern North America, starting with Archaic mounds such as Watson Brake (c. 3500 BC) and Poverty Point before Adena, Hopewell and Mississippian. Accessible."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Thames & Hudson 2004)" }
+language: en
+tags: [archaeology, building-architecture]
+periodCovered: { start: -4000, end: 1600 }

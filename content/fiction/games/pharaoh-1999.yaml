@@ -1,0 +1,16 @@
+id: pharaoh-1999
+kind: game
+title: "Pharaoh"
+year: 1999
+developer: "Impressions Games"
+publisher: "Sierra Studios"
+platforms: ["Windows"]
+accuracy: mixed
+accuracyNote: "A city-builder grounded in real Egyptian geography, crops, gods and monuments, with a campaign that runs in historical order; cities, rulers and timings are simplified."
+content: { rating: "ESRB E (Mild Animated Violence); USK 6", pornographic: false, checkedWith: "GOG store page for Pharaoh + Cleopatra (USK 6; ESRB Everyone, mild animated violence)" }
+link: "https://www.gog.com/en/game/pharaoh_cleopatra"
+note: "Did you know? You can build and run Egyptian cities 'from the age of the great pyramids to the final years of the New Kingdom', including raising pyramids yourself. Remade as 'Pharaoh: A New Era' (Triskell Interactive and Dotemu, 2023)."
+verified: { date: "2026-12-13", method: "GOG store page (developer Impressions Games, 1999, Windows, description); Wikipedia (Sierra Studios, released 2 Nov 1999; remake 15 Feb 2023)" }
+language: en
+tags: [building-architecture, economy]
+periodCovered: { start: -3000, end: -1070 }

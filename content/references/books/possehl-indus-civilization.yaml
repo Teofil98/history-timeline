@@ -1,0 +1,14 @@
+id: possehl-indus-civilization
+kind: book
+category: scholarly
+title: "The Indus Civilization: A Contemporary Perspective"
+authors: ["Gregory L. Possehl"]
+year: 2002
+edition: "AltaMira Press, 2002"
+isbn: "9780759101722"
+link: "https://openlibrary.org/works/OL1932766W"
+note: "A scholarly overview of the Indus civilization: its Early Harappan roots, cities, economy, writing and ideology, and its transformation after 1900 BC. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (AltaMira 2002)" }
+language: en
+tags: [archaeology, urbanization, religion]
+periodCovered: { start: -7000, end: -1300 }

@@ -1,0 +1,15 @@
+id: saunders-1997-watson-brake
+kind: article
+category: research
+title: "A mound complex in Louisiana at 5400–5000 years before the present"
+authors: ["Joe W. Saunders", "Rolfe D. Mandel", "Roger T. Saucier", "et al."]
+year: 1997
+journal: "Science"
+doi: "10.1126/science.277.5333.1796"
+openAccess: false
+link: "https://doi.org/10.1126/science.277.5333.1796"
+note: "Announces Watson Brake, a ring of 11 earthen mounds joined by ridges in northeast Louisiana built by hunter-gatherers about 5,400–5,000 years ago, the oldest dated mound complex in North America."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, building-architecture]
+periodCovered: { start: -3500, end: -3000 }

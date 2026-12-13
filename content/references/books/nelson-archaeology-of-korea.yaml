@@ -1,0 +1,14 @@
+id: nelson-archaeology-of-korea
+kind: book
+category: scholarly
+title: "The Archaeology of Korea"
+authors: ["Sarah Milledge Nelson"]
+year: 1993
+edition: "Cambridge World Archaeology, Cambridge University Press, 1993"
+isbn: "9780521407830"
+link: "https://openlibrary.org/works/OL555087W"
+note: "The standard English survey of Korean archaeology from the Palaeolithic to the Three Kingdoms, including the Jeulmun (comb-pattern pottery) Neolithic. Academic; dated in places."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 1993)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -40000, end: 700 }

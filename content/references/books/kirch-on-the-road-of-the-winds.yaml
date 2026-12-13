@@ -1,0 +1,14 @@
+id: kirch-on-the-road-of-the-winds
+kind: book
+category: scholarly
+title: "On the Road of the Winds: An Archaeological History of the Pacific Islands before European Contact"
+authors: ["Patrick Vinton Kirch"]
+year: 2000
+edition: "University of California Press, 2000; revised and expanded edition 2017"
+isbn: "9780520292819"
+link: "https://openlibrary.org/works/OL2965870W"
+note: "The standard archaeological history of the Pacific Islands, from the Austronesian expansion out of Taiwan and Island Southeast Asia through Lapita to Polynesia. Academic but readable."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (UC Press 2000; rev. ed. 2017)" }
+language: en
+tags: [archaeology, migration, exploration]
+periodCovered: { start: -40000, end: 1800 }

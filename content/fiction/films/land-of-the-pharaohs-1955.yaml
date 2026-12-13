@@ -1,0 +1,14 @@
+id: land-of-the-pharaohs-1955
+kind: film
+title: "Land of the Pharaohs"
+year: 1955
+director: "Howard Hawks"
+accuracy: loose
+accuracyNote: "Real pharaoh Khufu and the building of the Great Pyramid; the scheming queen Nellifer, the architect Vashtar and the plot are invented, and the costumes and slaves are Hollywood conventions."
+content: { rating: "PG (US, per TMDB)", pornographic: false, checkedWith: "TMDB release page (US PG; Germany 12); 1955 Warner Bros. release under the Production Code" }
+link: "https://www.themoviedb.org/movie/42564-land-of-the-pharaohs"
+note: "Warner Bros. epic with Jack Hawkins as Khufu and Joan Collins as his ambitious queen, written by William Faulkner, Harry Kurnitz and Harold Jack Bloom."
+verified: { date: "2026-12-13", method: "TMDB movie page and release dates (US 1955, PG); Wikipedia (director, writers, cast, setting)" }
+language: en
+tags: [building-architecture, politics]
+periodCovered: { start: -2589, end: -2566 }

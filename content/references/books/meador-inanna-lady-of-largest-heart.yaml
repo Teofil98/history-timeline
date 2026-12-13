@@ -1,0 +1,15 @@
+id: meador-inanna-lady-of-largest-heart
+kind: book
+category: ancient
+title: "Inanna, Lady of Largest Heart: Poems of the Sumerian High Priestess Enheduanna"
+authors: ["Enheduanna (attributed)"]
+year: -2250
+edition: "University of Texas Press, 2000, trans. Betty De Shong Meador"
+translator: "Betty De Shong Meador"
+isbn: "9780292752429"
+link: "https://openlibrary.org/works/OL221678W"
+note: "Verse translations of the three long hymns to Inanna attributed to Enheduanna, Sargon's daughter, with commentary. A free poetic rendering; compare the ETCSL prose versions."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (University of Texas Press 2000)" }
+language: en
+tags: [religion, women, art-literature]
+periodCovered: { start: -2300, end: -2250 }

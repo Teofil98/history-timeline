@@ -1,0 +1,15 @@
+id: saunders-2005-watson-brake
+kind: article
+category: research
+title: "Watson Brake, a Middle Archaic mound complex in northeast Louisiana"
+authors: ["Joe W. Saunders", "Rolfe D. Mandel", "C. Garth Sampson", "et al."]
+year: 2005
+journal: "American Antiquity"
+doi: "10.2307/40035868"
+openAccess: true
+link: "https://doi.org/10.2307/40035868"
+note: "The full report on Watson Brake, based on 25 radiocarbon and six luminescence dates: minor earthworks began c. 3500 BC, the main mound-building from c. 3350 BC, and the site was abandoned some time after 3000 BC. A correction was published in 2010."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, building-architecture]
+periodCovered: { start: -3500, end: -2800 }

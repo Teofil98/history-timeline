@@ -1,0 +1,14 @@
+id: quilter-ancient-central-andes
+kind: book
+category: scholarly
+title: "The Ancient Central Andes"
+authors: ["Jeffrey Quilter"]
+year: 2014
+edition: "Routledge World Archaeology, Routledge, 2014; 2nd edition 2022"
+isbn: "9780415673099"
+link: "https://openlibrary.org/works/OL17498123W"
+note: "A modern textbook on Andean prehistory; chapter on the Preceramic covers Caral and the Norte Chico, Chinchorro and early monuments. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Routledge 2014); Crossref records for the 2013 e-book and the 2022 second edition" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -12000, end: 1532 }

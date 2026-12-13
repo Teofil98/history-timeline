@@ -1,0 +1,22 @@
+id: wood-legacy-origins-of-civilization
+kind: documentary
+format: series
+docudrama: false
+title: "Legacy: The Origins of Civilization"
+year: 1991
+broadcaster: "ITV (UK); PBS (US)"
+presenter: "Michael Wood"
+episodes:
+  - { n: 1, title: "Iraq: The Cradle of Civilization", year: 1991 }
+  - { n: 2, title: "India: Empire of the Spirit", year: 1991 }
+  - { n: 3, title: "China: The Mandate of Heaven", year: 1991 }
+  - { n: 4, title: "Egypt: The Habit of Civilization", year: 1991 }
+  - { n: 5, title: "Central America: The Burden of Time", year: 1991 }
+  - { n: 6, title: "The Barbarian West", year: 1991 }
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.tvmaze.com/shows/20018/legacy-the-origins-of-civilization"
+note: "Michael Wood travels to six early civilizations and asks what they left to the present. Each episode traces one civilization from its beginnings to later times; episode 1 on Iraq runs from the first cities to medieval Baghdad. Filmed partly on the eve of the 1991 Gulf War; dated in places."
+verified: { date: "2026-12-13", method: "TVmaze listing (ITV1, 13 Aug – 24 Sept 1991, six episode titles); TheTVDB/IMDb listings for episode 1; university library catalogue records for the PBS release" }
+language: en
+tags: [urbanization, religion]
+periodCovered: { start: -3500, end: 1500 }

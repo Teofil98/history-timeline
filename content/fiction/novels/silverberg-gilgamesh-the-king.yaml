@@ -1,0 +1,15 @@
+id: silverberg-gilgamesh-the-king
+kind: novel
+title: "Gilgamesh the King"
+authors: ["Robert Silverberg"]
+year: 1984
+publisher: "Arbor House"
+accuracy: mixed
+accuracyNote: "Follows the Sumerian poems and the Babylonian epic closely and sets them in a plausible Early Dynastic Uruk; the real king behind the legend is almost unknown, so his life is the poets' and the novelist's invention."
+content: { pornographic: false, checkedWith: "Open Library edition records and publisher descriptions; mainstream historical novel with some sexual content" }
+link: "https://openlibrary.org/works/OL1960387W"
+note: "Gilgamesh tells his own story: his youth in Uruk, his friendship with Enkidu, the death of his friend and his search for immortality."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Arbor House 1984; Bantam 1985; Gollancz 1985; Open Road 2013)" }
+language: en
+tags: [art-literature, politics]
+periodCovered: { start: -2700, end: -2600 }

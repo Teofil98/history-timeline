@@ -1,0 +1,15 @@
+id: george-epic-of-gilgamesh
+kind: book
+category: scholarly
+title: "The Epic of Gilgamesh"
+authors: ["Anonymous (Standard Babylonian version attributed to Sin-leqi-unninni)"]
+year: -1200
+edition: "Penguin Classics, trans. Andrew George, 2003 (first published 1999)"
+translator: "Andrew George"
+isbn: "9780140449198"
+link: "https://openlibrary.org/works/OL16924959W"
+note: "The great Mesopotamian epic about Gilgamesh, a king of Uruk who may have ruled c. 2700 BC. George's translation gives the Standard Babylonian epic (tablets I–XI), the older Babylonian fragments and the Sumerian Gilgamesh poems. Cite by tablet and line."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Penguin Classics, trans. A. R. George)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -2700, end: -1200 }

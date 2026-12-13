@@ -1,0 +1,15 @@
+id: pugach-2013-india-australia-gene-flow
+kind: article
+category: research
+title: "Genome-wide data substantiate Holocene gene flow from India to Australia"
+authors: ["Irina Pugach", "Frederick Delfin", "Ellen Gunnarsdóttir", "Manfred Kayser", "Mark Stoneking"]
+year: 2013
+journal: "Proceedings of the National Academy of Sciences"
+doi: "10.1073/pnas.1211927110"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1211927110"
+note: "Finds Indian-related gene flow into Aboriginal Australians about 4,000 years ago, about when new stone tools and the dingo appear. The finding is debated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [migration]
+periodCovered: { start: -2500, end: -2000 }

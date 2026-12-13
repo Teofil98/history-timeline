@@ -1,0 +1,15 @@
+id: chechushkov-epimakhov-2018-steppe-chariots
+kind: article
+category: review
+title: "Eurasian steppe chariots and social complexity during the Bronze Age"
+authors: ["Igor V. Chechushkov", "Andrei V. Epimakhov"]
+year: 2018
+journal: "Journal of World Prehistory"
+doi: "10.1007/s10963-018-9124-0"
+openAccess: false
+link: "https://doi.org/10.1007/s10963-018-9124-0"
+note: "A review of Sintashta and Petrovka chariot burials in the southern Urals (c. 2000–1750 BC): how the vehicles were built and used, and what they say about social rank."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [warfare, science-technology, archaeology]
+periodCovered: { start: -2100, end: -1700 }

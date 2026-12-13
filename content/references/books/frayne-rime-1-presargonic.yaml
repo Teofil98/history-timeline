@@ -1,0 +1,15 @@
+id: frayne-rime-1-presargonic
+kind: book
+category: ancient
+title: "Presargonic Period (2700–2350 BC)"
+authors: ["Rulers of Sumer (royal inscriptions)"]
+year: -2450
+edition: "The Royal Inscriptions of Mesopotamia, Early Periods 1, ed. and trans. Douglas Frayne, University of Toronto Press, 2008"
+translator: "Douglas Frayne"
+isbn: "9780802035868"
+link: "https://openlibrary.org/works/OL1672675W"
+note: "Standard edition with English translation of Early Dynastic royal inscriptions: the Lagash dynasty's war with Umma (Eannatum's Stele of the Vultures, Enmetena's cones), Urukagina's reforms and Lugalzagesi's vase inscription. Specialist."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (University of Toronto Press 2008, RIME 1)" }
+language: en
+tags: [politics, warfare, law]
+periodCovered: { start: -2700, end: -2350 }

@@ -1,0 +1,16 @@
+id: mahfouz-khufus-wisdom
+kind: novel
+title: "Khufu's Wisdom"
+authors: ["Naguib Mahfouz"]
+year: 1939
+translator: "Raymond Stock"
+publisher: "American University in Cairo Press (English edition 2003)"
+accuracy: loose
+accuracyNote: "Real king Khufu and his pyramid, but the plot about a prophecy that a commoner's son will succeed him is drawn from the later Westcar Papyrus tales and freely invented."
+content: { pornographic: false, checkedWith: "Open Library edition records; mainstream literary novel" }
+link: "https://openlibrary.org/works/OL1599709W"
+note: "The Nobel laureate's first novel (Arabic 1939): the pharaoh Khufu tries to defeat a prophecy that his throne will pass to another's son."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (AUC Press 2003/2004, Anchor 2005, trans. Raymond Stock); Everyman's 'Three Novels of Ancient Egypt' (2007)" }
+language: en
+tags: [politics, succession]
+periodCovered: { start: -2589, end: -2566 }

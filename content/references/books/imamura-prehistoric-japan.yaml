@@ -1,0 +1,14 @@
+id: imamura-prehistoric-japan
+kind: book
+category: scholarly
+title: "Prehistoric Japan: New Perspectives on Insular East Asia"
+authors: ["Keiji Imamura"]
+year: 1996
+edition: "UCL Press / University of Hawaii Press, 1996"
+isbn: "9780824818524"
+link: "https://openlibrary.org/works/OL3257866W"
+note: "An English overview of Japanese prehistory from the Palaeolithic through Jōmon to Yayoi by a Japanese archaeologist. Academic; dated in places."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (UCL Press/University of Hawaii Press 1996)" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -35000, end: 300 }

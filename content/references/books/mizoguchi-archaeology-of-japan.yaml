@@ -1,0 +1,14 @@
+id: mizoguchi-archaeology-of-japan
+kind: book
+category: scholarly
+title: "The Archaeology of Japan: From the Earliest Rice Farming Villages to the Rise of the State"
+authors: ["Koji Mizoguchi"]
+year: 2013
+edition: "Cambridge World Archaeology, Cambridge University Press, 2013"
+isbn: "9780521711883"
+link: "https://openlibrary.org/works/OL17563980W"
+note: "A synthesis of Japanese archaeology from the Final Jōmon onwards; the opening chapters summarise the Jōmon world before rice farming. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 2013)" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -1000, end: 700 }

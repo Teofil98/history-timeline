@@ -1,0 +1,14 @@
+id: steiner-killebrew-oxford-handbook-archaeology-levant
+kind: book
+category: scholarly
+title: "The Oxford Handbook of the Archaeology of the Levant, c. 8000–332 BCE"
+authors: ["Margreet L. Steiner (ed.)", "Ann E. Killebrew (ed.)"]
+year: 2014
+edition: "Oxford University Press, 2014"
+isbn: "9780199212972"
+link: "https://openlibrary.org/works/OL16804239W"
+note: "Multi-author reference on the archaeology of Syria, Lebanon, Israel, Palestine, Jordan and Cyprus, with region-by-region chapters on the Early Bronze Age towns (including Ebla's world) and their collapse. Academic."
+verified: { date: "2026-12-13", method: "Open Library work record (OUP, ISBN 9780199212972); Crossref record for the Oxford Handbooks Online edition (1 Nov 2013)" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -8000, end: -332 }

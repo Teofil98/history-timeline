@@ -1,0 +1,15 @@
+id: strudwick-texts-from-the-pyramid-age
+kind: book
+category: ancient
+title: "Texts from the Pyramid Age"
+authors: ["Ancient Egyptian authors"]
+year: -2500
+edition: "Writings from the Ancient World 16, Society of Biblical Literature, 2005, trans. Nigel C. Strudwick"
+translator: "Nigel C. Strudwick"
+isbn: "9781589831384"
+link: "https://openlibrary.org/works/OL5825865W"
+note: "A large collection of Old Kingdom documents in translation: royal annals (Palermo Stone), decrees, expedition inscriptions, letters and tomb autobiographies."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (SBL/Brill 2005)" }
+language: en
+tags: [administration, religion, art-literature]
+periodCovered: { start: -2700, end: -2150 }

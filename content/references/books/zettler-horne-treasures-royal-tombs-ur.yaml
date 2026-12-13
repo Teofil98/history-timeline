@@ -1,0 +1,14 @@
+id: zettler-horne-treasures-royal-tombs-ur
+kind: book
+category: scholarly
+title: "Treasures from the Royal Tombs of Ur"
+authors: ["Richard L. Zettler (ed.)", "Lee Horne (ed.)"]
+year: 1998
+edition: "University of Pennsylvania Museum of Archaeology and Anthropology, 1998"
+isbn: "9780924171550"
+link: "https://openlibrary.org/works/OL1835349W"
+note: "Exhibition catalogue of the Penn Museum's finds from the Royal Cemetery of Ur (c. 2600–2450 BC), including Puabi's headdress, the lyres and the 'Ram in a Thicket', with essays on the burials. Illustrated, academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Penn Museum 1998)" }
+language: en
+tags: [archaeology, art-literature, religion]
+periodCovered: { start: -2600, end: -2450 }

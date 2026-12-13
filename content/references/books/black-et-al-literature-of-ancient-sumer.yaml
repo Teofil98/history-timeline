@@ -1,0 +1,16 @@
+id: black-et-al-literature-of-ancient-sumer
+kind: book
+category: ancient
+title: "The Literature of Ancient Sumer"
+authors: ["Jeremy Black", "Graham Cunningham", "Eleanor Robson", "Gábor Zólyomi"]
+year: -2100
+edition: "Oxford University Press, 2004 (paperback 2006)"
+translator: "Jeremy Black, Graham Cunningham, Eleanor Robson and Gábor Zólyomi"
+isbn: "9780199296330"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/"
+link: "https://openlibrary.org/works/OL24607684W"
+note: "An anthology of Sumerian literature translated by the ETCSL team, with introductions: hymns, laments, royal praise poems, myths and the Gilgamesh poems, many composed or set in the Akkad and Ur III periods."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (OUP 2004)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -2600, end: -1700 }

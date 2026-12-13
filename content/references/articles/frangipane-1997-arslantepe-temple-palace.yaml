@@ -1,0 +1,15 @@
+id: frangipane-1997-arslantepe-temple-palace
+kind: article
+category: research
+title: "A 4th-millennium temple/palace complex at Arslantepe-Malatya: North-South relations and the formation of early state societies in the northern regions of Greater Mesopotamia"
+authors: ["Marcella Frangipane"]
+year: 1997
+journal: "Paléorient"
+doi: "10.3406/paleo.1997.4644"
+openAccess: true
+link: "https://doi.org/10.3406/paleo.1997.4644"
+note: "The excavator's account of the public buildings at Arslantepe in eastern Anatolia, with thousands of clay sealings showing centralised redistribution of food before 3000 BC, and of the site's links with Uruk Mesopotamia. Free on Persée."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, administration, economy]
+periodCovered: { start: -3500, end: -3000 }

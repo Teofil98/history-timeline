@@ -1,0 +1,14 @@
+id: hiebert-origins-bronze-age-oasis-civilization
+kind: book
+category: scholarly
+title: "Origins of the Bronze Age Oasis Civilization in Central Asia"
+authors: ["Fredrik T. Hiebert"]
+year: 1994
+edition: "American School of Prehistoric Research Bulletin 42, Peabody Museum, Harvard University, 1994"
+isbn: "9780873655453"
+link: "https://openlibrary.org/works/OL3533845W"
+note: "Excavation report and synthesis on the Bronze Age oasis settlements of Margiana (Gonur and Togolok), dating the rise of the Oxus civilization. Specialist."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Peabody Museum 1994)" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -2500, end: -1500 }

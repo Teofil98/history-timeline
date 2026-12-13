@@ -1,0 +1,14 @@
+id: greenberg-archaeology-bronze-age-levant
+kind: book
+category: scholarly
+title: "The Archaeology of the Bronze Age Levant: From Urban Origins to the Demise of City-States, 3700–1000 BCE"
+authors: ["Raphael Greenberg"]
+year: 2019
+edition: "Cambridge World Archaeology, Cambridge University Press, 2019"
+isbn: "9781107111462"
+link: "https://openlibrary.org/works/OL21650937W"
+note: "A recent synthesis of the Bronze Age southern and northern Levant, with full treatment of the Early Bronze Age towns, their walls and collapse c. 2500–2300 BC. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 2019); Cambridge Core book page" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -3700, end: -1000 }

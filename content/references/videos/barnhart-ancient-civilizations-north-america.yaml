@@ -1,0 +1,14 @@
+id: barnhart-ancient-civilizations-north-america
+kind: video
+format: lecture-course
+title: "Ancient Civilizations of North America"
+year: 2018
+creator: "Edwin Barnhart (The Great Courses)"
+length: "24 lectures, c. 30 min each"
+url: "https://shop.thegreatcourses.com/ancient-civilizations-of-north-america"
+academic: true
+note: "Survey of North American archaeology. Lectures 4–5 cover the Archaic period and Late Archaic innovations, before Poverty Point in lecture 6. Paid course."
+verified: { date: "2026-12-13", method: "Official The Great Courses course page (teacher, course no. 3900, lecture titles); Open Library record (2018)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -13000, end: 1600 }

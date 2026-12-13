@@ -1,0 +1,15 @@
+id: verner-the-pyramids
+kind: book
+category: popular
+title: "The Pyramids: The Mystery, Culture, and Science of Egypt's Great Monuments"
+authors: ["Miroslav Verner"]
+year: 2001
+edition: "Grove Press, 2001, trans. Steven Rendall (Czech original 1997); revised edition AUC Press, 2007"
+translator: "Steven Rendall"
+isbn: "9780802139351"
+link: "https://openlibrary.org/works/OL2133022W"
+note: "A survey of all the Egyptian pyramids by the excavator of Abusir, with the history of each reign and the religious ideas behind the pyramid. Accessible."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Grove 2001; Atlantic; AUC Press revised ed.)" }
+language: en
+tags: [building-architecture, religion]
+periodCovered: { start: -2700, end: -1550 }

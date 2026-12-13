@@ -1,0 +1,16 @@
+id: nebuchadnezzar-2021
+kind: game
+title: "Nebuchadnezzar"
+year: 2021
+developer: "Nepos Games"
+publisher: "Astra Logical"
+platforms: ["Windows", "Linux"]
+accuracy: mixed
+accuracyNote: "A city-builder with real Mesopotamian crops, crafts, temples and gods such as Inanna and Enlil; missions are tied to historical periods but cities and events are simplified."
+content: { rating: "USK 6 (Germany)", pornographic: false, checkedWith: "Steam store data (Germany age rating 6; Brazil rating L)" }
+link: "https://store.steampowered.com/app/1157220/"
+note: "Did you know? Its campaign of more than a dozen missions runs 'from the early colonization of Mesopotamia to the Persian conquest of Babylon', so you can build and feed the first cities yourself."
+verified: { date: "2026-12-13", method: "Steam store app 1157220 (developer, publisher, release 17 Feb 2021, platforms, campaign description, ratings)" }
+language: en
+tags: [urbanization, economy, religion]
+periodCovered: { start: -5000, end: -539 }

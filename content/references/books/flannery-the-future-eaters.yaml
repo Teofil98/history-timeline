@@ -1,0 +1,14 @@
+id: flannery-the-future-eaters
+kind: book
+category: popular
+title: "The Future Eaters: An Ecological History of the Australasian Lands and People"
+authors: ["Tim Flannery"]
+year: 1994
+edition: "Reed Books, 1994"
+isbn: "9780730104223"
+link: "https://openlibrary.org/works/OL1957414W"
+note: "A provocative ecological history of Australia, New Zealand and New Guinea, from the first people to colonists; discusses the mid-Holocene arrival of the dingo. Popular; many of its claims are debated."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Reed 1994; Braziller; Grove)" }
+language: en
+tags: [climate-environment, migration]
+periodCovered: { start: -60000, end: 1990 }

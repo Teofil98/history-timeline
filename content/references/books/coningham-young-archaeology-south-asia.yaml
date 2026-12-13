@@ -1,0 +1,14 @@
+id: coningham-young-archaeology-south-asia
+kind: book
+category: scholarly
+title: "The Archaeology of South Asia: From the Indus to Asoka, c. 6500 BCE–200 CE"
+authors: ["Robin Coningham", "Ruth Young"]
+year: 2015
+edition: "Cambridge World Archaeology, Cambridge University Press, 2015"
+isbn: "9780521609722"
+link: "https://openlibrary.org/works/OL21108574W"
+note: "A broad archaeological history of South Asia; chapters 5–7 cover the Early Harappan, the Indus cities and their aftermath. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (CUP 2015)" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -6500, end: 200 }

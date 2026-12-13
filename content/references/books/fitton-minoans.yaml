@@ -1,0 +1,14 @@
+id: fitton-minoans
+kind: book
+category: popular
+title: "Minoans"
+authors: ["J. Lesley Fitton"]
+year: 2002
+edition: "Peoples of the Past, British Museum Press, 2002"
+isbn: "9780714121406"
+link: "https://openlibrary.org/works/OL3007002W"
+note: "Short illustrated introduction to Minoan Crete by a British Museum curator, beginning with the Prepalatial (Early Minoan) villages and tombs. Accessible."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (British Museum Press 2002)" }
+language: en
+tags: [archaeology, religion, art-literature]
+periodCovered: { start: -3100, end: -1100 }

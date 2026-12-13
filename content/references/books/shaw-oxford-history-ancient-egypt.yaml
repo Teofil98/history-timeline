@@ -1,0 +1,14 @@
+id: shaw-oxford-history-ancient-egypt
+kind: book
+category: scholarly
+title: "The Oxford History of Ancient Egypt"
+authors: ["Ian Shaw (ed.)"]
+year: 2000
+edition: "Oxford University Press, 2000; new edition 2003"
+isbn: "9780192804587"
+link: "https://openlibrary.org/works/OL16314246W"
+note: "The standard multi-author history of Egypt from prehistory to the Romans. Chapters on the Naqada period and state formation, the Early Dynastic period, the Old Kingdom (Malek) and the First Intermediate Period (Seidlmayer). Academic but accessible."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (OUP 2000; paperback new ed. 2003, ISBN 9780192804587)" }
+language: en
+tags: [politics, archaeology, religion]
+periodCovered: { start: -5000, end: -30 }
