@@ -7,7 +7,7 @@ title: Romulus
 person: rome-p-romulus
 start: { year: -753, dating: traditional }
 end: { year: -716, dating: traditional }
-parent: rome-overview
+parent: rome-kingdom
 importance: 5
 tags: [politics, succession]
 references:

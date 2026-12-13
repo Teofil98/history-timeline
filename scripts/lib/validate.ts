@@ -48,6 +48,8 @@ export const REQUIRED_SECTIONS: Record<string, string[]> = {
   ],
 };
 REQUIRED_SECTIONS.dynasty = REQUIRED_SECTIONS.period!;
+// Key Republic statesmen are treated as rulers (PLAN.md 11.2).
+REQUIRED_SECTIONS.person = REQUIRED_SECTIONS.ruler!;
 REQUIRED_SECTIONS.overview = REQUIRED_SECTIONS.period!;
 
 /** Tier B person entries (PLAN.md 20.2). */

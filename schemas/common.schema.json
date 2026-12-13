@@ -55,7 +55,7 @@
       "required": ["center", "zoom"],
       "properties": {
         "center": { "$ref": "#/$defs/lonLat" },
-        "zoom": { "type": "number", "minimum": 0.5, "maximum": 20 }
+        "zoom": { "type": "number", "minimum": 0.5, "maximum": 64, "description": "Multiple of the whole-world view: 1 = world, ~4 = Mediterranean, ~8 = Italy, ~40 = a city." }
       }
     },
     "verified": {

@@ -15,7 +15,8 @@
 
   const BAND_TYPES = ['overview', 'period', 'dynasty'];
   const BAR_TYPES = ['ruler'];
-  const WAR_TYPES = ['war', 'concept', 'economy', 'institution', 'person', 'city', 'work'];
+  // Statesmen ('person' entries) appear in the People sub-lane, not as bars (they would overlap).
+  const WAR_TYPES = ['war', 'concept', 'economy', 'institution', 'city', 'work'];
 
   /** Level of detail: zoomed out shows only the most important entries. */
   const minImportance = $derived.by(() => {
@@ -50,7 +51,7 @@
       const [a, b] = spanOf(e);
       if (b < t0 || a > t1) continue;
       const isBand = BAND_TYPES.includes(e.type);
-      if (e.type === 'overview') continue;
+      if (e.type === 'overview' || e.type === 'person') continue;
       if (e.importance < (isBand ? minImportance - 1 : minImportance)) continue;
       const x0 = tToX(a, width);
       const x1 = tToX(b, width);
