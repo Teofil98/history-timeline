@@ -161,11 +161,25 @@
       list.push(f);
       byName.set(f.name, list);
     }
+    // Each lane's main state (the first of its names in geo/lane-mapping.yaml that is on the map) also
+    // carries the lane's name, so that a lane made of several states (Mesopotamia: Assyria, Babylonia,
+    // Elam) is named on the map.
+    const captionHost = new Map<string, string>();
+    for (const [lane, names] of data.polygonsOfLane) {
+      if (overridden.has(lane)) continue;
+      const host = names.find((n) => byName.has(n));
+      const laneName = data.laneById.get(lane)?.name;
+      if (host && laneName && !laneName.toLowerCase().includes(host.toLowerCase())) captionHost.set(host, laneName);
+    }
     for (const [name, fs] of byName) {
       const l = labelFor(name, fs, Boolean(fs[0]!.lane), fs[0]!.lane);
-      if (l) out.push(l);
+      if (!l) continue;
+      const cap = captionHost.get(name);
+      if (cap) l.caption = cap;
+      out.push(l);
     }
-    labels = out.sort((a, b) => b.size - a.size);
+    // States of a lane are labelled before unmapped peoples, then larger before smaller.
+    labels = out.sort((a, b) => Number(b.mapped) - Number(a.mapped) || b.size - a.size);
     baseDirty = true;
   }
 
@@ -434,7 +448,8 @@
       // Bounding box for collision checks.
       const xs = pts.map((p) => p[0]);
       const ys = pts.map((p) => p[1]);
-      const box = { x0: Math.min(...xs), x1: Math.max(...xs), y0: Math.min(...ys) - size / 2, y1: Math.max(...ys) + size / 2 };
+      const capSize = l.caption ? Math.max(11, Math.min(16, size * 0.42)) : 0;
+      const box = { x0: Math.min(...xs), x1: Math.max(...xs), y0: Math.min(...ys) - size / 2, y1: Math.max(...ys) + size / 2 + capSize * 1.3 };
       if (placed.some((b) => b.x0 < box.x1 && b.x1 > box.x0 && b.y0 < box.y1 && b.y1 > box.y0)) continue;
       placed.push(box);
       let s = (arc - total) / 2;
@@ -459,6 +474,20 @@
         ctx.fillText(text[i]!, 0, 0);
         ctx.restore();
         s += w + g;
+      }
+      if (l.caption) {
+        const [mx, my, a] = bezier(l, 0.5);
+        const off = size * 0.55 + capSize * 0.6;
+        ctx.save();
+        ctx.translate(transform.x + mx * k - Math.sin(a) * off, transform.y + my * k + Math.cos(a) * off);
+        ctx.rotate(a);
+        ctx.font = `italic 600 ${capSize}px 'EB Garamond', Georgia, serif`;
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = 'rgba(236, 224, 196, 0.55)';
+        ctx.strokeText(l.caption, 0, 0);
+        ctx.fillStyle = 'rgba(24, 18, 12, 0.85)';
+        ctx.fillText(l.caption, 0, 0);
+        ctx.restore();
       }
     }
     ctx.restore();

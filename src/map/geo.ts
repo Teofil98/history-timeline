@@ -45,6 +45,8 @@ export interface LabelGeom {
   p1: [number, number];
   size: number; // font size in world units
   mapped: boolean;
+  /** Small line under the name: the lane's name, when the state's own name differs (e.g. Assyria → Mesopotamia). */
+  caption?: string;
 }
 
 function boxOf(rings: [number, number][][]): Box {

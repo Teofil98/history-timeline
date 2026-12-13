@@ -88,6 +88,8 @@ class DataStore {
   relief: ReliefIndex | null = null;
   basemaps: BasemapIndex | null = null;
   laneOfPolygon = new Map<string, string>();
+  /** Polygon names of each lane, main state first (order of geo/lane-mapping.yaml). */
+  polygonsOfLane = new Map<string, string[]>();
 
   private laneBodies = new Map<string, Promise<Map<string, EntryFull>>>();
   private peopleBodies = new Map<string, Promise<Record<string, PersonBody>>>();
@@ -160,7 +162,10 @@ class DataStore {
       ]);
       this.relief = relief;
       this.basemaps = basemaps;
-      for (const [lane, names] of Object.entries(mapping)) for (const n of names) this.laneOfPolygon.set(n, lane);
+      for (const [lane, names] of Object.entries(mapping)) {
+        this.polygonsOfLane.set(lane, names);
+        for (const n of names) this.laneOfPolygon.set(n, lane);
+      }
 
       this.ready = true;
     } catch (e) {
