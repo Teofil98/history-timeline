@@ -1,0 +1,348 @@
+description: Tier D records for the wars with Veii and the Gallic sack (c. 485–384 BC), writer group b.
+records:
+- id: rome-p-marcus-fabius-vibulanus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Marcus Fabius Vibulanus
+  disambiguation: consul 483 and 480 BC
+  nameParts: { praenomen: Marcus, nomen: Fabius, cognomen: Vibulanus }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -483, end: -483 }
+  - { office: consul, lane: rome, start: -480, end: -480, iteration: 2 }
+  family:
+    siblings: [rome-p-kaeso-fabius-vibulanus]
+  summary: "Brother of Kaeso Fabius; as consul in 480 BC he won a hard battle against Veii in which his brother Quintus fell. Dionysius makes him the leader of the Fabii who went to the Cremera."
+  confidence: low
+- id: rome-p-titus-menenius-lanatus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Titus Menenius Lanatus
+  disambiguation: consul 477 BC
+  nameParts: { praenomen: Titus, nomen: Menenius, cognomen: Lanatus }
+  gender: male
+  roles: [consul]
+  offices:
+  - { office: consul, lane: rome, start: -477, end: -477 }
+  summary: "Consul in 477 BC who was camped near the Cremera but did not help the Fabii; the tribunes later prosecuted him and he was fined 2,000 asses (Livy 2.51–52)."
+  confidence: low
+- id: rome-p-mamercus-aemilius-mamercinus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Mamercus Aemilius Mamercinus
+  altNames: [Mamercus Aemilius]
+  disambiguation: dictator 437, 434 and 426 BC
+  nameParts: { praenomen: Mamercus, nomen: Aemilius, cognomen: Mamercinus }
+  gender: male
+  roles: [dictator, general]
+  offices:
+  - { office: dictator, lane: rome, start: -437, end: -437, note: "Victory over Veii, Fidenae and the Faliscans" }
+  - { office: dictator, lane: rome, start: -434, end: -434, iteration: 2, note: "Limited the censorship to eighteen months" }
+  - { office: dictator, lane: rome, start: -426, end: -426, iteration: 3, note: "Took and destroyed Fidenae; master of the horse Aulus Cornelius Cossus" }
+  summary: "Leading patrician of the 430s–420s BC, three times dictator. He won the battle of 437 BC in which Lars Tolumnius fell and destroyed Fidenae in 426 BC (Livy 4.17–20, 4.31–34)."
+  confidence: low
+- id: rome-p-publius-cornelius-scipio-396
+  lane: rome
+  tier: D
+  importance: 1
+  name: Publius Cornelius Scipio
+  disambiguation: master of the horse 396 BC
+  nameParts: { praenomen: Publius, nomen: Cornelius, cognomen: Scipio }
+  gender: male
+  roles: [general]
+  summary: "Master of the horse to Camillus at the capture of Veii in 396 BC, military tribune with consular power in 395 BC and interrex in 391 and 390/389 BC; the first Scipio named in the record."
+  confidence: low
+- id: rome-p-appius-claudius-crassus-403
+  lane: rome
+  tier: D
+  importance: 1
+  name: Appius Claudius Crassus
+  disambiguation: military tribune with consular power 403 BC
+  nameParts: { praenomen: Appius, nomen: Claudius, cognomen: Crassus }
+  gender: male
+  roles: [senator, general]
+  summary: "Patrician military tribune of 403 BC who defended winter service at Veii; in 396 BC, Livy says, he proposed paying the soldiers from the booty of Veii instead of letting them plunder (Livy 5.2–6, 5.20)."
+  confidence: low
+- id: rome-p-publius-licinius-calvus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Publius Licinius Calvus
+  disambiguation: first plebeian military tribune with consular power, 400 BC
+  nameParts: { praenomen: Publius, nomen: Licinius, cognomen: Calvus }
+  gender: male
+  roles: [senator, general]
+  summary: "The first plebeian elected military tribune with consular power, in 400 BC (Livy 5.12). In 396 BC he proposed that anyone who wished might share in the plunder of Veii, a popular measure that carried (Livy 5.20)."
+  confidence: low
+- id: rome-p-lucius-apuleius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Apuleius
+  disambiguation: tribune of the plebs 391 BC
+  gender: male
+  roles: [tribune]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -391, end: -391 }
+  summary: "Tribune of the plebs who in 391 BC prosecuted Camillus for misappropriating booty from Veii, forcing him into exile (Livy 5.32; Plutarch, Camillus 12)."
+  confidence: low
+- id: rome-p-manius-sergius-fidenas
+  lane: rome
+  tier: D
+  importance: 1
+  name: Manius Sergius Fidenas
+  disambiguation: military tribune with consular power 404 and 402 BC
+  nameParts: { praenomen: Manius, nomen: Sergius, cognomen: Fidenas }
+  gender: male
+  roles: [general]
+  summary: "Military tribune whose sector of the lines before Veii was overrun by the Capenates and Faliscans in 402 BC, because he would not ask his rival Lucius Verginius for help; both were forced to resign and later fined (Livy 5.8–12)."
+  confidence: low
+- id: rome-p-lucius-verginius-tricostus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Verginius Tricostus
+  disambiguation: military tribune with consular power 402 BC
+  nameParts: { praenomen: Lucius, nomen: Verginius, cognomen: Tricostus }
+  gender: male
+  roles: [general]
+  summary: "Military tribune at Veii in 402 BC who refused to help his colleague Manius Sergius unless asked, so that a Roman camp was lost; he was forced to resign and fined (Livy 5.8–12)."
+  confidence: low
+- id: rome-p-marcus-fabius-ambustus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Marcus Fabius Ambustus
+  disambiguation: father of the envoys to Clusium, 390 BC
+  nameParts: { praenomen: Marcus, nomen: Fabius, cognomen: Ambustus }
+  gender: male
+  roles: [priest]
+  family:
+    children: [rome-p-quintus-fabius-ambustus, rome-p-kaeso-fabius-ambustus, rome-p-numerius-fabius-ambustus]
+  summary: "Father of the three Fabian envoys to Clusium (Livy 5.35). Plutarch (Camillus 21) says that a Fabius, the pontifex maximus, led the vow by which the old senators devoted themselves to death as the Gauls entered Rome, and he is often identified with this man; Livy (5.41) names the pontifex maximus as Marcus Folius."
+  confidence: low
+- id: rome-p-kaeso-fabius-ambustus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Kaeso Fabius Ambustus
+  disambiguation: military tribune with consular power 390 BC
+  nameParts: { praenomen: Kaeso, nomen: Fabius, cognomen: Ambustus }
+  gender: male
+  roles: [diplomat, general]
+  family:
+    father: rome-p-marcus-fabius-ambustus
+  summary: "One of the three Fabian envoys to the Gauls at Clusium, elected military tribune with consular power for 390 BC instead of being surrendered to the Gauls; he had been military tribune several times before."
+  confidence: low
+- id: rome-p-numerius-fabius-ambustus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Numerius Fabius Ambustus
+  disambiguation: military tribune with consular power 390 BC
+  nameParts: { praenomen: Numerius, nomen: Fabius, cognomen: Ambustus }
+  gender: male
+  roles: [diplomat, general]
+  family:
+    father: rome-p-marcus-fabius-ambustus
+  summary: "One of the three Fabian envoys to the Gauls at Clusium and a military tribune with consular power in 390 BC, the year of the Allia."
+  confidence: low
+- id: rome-p-quintus-sulpicius-longus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Quintus Sulpicius Longus
+  disambiguation: military tribune with consular power 390 BC
+  nameParts: { praenomen: Quintus, nomen: Sulpicius, cognomen: Longus }
+  gender: male
+  roles: [general, diplomat]
+  summary: "Military tribune with consular power in 390 BC who commanded at the Allia, held the Capitol and negotiated the ransom of a thousand pounds of gold with Brennus (Livy 5.36, 5.47–48)."
+  confidence: low
+- id: rome-p-marcus-papirius-390
+  lane: rome
+  tier: D
+  importance: 1
+  name: Marcus Papirius
+  disambiguation: senator killed in the Gallic sack
+  gender: male
+  roles: [senator]
+  summary: "Elderly ex-magistrate who, in Livy's story, struck a Gaul with his ivory staff when the man stroked his beard, starting the massacre of the old senators waiting in their houses (Livy 5.41)."
+  confidence: legendary
+- id: rome-p-lucius-albinius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Albinius
+  gender: male
+  roles: [legendary]
+  summary: "Plebeian who, fleeing the Gauls, made his family get down from their cart and drove the Vestal Virgins and the sacred objects to Caere (Livy 5.40). Some think he is the 'Lucius' whom Aristotle named as the saviour of Rome."
+  confidence: legendary
+- id: rome-p-gaius-fabius-dorsuo
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Fabius Dorsuo
+  altNames: [Gaius Fabius Dorso]
+  gender: male
+  roles: [priest, legendary]
+  summary: "Young Fabius who during the Gallic siege walked from the Capitol through the enemy posts to perform his clan's sacrifice on the Quirinal and returned unharmed (Livy 5.46)."
+  confidence: legendary
+- id: rome-p-pontius-cominius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Pontius Cominius
+  gender: male
+  roles: [soldier, legendary]
+  summary: "Young man who floated down the Tiber on cork and climbed to the besieged Capitol to obtain the Senate's consent for Camillus' recall as dictator (Livy 5.46; Diodorus 14.116)."
+  confidence: legendary
+- id: rome-p-quintus-caedicius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Quintus Caedicius
+  gender: male
+  roles: [soldier]
+  summary: "Centurion chosen as leader by the Roman survivors of the Allia at Veii; he beat off Etruscan raiders and called for Camillus to take command (Livy 5.45–46)."
+  confidence: legendary
+- id: rome-p-marcus-caedicius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Marcus Caedicius
+  gender: male
+  roles: [legendary]
+  summary: "Plebeian who reported hearing a superhuman voice on the Nova Via warning that the Gauls were coming; he was ignored, and the shrine of Aius Locutius was later built there (Livy 5.32; Plutarch, Camillus 14)."
+  confidence: legendary
+- id: rome-p-arruns-of-clusium
+  lane: rome
+  tier: D
+  importance: 1
+  name: Arruns of Clusium
+  gender: male
+  roles: [legendary]
+  summary: "Clusine who, in a story told by Livy (5.33), led the Gauls over the Alps with Italian wine to take revenge on the man who had seduced his wife."
+  confidence: legendary
+- id: rome-p-aulus-cornelius-cossus-385
+  lane: rome
+  tier: D
+  importance: 1
+  name: Aulus Cornelius Cossus
+  disambiguation: dictator 385 BC
+  nameParts: { praenomen: Aulus, nomen: Cornelius, cognomen: Cossus }
+  gender: male
+  roles: [dictator, general]
+  offices:
+  - { office: dictator, lane: rome, start: -385, end: -385, note: "Against the Volscians; imprisoned Marcus Manlius" }
+  summary: "Dictator in 385 BC who defeated the Volscians and had Marcus Manlius Capitolinus imprisoned for accusing the senators of hiding the Gallic gold (Livy 6.11–16). Not to be confused with the Cossus who killed Lars Tolumnius."
+  confidence: low
+- id: rome-p-marcus-menenius-384
+  lane: rome
+  tier: D
+  importance: 1
+  name: Marcus Menenius
+  disambiguation: tribune of the plebs 384 BC
+  gender: male
+  roles: [tribune]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -384, end: -384 }
+  summary: "Tribune of the plebs who with Quintus Publilius prosecuted Marcus Manlius Capitolinus for aiming at kingship in 384 BC (Livy 6.19–20)."
+  confidence: low
+- id: rome-p-quintus-publilius-384
+  lane: rome
+  tier: D
+  importance: 1
+  name: Quintus Publilius
+  disambiguation: tribune of the plebs 384 BC
+  gender: male
+  roles: [tribune]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -384, end: -384 }
+  summary: "Tribune of the plebs who with Marcus Menenius prosecuted Marcus Manlius Capitolinus in 384 BC (Livy 6.19–20)."
+  confidence: low
+- id: rome-p-lucius-tolonios
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Tolonios
+  floruit: { start: -300, end: -200 }
+  gender: male
+  roles: []
+  summary: "Man of Veii who dedicated a vessel to Minerva at the Portonaccio sanctuary in the 3rd century BC, inscribed in early Latin; his name is the Latin form of Tulumnes, the family of the Veientine king Lars Tolumnius."
+  confidence: medium
+- id: rome-p-diodorus-siculus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Diodorus Siculus
+  displayName: Diodorus
+  altNames: [Diodorus of Sicily]
+  floruit: { start: -60, end: -30 }
+  gender: male
+  roles: [historian, writer]
+  summary: "Greek historian from Agyrium in Sicily who wrote a universal history, the Library of History, c. 60–30 BC. His year-by-year notices of Roman events, independent of Livy, are valuable for the early Republic and the Gallic sack."
+  confidence: high
+- id: rome-p-ovid
+  lane: rome
+  tier: D
+  importance: 3
+  name: Publius Ovidius Naso
+  displayName: Ovid
+  nameParts: { praenomen: Publius, nomen: Ovidius, cognomen: Naso }
+  born: { year: -43, month: 3, day: 20 }
+  died: { year: 17, approx: true }
+  gender: male
+  roles: [poet, writer]
+  summary: "Augustan poet whose Fasti, a poem on the Roman calendar, retells the legends attached to each festival day, among them the fall of the Fabii at the Cremera, which he dates to 13 February."
+  confidence: high
+- id: rome-p-propertius
+  lane: rome
+  tier: D
+  importance: 2
+  name: Sextus Propertius
+  displayName: Propertius
+  born: { year: -50, approx: true }
+  died: { year: -15, approx: true }
+  gender: male
+  roles: [poet, writer]
+  summary: "Augustan love poet from Umbria; in his fourth book of elegies he turned to Roman legends and lamented the vanished greatness of Veii."
+  confidence: high
+- id: greece-p-aristotle
+  lane: greece
+  tier: D
+  importance: 4
+  name: Aristotle
+  born: { year: -384 }
+  died: { year: -322 }
+  gender: male
+  roles: [philosopher, writer]
+  summary: "Greek philosopher (384–322 BC). Plutarch reports that he knew of the capture of Rome by the Celts and that it was saved by 'a certain Lucius', one of the earliest Greek references to Rome."
+  confidence: high
+- id: greece-p-heraclides-ponticus
+  lane: greece
+  tier: D
+  importance: 2
+  name: Heraclides Ponticus
+  born: { year: -390, approx: true }
+  died: { year: -310, approx: true }
+  gender: male
+  roles: [philosopher, writer]
+  summary: "Greek philosopher and writer from Heraclea on the Black Sea, a pupil of Plato. Plutarch says he wrote that an army of 'Hyperboreans' had taken a Greek city called Rome, an early and garbled Greek report of the Gallic sack."
+  confidence: medium
+- id: greece-p-dionysius-i
+  lane: greece
+  tier: D
+  importance: 3
+  name: Dionysius I of Syracuse
+  displayName: Dionysius I
+  altNames: [Dionysius the Elder]
+  born: { year: -432, approx: true }
+  died: { year: -367 }
+  gender: male
+  roles: [foreign-ruler]
+  summary: "Tyrant of Syracuse from 405 to 367 BC, who fought Carthage in Sicily and the Italiot Greeks in southern Italy; Polybius dates the Gallic sack of Rome to the year of his siege of Rhegium (387/386 BC). He hired Celtic mercenaries."
+  confidence: high

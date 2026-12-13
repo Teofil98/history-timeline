@@ -1,0 +1,436 @@
+# Places for the Latin War, the Samnite Wars and Appius Claudius Caecus (writer group c).
+# Coordinates: Pleiades representative points (pleiades: id) unless noted; unlocated places have no location.
+
+# ---------- Latium and the Volscian country ----------
+- id: tibur
+  name: Tibur
+  altNames: [Tivoli]
+  kind: town
+  lane: rome
+  location: { lon: 12.7982, lat: 41.9636, confidence: high }
+  pleiades: "423081"
+  description: "A strong Latin town on the Anio, 30 km east-north-east of Rome, by its falls (modern Tivoli). It fought Rome repeatedly in the 4th century and kept its independence as an ally after 338 BC."
+  source: "Pleiades 423081 (Tibur)"
+- id: pedum
+  name: Pedum
+  kind: town
+  lane: rome
+  location: { lon: 12.7953, lat: 41.8811, confidence: low }
+  pleiades: "438803"
+  description: "A small Latin town between Tibur and Praeneste, besieged in 339 BC and stormed by Lucius Furius Camillus in 338 BC. Its exact site is uncertain (perhaps near Gallicano nel Lazio)."
+  source: "Pleiades 438803 (Pedum); site not securely identified"
+- id: velitrae
+  name: Velitrae
+  altNames: [Velletri]
+  kind: town
+  lane: rome
+  location: { lon: 12.7772, lat: 41.6874, confidence: high }
+  pleiades: "423117"
+  description: "A Volscian town on the southern edge of the Alban Hills (modern Velletri), later a Roman colony. After the Latin War its walls were razed and its senators deported across the Tiber."
+  source: "Pleiades 423117 (Velitrae)"
+- id: lanuvium
+  name: Lanuvium
+  altNames: [Lanuvio]
+  kind: town
+  lane: rome
+  location: { lon: 12.6976, lat: 41.6747, confidence: high }
+  pleiades: "422956"
+  description: "A Latin town south of the Alban Hills, famous for its temple of Juno Sospita. In 338 BC it received full Roman citizenship on condition that the cult be shared with Rome."
+  source: "Pleiades 422956 (Lanuvium)"
+- id: nomentum
+  name: Nomentum
+  altNames: [Mentana]
+  kind: town
+  lane: rome
+  location: { lon: 12.6423, lat: 42.0337, confidence: high }
+  pleiades: "422986"
+  description: "A Latin town north-east of Rome on the later Via Nomentana, given Roman citizenship in 338 BC."
+  source: "Pleiades 422986 (Nomentum)"
+- id: astura
+  name: Astura
+  altNames: [Astura river]
+  kind: river
+  lane: rome
+  location: { lon: 12.7532, lat: 41.4897, confidence: medium }
+  pleiades: "422846"
+  description: "A river of southern Latium flowing from the Alban Hills to the sea south of Antium, where the consul Gaius Maenius defeated the Latins and Volscians in 338 BC."
+  source: "Pleiades 422846 (Astura river)"
+- id: privernum
+  name: Privernum
+  kind: town
+  lane: rome
+  location: { lon: 13.1851, lat: 41.4908, confidence: high }
+  pleiades: "433052"
+  description: "A Volscian town in the Lepini mountains above the Pomptine plain. Some of its land was confiscated and given to Roman settlers after the Latin War."
+  source: "Pleiades 433052 (Privernum)"
+- id: fundi
+  name: Fundi
+  altNames: [Fondi]
+  kind: town
+  lane: rome
+  location: { lon: 13.4279, lat: 41.3574, confidence: high }
+  pleiades: "432855"
+  description: "A town of the coastal plain between Tarracina and Formiae, on the later Via Appia, given citizenship without the vote in 338 BC for letting Roman armies pass."
+  source: "Pleiades 432855 (Fundi)"
+- id: formiae
+  name: Formiae
+  altNames: [Formia]
+  kind: town
+  lane: rome
+  location: { lon: 13.6035, lat: 41.2560, confidence: high }
+  pleiades: "432839"
+  description: "A coastal town on the Gulf of Gaeta and the later Via Appia, given citizenship without the vote in 338 BC."
+  source: "Pleiades 432839 (Formiae)"
+- id: lautulae
+  name: Lautulae
+  kind: site
+  lane: rome
+  location: { lon: 13.264, lat: 41.324, confidence: medium }
+  pleiades: "432903"
+  description: "A narrow pass between the mountains and the sea above Tarracina, on the road from Latium to Campania, where the Samnites defeated the dictator Fabius Rullianus in 315 BC."
+  source: "Pleiades 432903 (Lautulae)"
+
+# ---------- Campania and the Liris valley ----------
+- id: campania
+  name: Campania
+  kind: region
+  lane: rome
+  location: { lon: 14.2276, lat: 41.1712, confidence: medium }
+  pleiades: "991350"
+  description: "The fertile plain around Capua and the Bay of Naples, the richest region of Italy, settled by Greeks, Etruscans and Oscan-speaking Campanians. Rome's involvement here led to the Samnite Wars."
+  source: "Pleiades 991350 (Campania)"
+- id: capua
+  name: Capua
+  altNames: [Santa Maria Capua Vetere]
+  kind: city
+  lane: rome
+  location: { lon: 14.2502, lat: 41.0861, confidence: high }
+  pleiades: "432754"
+  marker: city-capua
+  description: "The chief city of Campania (at modern Santa Maria Capua Vetere), of Etruscan origin and Oscan-speaking from the late 5th century. It placed itself under Roman protection in 343 BC and received citizenship without the vote in 338 BC."
+  source: "Pleiades 432754 (Capua)"
+- id: ager-falernus
+  name: Ager Falernus
+  altNames: [Falernian land]
+  kind: region
+  lane: rome
+  location: { lon: 13.9841, lat: 41.1945, confidence: medium }
+  pleiades: "432828"
+  description: "The plain of northern Campania between Mount Massicus and the Volturnus, taken from Capua in 340 BC and divided among Roman settlers; later famous for Falernian wine."
+  source: "Pleiades 432828 (Falernus Ager)"
+- id: volturnus
+  name: Volturnus
+  altNames: [Volturno]
+  kind: river
+  lane: rome
+  location: { lon: 14.2037, lat: 41.2886, confidence: medium }
+  pleiades: "433211"
+  description: "The main river of Campania, rising in Samnium and flowing past Capua to the Tyrrhenian Sea."
+  source: "Pleiades 433211 (Volturnus river)"
+- id: vesuvius
+  name: Vesuvius
+  altNames: [Mount Vesuvius]
+  kind: mountain
+  lane: rome
+  location: { lon: 14.4262, lat: 40.8214, confidence: high }
+  pleiades: "433189"
+  description: "The volcano above the Bay of Naples. Livy places the battle of 340 BC against the Latins 'not far from the foot of Mount Vesuvius', on the road to Veseris."
+  source: "Pleiades 433189 (Vesuvius)"
+- id: veseris
+  name: Veseris
+  kind: site
+  lane: rome
+  pleiades: "438875"
+  description: "An unlocated place (perhaps a stream) near Vesuvius, which gave its name to the battle of 340 BC where Publius Decius Mus devoted himself."
+  source: "Pleiades 438875 (Veseris, unlocated)"
+- id: trifanum
+  name: Trifanum
+  kind: site
+  lane: rome
+  pleiades: "438857"
+  description: "An unlocated place between Sinuessa and Minturnae, near the mouth of the Liris, where Titus Manlius Torquatus defeated the Latins in 340 BC."
+  source: "Pleiades 438857 (Trifanum, unlocated)"
+- id: minturnae
+  name: Minturnae
+  kind: town
+  lane: rome
+  location: { lon: 13.7684, lat: 41.2422, confidence: high }
+  pleiades: "432940"
+  description: "An Ausonian town at the mouth of the Liris, on the later Via Appia, where a Roman citizen colony was founded in 296 BC."
+  source: "Pleiades 432940 (Minturnae)"
+- id: sinuessa
+  name: Sinuessa
+  altNames: [Sinope]
+  kind: town
+  lane: rome
+  location: { lon: 13.8448, lat: 41.1523, confidence: high }
+  pleiades: "433122"
+  description: "A coastal town on the border of Latium and Campania, on the later Via Appia, where a Roman citizen colony was founded in 296 BC."
+  source: "Pleiades 433122 (Sinues(s)a/Sinope)"
+- id: suessula
+  name: Suessula
+  kind: town
+  lane: rome
+  location: { lon: 14.3986, lat: 40.9901, confidence: high }
+  pleiades: "433133"
+  description: "A Campanian town east of Capua, where Marcus Valerius Corvus defeated the Samnites in 343 BC; it shared Capua's status after 338."
+  source: "Pleiades 433133 (Suessula)"
+- id: cales
+  name: Cales
+  altNames: [Calvi Risorta]
+  kind: town
+  lane: rome
+  location: { lon: 14.1321, lat: 41.2, confidence: high }
+  pleiades: "432739"
+  description: "An Ausonian town north of Capua, taken by Rome and made a Latin colony in 334 BC, the first of the new Latin colonies after the dissolution of the Latin League."
+  source: "Pleiades 432739 (Cales)"
+- id: fregellae
+  name: Fregellae
+  kind: town
+  lane: rome
+  location: { lon: 13.5389, lat: 41.5367, confidence: high }
+  pleiades: "432846"
+  description: "A Latin colony founded in 328 BC on the middle Liris, on land the Samnites claimed; its foundation helped to cause the Second Samnite War."
+  source: "Pleiades 432846 (Fregellae)"
+- id: teanum-sidicinum
+  name: Teanum Sidicinum
+  altNames: [Teano]
+  kind: town
+  lane: rome
+  location: { lon: 14.0701, lat: 41.2503, confidence: high }
+  pleiades: "433146"
+  description: "The chief town of the Sidicini, north of Capua (modern Teano). A Samnite attack on the Sidicini in 343 BC started the chain of events that led to the First Samnite War."
+  source: "Pleiades 433146 (Teanum Sidicinum)"
+- id: mount-gaurus
+  name: Mount Gaurus
+  altNames: [Monte Barbaro, Monte Gauro]
+  kind: mountain
+  lane: rome
+  location: { lon: 14.1096, lat: 40.8447, confidence: medium }
+  pleiades: "432861"
+  description: "A volcanic hill in the Phlegraean Fields near Cumae, where Livy places Marcus Valerius Corvus' victory over the Samnites in 343 BC."
+  source: "Pleiades 432861 (Gaurus mons)"
+- id: saticula
+  name: Saticula
+  kind: town
+  lane: rome
+  location: { lon: 14.5013, lat: 41.0909, confidence: medium }
+  pleiades: "433105"
+  description: "A Samnite town on the border of Campania, near which Decius Mus saved a trapped Roman army in 343 BC; it became a Latin colony in 313 BC."
+  source: "Pleiades 433105 (Saticula)"
+- id: neapolis
+  name: Neapolis
+  altNames: [Naples, Parthenope, Palaepolis]
+  kind: city
+  lane: rome
+  location: { lon: 14.2529, lat: 40.84, confidence: high }
+  pleiades: "433014"
+  description: "The Greek city of Naples, founded beside the older Parthenope (Palaepolis). Besieged by Rome in 327–326 BC, it then received a favourable treaty and remained a loyal ally."
+  source: "Pleiades 433014 (Parthenope/Neapolis)"
+- id: suessa-aurunca
+  name: Suessa Aurunca
+  altNames: [Sessa Aurunca, Suessa]
+  kind: town
+  lane: rome
+  location: { lon: 13.9322, lat: 41.2383, confidence: high }
+  pleiades: "433132"
+  description: "The town of the Aurunci on the slopes of Roccamonfina, where Diodorus places the Roman victory of 340 BC over the Latins and Campanians; a Latin colony from 313 BC."
+  source: "Pleiades 433132 (Suessa Aurunca)"
+- id: interamna-lirenas
+  name: Interamna Lirenas
+  kind: town
+  lane: rome
+  location: { lon: 13.7539, lat: 41.4277, confidence: high }
+  pleiades: "432884"
+  description: "A Latin colony founded in 312 BC where the Liris meets the Melfa, guarding the route from Latium into Campania and Samnium."
+  source: "Pleiades 432884 (Interamna Lirenas)"
+- id: anagnia
+  name: Anagnia
+  altNames: [Anagni]
+  kind: town
+  lane: rome
+  location: { lon: 13.159, lat: 41.7422, confidence: high }
+  pleiades: "422833"
+  description: "The chief town of the Hernici, which revolted in 306 BC and was then given citizenship without the vote."
+  source: "Pleiades 422833 (Anagnia)"
+
+# ---------- Samnium and the south ----------
+- id: samnium
+  name: Samnium
+  kind: region
+  lane: rome
+  location: { lon: 14.6204, lat: 41.5834, confidence: medium }
+  pleiades: "433078"
+  description: "The mountainous homeland of the Samnites in the southern Apennines, roughly modern Molise and inland Campania, home of the Pentri, Caudini, Hirpini and Carricini."
+  source: "Pleiades 433078 (Samnium)"
+- id: caudium
+  name: Caudium
+  altNames: [Montesarchio]
+  kind: town
+  lane: rome
+  location: { lon: 14.6368, lat: 41.0626, confidence: high }
+  pleiades: "432773"
+  description: "The town of the Caudini Samnites (by modern Montesarchio), between Capua and Beneventum, near the passes where the Roman army surrendered in 321 BC."
+  source: "Pleiades 432773 (Caudium)"
+- id: caudine-forks
+  name: Caudine Forks
+  altNames: [Furculae Caudinae]
+  kind: site
+  lane: rome
+  location: { lon: 14.5382, lat: 41.0314, confidence: low }
+  pleiades: "432856"
+  marker: battle-caudine-forks-321bc
+  description: "The passes near Caudium where the Samnites trapped two Roman consular armies in 321 BC. Usually placed near Arpaia, where the village of Forchia keeps the name, but the site is debated."
+  source: "Pleiades 432856 (Furculae Caudinae); site debated"
+- id: bovianum
+  name: Bovianum
+  altNames: [Bojano]
+  kind: town
+  lane: rome
+  location: { lon: 14.4739, lat: 41.4867, confidence: high }
+  pleiades: "432725"
+  description: "The chief town of the Pentri, the largest Samnite people (modern Bojano), taken by the Romans in 305 BC and again in 298 BC."
+  source: "Pleiades 432725 (Bovianum)"
+- id: allifae
+  name: Allifae
+  altNames: [Alife]
+  kind: town
+  lane: rome
+  location: { lon: 14.3306, lat: 41.3285, confidence: high }
+  pleiades: "432658"
+  description: "A Samnite town in the upper Volturnus valley, near which Fabius Rullianus defeated the Samnites in 307 BC."
+  source: "Pleiades 432658 (Al(l)ifae)"
+- id: luceria
+  name: Luceria
+  altNames: [Lucera]
+  kind: town
+  lane: rome
+  location: { lon: 15.3355, lat: 41.5086, confidence: high }
+  pleiades: "442640"
+  description: "A Daunian town in northern Apulia; the false report of its siege lured the Romans into the Caudine Forks in 321 BC. A Latin colony from 314 BC."
+  source: "Pleiades 442640 (Luceria)"
+- id: aquilonia
+  name: Aquilonia
+  kind: town
+  lane: rome
+  pleiades: "438681"
+  description: "A Samnite town, not securely located, where Lucius Papirius Cursor defeated the Samnite 'linen legion' in 293 BC. Proposed sites include the hill fort of Monte Vairano in Pentrian Samnium and the Hirpinian Aquilonia (modern Lacedonia)."
+  source: "Pleiades 438681 (Aquilonia in Samnium, unlocated)"
+- id: cominium
+  name: Cominium
+  kind: town
+  lane: rome
+  pleiades: "438719"
+  description: "A Samnite town, not securely located, taken and burned by the consul Spurius Carvilius in 293 BC on the same day as the battle of Aquilonia."
+  source: "Pleiades 438719 (Cominium, unlocated)"
+- id: venusia
+  name: Venusia
+  altNames: [Venosa]
+  kind: town
+  lane: rome
+  location: { lon: 15.8273, lat: 40.9689, confidence: high }
+  pleiades: "442847"
+  description: "A town on the border of Apulia and Lucania (modern Venosa), taken in 291 BC and made a large Latin colony; birthplace of the poet [[p:rome-p-horace|Horace]]."
+  source: "Pleiades 442847 (Venusia)"
+- id: beneventum
+  name: Beneventum
+  altNames: [Maleventum, Benevento]
+  kind: town
+  lane: rome
+  location: { lon: 14.7812, lat: 41.1304, confidence: high }
+  pleiades: "432721"
+  description: "A Samnite town called Maleventum (modern Benevento), where Manius Curius Dentatus defeated Pyrrhus in 275 BC; refounded as the Latin colony Beneventum in 268 BC."
+  source: "Pleiades 432721 (Beneventum/Maleventum)"
+- id: pietrabbondante
+  name: Pietrabbondante
+  kind: site
+  lane: rome
+  location: { lon: 14.3874, lat: 41.7401, confidence: high }
+  pleiades: "433025"
+  description: "The great Samnite sanctuary on the slopes of Monte Saraceno in Molise, probably a meeting place of the Pentri; its theatre and temples were built mostly in the 2nd century BC."
+  source: "Pleiades 433025 (Samnite sanctuary at Pietrabbondante)"
+
+- id: alba-fucens
+  name: Alba Fucens
+  kind: town
+  lane: rome
+  location: { lon: 13.4112, lat: 42.0799, confidence: high }
+  pleiades: "413005"
+  description: "A hill town of the Aequi above the Fucine Lake, where Rome founded a Latin colony in 303 BC to hold the central Apennines after the Second Samnite War."
+  source: "Pleiades 413005 (Alba Fucens)"
+
+# ---------- Etruria, Umbria and the Sabine country ----------
+- id: ciminian-forest
+  name: Ciminian forest
+  altNames: [Silva Ciminia, Monte Cimino]
+  kind: mountain
+  lane: rome
+  location: { lon: 12.1666, lat: 42.3746, confidence: medium }
+  pleiades: "413081"
+  description: "The wooded volcanic hills of Monte Cimino north of Sutrium, a barrier between Roman and Etruscan territory, which Fabius Rullianus crossed in 310 BC."
+  source: "Pleiades 413081 (Ciminius mons)"
+- id: sentinum
+  name: Sentinum
+  altNames: [Sassoferrato]
+  kind: town
+  lane: rome
+  location: { lon: 12.856, lat: 43.427, confidence: high }
+  pleiades: "413312"
+  marker: battle-sentinum-295bc
+  description: "An Umbrian town by modern Sassoferrato in the Marche, east of the Apennine watershed, near which the Romans defeated the Samnites and Gauls in 295 BC."
+  source: "Pleiades 413312 (Sentinum)"
+- id: reate
+  name: Reate
+  altNames: [Rieti]
+  kind: town
+  lane: rome
+  location: { lon: 12.8612, lat: 42.4031, confidence: high }
+  pleiades: "413283"
+  description: "The chief town of the Sabines in the upper Velino valley (modern Rieti), conquered by Manius Curius Dentatus in 290 BC."
+  source: "Pleiades 413283 (Reate)"
+- id: lake-velinus
+  name: Lake Velinus
+  altNames: [Lacus Velinus, Velini lacus]
+  kind: lake
+  lane: rome
+  location: { lon: 12.7793, lat: 42.5036, confidence: medium }
+  pleiades: "413372"
+  description: "A lake and marsh in the Sabine plain near Reate, partly drained when Manius Curius Dentatus cut a channel to carry the Velinus into the Nar, the origin of the Marmore falls."
+  source: "Pleiades 413372 (Velini lacus)"
+- id: arretium
+  name: Arretium
+  altNames: [Arezzo]
+  kind: town
+  lane: rome
+  location: { lon: 11.863, lat: 43.4713, confidence: high }
+  pleiades: "413032"
+  description: "An Etruscan city in the upper Arno valley (modern Arezzo). The Senonian Gauls destroyed a Roman army besieging it in 284 or 283 BC; a copy of the elogium of Appius Claudius Caecus was found here."
+  source: "Pleiades 413032 (Arretium)"
+
+# ---------- roads and monuments ----------
+- id: via-appia
+  name: Via Appia
+  altNames: [Appian Way]
+  kind: road
+  lane: rome
+  location: { lon: 13.0523, lat: 41.642, confidence: medium }
+  pleiades: "356966898"
+  marker: route-via-appia
+  description: "The road begun by the censor Appius Claudius in 312 BC from the Porta Capena to Capua, later extended to Brundisium; the first great Roman highway."
+  source: "Pleiades 356966898 (Via Appia)"
+- id: aqua-appia
+  name: Aqua Appia
+  kind: building
+  lane: rome
+  location: { lon: 12.5044, lat: 41.889, confidence: medium }
+  pleiades: "423562"
+  description: "Rome's first aqueduct, built by Appius Claudius in 312 BC: about 16.5 km long, almost all underground, from springs off the Via Praenestina to the Forum Boarium."
+  source: "Pleiades 423562 (Aqua Appia)"
+- id: porta-capena
+  name: Porta Capena
+  kind: building
+  lane: rome
+  location: { lon: 12.491, lat: 41.884, confidence: medium }
+  pleiades: "27164982"
+  description: "The gate in the 'Servian' city wall below the Caelian Hill from which the Via Appia began and over which the Aqua Appia entered the city."
+  source: "Pleiades 27164982 (Porta Capena)"

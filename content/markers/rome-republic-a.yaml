@@ -1,0 +1,51 @@
+# Markers for the early Republic, writer group a (founding of the Republic, Lake Regillus,
+# Conflict of the Orders). Dates are Varronian and partly conventional.
+- id: siege-rome-porsenna-508bc
+  type: siege
+  title: Porsenna's attack on Rome
+  lane: rome
+  date: { year: -508, dating: traditional }
+  location: { lon: 12.4787, lat: 41.8874, confidence: medium, note: "Placed at the Sublician bridge below the Janiculum, where Horatius Cocles is said to have held the Etruscans. Whether Porsenna besieged Rome or captured it is disputed." }
+  sides: [Rome, Clusium]
+  commanders: { Rome: [rome-p-publicola, rome-p-horatius-pulvillus], Clusium: [rome-p-lars-porsenna] }
+  outcome: "In Livy, Porsenna made peace and withdrew after taking hostages and land; Tacitus and Pliny imply that he took the city."
+  entry: rome-founding-of-the-republic
+  source: "Livy 2.9–2.15; Dionysius 5.21–5.34; Tacitus, Histories 3.72; Pliny, Natural History 34.139"
+  tags: [warfare]
+- id: battle-aricia-504bc
+  type: battle
+  title: Battle of Aricia
+  lane: rome
+  date: { year: -504, approx: true }
+  location: { lon: 12.6733, lat: 41.7214, confidence: medium, pleiades: "422844", note: "Fought before the walls of Aricia; the exact field is unknown. Dionysius puts it in the consulship of 506 BC (5.36) but also twenty years after the battle of Cumae, about 504 BC (7.5); Livy gives no year." }
+  sides: [Latins and Cumae, Clusium]
+  commanders: { Latins and Cumae: [rome-p-aristodemus-of-cumae], Clusium: [rome-p-arruns-porsenna] }
+  outcome: Latin and Cumaean victory; Arruns Porsenna killed
+  entry: rome-founding-of-the-republic
+  source: "Livy 2.14; Dionysius 5.36 and 7.5–7.6. Pleiades 422844 (Aricia)"
+  tags: [warfare]
+- id: battle-lake-regillus-496bc
+  type: battle
+  title: Battle of Lake Regillus
+  lane: rome
+  date: { year: -496, approx: true }
+  location: { lon: 12.625, lat: 41.875, confidence: low, pleiades: "423023", note: "The lake has been drained and its site is unknown; it lay in the territory of Tusculum, perhaps at Pantano Secco near Frascati. Livy dates the battle to 499 BC, and to 496 BC in other authors; Dionysius follows the later date." }
+  sides: [Rome, Latin League and the Tarquins]
+  commanders: { Rome: [rome-p-aulus-postumius-albus, rome-p-titus-aebutius-elva], Latin League and the Tarquins: [rome-p-octavius-mamilius, rome-p-tarquinius-superbus] }
+  strength: { Rome: "23,700 foot and 1,000 horse (Dionysius 6.5)", Latin League and the Tarquins: "about 40,000 foot and 3,000 horse (Dionysius 6.5)" }
+  outcome: Roman victory; Octavius Mamilius killed
+  entry: rome-battle-lake-regillus
+  source: "Livy 2.19–2.20; Dionysius 6.2–6.13. Pleiades 423023 (Lacus Regillus)"
+  tags: [warfare]
+- id: battle-algidus-458bc
+  type: battle
+  title: Battle of Mount Algidus
+  lane: rome
+  date: { year: -458, dating: traditional }
+  location: { lon: 12.7694, lat: 41.7231, confidence: low, pleiades: "422830", note: "Somewhere on the Algidus pass on the eastern rim of the Alban Hills; the tradition gives no closer site." }
+  sides: [Rome, Aequi]
+  commanders: { Rome: [rome-p-cincinnatus, rome-p-lucius-minucius-esquilinus], Aequi: [rome-p-gracchus-cloelius] }
+  outcome: "Roman victory; the Aequi sent under the yoke"
+  entry: rome-conflict-of-the-orders
+  source: "Livy 3.26–3.29; Dionysius 10.22–10.25. Pleiades 422830 (Algidus mons)"
+  tags: [warfare]

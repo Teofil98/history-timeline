@@ -38,3 +38,33 @@ offices:
     description: "Officer elected by the plebeians to protect them against magistrates, with a veto over most acts of state."
     period: { start: -494, end: 476 }
     completeness: planned
+  - id: magister-equitum
+    name: Master of the horse (magister equitum)
+    description: "Deputy appointed by a dictator for the length of the dictatorship."
+    period: { start: -501, end: -44 }
+    completeness: planned
+  - id: consular-tribune
+    name: Military tribune with consular power
+    description: "Three to six officers elected in some years between 444 and 367 BC instead of the two consuls; plebeians were eligible."
+    period: { start: -444, end: -367 }
+    completeness: planned
+  - id: decemvir
+    name: Decemvir (decemviri legibus scribundis)
+    description: "Member of the two boards of ten that governed Rome in 451–449 BC and wrote the Twelve Tables."
+    period: { start: -451, end: -449 }
+    completeness: planned
+  - id: interrex
+    name: Interrex
+    description: "Senator who held supreme power for five days at a time when there was no king or, later, no consuls, until new ones were chosen."
+    period: { start: -716, end: -52 }
+    completeness: planned
+  - id: aedile
+    name: Aedile
+    description: "Magistrate in charge of the city's streets, markets, buildings and public games: two plebeian aediles from 494 BC and two curule aediles from 367 BC."
+    period: { start: -494, end: 476 }
+    completeness: planned
+  - id: quaestor
+    name: Quaestor
+    description: "Junior magistrate in charge of public funds and accounts, often attached to a commander."
+    period: { start: -447, end: 476 }
+    completeness: planned

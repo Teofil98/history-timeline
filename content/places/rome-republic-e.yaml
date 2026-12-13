@@ -1,0 +1,20 @@
+# Places for the era entry on the Early and Middle Republic and the institutions entry (writer group e).
+# Coordinates: Pleiades representative points (pleiades: id), rounded to four decimals.
+- id: lake-vadimon
+  name: Lake Vadimon
+  altNames: [Lacus Vadimonis, Laghetto di Bassano]
+  kind: lake
+  lane: rome
+  location: { lon: 12.3232, lat: 42.4841, confidence: high }
+  pleiades: "413370"
+  description: "A small lake in southern Etruria near the Tiber, below Ameria. The Romans defeated the Etruscans and their Gallic allies beside it in 283 BC (Polybius 2.20)."
+  source: "Pleiades 413370 (Vadimonis lacus)"
+- id: epidaurus
+  name: Epidaurus
+  altNames: [Epidauros]
+  kind: city
+  lane: rome
+  location: { lon: 23.1602, lat: 37.6335, confidence: high }
+  pleiades: "570228"
+  description: "Greek city on the Saronic Gulf, whose sanctuary of Asclepius was the most famous healing shrine of the Greek world. In 292 BC Roman envoys brought the god from here to the Tiber Island."
+  source: "Pleiades 570228 (Epidauros); the sanctuary of Asclepius is Pleiades 570127, some 8 km inland"

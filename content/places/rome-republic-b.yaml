@@ -1,0 +1,117 @@
+# Places for the wars with Veii and the Gallic sack (writer group b).
+# Coordinates: Pleiades representative points (pleiades: id) unless noted.
+
+- id: cremera
+  name: Cremera
+  altNames: [Valchetta, Fosso della Valchetta]
+  kind: river
+  location: { lon: 12.3868, lat: 42.0639, confidence: medium }
+  pleiades: "422912"
+  description: "A small stream that flows past Veii and joins the Tiber just north of Rome. The Fabii built a fort beside it in the 470s BC and were wiped out near it in 477 BC."
+  source: "Pleiades 422912 (Cremera)"
+- id: allia
+  name: Allia
+  altNames: [Alia]
+  kind: river
+  location: { lon: 12.5440, lat: 42.0263, confidence: low }
+  pleiades: "438670"
+  marker: battle-allia-390bc
+  description: "A stream that joined the Tiber about 11 Roman miles north of Rome, where the Gauls routed the Roman army in 390 BC (Varronian date). Which modern brook it was is uncertain."
+  source: "Pleiades 438670 (Allia); the stream is not securely identified"
+- id: portonaccio
+  name: Portonaccio sanctuary
+  altNames: [Portonaccio temple, Sanctuary of Minerva (Menerva) at Veii]
+  kind: site
+  location: { lon: 12.3906, lat: 42.0214, confidence: high }
+  pleiades: "486020305"
+  marker: monument-portonaccio-temple
+  description: "A sanctuary just outside the walls of Veii, with a temple of about 510–500 BC whose roof carried life-size terracotta statues, among them the 'Apollo of Veii'. Votive offerings show it in use long after the Roman conquest."
+  source: "Pleiades 486020305 (Portonaccio sanctuary at Veii)"
+- id: falerii
+  name: Falerii
+  altNames: [Falerii Veteres, Civita Castellana]
+  kind: city
+  location: { lon: 12.4154, lat: 42.2970, confidence: high }
+  pleiades: "413126"
+  description: "The main town of the Faliscans, a people north of Veii whose language was closely related to Latin and who usually fought on the Etruscan side. It made peace with Rome in 394 BC."
+  source: "Pleiades 413126 (Falerii Veteres)"
+- id: capena
+  name: Capena
+  kind: town
+  location: { lon: 12.5396, lat: 42.1736, confidence: high }
+  pleiades: "413062"
+  description: "A small town between Veii and the Tiber, allied with Veii in its last war; it surrendered to Rome in 395 BC."
+  source: "Pleiades 413062 (Capena)"
+- id: sutrium
+  name: Sutrium
+  altNames: [Sutri]
+  kind: town
+  location: { lon: 12.2205, lat: 42.2428, confidence: high }
+  pleiades: "413328"
+  description: "A town on the edge of the Ciminian forest that Livy, with Nepet, calls one of the 'gates' of Etruria; Rome held it after the fall of Veii and made it a Latin colony in the 380s BC."
+  source: "Pleiades 413328 (Sutrium)"
+- id: nepet
+  name: Nepet
+  altNames: [Nepete, Nepi]
+  kind: town
+  location: { lon: 12.3466, lat: 42.2441, confidence: high }
+  pleiades: "413224"
+  description: "A town north of Veii, the other 'gate' of Etruria; Livy dates its Latin colony to 383 BC, Velleius to 373 BC."
+  source: "Pleiades 413224 (Nepet)"
+- id: grotta-oscura
+  name: Grotta Oscura
+  kind: site
+  location: { lon: 12.5035, lat: 42.0339, confidence: high }
+  pleiades: "422942"
+  description: "Quarries of yellow tufa in the former territory of Veii, near the Tiber. Their stone, available to Rome only after 396 BC, was used for the city wall begun in 378 BC."
+  source: "Pleiades 422942 (Grotta Oscura)"
+- id: servian-wall
+  name: Servian Wall
+  altNames: [Murus Servii Tullii, Republican wall of Rome]
+  kind: building
+  lane: rome
+  location: { lon: 12.4949, lat: 41.8970, confidence: medium }
+  pleiades: "103808101"
+  marker: monument-servian-wall
+  description: "Rome's stone city wall, about 11 km long, built mainly from 378 BC in Grotta Oscura tufa after the Gallic sack; ancient writers credited it to King Servius Tullius."
+  source: "Pleiades 103808101 (Murus Servii Tullii)"
+- id: delphi
+  name: Delphi
+  kind: site
+  location: { lon: 22.5012, lat: 38.4823, confidence: high }
+  pleiades: "540726"
+  description: "The sanctuary and oracle of Apollo in central Greece, consulted by states across the Mediterranean; Rome sent it a golden bowl from the spoils of Veii."
+  source: "Pleiades 540726 (Delphi)"
+- id: lipara
+  name: Lipara
+  altNames: [Lipari]
+  kind: city
+  location: { lon: 14.9540, lat: 38.4674, confidence: high }
+  pleiades: "462283"
+  description: "The Greek city on the largest of the Aeolian islands north of Sicily, a base for privateers in the 4th century BC."
+  source: "Pleiades 462283 (Lipara)"
+- id: padus
+  name: Po
+  altNames: [Padus, Eridanus]
+  kind: river
+  location: { lon: 9.6859, lat: 45.0085, confidence: high }
+  zoom: 8
+  pleiades: "393469"
+  description: "The great river of northern Italy. Its plain, once partly Etruscan, was settled by Celtic peoples from about 400 BC and was called Cisalpine Gaul by the Romans."
+  source: "Pleiades 393469 (Padus/Eridanus)"
+- id: ager-gallicus
+  name: Ager Gallicus
+  altNames: [Land of the Senones]
+  kind: region
+  location: { lon: 13.0171, lat: 43.8165, confidence: medium }
+  pleiades: "413311"
+  description: "The Adriatic coastland between Ariminum and Ancona settled by the Senones, the Gauls who sacked Rome; Rome conquered it in the 280s BC and settled it with citizens."
+  source: "Pleiades 413311 (Senones); the region is Pleiades 393373 (Ager Gallicus)"
+- id: sena-gallica
+  name: Sena Gallica
+  altNames: [Senigallia]
+  kind: town
+  location: { lon: 13.2180, lat: 43.7150, confidence: high }
+  pleiades: "413310"
+  description: "A Roman citizen colony on the Adriatic founded in the 280s BC on the land taken from the Senones, after whom it was named."
+  source: "Pleiades 413310 (Sena Gallica)"

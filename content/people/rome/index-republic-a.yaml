@@ -1,0 +1,552 @@
+description: Tier D records for the founding of the Republic, Lake Regillus and the Conflict of the Orders (509–287 BC), writer group a.
+records:
+# ---------- the first years of the Republic (509–493 BC) ----------
+- id: rome-p-titus-lucretius-tricipitinus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Titus Lucretius Tricipitinus
+  displayName: Titus Lucretius
+  disambiguation: consul 508 and 504 BC
+  nameParts: { praenomen: Titus, nomen: Lucretius, cognomen: Tricipitinus }
+  gender: male
+  roles: [consul]
+  offices:
+  - { office: consul, lane: rome, start: -508, end: -508, colleague: rome-p-publicola }
+  - { office: consul, lane: rome, start: -504, end: -504, iteration: 2, colleague: rome-p-publicola }
+  summary: "Twice the colleague of Publicola as consul (508 and 504 BC); Livy places Porsenna's attack in his first consulship."
+  confidence: low
+- id: rome-p-spurius-larcius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Spurius Larcius Flavus
+  displayName: Spurius Larcius
+  altNames: [Spurius Lartius]
+  disambiguation: companion of Horatius at the bridge, consul 506 BC
+  nameParts: { praenomen: Spurius, nomen: Larcius, cognomen: Flavus }
+  gender: male
+  roles: [consul, soldier, legendary]
+  offices:
+  - { office: consul, lane: rome, start: -506, end: -506, colleague: rome-p-titus-herminius }
+  - { office: consul, lane: rome, start: -490, end: -490, iteration: 2 }
+  summary: "One of the two men who, in legend, held the Sublician bridge with Horatius Cocles against Porsenna's army before retreating as it fell; consul in 506 and 490 BC."
+  confidence: legendary
+- id: rome-p-titus-herminius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Titus Herminius Aquilinus
+  displayName: Titus Herminius
+  disambiguation: companion of Horatius at the bridge, consul 506 BC
+  nameParts: { praenomen: Titus, nomen: Herminius, cognomen: Aquilinus }
+  died: { year: -496, approx: true }
+  gender: male
+  roles: [consul, soldier, legendary]
+  offices:
+  - { office: consul, lane: rome, start: -506, end: -506, colleague: rome-p-spurius-larcius }
+  summary: "Held the Sublician bridge with Horatius Cocles and Spurius Larcius, and was consul in 506 BC; at Lake Regillus he killed the Latin leader Octavius Mamilius and was mortally wounded while stripping the body (Livy 2.20)."
+  confidence: legendary
+- id: rome-p-marcus-valerius-volusus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Marcus Valerius Volusus
+  disambiguation: brother of Publicola, consul 505 BC
+  nameParts: { praenomen: Marcus, nomen: Valerius, cognomen: Volusus }
+  died: { year: -496, approx: true }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -505, end: -505 }
+  family:
+    siblings: [rome-p-publicola]
+  summary: "Brother of Publicola and consul in 505 BC, a year of war with the Sabines. Livy says he was killed at Lake Regillus charging one of the Tarquins."
+  confidence: low
+- id: rome-p-attus-clausus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Appius Claudius Sabinus Inregillensis
+  displayName: Attus Clausus
+  altNames: [Attus Clausus, Appius Claudius Sabinus, Atta Claudius]
+  disambiguation: Sabine founder of the Claudii, consul 495 BC
+  nameParts: { praenomen: Appius, nomen: Claudius, cognomen: Sabinus }
+  gender: male
+  roles: [consul, senator]
+  offices:
+  - { office: consul, lane: rome, start: -495, end: -495 }
+  summary: "Sabine noble from Regillum who in 504 BC moved to Rome with a large following of clients, received land beyond the Anio and was enrolled among the patricians; as Appius Claudius he founded the Claudian family and was consul in 495 BC, remembered for harshness towards debtors."
+  confidence: low
+- id: rome-p-titus-larcius
+  lane: rome
+  tier: D
+  importance: 2
+  name: Titus Larcius Flavus
+  displayName: Titus Larcius
+  altNames: [Titus Lartius]
+  disambiguation: first dictator, consul 501 and 498 BC
+  nameParts: { praenomen: Titus, nomen: Larcius, cognomen: Flavus }
+  gender: male
+  roles: [consul, dictator]
+  offices:
+  - { office: consul, lane: rome, start: -501, end: -501, colleague: rome-p-postumus-cominius }
+  - { office: dictator, lane: rome, start: -501, end: -501, note: "The first dictator according to the oldest sources cited by Livy (2.18); the year is uncertain" }
+  - { office: consul, lane: rome, start: -498, end: -498, iteration: 2 }
+  summary: "Named by the oldest authorities known to Livy as Rome's first dictator, around 501 BC, with Spurius Cassius as master of the horse; Dionysius makes him the advocate of a lenient peace with the Latins after Lake Regillus."
+  confidence: low
+- id: rome-p-postumus-cominius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Postumus Cominius Auruncus
+  displayName: Postumus Cominius
+  disambiguation: consul 501 and 493 BC
+  nameParts: { praenomen: Postumus, nomen: Cominius, cognomen: Auruncus }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -501, end: -501, colleague: rome-p-titus-larcius }
+  - { office: consul, lane: rome, start: -493, end: -493, iteration: 2, colleague: rome-p-spurius-cassius }
+  summary: "Consul in 501 and 493 BC. In his second consulship he campaigned against the Volsci and took Longula, Polusca and Corioli, where the young Gnaeus Marcius won the name Coriolanus; Livy remarks that only the bronze copy of the Latin treaty kept his name from being forgotten."
+  confidence: low
+- id: rome-p-valerius-antias
+  lane: rome
+  tier: D
+  importance: 1
+  name: Valerius Antias
+  floruit: { start: -80, end: -60 }
+  gender: male
+  roles: [historian]
+  summary: "Roman annalist of the early 1st century BC whose long, lost history of Rome was one of Livy's main sources; Livy often criticises his inflated numbers, and he is suspected of glorifying his own family, the Valerii."
+  confidence: medium
+
+# ---------- Lake Regillus ----------
+- id: rome-p-titus-aebutius-elva
+  lane: rome
+  tier: D
+  importance: 1
+  name: Titus Aebutius Helva
+  displayName: Titus Aebutius
+  altNames: [Titus Aebutius Elva]
+  disambiguation: consul 499 BC, master of the horse at Lake Regillus
+  nameParts: { praenomen: Titus, nomen: Aebutius, cognomen: Helva }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -499, end: -499 }
+  summary: "Consul in 499 BC and master of the horse to the dictator Aulus Postumius at Lake Regillus, where, in Livy's account, he was wounded in the arm in a duel with Octavius Mamilius."
+  confidence: low
+- id: rome-p-titus-verginius-tricostus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Titus Verginius Tricostus Caeliomontanus
+  displayName: Titus Verginius
+  disambiguation: consul 496 BC
+  nameParts: { praenomen: Titus, nomen: Verginius, cognomen: Tricostus }
+  gender: male
+  roles: [consul]
+  offices:
+  - { office: consul, lane: rome, start: -496, end: -496, colleague: rome-p-aulus-postumius-albus }
+  summary: "Consul in 496 BC with Aulus Postumius. In the version of Lake Regillus that Dionysius follows, he commanded the Roman right wing; other authors in Livy say his colleague resigned to become dictator because Verginius was not trusted."
+  confidence: low
+
+# ---------- the Conflict of the Orders, 5th century ----------
+- id: rome-p-lucius-sicinius-bellutus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Lucius Sicinius Bellutus
+  displayName: Sicinius Bellutus
+  altNames: [Gaius Sicinius Bellutus, Lucius Sicinius Vellutus]
+  disambiguation: leader of the first secession, 494 BC
+  nameParts: { praenomen: Lucius, nomen: Sicinius, cognomen: Bellutus }
+  gender: male
+  roles: [tribune, rebel]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -493, end: -493, note: "Among the first tribunes, according to both Livy (2.33) and Dionysius (6.89)" }
+  summary: "Instigator of the first secession of the plebs in 494 BC; Livy calls him only 'a certain Sicinius' and counts him among the first tribunes; Dionysius names him Gaius Sicinius Bellutus (modern lists often give the praenomen Lucius) and gives him a leading role in the prosecution of Coriolanus."
+  confidence: legendary
+- id: rome-p-volero-publilius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Volero Publilius
+  gender: male
+  roles: [tribune]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -472, end: -471 }
+  summary: "Plebeian who, after refusing to be enrolled as a common soldier in 473 BC, became tribune and in 471 BC carried a law that tribunes be elected by the assembly voting in tribes (Livy 2.55–2.58)."
+  confidence: low
+- id: rome-p-attius-tullius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Attius Tullius
+  altNames: [Tullus Aufidius, Attius Tullius Aufidius]
+  disambiguation: Volscian leader at Antium
+  gender: male
+  roles: [foreign-general, legendary]
+  summary: "Leader of the Volsci at Antium who received the exiled Coriolanus and shared with him the command against Rome in 488 BC; Plutarch and Shakespeare call him Tullus Aufidius."
+  confidence: legendary
+- id: rome-p-veturia
+  lane: rome
+  tier: D
+  importance: 1
+  name: Veturia
+  altNames: [Volumnia (in Plutarch)]
+  disambiguation: mother of Coriolanus
+  gender: female
+  roles: [noblewoman, legendary]
+  family:
+    children: [rome-p-coriolanus]
+  summary: "Mother of Coriolanus who, in Livy's story, led the women of Rome to his camp in 488 BC and shamed him into withdrawing the Volscian army; the temple of Fortuna Muliebris commemorated the deed. Plutarch calls her Volumnia."
+  confidence: legendary
+- id: rome-p-volumnia
+  lane: rome
+  tier: D
+  importance: 1
+  name: Volumnia
+  altNames: [Vergilia (in Plutarch)]
+  disambiguation: wife of Coriolanus
+  gender: female
+  roles: [noblewoman, legendary]
+  family:
+    spouses: [rome-p-coriolanus]
+  summary: "Wife of Coriolanus in Livy's account, who went with his mother and their two sons to his camp to plead for Rome in 488 BC. In Plutarch and Shakespeare the wife is Vergilia and the mother Volumnia."
+  confidence: legendary
+- id: rome-p-spurius-maelius
+  lane: rome
+  tier: D
+  importance: 2
+  name: Spurius Maelius
+  died: { year: -439, dating: traditional }
+  gender: male
+  roles: [merchant, legendary]
+  summary: "Rich plebeian who bought grain in Etruria during the famine of 440–439 BC and distributed it to the poor; accused of aiming at kingship, he was killed by Gaius Servilius Ahala, master of the horse to the dictator Cincinnatus, and his house was razed (the site was called the Aequimaelium)."
+  confidence: low
+- id: rome-p-servilius-ahala
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Servilius Ahala
+  disambiguation: killer of Spurius Maelius, 439 BC
+  nameParts: { praenomen: Gaius, nomen: Servilius, cognomen: Ahala }
+  gender: male
+  roles: [general]
+  summary: "Master of the horse to the dictator Cincinnatus in 439 BC who killed Spurius Maelius in the Forum; in the late Republic he was praised by the opponents of popular politicians and claimed as an ancestor by Marcus Junius Brutus."
+  confidence: low
+- id: rome-p-lucius-minucius-esquilinus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Minucius Esquilinus Augurinus
+  displayName: Lucius Minucius
+  disambiguation: consul 458 BC
+  nameParts: { praenomen: Lucius, nomen: Minucius, cognomen: Esquilinus }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -458, end: -458 }
+  summary: "Consul in 458 BC whose army was trapped by the Aequi on Mount Algidus and rescued by the dictator Cincinnatus, who made him serve as a legate and denied his men a share of the booty; Livy says he then resigned the consulship."
+  confidence: low
+- id: rome-p-gracchus-cloelius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gracchus Cloelius
+  altNames: [Cloelius Gracchus]
+  disambiguation: Aequian commander, 458 BC
+  gender: male
+  roles: [foreign-general, legendary]
+  summary: "Commander of the Aequi who trapped the consul Minucius on Mount Algidus in 458 BC; defeated by Cincinnatus, he was led in chains in the dictator's triumph."
+  confidence: legendary
+- id: rome-p-racilia
+  lane: rome
+  tier: D
+  importance: 1
+  name: Racilia
+  disambiguation: wife of Cincinnatus
+  gender: female
+  roles: [legendary]
+  family:
+    spouses: [rome-p-cincinnatus]
+  summary: "Wife of Cincinnatus, who, in Livy's story, fetched his toga from their cottage when the Senate's envoys came to the farm to name him dictator in 458 BC."
+  confidence: legendary
+- id: rome-p-caeso-quinctius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Caeso Quinctius
+  altNames: [Kaeso Quinctius]
+  disambiguation: son of Cincinnatus
+  gender: male
+  roles: [legendary]
+  family:
+    father: rome-p-cincinnatus
+  summary: "Son of Cincinnatus and leader of the young patricians who drove the tribunes from the Forum; prosecuted by the tribunes in 461 BC on a charge of homicide later held to be false, he fled into exile and his father paid the forfeited bail."
+  confidence: legendary
+- id: rome-p-lucius-tarquitius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Tarquitius
+  disambiguation: master of the horse 458 BC
+  gender: male
+  roles: [soldier]
+  summary: "A patrician of modest means and the bravest soldier of his day, according to Livy, whom Cincinnatus chose as master of the horse in 458 BC."
+  confidence: legendary
+- id: rome-p-terentilius-harsa
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Terentilius Harsa
+  disambiguation: tribune 462 BC
+  nameParts: { praenomen: Gaius, nomen: Terentilius, cognomen: Harsa }
+  gender: male
+  roles: [tribune, reformer]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -462, end: -462 }
+  summary: "Tribune in 462 BC who first proposed a commission to define and limit the consuls' powers in writing; his bill, resisted for a decade, led to the decemvirs and the Twelve Tables (Livy 3.9)."
+  confidence: low
+
+# ---------- the decemvirs and Verginia (451–449 BC) ----------
+- id: rome-p-titus-genucius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Titus Genucius Augurinus
+  displayName: Titus Genucius
+  disambiguation: decemvir 451 BC
+  nameParts: { praenomen: Titus, nomen: Genucius, cognomen: Augurinus }
+  gender: male
+  roles: [jurist]
+  summary: "Elected consul for 451 BC with Appius Claudius; both instead became members of the first board of decemvirs, which drew up the first ten tables of law. His family was later plebeian, which makes him an example of plebeian names among the early magistrates."
+  confidence: low
+- id: rome-p-gaius-claudius-sabinus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Claudius Inregillensis Sabinus
+  displayName: Gaius Claudius
+  disambiguation: consul 460 BC
+  nameParts: { praenomen: Gaius, nomen: Claudius, cognomen: Sabinus }
+  gender: male
+  roles: [consul]
+  offices:
+  - { office: consul, lane: rome, start: -460, end: -460 }
+  summary: "Consul in 460 BC and kinsman (in Livy the uncle) of the decemvir Appius Claudius; he opposed his nephew's tyranny and withdrew to Regillum, but returned in 449 BC to plead for him at his trial."
+  confidence: low
+- id: rome-p-lucius-verginius
+  lane: rome
+  tier: D
+  importance: 2
+  name: Lucius Verginius
+  disambiguation: father of Verginia, tribune 449 BC
+  gender: male
+  roles: [soldier, tribune, rebel]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -449, end: -449 }
+  family:
+    children: [rome-p-verginia]
+  summary: "Plebeian centurion who in 449 BC killed his daughter Verginia in the Forum rather than let the decemvir Appius Claudius have her as a slave; he roused the army on Algidus to secede, was elected tribune and prosecuted Appius."
+  confidence: legendary
+- id: rome-p-lucius-icilius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Icilius
+  disambiguation: tribune 456 and 449 BC
+  gender: male
+  roles: [tribune, rebel]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -456, end: -456, note: "Carried the law distributing land on the Aventine for plebeian houses" }
+  - { office: tribune-of-the-plebs, lane: rome, start: -449, end: -449, iteration: 2 }
+  summary: "Tribune in 456 BC, when his law gave public land on the Aventine to the plebs for building, and betrothed of Verginia; he led the resistance in the Forum in 449 BC and was tribune again after the fall of the decemvirs."
+  confidence: low
+- id: rome-p-publius-numitorius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Publius Numitorius
+  disambiguation: uncle of Verginia, tribune 449 BC
+  gender: male
+  roles: [tribune]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -449, end: -449 }
+  summary: "Maternal uncle of Verginia who defended her in the Forum in 449 BC; elected tribune after the fall of the decemvirs, he prosecuted one of the decemvirs, who killed himself in prison."
+  confidence: legendary
+- id: rome-p-marcus-claudius-client
+  lane: rome
+  tier: D
+  importance: 1
+  name: Marcus Claudius
+  disambiguation: client of the decemvir Appius Claudius
+  gender: male
+  roles: [legendary]
+  summary: "Client of the decemvir Appius Claudius who in 449 BC claimed Verginia as the daughter of one of his slaves; condemned after the fall of the decemvirs, he was allowed to go into exile at Tibur."
+  confidence: legendary
+- id: rome-p-lucius-valerius-potitus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Lucius Valerius Potitus
+  disambiguation: consul 449 BC
+  nameParts: { praenomen: Lucius, nomen: Valerius, cognomen: Potitus }
+  gender: male
+  roles: [consul, reformer]
+  offices:
+  - { office: consul, lane: rome, start: -449, end: -449, colleague: rome-p-marcus-horatius-barbatus }
+  summary: "Patrician leader of the opposition to the decemvirs who negotiated with the seceding plebs in 449 BC and, as consul with Marcus Horatius Barbatus, carried the Valerio-Horatian laws on appeal, the tribunes and plebiscites."
+  confidence: low
+- id: rome-p-marcus-horatius-barbatus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Marcus Horatius Barbatus
+  disambiguation: consul 449 BC
+  nameParts: { praenomen: Marcus, nomen: Horatius, cognomen: Barbatus }
+  gender: male
+  roles: [consul, reformer]
+  offices:
+  - { office: consul, lane: rome, start: -449, end: -449, colleague: rome-p-lucius-valerius-potitus }
+  summary: "Consul in 449 BC with Lucius Valerius after the fall of the decemvirs; joint author of the Valerio-Horatian laws, he then defeated the Sabines."
+  confidence: low
+- id: rome-p-gaius-canuleius
+  lane: rome
+  tier: D
+  importance: 2
+  name: Gaius Canuleius
+  disambiguation: tribune 445 BC
+  gender: male
+  roles: [tribune, reformer]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -445, end: -445 }
+  summary: "Tribune in 445 BC whose law legalised marriage between patricians and plebeians; Livy gives him a long speech on the equality of citizens. His colleagues' demand that plebeians be eligible for the consulship led to the creation of the consular tribunes."
+  confidence: medium
+
+# ---------- the Conflict of the Orders, 4th and 3rd centuries ----------
+- id: rome-p-gaius-licinius-stolo
+  lane: rome
+  tier: D
+  importance: 2
+  name: Gaius Licinius Stolo
+  disambiguation: tribune 376–367 BC, author of the Licinian-Sextian laws
+  nameParts: { praenomen: Gaius, nomen: Licinius, cognomen: Stolo }
+  gender: male
+  roles: [tribune, consul, reformer]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -376, end: -367, note: "Re-elected each year with Lucius Sextius (Livy 6.35–6.42)" }
+  - { office: consul, lane: rome, start: -364, end: -364 }
+  - { office: consul, lane: rome, start: -361, end: -361, iteration: 2 }
+  summary: "Plebeian tribune who with Lucius Sextius carried the Licinian-Sextian laws of 367 BC on debt, public land and the consulship; Livy says his wife's envy of her patrician sister first moved him. In 357 BC he was fined under his own law for holding 1,000 iugera of public land with his son."
+  confidence: medium
+- id: rome-p-lucius-sextius-lateranus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Lucius Sextius Lateranus
+  disambiguation: first plebeian consul, 366 BC
+  nameParts: { praenomen: Lucius, nomen: Sextius, cognomen: Lateranus }
+  gender: male
+  roles: [tribune, consul, reformer]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -376, end: -367, note: "Re-elected each year with Gaius Licinius Stolo" }
+  - { office: consul, lane: rome, start: -366, end: -366 }
+  summary: "Co-author with Gaius Licinius Stolo of the Licinian-Sextian laws (367 BC) and the first plebeian elected consul, in 366 BC."
+  confidence: medium
+- id: rome-p-gaius-marcius-rutilus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Gaius Marcius Rutilus
+  disambiguation: first plebeian dictator (356 BC) and censor (351 BC)
+  nameParts: { praenomen: Gaius, nomen: Marcius, cognomen: Rutilus }
+  gender: male
+  roles: [consul, dictator, censor, general]
+  offices:
+  - { office: consul, lane: rome, start: -357, end: -357 }
+  - { office: dictator, lane: rome, start: -356, end: -356, note: "First plebeian dictator; triumphed over the Etruscans" }
+  - { office: censor, lane: rome, start: -351, end: -351, note: "First plebeian censor" }
+  - { office: consul, lane: rome, start: -352, end: -352, iteration: 2 }
+  - { office: consul, lane: rome, start: -344, end: -344, iteration: 3 }
+  - { office: consul, lane: rome, start: -342, end: -342, iteration: 4 }
+  summary: "Plebeian statesman who became the first plebeian dictator in 356 BC, triumphing over the Etruscans without the Senate's approval, and the first plebeian censor in 351 BC; four times consul."
+  confidence: medium
+- id: rome-p-lucius-genucius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Genucius
+  disambiguation: tribune 342 BC
+  gender: male
+  roles: [tribune, reformer]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -342, end: -342 }
+  summary: "Tribune in 342 BC whose laws, as reported by Livy (7.42), banned lending at interest, forbade holding the same office twice within ten years or two offices in one year, and allowed both consuls to be plebeians."
+  confidence: medium
+- id: rome-p-quintus-publilius-philo
+  lane: rome
+  tier: D
+  importance: 2
+  name: Quintus Publilius Philo
+  disambiguation: plebeian dictator 339 BC, first plebeian praetor
+  nameParts: { praenomen: Quintus, nomen: Publilius, cognomen: Philo }
+  gender: male
+  roles: [consul, dictator, praetor, censor, general, reformer]
+  offices:
+  - { office: consul, lane: rome, start: -339, end: -339 }
+  - { office: dictator, lane: rome, start: -339, end: -339, note: "Carried the Publilian laws" }
+  - { office: praetor, lane: rome, start: -337, end: -337, note: "First plebeian praetor" }
+  - { office: censor, lane: rome, start: -332, end: -332 }
+  - { office: consul, lane: rome, start: -327, end: -327, iteration: 2 }
+  - { office: consul, lane: rome, start: -320, end: -320, iteration: 3 }
+  - { office: consul, lane: rome, start: -315, end: -315, iteration: 4 }
+  summary: "Leading plebeian general and statesman who as dictator in 339 BC carried laws making plebiscites binding, requiring one plebeian censor and reducing the patrician senators' approval of laws to a formality; the first plebeian praetor (337 BC) and, in 326 BC at Naples, the first commander whose command was extended as proconsul."
+  confidence: medium
+- id: rome-p-quintus-ogulnius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Quintus Ogulnius Gallus
+  displayName: Quintus Ogulnius
+  disambiguation: tribune 300 BC, consul 269 BC
+  nameParts: { praenomen: Quintus, nomen: Ogulnius, cognomen: Gallus }
+  gender: male
+  roles: [tribune, consul, reformer]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -300, end: -300, colleague: rome-p-gnaeus-ogulnius }
+  - { office: consul, lane: rome, start: -269, end: -269 }
+  family:
+    siblings: [rome-p-gnaeus-ogulnius]
+  summary: "With his brother Gnaeus, tribune in 300 BC and author of the Lex Ogulnia, which opened the colleges of pontiffs and augurs to plebeians; as curule aediles in 296 BC the brothers set up the bronze statue of the she-wolf and the twins by the Ficus Ruminalis."
+  confidence: medium
+- id: rome-p-gnaeus-ogulnius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gnaeus Ogulnius Gallus
+  displayName: Gnaeus Ogulnius
+  disambiguation: tribune 300 BC
+  nameParts: { praenomen: Gnaeus, nomen: Ogulnius, cognomen: Gallus }
+  gender: male
+  roles: [tribune, reformer]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -300, end: -300, colleague: rome-p-quintus-ogulnius }
+  family:
+    siblings: [rome-p-quintus-ogulnius]
+  summary: "With his brother Quintus, tribune in 300 BC and author of the Lex Ogulnia, which raised the pontiffs to eight and the augurs to nine, the new places going to plebeians."
+  confidence: medium
+- id: rome-p-quintus-hortensius
+  lane: rome
+  tier: D
+  importance: 2
+  name: Quintus Hortensius
+  disambiguation: dictator 287 BC
+  gender: male
+  roles: [dictator, reformer]
+  offices:
+  - { office: dictator, lane: rome, start: -287, end: -287 }
+  summary: "Plebeian dictator appointed during the last secession of the plebs, to the Janiculum, in 287 BC; his law made the resolutions of the plebeian assembly binding on all citizens, ending the Conflict of the Orders."
+  confidence: medium

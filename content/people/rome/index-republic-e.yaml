@@ -1,0 +1,37 @@
+description: Tier D records for the era entry on the Early and Middle Republic and the entry on how the Republic worked, writer group e.
+records:
+- id: rome-p-appius-claudius-caudex
+  lane: rome
+  tier: D
+  importance: 2
+  name: Appius Claudius Caudex
+  disambiguation: consul 264 BC
+  nameParts: { praenomen: Appius, nomen: Claudius, cognomen: Caudex }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -264, end: -264 }
+  summary: Consul in 264 BC who led the first Roman army across the Strait of Messina to help the Mamertines of Messana, beginning the First Punic War. According to Polybius (1.11–12) he fought both the Syracusans and the Carthaginians around Messana.
+  confidence: medium
+- id: rome-p-livius-andronicus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Lucius Livius Andronicus
+  displayName: Livius Andronicus
+  born: { year: -284, approx: true }
+  died: { year: -204, approx: true }
+  gender: male
+  roles: [poet, writer, slave-freedman]
+  summary: A Greek, probably from Tarentum, who came to Rome as a slave, was freed and became the first Latin poet. He staged the first Latin play, adapted from Greek, at the Roman Games of 240 BC and translated Homer's Odyssey into Latin verse.
+  confidence: medium
+- id: rome-p-claudius-quadrigarius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Quintus Claudius Quadrigarius
+  displayName: Claudius Quadrigarius
+  gender: male
+  roles: [historian]
+  summary: Roman annalist of the early 1st century BC whose history, in at least 23 books, began with the Gallic sack and ran to his own time. Livy used it; it survives only in fragments.
+  confidence: medium

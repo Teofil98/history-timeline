@@ -1,0 +1,548 @@
+description: Tier D records for the Latin War, the Samnite Wars and Appius Claudius Caecus (c. 343–270 BC), writer group c.
+records:
+# ---------- the Latin War ----------
+- id: rome-p-titus-manlius-the-younger
+  lane: rome
+  tier: D
+  importance: 1
+  name: Titus Manlius
+  disambiguation: son of Titus Manlius Torquatus, executed 340 BC
+  nameParts: { praenomen: Titus, nomen: Manlius }
+  died: { year: -340 }
+  gender: male
+  roles: [soldier]
+  family:
+    father: rome-p-titus-manlius-torquatus
+  summary: "Son of the consul Titus Manlius Torquatus. In 340 BC, before the battle of Veseris, he accepted a challenge from the Tusculan Geminus Maecius and killed him, against his father's orders; his father had him executed for breaking discipline (Livy 8.7)."
+  confidence: low
+- id: rome-p-geminus-maecius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Geminus Maecius
+  altNames: [Geminus Metius]
+  gender: male
+  roles: [soldier]
+  died: { year: -340 }
+  summary: "A noble of Tusculum who commanded Latin cavalry in 340 BC and was killed in single combat by the younger Titus Manlius (Livy 8.7)."
+  confidence: low
+- id: rome-p-lucius-annius-setia
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Annius
+  altNames: [Lucius Annius of Setia, Annius of Setia]
+  disambiguation: Latin leader, 340 BC
+  gender: male
+  roles: [diplomat, foreign-general]
+  summary: "One of the two 'praetors' of the Latins in 340 BC, from the Latin colony of Setia. Livy (8.4–6) has him demand one consulship and half the Senate for the Latins; leaving the Capitol in anger, he fell down the temple steps and was knocked senseless."
+  confidence: low
+- id: rome-p-lucius-numisius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Numisius
+  altNames: [Numisius of Circeii]
+  disambiguation: Latin general, 340 BC
+  gender: male
+  roles: [foreign-general]
+  summary: "One of the two 'praetors' of the Latins in 340 BC, from Circeii. After Veseris he raised a new army from Latium and the Volsci, which Titus Manlius Torquatus defeated at Trifanum (Livy 8.11)."
+  confidence: low
+- id: rome-p-marcus-valerius-pontifex
+  lane: rome
+  tier: D
+  importance: 1
+  name: Marcus Valerius
+  disambiguation: pontifex, 340 BC
+  nameParts: { praenomen: Marcus, nomen: Valerius }
+  gender: male
+  roles: [priest]
+  summary: "The state pontifex who, at the battle of Veseris in 340 BC, dictated to the consul Publius Decius Mus the words of his devotio (Livy 8.9)."
+  confidence: low
+- id: rome-p-aemilius-mamercinus-339
+  lane: rome
+  tier: D
+  importance: 1
+  name: Tiberius Aemilius Mamercinus
+  disambiguation: consul 339 BC
+  nameParts: { praenomen: Tiberius, nomen: Aemilius, cognomen: Mamercinus }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -339, end: -339, colleague: rome-p-quintus-publilius-philo }
+  summary: "Consul in 339 BC. He besieged Pedum but left to claim a triumph before taking it; refused by the Senate, he attacked the patricians before the people and named his colleague Publilius Philo dictator (Livy 8.12)."
+  confidence: medium
+- id: rome-p-lucius-furius-camillus-338
+  lane: rome
+  tier: D
+  importance: 2
+  name: Lucius Furius Camillus
+  disambiguation: consul 338 and 325 BC
+  nameParts: { praenomen: Lucius, nomen: Furius, cognomen: Camillus }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -338, end: -338, colleague: rome-p-gaius-maenius }
+  - { office: consul, lane: rome, start: -325, end: -325, iteration: 2 }
+  summary: "Probably a grandson of the great Marcus Furius Camillus. As consul in 338 BC he took Pedum and completed the conquest of Latium; Livy gives him the speech that led the Senate to settle each Latin city separately. He was honoured with an equestrian statue in the Forum."
+  confidence: medium
+- id: rome-p-gaius-maenius
+  lane: rome
+  tier: D
+  importance: 2
+  name: Gaius Maenius
+  disambiguation: consul 338 BC
+  nameParts: { praenomen: Gaius, nomen: Maenius }
+  gender: male
+  roles: [consul, general, censor]
+  offices:
+  - { office: consul, lane: rome, start: -338, end: -338, colleague: rome-p-lucius-furius-camillus-338 }
+  - { office: dictator, lane: rome, start: -320, end: -320 }
+  - { office: dictator, lane: rome, start: -314, end: -314, iteration: 2 }
+  - { office: censor, lane: rome, start: -318, end: -318 }
+  summary: "Plebeian consul of 338 BC who defeated the Latins and Volscians at the river Astura. The beaks of the captured ships of Antium were fixed to the speakers' platform, which became the Rostra, and a column in the Forum honoured him."
+  confidence: medium
+- id: rome-p-lucius-fulvius-curvus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Fulvius Curvus
+  disambiguation: consul 322 BC
+  nameParts: { praenomen: Lucius, nomen: Fulvius, cognomen: Curvus }
+  gender: male
+  roles: [consul]
+  offices:
+  - { office: consul, lane: rome, start: -322, end: -322 }
+  summary: "According to Pliny the Elder (Natural History 7.136), a leader of rebel Tusculum who went over to Rome and became Roman consul in 322 BC; the first known Roman consul from a recently incorporated Latin town."
+  confidence: low
+
+# ---------- the First and Second Samnite Wars ----------
+- id: rome-p-cornelius-cossus-343
+  lane: rome
+  tier: D
+  importance: 1
+  name: Aulus Cornelius Cossus Arvina
+  disambiguation: consul 343 and 332 BC
+  nameParts: { praenomen: Aulus, nomen: Cornelius, cognomen: Cossus, agnomen: Arvina }
+  gender: male
+  roles: [consul, dictator, general]
+  offices:
+  - { office: consul, lane: rome, start: -343, end: -343, colleague: rome-p-valerius-corvus }
+  - { office: consul, lane: rome, start: -332, end: -332, iteration: 2 }
+  - { office: dictator, lane: rome, start: -322, end: -322 }
+  summary: "Consul in 343 BC; in the First Samnite War his army was trapped in a valley near Saticula and saved by the military tribune Publius Decius Mus (Livy 7.34–36)."
+  confidence: low
+- id: rome-p-veturius-calvinus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Titus Veturius Calvinus
+  disambiguation: consul 334 and 321 BC
+  nameParts: { praenomen: Titus, nomen: Veturius, cognomen: Calvinus }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -334, end: -334, colleague: rome-p-spurius-postumius-albinus }
+  - { office: consul, lane: rome, start: -321, end: -321, iteration: 2, colleague: rome-p-spurius-postumius-albinus }
+  summary: "One of the two consuls trapped by the Samnites at the Caudine Forks in 321 BC; he passed under the yoke with his army and swore to the peace, and in Livy's account was handed back to the Samnites the next year."
+  confidence: medium
+- id: rome-p-spurius-postumius-albinus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Spurius Postumius Albinus
+  disambiguation: consul 334 and 321 BC
+  nameParts: { praenomen: Spurius, nomen: Postumius, cognomen: Albinus }
+  gender: male
+  roles: [consul, censor, general]
+  offices:
+  - { office: consul, lane: rome, start: -334, end: -334, colleague: rome-p-veturius-calvinus }
+  - { office: censor, lane: rome, start: -332, end: -332 }
+  - { office: consul, lane: rome, start: -321, end: -321, iteration: 2, colleague: rome-p-veturius-calvinus }
+  summary: "Consul at the Caudine Forks in 321 BC. Livy (9.8–11) has him propose that the Senate repudiate the peace and surrender him and the other guarantors to the Samnites, and then strike the fetial priest to give Rome a new cause for war; Pontius refused to accept him."
+  confidence: medium
+- id: rome-p-herennius-pontius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Herennius Pontius
+  gender: male
+  roles: [foreign-ruler]
+  family:
+    children: [rome-p-gaius-pontius]
+  summary: "Father of the Samnite general Gaius Pontius, famous for wisdom. Livy (9.3) has him advise his son at the Caudine Forks either to release the Romans with honour or to kill them all; Cicero says he had met the philosopher Archytas of Tarentum."
+  confidence: low
+- id: rome-p-brutulus-papius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Brutulus Papius
+  died: { year: -322 }
+  gender: male
+  roles: [foreign-general]
+  summary: "A Samnite noble blamed by his people for breaking the truce with Rome in 322 BC. He killed himself before he could be handed over, and the Samnites surrendered his body and property to Rome (Livy 8.39)."
+  confidence: low
+- id: rome-p-aulius-cerretanus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Quintus Aulius Cerretanus
+  disambiguation: consul 323 and 319 BC
+  nameParts: { praenomen: Quintus, nomen: Aulius, cognomen: Cerretanus }
+  died: { year: -315 }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -323, end: -323 }
+  - { office: consul, lane: rome, start: -319, end: -319, iteration: 2 }
+  summary: "Twice consul; as master of horse to the dictator Fabius Rullianus in 315 BC he was killed fighting the Samnites, either near Saticula or, in some of Livy's sources, at Lautulae (Livy 9.22–23)."
+  confidence: medium
+- id: rome-p-postumius-megellus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Lucius Postumius Megellus
+  disambiguation: consul 305, 294 and 291 BC
+  nameParts: { praenomen: Lucius, nomen: Postumius, cognomen: Megellus }
+  gender: male
+  roles: [consul, general, diplomat]
+  offices:
+  - { office: consul, lane: rome, start: -305, end: -305, colleague: rome-p-minucius-augurinus }
+  - { office: consul, lane: rome, start: -294, end: -294, iteration: 2 }
+  - { office: consul, lane: rome, start: -291, end: -291, iteration: 3 }
+  summary: "Consul three times. He shared in the capture of Bovianum in 305 BC, commanded one of the reserve armies in 295 and took Venusia in 291, but was condemned that year for using his soldiers to work his own estate. As envoy to Tarentum in 282 he was insulted, an incident that led to the war with Pyrrhus."
+  confidence: medium
+- id: rome-p-minucius-augurinus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Tiberius Minucius Augurinus
+  disambiguation: consul 305 BC
+  nameParts: { praenomen: Tiberius, nomen: Minucius, cognomen: Augurinus }
+  died: { year: -305, approx: true }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -305, end: -305, colleague: rome-p-postumius-megellus }
+  summary: "Consul in 305 BC who fought the Samnites near Bovianum. Some of Livy's sources (9.44) say he died of his wounds and that his replacement, Marcus Fulvius, took Bovianum."
+  confidence: medium
+- id: rome-p-statius-gellius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Statius Gellius
+  gender: male
+  roles: [foreign-general]
+  summary: "Samnite general captured by the Romans near Bovianum in 305 BC, shortly before the end of the Second Samnite War (Livy 9.44)."
+  confidence: medium
+- id: rome-p-plautius-venox
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Plautius Venox
+  altNames: [Gaius Plautius]
+  disambiguation: censor 312 BC
+  nameParts: { praenomen: Gaius, nomen: Plautius, cognomen: Venox }
+  gender: male
+  roles: [censor]
+  offices:
+  - { office: censor, lane: rome, start: -312, end: -311, colleague: rome-p-appius-claudius-caecus }
+  summary: "Colleague of Appius Claudius Caecus in the censorship of 312 BC. Frontinus says he received the cognomen Venox for finding the springs of the Aqua Appia; he resigned when the legal eighteen months ran out, leaving Appius in office alone. Diodorus calls him Lucius Plautius."
+  confidence: medium
+- id: rome-p-sempronius-sophus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Publius Sempronius Sophus
+  disambiguation: consul 304 BC
+  nameParts: { praenomen: Publius, nomen: Sempronius, cognomen: Sophus }
+  gender: male
+  roles: [tribune, consul, censor]
+  offices:
+  - { office: tribune-of-the-plebs, lane: rome, start: -310, end: -310 }
+  - { office: consul, lane: rome, start: -304, end: -304 }
+  - { office: censor, lane: rome, start: -300, end: -300 }
+  summary: "As tribune of the plebs in 310 BC he tried to force Appius Claudius to give up the censorship and ordered his arrest, but was blocked by three colleagues (Livy 9.33–34). Consul in 304, when the Samnites made peace, censor in 300 and one of the first plebeian pontiffs."
+  confidence: medium
+- id: rome-p-volumnius-flamma
+  lane: rome
+  tier: D
+  importance: 2
+  name: Lucius Volumnius Flamma Violens
+  altNames: [Lucius Volumnius, Lucius Volumnius Flamma]
+  disambiguation: consul 307 and 296 BC
+  nameParts: { praenomen: Lucius, nomen: Volumnius, cognomen: Flamma }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -307, end: -307, colleague: rome-p-appius-claudius-caecus }
+  - { office: consul, lane: rome, start: -296, end: -296, iteration: 2, colleague: rome-p-appius-claudius-caecus }
+  summary: "Plebeian colleague of Appius Claudius Caecus in both his consulships (307 and 296 BC). He fought successfully in the south in 307 and in Etruria and Samnium in 296, and as proconsul in 295 defeated the Samnites at Mount Tifernus."
+  confidence: medium
+- id: rome-p-gnaeus-fulvius-298
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gnaeus Fulvius Maximus Centumalus
+  altNames: [Gnaeus Fulvius]
+  disambiguation: consul 298 BC
+  nameParts: { praenomen: Gnaeus, nomen: Fulvius, cognomen: Maximus, agnomen: Centumalus }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -298, end: -298 }
+  - { office: dictator, lane: rome, start: -263, end: -263 }
+  summary: "Consul in 298 BC, when he took Bovianum and Aufidena in Samnium. As propraetor in 295 he ravaged the territory of Clusium and Perusia, drawing the Etruscans away from Sentinum, and defeated them in battle."
+  confidence: medium
+
+# ---------- the Third Samnite War ----------
+- id: rome-p-marcus-livius-pontifex
+  lane: rome
+  tier: D
+  importance: 1
+  name: Marcus Livius Denter
+  altNames: [Marcus Livius]
+  disambiguation: consul 302 BC, pontifex
+  nameParts: { praenomen: Marcus, nomen: Livius, cognomen: Denter }
+  gender: male
+  roles: [consul, priest]
+  offices:
+  - { office: consul, lane: rome, start: -302, end: -302 }
+  summary: "Consul in 302 BC and pontifex. At Sentinum in 295 BC he dictated to Publius Decius Mus the words of his devotio and, given command of Decius' troops, rallied the left wing (Livy 10.28–29)."
+  confidence: medium
+- id: rome-p-marcius-rutilus-censorinus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Marcius Rutilus Censorinus
+  altNames: [Gaius Marcius Rutilus]
+  disambiguation: consul 310 BC, censor 294 and 265 BC
+  nameParts: { praenomen: Gaius, nomen: Marcius, cognomen: Rutilus, agnomen: Censorinus }
+  gender: male
+  roles: [consul, censor, general]
+  offices:
+  - { office: consul, lane: rome, start: -310, end: -310, colleague: rome-p-fabius-rullianus }
+  - { office: censor, lane: rome, start: -294, end: -294 }
+  - { office: censor, lane: rome, start: -265, end: -265, iteration: 2 }
+  summary: "Consul in 310 BC and probably the 'Gaius Marcius' who brought reserves to the Roman left at Sentinum in 295. The only man to be censor twice, he was said to have then passed a law forbidding a second censorship, which earned him the name Censorinus."
+  confidence: low
+- id: rome-p-papirius-cursor-293
+  lane: rome
+  tier: D
+  importance: 2
+  name: Lucius Papirius Cursor
+  disambiguation: consul 293 and 272 BC (the son)
+  nameParts: { praenomen: Lucius, nomen: Papirius, cognomen: Cursor }
+  gender: male
+  roles: [consul, censor, general]
+  family:
+    father: rome-p-papirius-cursor
+  offices:
+  - { office: consul, lane: rome, start: -293, end: -293, colleague: rome-p-carvilius-maximus }
+  - { office: consul, lane: rome, start: -272, end: -272, iteration: 2, colleague: rome-p-carvilius-maximus }
+  - { office: censor, lane: rome, start: -272, end: -272, colleague: rome-p-curius-dentatus }
+  summary: "Son of the great general of the Second Samnite War. As consul in 293 BC he destroyed the Samnite 'linen legion' at Aquilonia, put all the spoils into the treasury and dedicated the temple of Quirinus vowed by his father, where Pliny says the first sundial in Rome was set up. Consul again in 272, when Tarentum surrendered, and censor with Manius Curius Dentatus."
+  confidence: medium
+- id: rome-p-carvilius-maximus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Spurius Carvilius Maximus
+  disambiguation: consul 293 and 272 BC
+  nameParts: { praenomen: Spurius, nomen: Carvilius, cognomen: Maximus }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -293, end: -293, colleague: rome-p-papirius-cursor-293 }
+  - { office: consul, lane: rome, start: -272, end: -272, iteration: 2, colleague: rome-p-papirius-cursor-293 }
+  summary: "Plebeian consul of 293 BC who took Cominium while his colleague won at Aquilonia, then fought in Etruria. From the spoils he built a temple of Fors Fortuna and, Pliny says, a colossal bronze Jupiter on the Capitol made from Samnite armour."
+  confidence: medium
+- id: rome-p-fabius-gurges
+  lane: rome
+  tier: D
+  importance: 2
+  name: Quintus Fabius Maximus Gurges
+  altNames: [Quintus Fabius Gurges, Fabius Gurges]
+  disambiguation: consul 292 and 276 BC
+  nameParts: { praenomen: Quintus, nomen: Fabius, cognomen: Maximus, agnomen: Gurges }
+  gender: male
+  roles: [consul, general]
+  family:
+    father: rome-p-fabius-rullianus
+  offices:
+  - { office: consul, lane: rome, start: -292, end: -292 }
+  - { office: consul, lane: rome, start: -276, end: -276, iteration: 2 }
+  summary: "Son of Fabius Rullianus. As consul in 292 BC he was defeated by the Samnites, but won the next battle with his aged father serving as his legate, and led the Samnite general Gaius Pontius in his triumph (Livy, Periocha 11)."
+  confidence: medium
+- id: rome-p-cornelius-rufinus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Publius Cornelius Rufinus
+  disambiguation: consul 290 and 277 BC
+  nameParts: { praenomen: Publius, nomen: Cornelius, cognomen: Rufinus }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -290, end: -290, colleague: rome-p-curius-dentatus }
+  - { office: consul, lane: rome, start: -277, end: -277, iteration: 2 }
+  summary: "Colleague of Manius Curius Dentatus in 290 BC, the last year of the Third Samnite War, and consul again in 277 against the Samnites and the Greeks of the south. In 275 the censors expelled him from the Senate for owning ten pounds of silver plate, a famous example of old Roman austerity."
+  confidence: medium
+- id: rome-p-caecilius-metellus-denter
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Caecilius Metellus Denter
+  disambiguation: consul 284 BC
+  nameParts: { praenomen: Lucius, nomen: Caecilius, cognomen: Metellus, agnomen: Denter }
+  died: { year: -283, approx: true }
+  gender: male
+  roles: [consul, praetor, general]
+  offices:
+  - { office: consul, lane: rome, start: -284, end: -284 }
+  summary: "Consul in 284 BC. In command against the Senonian Gauls besieging Arretium, he was defeated and killed with many of his men; Polybius (2.19) calls him the praetor Lucius. Manius Curius Dentatus took his place."
+  confidence: medium
+- id: rome-p-fulvius-flaccus-264
+  lane: rome
+  tier: D
+  importance: 1
+  name: Marcus Fulvius Flaccus
+  disambiguation: consul 264 BC
+  nameParts: { praenomen: Marcus, nomen: Fulvius, cognomen: Flaccus }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -264, end: -264 }
+  summary: "Appointed with Manius Curius Dentatus in 270 BC to complete the Anio Vetus aqueduct; when Curius died a few days later he finished it alone (Frontinus, On Aqueducts 6). As consul in 264 BC he captured the Etruscan city of Volsinii."
+  confidence: medium
+- id: rome-p-hostilius-mancinus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Hostilius Mancinus
+  disambiguation: consul 137 BC
+  nameParts: { praenomen: Gaius, nomen: Hostilius, cognomen: Mancinus }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -137, end: -137 }
+  summary: "Consul in 137 BC whose army, trapped by the Numantines in Spain, was saved by a treaty negotiated by his quaestor Tiberius Gracchus. The Senate repudiated it and handed Mancinus over naked to the Numantines, who refused to accept him, a case that shaped the later telling of the Caudine Forks."
+  confidence: high
+
+# ---------- Appius Claudius Caecus: family, and later writers ----------
+- id: rome-p-tiberius-claudius-nero-son-of-caecus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Tiberius Claudius Nero
+  disambiguation: son of Appius Claudius Caecus
+  nameParts: { praenomen: Tiberius, nomen: Claudius, cognomen: Nero }
+  gender: male
+  roles: [senator]
+  family:
+    father: rome-p-appius-claudius-caecus
+  summary: "A son of Appius Claudius Caecus and, according to Suetonius (Tiberius 3), the founder of the Claudii Nerones, the branch from which the emperor Tiberius descended on his father's side."
+  confidence: medium
+- id: rome-p-publius-claudius-pulcher
+  lane: rome
+  tier: D
+  importance: 2
+  name: Publius Claudius Pulcher
+  disambiguation: consul 249 BC
+  nameParts: { praenomen: Publius, nomen: Claudius, cognomen: Pulcher }
+  gender: male
+  roles: [consul, general, admiral]
+  family:
+    father: rome-p-appius-claudius-caecus
+    siblings: [rome-p-claudia-daughter-of-caecus, rome-p-tiberius-claudius-nero-son-of-caecus]
+  offices:
+  - { office: consul, lane: rome, start: -249, end: -249 }
+  summary: "Son of Appius Claudius Caecus. As consul in 249 BC, in the First Punic War, he attacked the Carthaginian fleet at Drepana and lost most of his ships. When the sacred chickens refused to eat before the battle he had them thrown into the sea, saying 'let them drink'; he was later tried and fined."
+  confidence: high
+- id: rome-p-claudia-daughter-of-caecus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Claudia
+  disambiguation: daughter of Appius Claudius Caecus, fined 246 BC
+  gender: female
+  roles: [noblewoman]
+  family:
+    father: rome-p-appius-claudius-caecus
+    siblings: [rome-p-publius-claudius-pulcher]
+  summary: "Daughter of Appius Claudius Caecus. In 246 BC, held up by the crowd on her way home from the games, she wished aloud that her brother Publius would come back to life and lose another fleet to thin out the people; the plebeian aediles had her fined (Aulus Gellius 10.6; Suetonius, Tiberius 2)."
+  confidence: high
+- id: rome-p-tiberius
+  lane: rome
+  tier: D
+  importance: 5
+  name: Tiberius Julius Caesar Augustus
+  displayName: Tiberius
+  altNames: [Tiberius Claudius Nero, Tiberius Caesar]
+  disambiguation: emperor AD 14–37
+  born: { year: -42, month: 11, day: 16 }
+  died: { year: 37, month: 3, day: 16 }
+  gender: male
+  roles: [ruler]
+  summary: "Second Roman emperor (AD 14–37), stepson and adopted son of Augustus. By birth a Claudius Nero, he descended on both sides from Appius Claudius Caecus (Suetonius, Tiberius 3). A full entry is planned for the Principate."
+  confidence: high
+- id: rome-p-frontinus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Sextus Julius Frontinus
+  displayName: Frontinus
+  born: { year: 40, approx: true }
+  died: { year: 103, approx: true }
+  gender: male
+  roles: [writer, governor, consul]
+  summary: "Senator, governor of Britain (c. AD 74–77) and, from 97, curator of Rome's water supply. His treatise On the Aqueducts of the City of Rome gives the history and measurements of each aqueduct, beginning with the Aqua Appia of Appius Claudius Caecus."
+  confidence: high
+- id: rome-p-sextus-pomponius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Sextus Pomponius
+  displayName: Pomponius
+  floruit: { start: 130, end: 170 }
+  gender: male
+  roles: [jurist, writer]
+  summary: "Roman jurist of the 2nd century AD. A long extract from his handbook (Enchiridion), preserved in Justinian's Digest (1.2.2), is the main ancient history of Roman law and jurists; it credits Appius Claudius Caecus with legal writings and with the collection published by Gnaeus Flavius."
+  confidence: high
+- id: rome-p-suetonius
+  lane: rome
+  tier: D
+  importance: 3
+  name: Gaius Suetonius Tranquillus
+  displayName: Suetonius
+  born: { year: 69, approx: true }
+  died: { year: 122, approx: true }
+  gender: male
+  roles: [writer, historian]
+  summary: "Biographer and imperial secretary under Trajan and Hadrian, author of the Lives of the Caesars. His Life of Tiberius opens with a history of the Claudian family from Appius Claudius Caecus on."
+  confidence: high
+- id: rome-p-appian
+  lane: rome
+  tier: D
+  importance: 2
+  name: Appian of Alexandria
+  displayName: Appian
+  altNames: [Appianus]
+  floruit: { start: 140, end: 165 }
+  gender: male
+  roles: [historian, writer]
+  summary: "Greek historian from Alexandria who wrote a Roman History arranged by peoples and wars in the mid-2nd century AD. For the Samnite Wars only fragments of his Samnite History survive, including an account of the Caudine Forks."
+  confidence: high
+- id: rome-p-cassius-dio
+  lane: rome
+  tier: D
+  importance: 3
+  name: Lucius Cassius Dio
+  displayName: Cassius Dio
+  altNames: [Dio Cassius]
+  born: { year: 155, approx: true }
+  died: { year: 235, approx: true }
+  gender: male
+  roles: [historian, senator, consul]
+  summary: "Greek-speaking Roman senator and twice consul who wrote a Roman History in 80 books from the beginnings to AD 229. For the early and middle Republic it survives only in fragments and in the Byzantine summary by Zonaras."
+  confidence: high

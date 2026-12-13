@@ -1,0 +1,282 @@
+# Places for the Pyrrhic War and the early Roman economy (writer group d).
+# Coordinates: Pleiades representative points (pleiades: id), rounded to four decimals.
+
+# ---------- southern Italy ----------
+- id: tarentum
+  name: Tarentum
+  altNames: [Taras, Taranto]
+  kind: city
+  lane: rome
+  location: { lon: 17.233, lat: 40.4738, confidence: high }
+  pleiades: "442810"
+  description: "The richest Greek city of southern Italy, a Spartan colony on the gulf that bears its name (modern Taranto). Its quarrel with Rome in 282 BC brought Pyrrhus to Italy; it surrendered to Rome in 272 BC."
+  marker: siege-tarentum-272bc
+  source: "Pleiades 442810 (Taras/Tarentum)"
+- id: thurii
+  name: Thurii
+  altNames: [Thourioi, Sybaris, Copia]
+  kind: city
+  lane: rome
+  location: { lon: 16.4943, lat: 39.7174, confidence: high }
+  pleiades: "452457"
+  description: "Greek city on the Gulf of Taranto, founded in 444/443 BC near the site of Sybaris. Its appeal to Rome against the Lucanians and the Roman garrison placed there in 282 BC led to the war with Tarentum."
+  source: "Pleiades 452457 (Sybaris/Thurii/Copia)"
+- id: heraclea-lucania
+  name: Heraclea (Lucania)
+  altNames: [Herakleia, Heraclea]
+  kind: city
+  lane: rome
+  location: { lon: 16.6704, lat: 40.2197, confidence: high }
+  pleiades: "452333"
+  description: "Greek city on the Gulf of Taranto (modern Policoro), founded by Tarentum and Thurii in 433/432 BC. Pyrrhus defeated the Romans near it in 280 BC."
+  source: "Pleiades 452333 (Heraclea)"
+- id: siris
+  name: Siris (river)
+  altNames: [Sinni]
+  kind: river
+  lane: rome
+  location: { lon: 16.342, lat: 40.141, confidence: medium }
+  pleiades: "452451"
+  description: "River of Lucania (the modern Sinni) flowing into the Gulf of Taranto near Heraclea; the Romans forced its crossing at the start of the battle of Heraclea in 280 BC."
+  source: "Pleiades 452451 (Siris/Semnus)"
+- id: pandosia-lucania
+  name: Pandosia (Lucania)
+  altNames: [Pandosia]
+  kind: town
+  lane: rome
+  location: { lon: 16.5575, lat: 40.2444, confidence: medium }
+  pleiades: "442709"
+  description: "Small town inland from Heraclea; Plutarch says Pyrrhus camped between it and Heraclea before the battle of 280 BC."
+  source: "Pleiades 442709 (Pandosia)"
+- id: croton
+  name: Croton
+  altNames: [Kroton, Crotone]
+  kind: city
+  lane: rome
+  location: { lon: 17.128, lat: 39.0812, confidence: high }
+  pleiades: "452317"
+  description: "Achaean Greek city on the coast of Bruttium (modern Crotone), near the Lacinian promontory that an old treaty is said to have barred to Roman ships. It took a Roman garrison in the 280s and was recovered by Rome in 277 BC."
+  source: "Pleiades 452317 (Croto(n))"
+- id: locri
+  name: Locri
+  altNames: [Locri Epizephyrii, Lokroi Epizephyrioi]
+  kind: city
+  lane: rome
+  location: { lon: 16.2443, lat: 38.2263, confidence: high }
+  pleiades: "452369"
+  description: "Greek city on the east coast of Bruttium, famous for its sanctuary of Persephone, whose treasury Pyrrhus plundered in 276 BC. Bronze tablets from its temple of Zeus record loans to a king, probably Pyrrhus."
+  source: "Pleiades 452369 (Lokroi Epizephyrioi)"
+- id: rhegium
+  name: Rhegium
+  altNames: [Rhegion, Regium, Reggio Calabria]
+  kind: city
+  lane: rome
+  location: { lon: 15.6439, lat: 38.1093, confidence: high }
+  pleiades: "452416"
+  description: "Greek city on the Strait of Messina (modern Reggio Calabria). The Campanian legion Rome stationed there in 280 BC seized it; Rome retook it in 270 BC."
+  marker: siege-rhegium-270bc
+  source: "Pleiades 452416 (Rhegion/Regium)"
+- id: ausculum
+  name: Ausculum
+  altNames: [Asculum, Asculum Satrianum, Ascoli Satriano]
+  kind: town
+  lane: rome
+  location: { lon: 15.5625, lat: 41.2071, confidence: high }
+  pleiades: "442487"
+  description: "Town of the Daunians in northern Apulia (modern Ascoli Satriano), not to be confused with Asculum in Picenum. Pyrrhus fought the Romans nearby in 279 BC."
+  source: "Pleiades 442487 (Ausculum)"
+- id: arpi
+  name: Arpi
+  altNames: [Argyrippa, Argos Hippium]
+  kind: town
+  lane: rome
+  location: { lon: 15.5554, lat: 41.4757, confidence: high }
+  pleiades: "442476"
+  description: "Leading Daunian city of northern Apulia, near modern Foggia, and an ally of Rome; its troops sacked Pyrrhus' camp during the battle of Asculum in 279 BC."
+  source: "Pleiades 442476 (Argos Hippium/Arpi/Argyripa)"
+- id: paestum
+  name: Paestum
+  altNames: [Poseidonia]
+  kind: town
+  lane: rome
+  location: { lon: 15.0051, lat: 40.4208, confidence: high }
+  pleiades: "442733"
+  description: "Greek city on the coast south of Salerno, later held by the Lucanians, where Rome founded a Latin colony in 273 BC; its Doric temples still stand."
+  source: "Pleiades 442733 (Poseidonia/Paestum)"
+- id: lucania
+  name: Lucania
+  kind: region
+  lane: rome
+  location: { lon: 16.0, lat: 40.4, confidence: low }
+  pleiades: "442639"
+  description: "Mountainous region of southern Italy between Campania and Bruttium, home of the Oscan-speaking Lucanians, who fought against Rome as allies of Pyrrhus."
+  source: "Pleiades 442639 (Lucania); point set by hand in the interior (Pleiades' representative point lies offshore)"
+- id: apulia
+  name: Apulia
+  altNames: [Daunia, Puglia]
+  kind: region
+  lane: rome
+  location: { lon: 16.1736, lat: 41.1197, confidence: low }
+  pleiades: "442469"
+  description: "Region of south-eastern Italy along the Adriatic, whose northern part (Daunia) was largely allied with Rome from the Samnite Wars; the battle of Asculum was fought there in 279 BC."
+  source: "Pleiades 442469 (Apulia)"
+- id: bruttium
+  name: Bruttium
+  altNames: [Bruttii, Calabria]
+  kind: region
+  lane: rome
+  location: { lon: 16.3839, lat: 38.96, confidence: low }
+  pleiades: "452275"
+  description: "The toe of Italy (modern Calabria), inland country of the Bruttians, who fought Rome with Pyrrhus and afterwards surrendered half of the Sila forest."
+  source: "Pleiades 452275 (Bruttii)"
+- id: picenum
+  name: Picenum
+  kind: region
+  lane: rome
+  location: { lon: 13.5081, lat: 43.3313, confidence: low }
+  pleiades: "413253"
+  description: "Region on the central Adriatic coast, home of the Picentes, allies of Rome until their revolt was crushed in 269–268 BC."
+  source: "Pleiades 413253 (Picenum)"
+- id: ariminum
+  name: Ariminum
+  altNames: [Rimini]
+  kind: town
+  lane: rome
+  location: { lon: 12.5632, lat: 44.059, confidence: high }
+  pleiades: "393379"
+  description: "Latin colony founded in 268 BC on the Adriatic at the edge of the Po plain (modern Rimini), Rome's northern outpost against the Gauls."
+  source: "Pleiades 393379 (Ariminum)"
+- id: cosa
+  name: Cosa
+  altNames: [Ansedonia]
+  kind: town
+  lane: rome
+  location: { lon: 11.2885, lat: 42.4113, confidence: high }
+  pleiades: "413107"
+  description: "Latin colony founded in 273 BC on a hill above the coast of Etruria (near modern Ansedonia); its excavated grid of streets and forum is a model of a Roman colony."
+  source: "Pleiades 413107 (Cosa)"
+- id: volsinii
+  name: Volsinii
+  altNames: [Velzna, Orvieto]
+  kind: city
+  lane: rome
+  location: { lon: 12.1116, lat: 42.7164, confidence: medium }
+  pleiades: "413373"
+  description: "Etruscan city (Velzna, probably at Orvieto), destroyed by Rome in 264 BC after a revolt of its lower classes; its people were moved to a new town by Lake Bolsena."
+  source: "Pleiades 413373 (Velzna/Volsinii Veteres)"
+- id: laurentum
+  name: Laurentum
+  kind: town
+  lane: rome
+  description: "Ancient Latin town on the coast south of Ostia, named in the first treaty between Rome and Carthage. Its exact site is uncertain."
+  source: "Polybius 3.22; no Pleiades location"
+
+# ---------- Sicily, Carthage and the Greek East ----------
+- id: sicily
+  name: Sicily
+  altNames: [Sicilia]
+  kind: island
+  lane: rome
+  location: { lon: 14.0465, lat: 37.5925, confidence: high }
+  pleiades: "462492"
+  description: "The large island off the toe of Italy, divided in the 3rd century BC between Greek cities led by Syracuse and the Carthaginian west; Pyrrhus fought there in 278–276 BC, and Rome's war for it began in 264 BC."
+  source: "Pleiades 462492 (Sicilia)"
+- id: syracuse
+  name: Syracuse
+  altNames: [Syrakousai, Syracusae]
+  kind: city
+  lane: rome
+  location: { lon: 15.2833, lat: 37.0701, confidence: high }
+  pleiades: "462503"
+  description: "The greatest Greek city of Sicily, a Corinthian colony on the east coast. It invited Pyrrhus in 278 BC and was ruled by Hiero II from about 270 BC."
+  source: "Pleiades 462503 (Syracusae/Syrakousai)"
+- id: messana
+  name: Messana
+  altNames: [Zancle, Messina]
+  kind: city
+  lane: rome
+  location: { lon: 15.5566, lat: 38.1923, confidence: high }
+  pleiades: "462538"
+  description: "Greek city on the Sicilian side of the strait (modern Messina), seized around 288 BC by Campanian mercenaries, the Mamertines, whose appeal to Rome in 264 BC began the First Punic War."
+  source: "Pleiades 462538 (Zancle/Messana)"
+- id: eryx
+  name: Eryx
+  altNames: [Erice]
+  kind: town
+  lane: rome
+  location: { lon: 12.5836, lat: 38.0365, confidence: high }
+  pleiades: "462201"
+  description: "Mountain town in western Sicily (modern Erice) with a famous sanctuary of Aphrodite; a Carthaginian stronghold stormed by Pyrrhus in 277 BC."
+  marker: siege-eryx-277bc
+  source: "Pleiades 462201 (Eryx)"
+- id: panormus
+  name: Panormus
+  altNames: [Panormos, Palermo]
+  kind: city
+  lane: rome
+  location: { lon: 13.3524, lat: 38.1112, confidence: high }
+  pleiades: "462410"
+  description: "Phoenician port on the north coast of Sicily (modern Palermo), the main Carthaginian base on the island; Pyrrhus took it in 277 BC."
+  source: "Pleiades 462410 (Pan(h)ormus)"
+- id: lilybaeum
+  name: Lilybaeum
+  altNames: [Marsala]
+  kind: city
+  lane: rome
+  location: { lon: 12.4297, lat: 37.8028, confidence: high }
+  pleiades: "462281"
+  description: "Carthaginian fortress-port at the western tip of Sicily (modern Marsala), which Pyrrhus besieged in vain for two months in 277 BC."
+  marker: siege-lilybaeum-277bc
+  source: "Pleiades 462281 (Lilybaeum)"
+- id: carthage
+  name: Carthage
+  altNames: [Carthago, Qart-hadasht]
+  kind: city
+  lane: rome
+  location: { lon: 10.3231, lat: 36.8531, confidence: high }
+  pleiades: "314921"
+  description: "Phoenician city on the coast of modern Tunisia, the leading power of the western Mediterranean. It made treaties with Rome from 509 BC, allied with it against Pyrrhus, and fought it in the Punic Wars from 264 BC."
+  source: "Pleiades 314921 (Carthago)"
+- id: sardinia
+  name: Sardinia
+  kind: island
+  lane: rome
+  location: { lon: 8.9556, lat: 40.0786, confidence: high }
+  pleiades: "472014"
+  description: "Large island west of Italy, under Carthaginian control from the 6th century BC; the treaty of 348 BC closed it to Roman traders, and Rome seized it in 238 BC."
+  source: "Pleiades 472014 (Sardinia)"
+- id: epirus
+  name: Epirus
+  altNames: [Epeiros]
+  kind: region
+  lane: rome
+  location: { lon: 20.7139, lat: 39.6855, confidence: medium }
+  pleiades: "530871"
+  description: "Mountainous region of north-western Greece and southern Albania, home of the Molossians and other tribes united under the kings of the Aeacid house, of whom Pyrrhus was the most famous."
+  source: "Pleiades 530871 (Epirus)"
+- id: macedonia
+  name: Macedonia
+  altNames: [Macedon]
+  kind: region
+  lane: rome
+  location: { lon: 22.4921, lat: 40.9691, confidence: medium }
+  pleiades: "491656"
+  description: "The kingdom of Philip II and Alexander the Great in northern Greece; after Alexander his successors fought for it, Pyrrhus among them (288–285 and 274–272 BC)."
+  source: "Pleiades 491656 (Macedonia)"
+- id: argos
+  name: Argos
+  kind: city
+  lane: rome
+  location: { lon: 22.7204, lat: 37.6309, confidence: high }
+  pleiades: "570106"
+  description: "Ancient city of the north-eastern Peloponnese, where Pyrrhus was killed in street fighting in 272 BC."
+  source: "Pleiades 570106 (Argos)"
+- id: alexandria
+  name: Alexandria
+  altNames: [Alexandreia]
+  kind: city
+  lane: rome
+  location: { lon: 29.9098, lat: 31.2014, confidence: high }
+  pleiades: "727070"
+  description: "Capital of Ptolemaic Egypt on the Mediterranean coast, founded by Alexander the Great in 331 BC; Rome sent its first embassy there in 273 BC."
+  source: "Pleiades 727070 (Alexandria)"

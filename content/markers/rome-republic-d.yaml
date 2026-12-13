@@ -1,0 +1,103 @@
+# Markers for the Pyrrhic War (writer group d). Coordinates from Pleiades where an id is given.
+# Dates are Varronian years; the sources give no months or days for these battles.
+- id: battle-heraclea-280bc
+  type: battle
+  title: Battle of Heraclea
+  lane: rome
+  date: { year: -280 }
+  location: { lon: 16.62, lat: 40.18, confidence: medium, note: "Placed on the lower Siris (Sinni) between Heraclea (Policoro) and Pandosia, where Plutarch puts the armies; the exact field is not known." }
+  sides: [Rome, Pyrrhus of Epirus and Tarentum]
+  commanders: { Rome: [rome-p-publius-valerius-laevinus], Epirus: [greece-p-pyrrhus] }
+  strength: { Rome: "Not recorded; modern estimates c. 25,000–35,000", Epirus: "20,000 infantry, 3,000 cavalry, 2,500 archers and slingers and 20 elephants shipped from Epirus (Plutarch), with Tarentine troops" }
+  outcome: "Victory for Pyrrhus, decided by his elephants and Thessalian cavalry; heavy losses on both sides (Hieronymus: 7,000 Romans and under 4,000 of Pyrrhus' men; Dionysius: about 15,000 and 13,000)."
+  entry: rome-battle-heraclea
+  source: "Plutarch, Pyrrhus 16–17; Dionysius 19.9–19.12; Pleiades 452333 (Heraclea), 452451 (Siris)"
+  tags: [warfare]
+- id: battle-asculum-279bc
+  type: battle
+  title: Battle of Asculum
+  lane: rome
+  date: { year: -279 }
+  location: { lon: 15.6, lat: 41.23, confidence: low, pleiades: "442487", note: "Near Ausculum (Ascoli Satriano) in northern Apulia, by a river that is perhaps the Carapelle; the field is not identified. Plutarch's source gives two days of fighting, Dionysius one." }
+  sides: [Rome, Pyrrhus of Epirus with Tarentum, the Samnites, Lucanians and Bruttians]
+  commanders: { Rome: [rome-p-sulpicius-saverrio, rome-p-decius-mus-279], Epirus: [greece-p-pyrrhus] }
+  strength: { Rome: "Four legions with allies; over 70,000 infantry and 8,000 cavalry in Dionysius (inflated); modern estimates c. 35,000–40,000", Epirus: "70,000 infantry and 19 elephants in Dionysius (inflated); modern estimates c. 35,000–40,000" }
+  outcome: "Pyrrhus drove the Romans back to their camp but suffered heavy losses: the original 'Pyrrhic victory' (Roman tradition claimed a draw or a win)."
+  duration: "One day (Dionysius) or two (Plutarch, after Hieronymus)"
+  entry: rome-battle-asculum
+  source: "Plutarch, Pyrrhus 21; Dionysius 20.1–20.3; Zonaras 8.5; Pleiades 442487 (Ausculum)"
+  tags: [warfare]
+- id: siege-eryx-277bc
+  type: siege
+  title: Pyrrhus storms Eryx
+  lane: rome
+  date: { year: -277, approx: true }
+  location: { lon: 12.5836, lat: 38.0365, confidence: high, pleiades: "462201" }
+  sides: [Pyrrhus and the Sicilian Greeks, Carthage]
+  commanders: { Epirus: [greece-p-pyrrhus] }
+  outcome: "Pyrrhus took the Carthaginian stronghold by assault, leading the attack in person."
+  entry: rome-pyrrhic-war
+  source: "Plutarch, Pyrrhus 22; Diodorus 22.10; Pleiades 462201 (Eryx)"
+  tags: [warfare]
+- id: siege-lilybaeum-277bc
+  type: siege
+  title: Pyrrhus' siege of Lilybaeum
+  lane: rome
+  date: { year: -277, approx: true }
+  location: { lon: 12.4297, lat: 37.8028, confidence: high, pleiades: "462281" }
+  sides: [Pyrrhus and the Sicilian Greeks, Carthage]
+  commanders: { Epirus: [greece-p-pyrrhus] }
+  duration: "Two months (Diodorus)"
+  outcome: "Failure: the city, supplied by sea, held out and Pyrrhus abandoned the siege; it was the turning point of his Sicilian campaign."
+  entry: rome-pyrrhic-war
+  source: "Diodorus 22.10; Pleiades 462281 (Lilybaeum)"
+  tags: [warfare]
+- id: battle-strait-of-messina-276bc
+  type: battle
+  title: Sea battle in the Strait of Messina
+  lane: rome
+  date: { year: -276 }
+  location: { lon: 15.62, lat: 38.17, confidence: low, note: "Plutarch says only that the Carthaginians attacked Pyrrhus' fleet as he crossed the strait back to Italy." }
+  sides: [Pyrrhus, Carthage]
+  commanders: { Epirus: [greece-p-pyrrhus] }
+  outcome: "Carthaginian victory; Pyrrhus lost many ships but reached Italy."
+  entry: rome-pyrrhic-war
+  source: "Plutarch, Pyrrhus 24"
+  tags: [warfare]
+- id: battle-beneventum-275bc
+  type: battle
+  title: Battle of Beneventum
+  lane: rome
+  date: { year: -275 }
+  location: { lon: 14.8, lat: 41.12, confidence: low, pleiades: "432721", note: "Plutarch places the battle near Beneventum (then Maleventum); Florus and Orosius speak of the 'Arusinian plains', which both put in Lucania. Placed by Beneventum." }
+  sides: [Rome, Pyrrhus of Epirus and his Italian allies]
+  commanders: { Rome: [rome-p-curius-dentatus], Epirus: [greece-p-pyrrhus] }
+  strength: { Rome: "One consular army, perhaps c. 20,000", Epirus: "Part of an army of c. 20,000 infantry and 3,000 cavalry (Plutarch); Orosius' 80,000 is impossible" }
+  outcome: "Pyrrhus' night attack failed and his elephants were turned back on his own lines; he withdrew to Tarentum and left Italy. A Roman victory in tradition; perhaps a limited one."
+  entry: rome-battle-beneventum
+  source: "Plutarch, Pyrrhus 25; Dionysius 20.10–20.12; Orosius 4.2; Pleiades 432721 (Beneventum/Maleventum)"
+  tags: [warfare]
+- id: siege-tarentum-272bc
+  type: siege
+  title: Surrender of Tarentum
+  lane: rome
+  date: { year: -272 }
+  location: { lon: 17.233, lat: 40.4738, confidence: high, pleiades: "442810" }
+  sides: [Rome, Tarentum and Pyrrhus' garrison under Milo]
+  commanders: { Rome: [rome-p-papirius-cursor-293], Epirus: [greece-p-milo] }
+  outcome: "Milo surrendered the citadel; Tarentum became a Roman ally, gave up its ships and arms and lost its walls."
+  entry: rome-pyrrhic-war
+  source: "Livy, Periochae 14–15; Zonaras 8.6; Pleiades 442810 (Taras/Tarentum)"
+  tags: [warfare]
+- id: siege-rhegium-270bc
+  type: siege
+  title: Recapture of Rhegium
+  lane: rome
+  date: { year: -270 }
+  location: { lon: 15.6439, lat: 38.1093, confidence: high, pleiades: "452416" }
+  sides: [Rome (with Hiero of Syracuse), the mutinous Campanian legion]
+  commanders: { Rome: [rome-p-genucius-clepsina] }
+  outcome: "The city was stormed; the surviving mutineers (300 in Polybius, 4,500 in Dionysius) were executed at Rome and the city returned to its citizens."
+  entry: rome-pyrrhic-war
+  source: "Polybius 1.7; Dionysius 20.16; Livy, Periochae 15; Pleiades 452416 (Rhegion/Regium)"
+  tags: [warfare]

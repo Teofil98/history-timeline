@@ -1,0 +1,105 @@
+# Places for the early Republic (509–c. 287 BC), writer group a: the founding of the Republic,
+# Lake Regillus and the Conflict of the Orders. Coordinates are Pleiades representative points
+# (pleiades: id) unless the source line says otherwise.
+
+# ---------- the city of Rome ----------
+- id: pons-sublicius
+  name: Sublician Bridge
+  altNames: [Pons Sublicius]
+  kind: building
+  lane: rome
+  location: { lon: 12.4787, lat: 41.8874, confidence: low }
+  pleiades: "286808786"
+  description: "Rome's oldest bridge over the Tiber, built of wood without iron and credited to Ancus Marcius; Horatius Cocles held it against Porsenna's army. It crossed near the Forum Boarium, but its exact line is disputed."
+  source: "Pleiades 286808786 (Pons Sublicius). Pleiades' representative point is misplaced far from Rome, so the point given is approximate, just downstream of the Tiber Island by the Forum Boarium."
+- id: temple-of-castor
+  name: Temple of Castor and Pollux
+  altNames: [Aedes Castoris, Temple of the Dioscuri]
+  kind: building
+  lane: rome
+  location: { lon: 12.4856, lat: 41.8917, confidence: high }
+  pleiades: "157276290"
+  description: "Temple at the south-east corner of the Forum, vowed by the dictator Aulus Postumius at Lake Regillus and dedicated by his son in 484 BC. The three standing columns belong to a rebuilding under Tiberius."
+  source: "Pleiades 157276290 (Temple of Castor and Pollux, Rome)"
+- id: lacus-iuturnae
+  name: Spring of Juturna
+  altNames: [Lacus Iuturnae, Fountain of Juturna]
+  kind: site
+  lane: rome
+  location: { lon: 12.4860, lat: 41.8916, confidence: high }
+  pleiades: "707467453"
+  description: "A sacred spring and basin in the Forum beside the temple of Castor, where legend said the Dioscuri watered their horses after announcing the victory at Lake Regillus."
+  source: "Pleiades 707467453 (Lacus Iuturnae)"
+- id: temple-of-ceres
+  name: Temple of Ceres, Liber and Libera
+  altNames: [Aedes Cereris, Aedes Ceres Liber Liberaque]
+  kind: building
+  lane: rome
+  location: { lon: 12.4833, lat: 41.8833, confidence: low }
+  pleiades: "581361483"
+  description: "Temple vowed at Lake Regillus and dedicated in 493 BC, near the Circus Maximus at the foot of the Aventine. It became the religious centre of the plebs: the plebeian aediles kept their archive here, and the goods of those who violated a tribune were forfeit to Ceres. The site has not been found."
+  source: "Pleiades 581361483 (Aedes Ceres Liber Liberaque)"
+
+# ---------- around Rome ----------
+- id: mons-sacer
+  name: Sacred Mount
+  altNames: [Mons Sacer]
+  kind: hill
+  lane: rome
+  location: { lon: 12.5345, lat: 41.9333, confidence: medium }
+  pleiades: "423029"
+  description: "A low hill across the Anio, about three Roman miles north-east of the city, where by the usual tradition the plebs withdrew in the first secession of 494 BC and swore to protect their tribunes."
+  source: "Pleiades 423029 (Sacer Mons)"
+- id: fortuna-muliebris
+  name: Shrine of Fortuna Muliebris
+  altNames: [Temple of Fortuna Muliebris]
+  kind: building
+  lane: rome
+  location: { lon: 12.5558, lat: 41.8437, confidence: low }
+  pleiades: "422926"
+  description: "A sanctuary of 'Women's Fortune' at the fourth milestone of the Via Latina, said to mark the place where Coriolanus' mother and wife turned him back from Rome."
+  source: "Pleiades 422926 (Fortuna Muliebris, T.)"
+- id: mount-algidus
+  name: Mount Algidus
+  altNames: [Algidus, Monte Artemisio]
+  kind: mountain
+  lane: rome
+  location: { lon: 12.7694, lat: 41.7231, confidence: medium }
+  pleiades: "422830"
+  description: "The eastern rim of the Alban Hills, commanding the pass from the Aequian hills into Latium. In the 5th century BC it was the usual battleground between Rome and the Aequi."
+  source: "Pleiades 422830 (Algidus mons)"
+- id: corioli
+  name: Corioli
+  kind: town
+  lane: rome
+  pleiades: "438723"
+  description: "A town of Latium, held by the Volsci in the early 5th century BC, whose capture in 493 BC gave Gnaeus Marcius the name Coriolanus. Its site is unknown."
+  source: "Pleiades 438723 (Corioli; location unknown)"
+
+# ---------- peoples ----------
+- id: volsci
+  name: Volsci
+  altNames: [Volscians]
+  kind: people
+  lane: rome
+  location: { lon: 13.1751, lat: 41.4599, confidence: low }
+  pleiades: "433208"
+  description: "An Oscan-speaking people of the hills and coast of southern Latium. In the 5th century BC they overran much of the Latin plain and were, with the Aequi, Rome's chief enemies."
+  source: "Pleiades 433208 (Volsci)"
+- id: hernici
+  name: Hernici
+  altNames: [Hernicans]
+  kind: people
+  lane: rome
+  location: { lon: 13.1751, lat: 41.7408, confidence: low }
+  pleiades: "422944"
+  description: "An Italic people of the Sacco valley between the Volsci and the Aequi, allied to Rome and the Latins by a treaty traditionally dated to 486 BC."
+  source: "Pleiades 422944 (Hernici)"
+- id: aequi
+  name: Aequi
+  altNames: [Aequians]
+  kind: people
+  lane: rome
+  location: { lon: 13.0, lat: 42.05, confidence: low }
+  description: "A hill people of the upper Anio valley, east of Latium, who raided the Latin plain through the Algidus pass for most of the 5th century BC."
+  source: "Approximate centre of their territory around the upper Anio (Carsioli, Sublaqueum); Pleiades has no place for the people as a whole"

@@ -224,3 +224,91 @@
   term: Roman road (via)
   language: latin
   definition: "A paved or gravelled road built by the state, usually named after the magistrate who built it. The Via Appia (312 BC) was the first major one."
+- id: spolia-opima
+  term: spolia opima
+  language: latin
+  definition: "\"Rich spoils\": the armour a Roman commander stripped from an enemy commander he had killed in single combat, dedicated to Jupiter Feretrius on the Capitol. Romans recognized only three such dedications: by Romulus, Aulus Cornelius Cossus and Marcus Claudius Marcellus."
+- id: evocatio
+  term: evocatio
+  language: latin
+  definition: "A ritual in which a Roman commander called on the protecting deity of an enemy city to leave it, promising a new temple in Rome. The best-known case is Juno Regina of Veii in 396 BC."
+- id: stipendium
+  term: stipendium
+  language: latin
+  definition: "Soldiers' pay from public funds, introduced according to tradition during the siege of Veii (406 BC). The word was later also used for the fixed tribute paid by some provinces."
+- id: tributum
+  term: tributum
+  language: latin
+  definition: "A direct levy on citizens in proportion to their registered property, raised to pay the army. It was in principle repayable from booty, and was no longer collected from Roman citizens after 167 BC."
+- id: dies-religiosus
+  term: ill-omened day (dies religiosus)
+  language: latin
+  definition: "A day on which no public business, sacrifice or battle should be begun, such as the anniversary of the defeat at the Allia (18 July, the dies Alliensis)."
+- id: nobiles
+  term: nobility (nobiles) and new men (novi homines)
+  language: latin
+  definition: "From the late 4th century BC the nobiles were the families, patrician or plebeian, with a consul among their ancestors. A \"new man\" (novus homo) was the first of his family to reach the consulship, like Cato the Elder or Cicero."
+- id: auctoritas
+  term: auctoritas
+  language: latin
+  definition: "Authority based on prestige rather than legal power. The Senate's advice carried weight through its auctoritas, and leading men were measured by theirs."
+- id: auctoritas-patrum
+  term: auctoritas patrum
+  language: latin
+  definition: "The approval of the patrician senators needed to validate decisions of the assemblies. The Publilian law of 339 BC required it to be given in advance, which made it a formality."
+- id: princeps-senatus
+  term: princeps senatus
+  language: latin
+  definition: "The senator placed first on the list by the censors, usually a senior patrician ex-censor, who was asked for his opinion first in debate."
+- id: contio
+  term: contio
+  language: latin
+  definition: "A public meeting called by a magistrate or tribune to address the people. Speeches were made and proposals explained, but no vote was taken."
+- id: prorogation
+  term: prorogation (prorogatio)
+  language: latin
+  definition: "The extension of a magistrate's command beyond his year of office, so that he acted \"in place of a consul\" (pro consule). First recorded for Quintus Publilius Philo in 326 BC."
+- id: iugerum
+  term: iugerum
+  language: latin
+  definition: "The Roman unit of land area, about a quarter of a hectare (roughly two-thirds of an acre). Early allotments to colonists were often of two to seven iugera."
+- id: gens
+  term: clan (gens)
+  language: latin
+  definition: "A Roman clan: the families sharing a family name (nomen), such as the Cornelii or Fabii, and claiming a common ancestor. Gentes were patrician or plebeian."
+- id: proletarii
+  term: proletarii
+  language: latin
+  definition: "Citizens with property below the minimum for the lowest census class, counted only by their children (proles). They were normally exempt from legionary service until the late Republic."
+- id: manubiae
+  term: manubiae
+  language: latin
+  definition: "The share of the spoils of war at a victorious general's disposal, often spent on temples, games or other public works."
+- id: didrachm
+  term: didrachm
+  language: latin
+  definition: "A silver coin of two drachms. Rome's first silver coins, struck around 300 BC or a little later, were didrachms of about 7.3 g on the standard of the Greek cities of Campania."
+- id: denarius
+  term: denarius
+  language: latin
+  definition: "The standard Roman silver coin, introduced around 211 BC during the Second Punic War, originally of about 4.5 g and worth ten asses (sixteen from about 141 BC)."
+- id: foedus
+  term: treaty (foedus)
+  language: latin
+  definition: "A formal treaty, sworn with religious ritual by the fetial priests, such as the treaty with the Latins of 493 BC (foedus Cassianum). Most of Rome's Italian allies were bound to it by a foedus."
+- id: sponsio
+  term: sponsio
+  language: latin
+  definition: "A solemn personal guarantee sworn by magistrates and officers. The peace after the Caudine Forks (321 BC) was a sponsio, which let the Senate argue that it bound only the men who had sworn it, not the Roman people."
+- id: deditio
+  term: surrender (deditio)
+  language: latin
+  definition: "The unconditional surrender of a people, its land and its gods to Rome, after which Rome decided their fate and was expected to protect them."
+- id: meddix-tuticus
+  term: meddix tuticus
+  language: other
+  definition: "The chief annual magistrate of an Oscan-speaking community, such as Capua or the Samnite peoples."
+- id: elogium
+  term: elogium
+  language: latin
+  definition: "An honorific inscription summarising a man's offices and deeds, placed on a tomb or under a statue; the elogia of the Scipios and of Appius Claudius Caecus are examples."

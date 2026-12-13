@@ -1,0 +1,141 @@
+# Markers for the Latin War, the Samnite Wars and Appius Claudius Caecus (writer group c).
+# Coordinates from Pleiades where an id is given. Dates are Varronian (probably a few years too
+# high before 300 BC because of the "dictator years").
+- id: city-capua
+  type: city
+  title: Capua
+  lane: rome
+  start: { year: -600, approx: true }
+  location: { lon: 14.2502, lat: 41.0861, confidence: high, pleiades: "432754" }
+  entry: rome-samnite-wars
+  source: "Pleiades 432754 (Capua)"
+  tags: [urbanization, diplomacy]
+- id: battle-mount-gaurus-343bc
+  type: battle
+  title: Battle of Mount Gaurus
+  lane: rome
+  date: { year: -343 }
+  location: { lon: 14.1096, lat: 40.8447, confidence: low, pleiades: "432861", note: "Placed on Mount Gaurus (Monte Barbaro) near Cumae, as Livy says. The First Samnite War's battles are poorly attested and this one may be exaggerated." }
+  sides: [Rome, Samnites]
+  commanders: { Rome: [rome-p-valerius-corvus] }
+  outcome: "Roman victory (Livy 7.32–33)."
+  entry: rome-samnite-wars
+  source: "Livy 7.32–7.33; Pleiades 432861 (Gaurus mons)"
+  tags: [warfare]
+- id: battle-veseris-340bc
+  type: battle
+  title: Battle of Veseris (Vesuvius)
+  lane: rome
+  date: { year: -340 }
+  location: { lon: 14.40, lat: 40.86, confidence: low, note: "Livy places the battle 'not far from the foot of Mount Vesuvius, where the road led to Veseris'; Veseris is unlocated (Pleiades 438875). Marked approximately at the north-western foot of Vesuvius. Diodorus puts the Roman victory near Suessa instead." }
+  sides: [Rome and the Samnites, Latins and Campanians]
+  commanders: { Rome: [rome-p-titus-manlius-torquatus, rome-p-decius-mus-340] }
+  strength: { Rome: "About four legions of 5,000 infantry and 300 cavalry, and as many Latin-style troops on the other side (Livy 8.8; conventional figures)" }
+  outcome: "Roman victory; Decius devoted himself and was killed; the Latins fled to Minturnae."
+  entry: rome-latin-war
+  source: "Livy 8.8–8.10; Pleiades 433189 (Vesuvius) and 438875 (Veseris, unlocated)"
+  tags: [warfare, religion]
+- id: battle-trifanum-340bc
+  type: battle
+  title: Battle of Trifanum
+  lane: rome
+  date: { year: -340 }
+  location: { lon: 13.80, lat: 41.20, confidence: low, note: "Livy: 'between Sinuessa and Minturnae'. Trifanum is unlocated (Pleiades 438857); marked between the two towns near the mouth of the Liris." }
+  sides: [Rome, Latins and Volscians]
+  commanders: { Rome: [rome-p-titus-manlius-torquatus], Latins: [rome-p-lucius-numisius] }
+  outcome: "Roman victory; the Latins and then the Campanians surrendered."
+  entry: rome-latin-war
+  source: "Livy 8.11; Pleiades 438857 (Trifanum, unlocated)"
+  tags: [warfare]
+- id: battle-pedum-338bc
+  type: battle
+  title: Battle and capture of Pedum
+  lane: rome
+  date: { year: -338 }
+  location: { lon: 12.7953, lat: 41.8811, confidence: low, pleiades: "438803", note: "The site of Pedum, between Tibur and Praeneste, is not securely identified. In the same year Gaius Maenius won a second battle at the river Astura." }
+  sides: [Rome, "Tibur, Praeneste and Pedum"]
+  commanders: { Rome: [rome-p-lucius-furius-camillus-338] }
+  outcome: "Roman victory; Pedum was taken by storm the same day, and the remaining Latin towns surrendered."
+  entry: rome-latin-war
+  source: "Livy 8.13; Pleiades 438803 (Pedum)"
+  tags: [warfare]
+- id: battle-caudine-forks-321bc
+  type: battle
+  title: The Caudine Forks
+  lane: rome
+  date: { year: -321 }
+  location: { lon: 14.5382, lat: 41.0314, confidence: low, pleiades: "432856", note: "Placed at the Barrington Atlas point for the Furculae Caudinae near Arpaia. The site is debated: the narrow valley between Arienzo and Arpaia (the most widely accepted), the wider plain between Arpaia and Montesarchio (Caudium), and other valleys such as the Isclero gorge near Moiano have been proposed." }
+  sides: [Rome, Samnites]
+  commanders: { Rome: [rome-p-veturius-calvinus, rome-p-spurius-postumius-albinus], Samnites: [rome-p-gaius-pontius] }
+  strength: { Rome: "Both consular armies (no reliable figure)" }
+  outcome: "The Roman army surrendered without a battle and passed under the yoke; 600 cavalrymen were given as hostages."
+  entry: rome-battle-caudine-forks
+  source: "Livy 9.1–9.6; Pleiades 432856 (Furculae Caudinae)"
+  tags: [warfare, diplomacy]
+- id: battle-lautulae-315bc
+  type: battle
+  title: Battle of Lautulae
+  lane: rome
+  date: { year: -315 }
+  location: { lon: 13.264, lat: 41.324, confidence: medium, pleiades: "432903", note: "The pass above Tarracina between the mountains and the sea." }
+  sides: [Rome, Samnites]
+  commanders: { Rome: [rome-p-fabius-rullianus, rome-p-aulius-cerretanus] }
+  outcome: "Samnite victory (Diodorus 19.72); Livy (9.23) reports it as indecisive or a defeat in which the master of horse Quintus Aulius was killed."
+  entry: rome-samnite-wars
+  source: "Livy 9.23; Diodorus 19.72; Pleiades 432903 (Lautulae)"
+  tags: [warfare]
+- id: siege-bovianum-305bc
+  type: siege
+  title: Capture of Bovianum
+  lane: rome
+  date: { year: -305 }
+  location: { lon: 14.4739, lat: 41.4867, confidence: medium, pleiades: "432725" }
+  sides: [Rome, Samnites]
+  commanders: { Rome: [rome-p-postumius-megellus, rome-p-minucius-augurinus], Samnites: [rome-p-statius-gellius] }
+  outcome: "After Roman victories near Tifernum and Bovianum the town was taken; the Samnite general Statius Gellius was captured, and the Samnites sued for peace the next year."
+  entry: rome-samnite-wars
+  source: "Livy 9.44; Pleiades 432725 (Bovianum)"
+  tags: [warfare]
+- id: battle-sentinum-295bc
+  type: battle
+  title: Battle of Sentinum
+  lane: rome
+  date: { year: -295 }
+  location: { lon: 12.856, lat: 43.427, confidence: medium, pleiades: "413312", note: "Livy: 'in the territory of Sentinum', the Roman camp four miles from the enemy. Marked at Sentinum (Sassoferrato); the exact battlefield is unknown." }
+  sides: [Rome and allies, Samnites and Senonian Gauls]
+  commanders: { Rome: [rome-p-fabius-rullianus, rome-p-decius-mus-295], Samnites: [rome-p-gellius-egnatius] }
+  strength: { Rome: "Four legions, Roman and 1,000 Campanian cavalry and a larger allied contingent (Livy 10.25–27)" }
+  outcome: "Roman victory; Decius devoted himself and was killed; Gellius Egnatius fell. Livy: 25,000 enemy dead and 8,000 captured, 8,700 Roman dead; Duris of Samos: 100,000 enemy dead."
+  entry: rome-battle-sentinum
+  source: "Livy 10.27–10.30; Polybius 2.19; Diodorus 21.6; Pleiades 413312 (Sentinum)"
+  tags: [warfare, religion]
+- id: battle-aquilonia-293bc
+  type: battle
+  title: Battle of Aquilonia
+  lane: rome
+  date: { year: -293 }
+  location: { lon: 14.63, lat: 41.57, confidence: low, note: "The Samnite Aquilonia is unlocated (Pleiades 438681). Marked approximately in Pentrian Samnium; the hill fort of Monte Vairano near Campobasso is one proposed site; the Hirpinian Aquilonia (Lacedonia), further south, is another." }
+  sides: [Rome, Samnites]
+  commanders: { Rome: [rome-p-papirius-cursor-293, rome-p-carvilius-maximus] }
+  strength: { Samnites: "Livy: the 'linen legion' of 16,000 sworn men and over 20,000 others (10.38)" }
+  outcome: "Roman victory; Livy gives 20,340 Samnite dead and 3,870 captured; Aquilonia and Cominium were taken and burned."
+  entry: rome-samnite-wars
+  source: "Livy 10.38–10.44; Pleiades 438681 (Aquilonia, unlocated)"
+  tags: [warfare, religion]
+- id: route-via-appia
+  type: route
+  title: Via Appia (Rome to Capua)
+  lane: rome
+  start: { year: -312 }
+  waypoints:
+    - { coord: [12.491, 41.884], label: "Rome, Porta Capena" }
+    - { coord: [12.6733, 41.7214], label: "Aricia" }
+    - { coord: [13.2489, 41.2912], label: "Tarracina" }
+    - { coord: [13.4279, 41.3574], label: "Fundi" }
+    - { coord: [13.6035, 41.256], label: "Formiae" }
+    - { coord: [13.7684, 41.2422], label: "Minturnae" }
+    - { coord: [13.8448, 41.1523], label: "Sinuessa" }
+    - { coord: [14.2502, 41.0861], label: "Capua" }
+  entry: rome-appius-claudius-caecus
+  source: "Frontinus, On Aqueducts 5; Livy 9.29; Diodorus 20.36; town coordinates from Pleiades"
+  tags: [building-architecture, warfare]

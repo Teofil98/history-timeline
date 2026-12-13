@@ -1,0 +1,72 @@
+# Markers for the wars with Veii and the Gallic sack (writer group b).
+# Coordinates from Pleiades where an id is given. Early-Republican dates are Varronian.
+- id: battle-cremera-477bc
+  type: battle
+  title: Disaster of the Fabii at the Cremera
+  lane: rome
+  date: { year: -477, dating: traditional }
+  location: { lon: 12.3868, lat: 42.0639, confidence: low, pleiades: "422912", note: "Placed on the Cremera stream near Veii. The site of the Fabian fort and of the ambush is unknown; Livy dates the disaster to 18 July (the day of the Allia), Ovid to 13 February." }
+  sides: [Rome (the Fabian clan and its clients), Veii]
+  commanders: { Rome: [rome-p-kaeso-fabius-vibulanus] }
+  strength: { Rome: "306 Fabii (Livy, Dionysius); about 4,000 with clients and friends (Dionysius)" }
+  outcome: "The Fabii were ambushed and killed; the fort on the Cremera fell."
+  entry: rome-wars-with-veii
+  source: "Livy 2.48–2.50; Dionysius 9.15–9.22; Pleiades 422912 (Cremera)"
+  tags: [warfare]
+- id: battle-fidenae-437bc
+  type: battle
+  title: Battle of Fidenae (death of Lars Tolumnius)
+  lane: rome
+  date: { year: -437, dating: traditional }
+  location: { lon: 12.5154, lat: 41.9821, confidence: low, pleiades: "422923", note: "Livy puts the battle in the plain below Fidenae, near the confluence of the Anio and the Tiber; placed at Fidenae. Livy's date is disputed: Augustus read an inscription implying that Cossus was consul (428 BC)." }
+  sides: [Rome, Veii, Fidenae and the Faliscans]
+  commanders: { Rome: [rome-p-mamercus-aemilius-mamercinus, rome-p-aulus-cornelius-cossus], Veii: [rome-p-lars-tolumnius] }
+  outcome: "Roman victory; Cossus killed Lars Tolumnius and dedicated the spolia opima."
+  entry: rome-wars-with-veii
+  source: "Livy 4.17–4.20; Pleiades 422923 (Fidenae)"
+  tags: [warfare]
+- id: siege-veii-396bc
+  type: siege
+  title: Siege of Veii
+  lane: rome
+  date: { year: -396, dating: traditional }
+  start: { year: -406, dating: traditional }
+  end: { year: -396, dating: traditional }
+  location: { lon: 12.3905, lat: 42.0213, confidence: high, pleiades: "423116", note: "The site of Veii is certain. The ten-year length and the tunnel into the citadel are traditional and may be modelled on the siege of Troy." }
+  sides: [Rome, Veii (with Capena and Falerii)]
+  commanders: { Rome: [rome-p-camillus] }
+  duration: "Ten years (406–396 BC, traditional)"
+  outcome: "Veii was taken and sacked; its people were sold and its territory annexed."
+  entry: rome-siege-of-veii
+  source: "Livy 4.58–5.22; Diodorus 14.93; Pleiades 423116 (Veii)"
+  tags: [warfare]
+- id: battle-allia-390bc
+  type: battle
+  title: Battle of the Allia
+  lane: rome
+  date: { year: -390, month: 7, day: 18, dating: traditional, display: "18 July 390 BC (Varronian; 387/386 BC in Greek reckoning)" }
+  location: { lon: 12.5440, lat: 42.0263, confidence: low, pleiades: "438670", note: "Livy puts the battle where the Allia joins the Tiber, about 11 miles north of Rome, on the left bank; Diodorus has the Romans cross the Tiber and fight on the right bank. The stream itself is not securely identified." }
+  sides: [Rome, Senones (Gauls)]
+  commanders: { Rome: [rome-p-quintus-sulpicius-longus, rome-p-quintus-fabius-ambustus], Gauls: [rome-p-brennus] }
+  strength: { Rome: "24,000 in the main line (Diodorus); 'no fewer than 40,000' (Plutarch)", Gauls: "over 70,000 (Diodorus); both figures are unreliable" }
+  outcome: "Rout of the Roman army; most survivors fled to Veii. Rome was occupied soon after."
+  entry: rome-battle-allia
+  source: "Livy 5.37–5.38; Diodorus 14.114–14.115; Plutarch, Camillus 18; Pleiades 438670 (Allia)"
+  tags: [warfare]
+- id: monument-portonaccio-temple
+  type: monument
+  title: Portonaccio temple, Veii
+  start: { year: -510, approx: true }
+  location: { lon: 12.3906, lat: 42.0214, confidence: high, pleiades: "486020305" }
+  entry: rome-wars-with-veii
+  source: "Pleiades 486020305 (Portonaccio sanctuary at Veii)"
+  tags: [religion, art-literature]
+- id: monument-servian-wall
+  type: monument
+  title: The 'Servian' city wall
+  lane: rome
+  start: { year: -378 }
+  location: { lon: 12.4949, lat: 41.8970, confidence: medium, pleiades: "103808101", note: "Representative point; the wall ran for about 11 km round the seven hills. Stretches survive by Termini station and on the Aventine." }
+  entry: rome-gallic-sack
+  source: "Livy 6.32.1; Pleiades 103808101 (Murus Servii Tullii)"
+  tags: [building-architecture, warfare]

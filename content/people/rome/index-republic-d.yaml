@@ -1,0 +1,471 @@
+description: Tier D records for the Pyrrhic War and the early Roman economy (c. 326–264 BC), writer group d, including Greek, Egyptian and Carthaginian figures of the war and the later historians who tell it.
+records:
+# ---------- Roman magistrates and others of the Pyrrhic War ----------
+- id: rome-p-aemilius-barbula
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Aemilius Barbula
+  disambiguation: consul 281 BC
+  nameParts: { praenomen: Lucius, nomen: Aemilius, cognomen: Barbula }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -281, end: -281 }
+  summary: Consul in 281 BC, when Rome declared war on Tarentum; he ravaged Tarentine territory and in 280 celebrated a triumph over the Tarentines, Samnites and Sallentini.
+  confidence: medium
+- id: rome-p-aemilius-papus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Quintus Aemilius Papus
+  disambiguation: consul 282 and 278 BC
+  nameParts: { praenomen: Quintus, nomen: Aemilius, cognomen: Papus }
+  gender: male
+  roles: [consul, censor]
+  offices:
+  - { office: consul, lane: rome, start: -282, end: -282, colleague: rome-p-fabricius }
+  - { office: consul, lane: rome, start: -278, end: -278, iteration: 2, colleague: rome-p-fabricius }
+  - { office: censor, lane: rome, start: -275, end: -275, colleague: rome-p-fabricius }
+  summary: Colleague of Gaius Fabricius in both his consulships (282 and 278 BC) and in the censorship of 275 BC; with Fabricius he warned Pyrrhus of the plot to poison him.
+  confidence: medium
+- id: rome-p-coruncanius
+  lane: rome
+  tier: D
+  importance: 2
+  name: Tiberius Coruncanius
+  disambiguation: consul 280 BC, first plebeian pontifex maximus
+  nameParts: { praenomen: Tiberius, nomen: Coruncanius }
+  gender: male
+  roles: [consul, general, priest, jurist]
+  offices:
+  - { office: consul, lane: rome, start: -280, end: -280, colleague: rome-p-publius-valerius-laevinus }
+  summary: A new man from Tusculum, consul in 280 BC, who fought in Etruria and brought his army back to cover Rome when Pyrrhus advanced after Heraclea. Later the first plebeian pontifex maximus (c. 254 BC), remembered as the first to give public instruction in law.
+  confidence: medium
+- id: rome-p-sulpicius-saverrio
+  lane: rome
+  tier: D
+  importance: 1
+  name: Publius Sulpicius Saverrio
+  disambiguation: consul 279 BC
+  nameParts: { praenomen: Publius, nomen: Sulpicius, cognomen: Saverrio }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -279, end: -279, colleague: rome-p-decius-mus-279 }
+  summary: Consul in 279 BC who commanded, with Publius Decius Mus, the Roman army defeated by Pyrrhus at Asculum.
+  confidence: medium
+- id: rome-p-cornelius-lentulus-caudinus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Cornelius Lentulus Caudinus
+  disambiguation: consul 275 BC
+  nameParts: { praenomen: Lucius, nomen: Cornelius, cognomen: Lentulus }
+  altNames: [Lucius Cornelius Lentulus]
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -275, end: -275 }
+  summary: Consul in 275 BC; while his colleague Manius Curius faced Pyrrhus near Beneventum, he operated in Lucania, and he triumphed over the Samnites and Lucanians.
+  confidence: medium
+- id: rome-p-genucius-clepsina
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Genucius Clepsina
+  disambiguation: consul 276 and 270 BC
+  nameParts: { praenomen: Gaius, nomen: Genucius, cognomen: Clepsina }
+  gender: male
+  roles: [consul, general]
+  offices:
+  - { office: consul, lane: rome, start: -276, end: -276 }
+  - { office: consul, lane: rome, start: -270, end: -270, iteration: 2 }
+  summary: Consul in 276 and 270 BC; in his second consulship he retook Rhegium from the mutinous Campanian legion, with help from Hiero of Syracuse, and sent the survivors to Rome for execution.
+  confidence: medium
+- id: rome-p-numerius-fabius-pictor
+  lane: rome
+  tier: D
+  importance: 1
+  name: Numerius Fabius Pictor
+  disambiguation: envoy to Egypt 273 BC, consul 266 BC
+  nameParts: { praenomen: Numerius, nomen: Fabius, cognomen: Pictor }
+  gender: male
+  roles: [consul, diplomat]
+  offices:
+  - { office: consul, lane: rome, start: -266, end: -266 }
+  summary: One of the three Roman envoys sent to Ptolemy II at Alexandria in 273 BC; consul in 266 BC.
+  confidence: medium
+- id: rome-p-gaius-fabius-pictor-cos269
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Fabius Pictor
+  disambiguation: consul 269 BC
+  nameParts: { praenomen: Gaius, nomen: Fabius, cognomen: Pictor }
+  gender: male
+  roles: [consul]
+  offices:
+  - { office: consul, lane: rome, start: -269, end: -269, colleague: rome-p-quintus-ogulnius }
+  summary: Consul in 269 BC with Quintus Ogulnius, the year in which, according to Pliny the Elder and the Periochae of Livy, the Romans first struck (or used) silver coin.
+  confidence: medium
+- id: rome-p-decius-vibellius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Decius Vibellius
+  altNames: [Decius Vibullius]
+  gender: male
+  roles: [soldier, rebel]
+  summary: Campanian commander of the legion that Rome stationed at Rhegium in 280 BC; his men massacred or expelled the citizens and seized the city. The tradition says he was later blinded by a doctor who tricked him; the legion was destroyed by Rome in 270 BC.
+  confidence: medium
+- id: rome-p-oblacus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Oblacus
+  altNames: [Oplax, Oblacus Volsinius]
+  gender: male
+  roles: [soldier]
+  summary: Cavalry commander of the Frentani, allies of Rome, who singled out Pyrrhus at Heraclea in 280 BC and killed his horse before being cut down (Dionysius 19.12; Plutarch, Pyrrhus 16, where he is called Oplax).
+  confidence: low
+- id: rome-p-minucius-hastatus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Minucius
+  disambiguation: soldier at Heraclea, 280 BC
+  gender: male
+  roles: [soldier]
+  summary: Soldier of the fourth legion who, according to Orosius (4.1.10), cut off the trunk of one of Pyrrhus' elephants at Heraclea and turned the maddened animal against its own side.
+  confidence: low
+# ---------- the early economy ----------
+- id: rome-p-gaius-publilius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Publilius
+  disambiguation: debt bondsman, 326 BC
+  gender: male
+  roles: []
+  summary: Young man who, in Livy's story (8.28), had pledged himself in bondage (nexum) for his father's debts and was flogged by his creditor for refusing his advances; the public outrage led to the law abolishing nexum.
+  confidence: low
+- id: rome-p-lucius-papirius-moneylender
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Papirius
+  disambiguation: moneylender, 326 BC
+  gender: male
+  roles: [merchant]
+  summary: Moneylender who, in Livy's account (8.28), held the young Gaius Publilius in debt bondage and had him flogged, provoking the abolition of nexum.
+  confidence: low
+- id: rome-p-poetelius-libo
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Poetelius Libo Visolus
+  disambiguation: consul 360, 346 and 326 BC
+  nameParts: { praenomen: Gaius, nomen: Poetelius, cognomen: Libo }
+  gender: male
+  roles: [consul, reformer]
+  offices:
+  - { office: consul, lane: rome, start: -360, end: -360 }
+  - { office: consul, lane: rome, start: -346, end: -346, iteration: 2 }
+  - { office: consul, lane: rome, start: -326, end: -326, iteration: 3 }
+  summary: Plebeian consul three times; the Lex Poetelia, which abolished debt bondage (nexum), bears his family's name and is dated by Livy to his third consulship in 326 BC (Varro connects it with a dictatorship of 313 BC).
+  confidence: medium
+# ---------- later historians of the Pyrrhic War ----------
+- id: rome-p-zonaras
+  lane: rome
+  tier: D
+  importance: 2
+  name: John Zonaras
+  displayName: Zonaras
+  floruit: { start: 1118, end: 1160 }
+  gender: male
+  roles: [historian, writer]
+  summary: Byzantine official and later monk of the 12th century whose world chronicle (Epitome of Histories) summarizes the lost books of Cassius Dio, making it a main source for parts of the early and middle Republic.
+  confidence: high
+- id: rome-p-eutropius
+  lane: rome
+  tier: D
+  importance: 2
+  name: Eutropius
+  floruit: { start: 360, end: 380 }
+  gender: male
+  roles: [historian, writer]
+  summary: Late Roman official who wrote a brief history of Rome (Breviarium) in ten books for the emperor Valens around AD 369, drawing for the Republic on an epitome of Livy.
+  confidence: high
+- id: rome-p-florus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Florus
+  altNames: [Lucius Annaeus Florus]
+  floruit: { start: 117, end: 138 }
+  gender: male
+  roles: [historian, writer]
+  summary: Writer of the 2nd century AD, probably under Hadrian, whose rhetorical Epitome of the wars of the Roman people is based mainly on Livy.
+  confidence: medium
+- id: rome-p-orosius
+  lane: rome
+  tier: D
+  importance: 2
+  name: Paulus Orosius
+  displayName: Orosius
+  floruit: { start: 410, end: 418 }
+  gender: male
+  roles: [historian, writer, priest]
+  summary: Christian priest from Hispania who wrote the Seven Books of History against the Pagans (AD 417), a catalogue of past disasters drawing for the Republic on Livy; it preserves some figures from Livy's lost books.
+  confidence: high
+- id: rome-p-justin
+  lane: rome
+  tier: D
+  importance: 2
+  name: Justin
+  altNames: [Marcus Junianus Justinus, Justinus]
+  floruit: { start: 200, end: 400 }
+  gender: male
+  roles: [historian, writer]
+  summary: Latin writer of uncertain date (2nd to 4th century AD) who made an epitome of Pompeius Trogus' Philippic Histories, the surviving source for many events of the Hellenistic world, including Pyrrhus and Carthage.
+  confidence: medium
+- id: rome-p-pompeius-trogus
+  lane: rome
+  tier: D
+  importance: 2
+  name: Pompeius Trogus
+  floruit: { start: -20, end: 10 }
+  gender: male
+  roles: [historian, writer]
+  summary: Historian of the age of Augustus, from a Romanized family of the Vocontii in southern Gaul, who wrote the Philippic Histories, a universal history centred on Macedon and the Hellenistic kingdoms; it survives only in Justin's epitome.
+  confidence: high
+# ---------- Greek figures ----------
+- id: greece-p-alexander-the-great
+  lane: greece
+  tier: D
+  importance: 5
+  name: Alexander the Great
+  altNames: [Alexander III of Macedon]
+  born: { year: -356 }
+  died: { year: -323, month: 6 }
+  gender: male
+  roles: [ruler, general]
+  summary: King of Macedon (336–323 BC) who conquered the Persian Empire. His mother Olympias was a cousin of Pyrrhus' father, and Pyrrhus was often compared with him.
+  confidence: high
+- id: greece-p-aeacides
+  lane: greece
+  tier: D
+  importance: 1
+  name: Aeacides
+  died: { year: -313, approx: true }
+  gender: male
+  roles: [ruler]
+  family:
+    children: [greece-p-pyrrhus]
+  summary: King of the Molossians in Epirus and father of Pyrrhus; he was driven out in 317 BC for supporting Olympias in the wars of Alexander's successors and was killed in battle a few years later.
+  confidence: medium
+- id: greece-p-antigone-wife-of-pyrrhus
+  lane: greece
+  tier: D
+  importance: 1
+  name: Antigone
+  disambiguation: wife of Pyrrhus
+  gender: female
+  roles: [empress-queen]
+  family:
+    spouses: [greece-p-pyrrhus]
+  summary: Daughter of Berenice, the wife of Ptolemy I, by an earlier marriage; Ptolemy married her to Pyrrhus around 298 BC and helped him back to his throne.
+  confidence: medium
+- id: greece-p-lanassa
+  lane: greece
+  tier: D
+  importance: 1
+  name: Lanassa
+  gender: female
+  roles: [empress-queen]
+  family:
+    father: greece-p-agathocles
+    spouses: [greece-p-pyrrhus]
+    children: [greece-p-alexander-ii-of-epirus]
+  summary: Daughter of Agathocles of Syracuse, who married Pyrrhus and brought him Corcyra as her dowry; she later left him for Demetrius Poliorcetes. Her son Alexander II succeeded Pyrrhus in Epirus.
+  confidence: medium
+- id: greece-p-alexander-ii-of-epirus
+  lane: greece
+  tier: D
+  importance: 1
+  name: Alexander II of Epirus
+  gender: male
+  roles: [ruler]
+  family:
+    father: greece-p-pyrrhus
+    mother: greece-p-lanassa
+  summary: Son of Pyrrhus and Lanassa, king of Epirus after his father's death in 272 BC until about 240 BC.
+  confidence: medium
+- id: greece-p-agathocles
+  lane: greece
+  tier: D
+  importance: 2
+  name: Agathocles of Syracuse
+  displayName: Agathocles
+  born: { year: -361, approx: true }
+  died: { year: -289 }
+  gender: male
+  roles: [ruler, general]
+  family:
+    children: [greece-p-lanassa]
+  summary: Tyrant and then king of Syracuse (317–289 BC) who fought Carthage for Sicily and invaded Africa (310–307 BC); Pyrrhus, his son-in-law, was invited to Sicily partly as his heir in the war against Carthage.
+  confidence: high
+- id: greece-p-demetrius-poliorcetes
+  lane: greece
+  tier: D
+  importance: 2
+  name: Demetrius Poliorcetes
+  altNames: [Demetrius I of Macedon]
+  born: { year: -337 }
+  died: { year: -283 }
+  gender: male
+  roles: [ruler, general]
+  summary: Son of Antigonus the One-Eyed, "the Besieger", king of Macedonia 294–288 BC. Pyrrhus, his brother-in-law, fought for him at Ipsus (301 BC) and later helped drive him from Macedonia.
+  confidence: high
+- id: greece-p-lysimachus
+  lane: greece
+  tier: D
+  importance: 2
+  name: Lysimachus
+  born: { year: -360, approx: true }
+  died: { year: -281 }
+  gender: male
+  roles: [ruler, general]
+  summary: Bodyguard of Alexander and then king of Thrace and Macedonia; he shared Macedonia with Pyrrhus from 288 BC and expelled him around 285/284. He was killed at Corupedium in 281 BC.
+  confidence: high
+- id: greece-p-antigonus-gonatas
+  lane: greece
+  tier: D
+  importance: 2
+  name: Antigonus II Gonatas
+  displayName: Antigonus Gonatas
+  born: { year: -319, approx: true }
+  died: { year: -239 }
+  gender: male
+  roles: [ruler, general]
+  summary: Son of Demetrius Poliorcetes and king of Macedonia (277/276–239 BC). Pyrrhus defeated him in 274 BC, but Antigonus outlasted him; after Pyrrhus' death at Argos he gave him an honourable burial.
+  confidence: high
+- id: greece-p-hieronymus-of-cardia
+  lane: greece
+  tier: D
+  importance: 2
+  name: Hieronymus of Cardia
+  displayName: Hieronymus
+  born: { year: -354, approx: true }
+  died: { year: -250, approx: true }
+  gender: male
+  roles: [historian, writer]
+  summary: Greek soldier, courtier and historian who served the Antigonid kings and wrote a lost history of Alexander's successors to at least the death of Pyrrhus; Plutarch's figures for Heraclea and Asculum come from him.
+  confidence: high
+- id: greece-p-hiero-ii
+  lane: greece
+  tier: D
+  importance: 3
+  name: Hiero II of Syracuse
+  displayName: Hiero II
+  born: { year: -308, approx: true }
+  died: { year: -215 }
+  gender: male
+  roles: [ruler, general]
+  summary: Ruler (from about 270 BC) and king of Syracuse until 215 BC. He helped Rome retake Rhegium in 270, fought Rome at the start of the First Punic War and then became its loyal ally.
+  confidence: high
+- id: greece-p-milo
+  lane: greece
+  tier: D
+  importance: 1
+  name: Milo
+  disambiguation: officer of Pyrrhus
+  gender: male
+  roles: [foreign-general]
+  summary: Officer of Pyrrhus who commanded the garrison of Tarentum from 280 BC and held it after the king left Italy; he surrendered the citadel to the consul Lucius Papirius Cursor in 272 BC.
+  confidence: medium
+- id: greece-p-megacles
+  lane: greece
+  tier: D
+  importance: 1
+  name: Megacles
+  disambiguation: companion of Pyrrhus
+  gender: male
+  roles: [soldier]
+  summary: Companion of Pyrrhus who exchanged armour with the king at Heraclea (280 BC) and was killed in it, making the Romans believe for a moment that Pyrrhus was dead.
+  confidence: low
+- id: greece-p-philonides-of-tarentum
+  lane: greece
+  tier: D
+  importance: 1
+  name: Philonides
+  disambiguation: Tarentine, 282 BC
+  gender: male
+  roles: []
+  summary: Tarentine who, in Dionysius' story (19.5), soiled the toga of the Roman envoy Postumius in the theatre at Tarentum in 282 BC.
+  confidence: low
+- id: greece-p-thoenon
+  lane: greece
+  tier: D
+  importance: 1
+  name: Thoenon
+  gender: male
+  roles: [local-lord]
+  summary: Syracusan leader who held the island of Ortygia in 279/278 BC and helped invite Pyrrhus to Sicily; Pyrrhus later suspected and executed him.
+  confidence: medium
+- id: greece-p-sosistratus
+  lane: greece
+  tier: D
+  importance: 1
+  name: Sosistratus
+  altNames: [Sostratus]
+  gender: male
+  roles: [local-lord]
+  summary: Syracusan leader, rival of Thoenon, who joined in inviting Pyrrhus to Sicily in 278 BC and handed over Agrigentum and other cities to him, but fled when the king turned against the Syracusan leaders.
+  confidence: medium
+# ---------- Egypt and Carthage ----------
+- id: egypt-p-ptolemy-i
+  lane: egypt
+  tier: D
+  importance: 3
+  name: Ptolemy I Soter
+  born: { year: -367, approx: true }
+  died: { year: -282 }
+  gender: male
+  roles: [ruler, general]
+  summary: Macedonian general of Alexander who became king of Egypt (305–282 BC). He married his stepdaughter Antigone to the young Pyrrhus and helped him recover Epirus in 297 BC.
+  confidence: high
+- id: egypt-p-ptolemy-ii
+  lane: egypt
+  tier: D
+  importance: 3
+  name: Ptolemy II Philadelphus
+  born: { year: -308 }
+  died: { year: -246 }
+  gender: male
+  roles: [ruler]
+  summary: King of Egypt (283/282–246 BC) who in 273 BC sent envoys to Rome and concluded a treaty of friendship, the first contact between Rome and a great Hellenistic kingdom.
+  confidence: high
+- id: carthage-p-mago-279
+  lane: carthage
+  tier: D
+  importance: 1
+  name: Mago
+  disambiguation: Carthaginian admiral, 279 BC
+  gender: male
+  roles: [admiral, diplomat]
+  summary: Carthaginian commander who, according to Justin (18.2), arrived at Ostia with 120 ships in 279/278 BC to offer Rome help against Pyrrhus; the Senate declined, but Rome and Carthage concluded an alliance.
+  confidence: medium
+- id: carthage-p-hannibal
+  lane: carthage
+  tier: D
+  importance: 5
+  name: Hannibal
+  altNames: [Hannibal Barca]
+  born: { year: -247 }
+  died: { year: -183, approx: true }
+  gender: male
+  roles: [foreign-general]
+  summary: Carthaginian general of the Second Punic War (218–201 BC). In a famous conversation reported by Plutarch and Livy he ranked Pyrrhus among the greatest generals.
+  confidence: high

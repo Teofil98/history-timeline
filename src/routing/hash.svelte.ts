@@ -30,6 +30,7 @@ export function applyHash(hash: string): void {
       if (app.storyId !== p.story || app.chapter !== ch || app.mode !== 'story') goToChapter(p.story, ch, { showEvent: false });
     } else if (app.mode === 'story' && !p.story) {
       app.mode = 'explore';
+      app.storyEventOpen = false;
     }
     if (p.entry && (data.entryById.has(p.entry) || data.personById.has(p.entry)) && app.entryId !== p.entry) app.openEntry(p.entry);
     if (p.year !== undefined) {

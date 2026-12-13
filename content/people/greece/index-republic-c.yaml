@@ -1,0 +1,13 @@
+description: Tier D records of Greeks named in the Latin and Samnite War entries (writer group c).
+records:
+- id: greece-p-duris-of-samos
+  lane: greece
+  tier: D
+  importance: 1
+  name: Duris of Samos
+  born: { year: -340, approx: true }
+  died: { year: -260, approx: true }
+  gender: male
+  roles: [historian, writer, foreign-ruler]
+  summary: "Greek historian and tyrant of Samos (c. 340–260 BC), author of a sensational history of Macedonia and Greece. He is the only contemporary writer known to have mentioned the battle of Sentinum (295 BC), putting the enemy dead at 100,000 (quoted by Diodorus 21.6)."
+  confidence: medium
