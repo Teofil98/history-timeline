@@ -59,7 +59,8 @@ This project is licensed under the **GNU General Public License v3.0**; see [`LI
 - **Base map:** [Natural Earth](https://www.naturalearthdata.com/), public domain.
 - **Detailed hill shading** (zoomed-in relief over the Mediterranean): elevation from [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) (SRTM, GMTED2010, ETOPO1, EU-DEM and others). EU-DEM: "Produced using Copernicus data and information funded by the European Union - EU-DEM layers". Full list in [`geo/README.md`](geo/README.md).
 - **Place coordinates:** [Pleiades](https://pleiades.stoa.org/) gazetteer, CC BY 3.0.
-- **Place coordinates:** [Pleiades](https://pleiades.stoa.org/), CC BY.
+- **Ice sheets:** PaleoMIST 1.0, Gowan et al. 2021, *Nature Communications* 12: 1199, doi:[10.1038/s41467-021-21469-w](https://doi.org/10.1038/s41467-021-21469-w); data doi:[10.1594/PANGAEA.905800](https://doi.org/10.1594/PANGAEA.905800), CC BY 4.0 (simplified).
+- **Ice Age sea level:** Spratt & Lisiecki 2016, *Climate of the Past* 12: 1079–1092, doi:[10.5194/cp-12-1079-2016](https://doi.org/10.5194/cp-12-1079-2016); data NOAA NCEI doi:[10.25921/rd66-5820](https://doi.org/10.25921/rd66-5820). Ice Age coastlines are computed from Terrain Tiles bathymetry (see [`geo/README.md`](geo/README.md)).
 - **Fonts:** [Cinzel](https://fonts.google.com/specimen/Cinzel) and [EB Garamond](https://fonts.google.com/specimen/EB+Garamond), SIL Open Font License.
 - **Portraits** (from Drop 1) are public domain, CC0, CC BY or CC BY-SA, each credited individually. CC BY-SA images keep their own license.
 - The interface is inspired by grand strategy games but uses no assets from any of them.
