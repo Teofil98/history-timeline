@@ -149,8 +149,9 @@
     for (const [lane, k] of keyframes) {
       const solid = k.features.filter((f) => f.status !== 'client' && f.status !== 'ally');
       if (!solid.length) continue;
-      const main = [...solid].sort((a, b) => b.area - a.area)[0]!;
-      const l = labelFor(main.name || (data.laneById.get(lane)?.name ?? lane), solid, true, lane);
+      // Keyframe features carry long descriptive labels (for tooltips); the map shows the lane name,
+      // laid out over everything the lane controls (allies included), as painted maps do.
+      const l = labelFor(data.laneById.get(lane)?.name ?? lane, k.features, true, lane);
       if (l) out.push(l);
     }
     const byName = new Map<string, MapFeature[]>();
