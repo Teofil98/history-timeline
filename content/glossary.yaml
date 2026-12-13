@@ -98,3 +98,129 @@
   term: rex sacrorum
   language: latin
   definition: "\"King of the sacred rites\": a patrician priest who performed the religious duties of the old kings under the Republic, but was barred from all political office."
+- id: tribune-of-the-plebs
+  term: tribune of the plebs (tribunus plebis)
+  language: latin
+  definition: "An officer elected by the plebeians to protect them, first created after the secession of 494 BC. A tribune could veto the acts of magistrates and other tribunes, and his person was sacrosanct; later there were ten each year."
+  entry: rome-conflict-of-the-orders
+- id: concilium-plebis
+  term: plebeian assembly (concilium plebis)
+  language: latin
+  definition: "The assembly of the plebeians alone, voting by tribes and presided over by a tribune. Its resolutions (plebiscites) bound the whole people after the Lex Hortensia of 287 BC."
+- id: comitia-tributa
+  term: tribal assembly (comitia tributa)
+  language: latin
+  definition: "An assembly of the whole Roman people voting by territorial tribes. It elected the lower magistrates (quaestors and curule aediles) and passed laws."
+- id: plebiscite
+  term: plebiscite (plebiscitum)
+  language: latin
+  definition: "A resolution of the plebeian assembly. After 287 BC plebiscites had the force of law for all citizens, and most Roman legislation took this form."
+- id: secession
+  term: secession (secessio plebis)
+  language: latin
+  definition: "A walk-out of the plebeians, who left the city and refused to serve until their demands were met. Tradition records several, the first in 494 BC and the last in 287 BC."
+- id: dictator
+  term: dictator
+  language: latin
+  definition: "An emergency magistrate appointed by a consul for at most six months, with supreme command and no colleague. He named a master of the horse as his deputy."
+- id: magister-equitum
+  term: master of the horse (magister equitum)
+  language: latin
+  definition: "The deputy appointed by a dictator, originally the commander of the cavalry."
+- id: censor
+  term: censor
+  language: latin
+  definition: "One of two senior magistrates, elected from 443 BC (traditionally) usually every five years for an eighteen-month term, who took the census, revised the list of senators and let public contracts."
+- id: praetor
+  term: praetor
+  language: latin
+  definition: "A magistrate with imperium, first elected in 367 BC, who administered justice in Rome and could command armies. The number grew as Rome acquired provinces."
+- id: aedile
+  term: aedile
+  language: latin
+  definition: "A magistrate responsible for the city's streets, markets, buildings and public games. There were two plebeian and, from 367 BC, two curule aediles."
+- id: quaestor
+  term: quaestor
+  language: latin
+  definition: "The most junior regular magistrate, in charge of public funds and accounts, often attached to a commander in the field."
+- id: cursus-honorum
+  term: cursus honorum
+  language: latin
+  definition: "The \"sequence of offices\": the customary (later legally fixed) order in which an ambitious Roman held the magistracies, from quaestor through aedile and praetor to consul."
+- id: senatus-consultum
+  term: decree of the Senate (senatus consultum)
+  language: latin
+  definition: "Formal advice of the Senate to a magistrate. In law it was only advice, but magistrates rarely ignored it."
+- id: military-tribunes-consular-power
+  term: military tribunes with consular power
+  language: latin
+  definition: "Officers elected in some years between 444 and 367 BC instead of the two consuls, three to six at a time; plebeians were eligible. The reason for the arrangement is debated."
+- id: decemvirs
+  term: decemvirs (decemviri legibus scribundis)
+  language: latin
+  definition: "The board of ten men appointed in 451–450 BC to write down Rome's laws, the result being the Twelve Tables. The second board, tradition says, became a tyranny and was overthrown in 449 BC."
+- id: twelve-tables
+  term: Twelve Tables
+  language: latin
+  definition: "Rome's first written law code, published in 451–450 BC. The text is lost and is known from quotations by later writers."
+  entry: rome-conflict-of-the-orders
+- id: nexum
+  term: nexum
+  language: latin
+  definition: "An early form of debt bondage, in which a borrower pledged his own labour as security and could be held by the creditor. It was abolished by a law traditionally dated to 326 BC."
+- id: ager-publicus
+  term: public land (ager publicus)
+  language: latin
+  definition: "Land owned by the Roman state, mostly taken from defeated enemies. It was rented out, settled with colonists or occupied by private holders, and its distribution was a recurring political issue."
+- id: colonia
+  term: colony (colonia)
+  language: latin
+  definition: "A settlement of Roman or Latin colonists founded on conquered land, serving as a garrison and a centre of Roman control. Latin colonies were self-governing communities with Latin rights."
+- id: municipium
+  term: municipium
+  language: latin
+  definition: "A self-governing community whose citizens held Roman citizenship, either full or without the vote (civitas sine suffragio)."
+- id: civitas-sine-suffragio
+  term: citizenship without the vote (civitas sine suffragio)
+  language: latin
+  definition: "A limited Roman citizenship, given from the 4th century BC to some Italian communities: its holders served in the legions and had Roman legal rights but could not vote or hold office in Rome."
+- id: socii
+  term: allies (socii)
+  language: latin
+  definition: "The Italian communities bound to Rome by treaty. They kept their own government but had to supply troops for Rome's wars; by 264 BC they made up about half of every Roman army."
+- id: latin-rights
+  term: Latin rights (ius Latii)
+  language: latin
+  definition: "Rights shared by the Latin communities and Latin colonies: to trade with Romans under Roman law, to marry Romans, and to gain Roman citizenship by moving to Rome."
+- id: legion
+  term: legion (legio)
+  language: latin
+  definition: "The main unit of the Roman army, of about 4,200–5,000 infantry with a small cavalry force. In the middle Republic each consul usually commanded two legions plus allied contingents."
+- id: maniple
+  term: maniple (manipulus)
+  language: latin
+  definition: "A tactical unit of about 120 (or 60) men. From the 4th century BC the legion fought in three lines of maniples, which made it more flexible than the phalanx."
+- id: triumph
+  term: triumph
+  language: latin
+  definition: "The procession through Rome in which a victorious general, dressed as Jupiter and riding a chariot, led his army, captives and spoils to the temple on the Capitol. The Senate decided who earned one."
+- id: devotio
+  term: devotio
+  language: latin
+  definition: "A ritual in which a Roman commander vowed his own life, together with the enemy army, to the gods of the underworld and then charged to his death. Livy records it for the Decii at Veseris (340 BC) and Sentinum (295 BC)."
+- id: provocatio
+  term: appeal (provocatio)
+  language: latin
+  definition: "The right of a citizen to appeal to the people against a magistrate's sentence of death or flogging. Roman tradition dated laws guaranteeing it to 509, 449 and 300 BC."
+- id: aes-grave
+  term: aes grave
+  language: latin
+  definition: "\"Heavy bronze\": cast bronze coins issued by Rome from the early 3rd century BC, with the as (in theory a pound of bronze) as the unit."
+- id: aes-signatum
+  term: aes signatum
+  language: latin
+  definition: "\"Marked bronze\": heavy cast bars of bronze with a design on them, used as money in central Italy before and alongside the first coins, in the 4th and 3rd centuries BC."
+- id: via
+  term: Roman road (via)
+  language: latin
+  definition: "A paved or gravelled road built by the state, usually named after the magistrate who built it. The Via Appia (312 BC) was the first major one."

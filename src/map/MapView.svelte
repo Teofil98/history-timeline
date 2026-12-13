@@ -355,7 +355,17 @@
       ctx.stroke(f.path);
       ctx.setLineDash([]);
     };
+    // A hand-made keyframe is more precise than the snapshot borders, so other snapshot states are
+    // clipped out of the area it covers (e.g. the 300 BC snapshot's peoples inside Roman Italy).
+    ctx.save();
+    if (keyframes.size) {
+      const outside = new Path2D();
+      outside.rect(vb.x0 - 1, vb.y0 - 1, vb.x1 - vb.x0 + 2, vb.y1 - vb.y0 + 2);
+      for (const [, kf] of keyframes) for (const f of kf.features) outside.addPath(f.path);
+      ctx.clip(outside, 'evenodd');
+    }
     for (const f of snapshot) if (!(f.lane && overridden.has(f.lane))) draw(f, false);
+    ctx.restore();
     for (const [, kf] of keyframes) for (const f of kf.features) draw(f, true);
 
     if (app.mapMode === 'people') {
