@@ -1,0 +1,15 @@
+id: cicero-republic
+kind: book
+category: ancient
+title: "On the Republic (De re publica)"
+authors: ["Marcus Tullius Cicero"]
+year: -51
+edition: "Oxford World's Classics, 'The Republic and The Laws', trans. Niall Rudd, 1998"
+translator: "Niall Rudd (Oxford World's Classics)"
+freeOnline: "https://www.gutenberg.org/ebooks/54161"
+link: "https://openlibrary.org/works/OL3100978W"
+note: "A dialogue on the best constitution, written 54–51 BC. Book 2 retells the regal period as the gradual growth of Rome's mixed constitution. Survives in part."
+verified: { date: "2026-12-12", method: "Open Library work record (Oxford World's Classics, trans. Rudd, 1998); Project Gutenberg page" }
+language: en
+tags: [politics, philosophy-ideas]
+periodCovered: { start: -753, end: -129 }

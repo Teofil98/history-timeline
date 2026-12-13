@@ -1,0 +1,14 @@
+id: fagan-history-of-ancient-rome
+kind: video
+format: lecture-course
+creator: "Garrett G. Fagan (The Great Courses)"
+title: "The History of Ancient Rome"
+year: 1999
+length: "48 lectures"
+url: "https://www.thegreatcourses.com/courses/history-of-ancient-rome"
+academic: true
+note: "A university-level lecture course by a Penn State historian; the early lectures weigh myth against evidence for the kings. Paid course."
+verified: { date: "2026-12-12", method: "Official The Great Courses course page" }
+language: en
+tags: [politics, warfare]
+periodCovered: { start: -753, end: 476 }

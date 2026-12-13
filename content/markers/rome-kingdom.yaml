@@ -1,0 +1,116 @@
+# Markers for the regal period (PLAN.md 7.4). Coordinates from Pleiades where an id is given;
+# monuments inside Rome are placed from the known sites (accuracy about 50 m).
+- id: city-alba-longa
+  type: city
+  title: Alba Longa
+  lane: rome
+  start: { year: -1000, approx: true }
+  end: { year: -665, approx: true, dating: traditional }
+  location: { lon: 12.6497, lat: 41.7445, confidence: low, pleiades: "422824", note: "The site has never been securely identified; Pleiades places it by Castel Gandolfo on the Alban Lake." }
+  entry: rome-tullus-hostilius
+  source: "Pleiades 422824 (Alba Longa)"
+  tags: [urbanization, warfare]
+- id: city-ostia
+  type: city
+  title: Ostia
+  lane: rome
+  start: { year: -630, approx: true, dating: traditional }
+  location: { lon: 12.2894, lat: 41.7536, confidence: medium, pleiades: "422995", note: "The excavated town begins as a 4th-century BC fort; the earlier settlement credited to Ancus Marcius has not been found." }
+  entry: rome-ancus-marcius
+  source: "Pleiades 422995 (Ostia)"
+  tags: [urbanization, trade]
+- id: city-ficana
+  type: city
+  title: Ficana
+  lane: rome
+  start: { year: -800, approx: true }
+  location: { lon: 12.3593, lat: 41.7979, confidence: high, pleiades: "422921" }
+  entry: rome-ancus-marcius
+  source: "Pleiades 422921 (Ficana)"
+  tags: [urbanization]
+- id: city-tarquinii
+  type: city
+  title: Tarquinii (Tarchna)
+  start: { year: -900, approx: true }
+  location: { lon: 11.7915, lat: 42.2573, confidence: high, pleiades: "413332" }
+  entry: rome-tarquinius-priscus
+  source: "Pleiades 413332 (Tarchna/Tarquinii)"
+  tags: [urbanization]
+- id: city-veii
+  type: city
+  title: Veii
+  start: { year: -900, approx: true }
+  end: { year: -396 }
+  location: { lon: 12.3905, lat: 42.0213, confidence: high, pleiades: "423116" }
+  entry: rome-wars-with-veii
+  source: "Pleiades 423116 (Veii)"
+  tags: [urbanization, warfare]
+- id: city-gabii
+  type: city
+  title: Gabii
+  start: { year: -800, approx: true }
+  location: { lon: 12.7197, lat: 41.8874, confidence: high, pleiades: "422932" }
+  entry: rome-tarquinius-superbus
+  source: "Pleiades 422932 (Gabii)"
+  tags: [urbanization]
+- id: city-clusium
+  type: city
+  title: Clusium (Clevsin)
+  start: { year: -800, approx: true }
+  location: { lon: 11.9477, lat: 43.0165, confidence: high, pleiades: "413096" }
+  entry: rome-fall-of-the-monarchy
+  source: "Pleiades 413096 (Clusium)"
+  tags: [urbanization]
+- id: city-collatia
+  type: city
+  title: Collatia
+  start: { year: -700, approx: true }
+  location: { lon: 12.6671, lat: 41.9252, confidence: medium, pleiades: "422898", note: "Location as given by Pleiades; the exact site is uncertain." }
+  entry: rome-fall-of-the-monarchy
+  source: "Pleiades 422898 (Collatia)"
+  tags: [urbanization]
+- id: monument-palatine-huts
+  type: monument
+  title: Iron Age huts on the Palatine ('hut of Romulus')
+  lane: rome
+  start: { year: -800, approx: true }
+  location: { lon: 12.4847, lat: 41.8896, confidence: high, note: "South-west corner of the Palatine (Germalus)." }
+  entry: rome-founding
+  source: "Site of the excavated hut foundations on the Germalus"
+  tags: [urbanization]
+- id: monument-lapis-niger
+  type: monument
+  title: Lapis Niger inscription (mentions a 'king')
+  lane: rome
+  start: { year: -570, approx: true }
+  location: { lon: 12.4849, lat: 41.8929, confidence: high, note: "In the Comitium, in front of the Curia." }
+  entry: rome-kingdom
+  source: "Site of the Lapis Niger, Roman Forum"
+  tags: [law, religion]
+- id: monument-sant-omobono
+  type: monument
+  title: Archaic temple at Sant'Omobono (Fortuna and Mater Matuta)
+  lane: rome
+  start: { year: -580, approx: true }
+  location: { lon: 12.4807, lat: 41.8911, confidence: high, note: "Forum Boarium, by the church of Sant'Omobono." }
+  entry: rome-servius-tullius
+  source: "Site of the Sant'Omobono sanctuary excavations"
+  tags: [religion, building-architecture]
+- id: monument-cloaca-maxima
+  type: monument
+  title: Cloaca Maxima
+  lane: rome
+  start: { year: -600, approx: true }
+  location: { lon: 12.4855, lat: 41.8921, confidence: medium, note: "Placed in the Forum valley it drained; the outlet is at the Tiber by the Ponte Rotto." }
+  entry: rome-tarquinius-priscus
+  source: "Course of the Cloaca Maxima through the Forum"
+  tags: [building-architecture, urbanization]
+- id: monument-capitoline-temple
+  type: monument
+  title: Temple of Jupiter Optimus Maximus
+  lane: rome
+  start: { year: -509, month: 9, day: 13, dating: traditional }
+  location: { lon: 12.4812, lat: 41.8925, confidence: high, note: "Southern summit of the Capitoline; foundations visible in the Capitoline Museums." }
+  entry: rome-tarquinius-superbus
+  source: "Site of the temple foundations, Capitoline Hill"
+  tags: [religion, building-architecture]

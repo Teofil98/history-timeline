@@ -1,0 +1,15 @@
+id: saylor-roma
+kind: novel
+title: "Roma: The Novel of Ancient Rome"
+year: 2007
+authors: ["Steven Saylor"]
+publisher: "St. Martin's Press"
+accuracy: mixed
+accuracyNote: "Follows one invented family across a thousand years; retells the legends (Romulus, the Tarquins, Lucretia) as plausible human events."
+content: { pornographic: false, checkedWith: "Publisher description; general-market historical novel" }
+link: "https://openlibrary.org/works/OL74202W"
+note: "Its opening chapters dramatize prehistoric Rome, the twins and the regal period."
+verified: { date: "2026-12-12", method: "Open Library work record (author, title, 2007, St. Martin's Press, ISBN 0312377622)" }
+language: en
+tags: [politics]
+periodCovered: { start: -1000, end: -1 }

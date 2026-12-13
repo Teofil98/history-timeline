@@ -1,0 +1,14 @@
+id: carandini-rome-day-one
+kind: book
+category: scholarly
+title: "Rome: Day One"
+authors: ["Andrea Carandini"]
+year: 2011
+edition: "Princeton University Press, 2011; trans. Stephen Sartarelli"
+translator: "Stephen Sartarelli"
+link: "https://openlibrary.org/works/OL16281731W"
+note: "The excavator of the Palatine wall argues that Rome really was founded as a city in the mid-8th century BC. A minority, maximalist view."
+verified: { date: "2026-12-12", method: "Open Library work record (author, title, 2011, Princeton University Press)" }
+language: en
+tags: [urbanization, religion]
+periodCovered: { start: -800, end: -700 }

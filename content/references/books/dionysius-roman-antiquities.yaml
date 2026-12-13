@@ -1,0 +1,15 @@
+id: dionysius-roman-antiquities
+kind: book
+category: ancient
+title: "Roman Antiquities"
+authors: ["Dionysius of Halicarnassus"]
+year: -7
+edition: "Loeb Classical Library, 7 vols, trans. Earnest Cary (1937–1950)"
+translator: "Earnest Cary (Loeb)"
+freeOnline: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Dionysius_of_Halicarnassus/home.html"
+link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Dionysius_of_Halicarnassus/home.html"
+note: "A Greek history of Rome from its origins to 264 BC, published from 7 BC; books 1–11 survive. Longer and more antiquarian than Livy on the kings."
+verified: { date: "2026-12-12", method: "LacusCurtius edition pages (Loeb text, trans. Cary)" }
+language: en
+tags: [politics, religion]
+periodCovered: { start: -753, end: -443 }

@@ -1,0 +1,92 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       12.27,
+       41.775
+      ],
+      [
+       12.295,
+       41.841
+      ],
+      [
+       12.3495,
+       41.9119
+      ],
+      [
+       12.4367,
+       41.9664
+      ],
+      [
+       12.5239,
+       41.9664
+      ],
+      [
+       12.6111,
+       41.95
+      ],
+      [
+       12.6819,
+       41.9446
+      ],
+      [
+       12.7092,
+       41.8955
+      ],
+      [
+       12.6819,
+       41.8356
+      ],
+      [
+       12.6438,
+       41.7702
+      ],
+      [
+       12.5675,
+       41.732
+      ],
+      [
+       12.4694,
+       41.7048
+      ],
+      [
+       12.3713,
+       41.6939
+      ],
+      [
+       12.295,
+       41.7102
+      ],
+      [
+       12.285,
+       41.745
+      ],
+      [
+       12.27,
+       41.775
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "lane": "rome",
+    "year": -509,
+    "label": "Roman territory at the end of the monarchy (c. 800 km\u00b2)",
+    "status": "core",
+    "confidence": "low",
+    "sources": [
+     "K. J. Beloch's estimate of 822 km\u00b2, discussed in Cornell, The Beginnings of Rome (1995), ch. 8",
+     "First treaty between Rome and Carthage, Polybius 3.22 (Roman claims on the Latin coast)",
+     "Pleiades coordinates for Veii, Fidenae, Gabii, Collatia, Ficana, Lavinium and Alba Longa"
+    ],
+    "notes": "Approximate outline from the Tiber mouth to the Anio and Collatia, stopping short of Veii, Gabii, Lavinium and the Alban towns. Rome's wider leadership of the Latins (Ardea, Antium, Circeii, Tarracina in the Carthage treaty) is hegemony, not territory, and is not drawn."
+   }
+  }
+ ]
+}

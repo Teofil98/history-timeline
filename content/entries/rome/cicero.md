@@ -3,6 +3,7 @@ id: rome-cicero
 lane: rome
 type: person
 subtype: consul
+person: rome-p-cicero
 title: "Marcus Tullius Cicero"
 start: { year: -81 }
 end: { year: -43 }

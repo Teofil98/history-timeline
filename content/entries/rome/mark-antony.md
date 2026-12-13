@@ -3,6 +3,7 @@ id: rome-mark-antony
 lane: rome
 type: person
 subtype: triumvir
+person: rome-p-mark-antony
 title: "Mark Antony and Cleopatra"
 altNames: ["Marcus Antonius"]
 start: { year: -44 }

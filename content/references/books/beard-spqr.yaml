@@ -1,0 +1,13 @@
+id: beard-spqr
+kind: book
+category: popular
+title: "SPQR: A History of Ancient Rome"
+authors: ["Mary Beard"]
+year: 2015
+edition: "Profile Books / Liveright, 2015"
+link: "https://openlibrary.org/works/OL17311145W"
+note: "Lively, questioning narrative from the founding myths to AD 212; good on how Romans told their own early history."
+verified: { date: "2026-12-12", method: "Open Library work record (author, title, 2015)" }
+language: en
+tags: [politics, art-literature]
+periodCovered: { start: -753, end: 212 }

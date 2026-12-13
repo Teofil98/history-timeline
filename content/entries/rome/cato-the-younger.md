@@ -3,6 +3,7 @@ id: rome-cato-the-younger
 lane: rome
 type: person
 subtype: senator
+person: rome-p-cato-the-younger
 title: "Cato the Younger"
 altNames: ["Marcus Porcius Cato Uticensis"]
 start: { year: -63 }

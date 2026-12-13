@@ -3,6 +3,7 @@ id: rome-gaius-marius
 lane: rome
 type: person
 subtype: consul
+person: rome-p-gaius-marius
 title: "Gaius Marius"
 start: { year: -107 }
 end: { year: -86 }

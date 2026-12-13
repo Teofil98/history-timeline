@@ -3,6 +3,7 @@ id: rome-julius-caesar
 lane: rome
 type: person
 subtype: dictator
+person: rome-p-julius-caesar
 title: "Gaius Julius Caesar"
 start: { year: -59 }
 end: { year: -44 }

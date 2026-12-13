@@ -3,6 +3,7 @@ id: rome-pompey
 lane: rome
 type: person
 subtype: consul
+person: rome-p-pompey
 title: "Pompey the Great"
 altNames: ["Gnaeus Pompeius Magnus"]
 start: { year: -83 }

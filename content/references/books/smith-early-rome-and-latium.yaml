@@ -1,0 +1,14 @@
+id: smith-early-rome-and-latium
+kind: book
+category: scholarly
+title: "Early Rome and Latium: Economy and Society c. 1000 to 500 BC"
+authors: ["Christopher J. Smith"]
+year: 1996
+edition: "Clarendon Press (Oxford), 1996"
+isbn: "0198150318"
+link: "https://openlibrary.org/works/OL2930819W"
+note: "The archaeology of Latium and early Rome: settlements, burials, trade and the rise of an aristocracy."
+verified: { date: "2026-12-12", method: "Open Library work record (author, title, 1996, Clarendon Press, ISBN)" }
+language: en
+tags: [economy, urbanization, agriculture]
+periodCovered: { start: -1000, end: -500 }

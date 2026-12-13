@@ -3,6 +3,7 @@ id: rome-gaius-gracchus
 lane: rome
 type: person
 subtype: tribune
+person: rome-p-gaius-gracchus
 title: "Gaius Gracchus"
 altNames: ["Gaius Sempronius Gracchus"]
 start: { year: -123 }

@@ -1,0 +1,14 @@
+id: wiseman-remus
+kind: book
+category: scholarly
+title: "Remus: A Roman Myth"
+authors: ["T. P. Wiseman"]
+year: 1995
+edition: "Cambridge University Press, 1995"
+isbn: "0521483662"
+link: "https://openlibrary.org/works/OL839891W"
+note: "Argues that the twin Remus was a late addition to the foundation story, and traces how the legend grew."
+verified: { date: "2026-12-12", method: "Open Library work record (author, title, 1995, Cambridge University Press, ISBN)" }
+language: en
+tags: [religion, art-literature]
+periodCovered: { start: -753, end: -700 }

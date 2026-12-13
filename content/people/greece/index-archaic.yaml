@@ -1,0 +1,43 @@
+description: Tier D records for archaic Greek figures mentioned in other lanes.
+records:
+- id: greece-p-cleisthenes
+  lane: greece
+  tier: D
+  importance: 1
+  name: Cleisthenes
+  floruit:
+    start: -525
+    end: -507
+  gender: male
+  roles:
+  - reformer
+  summary: Athenian statesman whose reforms of 508/507 BC reorganized the citizens into ten territorial tribes and laid the foundations of Athenian democracy.
+  confidence: medium
+- id: greece-p-herodotus
+  lane: greece
+  tier: D
+  importance: 3
+  name: Herodotus
+  born:
+    year: -484
+    approx: true
+  died:
+    year: -425
+    approx: true
+  gender: male
+  roles:
+  - historian
+  summary: Greek historian from Halicarnassus, author of the Histories of the Persian Wars; some stories of Tarquinius Superbus are borrowed from him.
+  confidence: medium
+- id: greece-p-hipparchus
+  lane: greece
+  tier: D
+  importance: 1
+  name: Hipparchus
+  died:
+    year: -514
+  gender: male
+  roles:
+  - ruler
+  summary: Son of the Athenian tyrant Peisistratus, murdered in 514 BC by Harmodius and Aristogeiton after a personal and sexual affront; the tyranny fell in 510 BC.
+  confidence: medium

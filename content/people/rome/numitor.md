@@ -1,0 +1,24 @@
+---
+id: rome-p-numitor
+lane: rome
+tier: C
+importance: 2
+name: Numitor
+gender: male
+roles:
+- legendary
+- ruler
+family:
+  children:
+  - rome-p-rhea-silvia
+  siblings:
+  - rome-p-amulius
+silhouette:
+  culture: roman
+  period: regal
+summary: Legendary king of Alba Longa, grandfather of Romulus and Remus, deposed by his brother Amulius and restored by the twins.
+completeness: full
+confidence: legendary
+---
+
+Numitor is the legendary king of Alba Longa, a descendant of [[p:rome-p-ascanius|Ascanius]] and grandfather of [[p:rome-p-romulus|Romulus]] and [[p:rome-p-remus|Remus]]. According to tradition he was the elder son of King Procas and should have inherited the throne, but his younger brother [[p:rome-p-amulius|Amulius]] drove him out, killed his son, and made his daughter [[p:rome-p-rhea-silvia|Rhea Silvia]] a Vestal. Years later, when Remus was brought before him as a captured cattle-thief, Numitor recognized his grandsons. The twins killed Amulius, and Numitor was restored. He gave them land by the Tiber to found their own city. He is a figure of legend, part of the line of Alban kings invented to bridge the centuries between the fall of Troy and the founding of Rome.

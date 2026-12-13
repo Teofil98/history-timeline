@@ -3,6 +3,7 @@ id: rome-cato-the-elder
 lane: rome
 type: person
 subtype: censor
+person: rome-p-cato-the-elder
 title: "Cato the Elder"
 altNames: ["Marcus Porcius Cato", "Cato the Censor"]
 start: { year: -195 }

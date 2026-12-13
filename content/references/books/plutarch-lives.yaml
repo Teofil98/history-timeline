@@ -1,0 +1,15 @@
+id: plutarch-lives
+kind: book
+category: ancient
+title: "Parallel Lives"
+authors: ["Plutarch"]
+year: 100
+edition: "Loeb Classical Library, 11 vols, trans. Bernadotte Perrin (1914–1926)"
+translator: "Bernadotte Perrin (Loeb)"
+freeOnline: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/home.html"
+link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/home.html"
+note: "Paired biographies of Greeks and Romans, written c. AD 100–120; moral portraits rather than history, but based on lost sources. Cite the Life."
+verified: { date: "2026-12-12", method: "LacusCurtius edition pages (Loeb text, trans. Perrin): Romulus, Numa, Publicola" }
+language: en
+tags: [politics]
+periodCovered: { start: -753, end: -30 }

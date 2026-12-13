@@ -1,0 +1,14 @@
+id: duel-of-the-titans
+kind: film
+title: "Duel of the Titans (Romolo e Remo)"
+year: 1961
+director: "Sergio Corbucci"
+accuracy: fantastical
+accuracyNote: "Sword-and-sandal adventure loosely built on the twins legend; plot, Sabine war and volcanic eruption are invented."
+content: { rating: "FSK 12 (Germany)", pornographic: false, checkedWith: "Wikidata Q518379 FSK claim; BBFC register lists a 1963 UK release by British Lion" }
+link: "https://www.themoviedb.org/movie/96786"
+note: "Steve Reeves and Gordon Scott as the twins; released in English as Duel of the Titans."
+verified: { date: "2026-12-13", method: "Wikidata Q518379 (director, year, IMDb tt0057460, TMDB 96786); BBFC register entry 'Duel of the Titans' (1963)" }
+language: en
+tags: [warfare]
+periodCovered: { start: -753, end: -753 }

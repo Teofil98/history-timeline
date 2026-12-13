@@ -1,0 +1,14 @@
+id: forsythe-critical-history-early-rome
+kind: book
+category: scholarly
+title: "A Critical History of Early Rome: From Prehistory to the First Punic War"
+authors: ["Gary Forsythe"]
+year: 2005
+edition: "University of California Press, 2005"
+isbn: "0520249917"
+link: "https://openlibrary.org/works/OL21530222W"
+note: "A sceptical, source-critical survey: sets out what the literary tradition claims and how much of it survives scrutiny."
+verified: { date: "2026-12-12", method: "Open Library work record (author, title, 2005, University of California Press, ISBN)" }
+language: en
+tags: [politics, religion, warfare]
+periodCovered: { start: -1000, end: -264 }

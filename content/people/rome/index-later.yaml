@@ -1,0 +1,140 @@
+description: Tier D placeholders for later figures mentioned in Drop 1 texts; they will be promoted (same id) when their entries are written.
+records:
+- id: rome-p-augustus
+  lane: rome
+  tier: D
+  importance: 5
+  name: Imperator Caesar Augustus
+  displayName: Augustus
+  altNames:
+  - Octavian
+  - Gaius Octavius
+  - Gaius Julius Caesar Octavianus
+  born:
+    year: -63
+    month: 9
+    day: 23
+  died:
+    year: 14
+    month: 8
+    day: 19
+  gender: male
+  roles:
+  - ruler
+  summary: First Roman emperor (27 BC – AD 14), Caesar's adopted heir. Full entry planned for Drop 2.
+  confidence: high
+- id: rome-p-claudius
+  lane: rome
+  tier: D
+  importance: 4
+  name: Tiberius Claudius Caesar Augustus Germanicus
+  displayName: Claudius
+  born:
+    year: -10
+    month: 8
+    day: 1
+  died:
+    year: 54
+    month: 10
+    day: 13
+  gender: male
+  roles:
+  - ruler
+  - historian
+  summary: Emperor AD 41–54 and a learned historian of the Etruscans; his speech on the Lyon Tablet identifies Servius Tullius with the Etruscan Mastarna. Full entry planned for Drop 2.
+  confidence: high
+- id: rome-p-caracalla
+  lane: rome
+  tier: D
+  importance: 4
+  name: Marcus Aurelius Antoninus
+  displayName: Caracalla
+  born:
+    year: 188
+    month: 4
+    day: 4
+  died:
+    year: 217
+    month: 4
+    day: 8
+  gender: male
+  roles:
+  - ruler
+  summary: Emperor AD 198/211–217 whose edict of 212 gave Roman citizenship to almost all free inhabitants of the empire. Full entry planned for Drop 2.
+  confidence: high
+- id: rome-p-diocletian
+  lane: rome
+  tier: D
+  importance: 5
+  name: Gaius Aurelius Valerius Diocletianus
+  displayName: Diocletian
+  born:
+    year: 244
+    approx: true
+  died:
+    year: 311
+    approx: true
+  gender: male
+  roles:
+  - ruler
+  - reformer
+  summary: Emperor AD 284–305 who ended the third-century crisis and reorganized the army, provinces and taxes. Full entry planned for Drop 2.
+  confidence: high
+- id: rome-p-constantine
+  lane: rome
+  tier: D
+  importance: 5
+  name: Flavius Valerius Constantinus
+  displayName: Constantine
+  altNames:
+  - Constantine the Great
+  - Constantine I
+  born:
+    year: 272
+    month: 2
+    day: 27
+    approx: true
+  died:
+    year: 337
+    month: 5
+    day: 22
+  gender: male
+  roles:
+  - ruler
+  summary: Emperor AD 306–337, the first Christian emperor and founder of Constantinople. Full entry planned for Drop 2.
+  confidence: high
+- id: rome-p-theodosius-i
+  lane: rome
+  tier: D
+  importance: 5
+  name: Flavius Theodosius
+  displayName: Theodosius I
+  altNames:
+  - Theodosius the Great
+  born:
+    year: 347
+    month: 1
+    day: 11
+  died:
+    year: 395
+    month: 1
+    day: 17
+  gender: male
+  roles:
+  - ruler
+  summary: Emperor AD 379–395, the last to rule both halves of the empire; made Nicene Christianity the state religion. Full entry planned for Drop 2.
+  confidence: high
+- id: rome-p-romulus-augustulus
+  lane: rome
+  tier: D
+  importance: 4
+  name: Romulus Augustus
+  displayName: Romulus Augustulus
+  born:
+    year: 461
+    approx: true
+  gender: male
+  roles:
+  - ruler
+  summary: Last emperor in the West (475–476), a boy deposed by Odoacer in AD 476. Full entry planned for Drop 2.
+  confidence: high

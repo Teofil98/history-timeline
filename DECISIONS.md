@@ -63,3 +63,27 @@ Implementation decisions made while building the project, as `PLAN.md` §18 asks
 - **Only simplified outputs are committed.** Raw downloads sit in `geo/.cache/` (gitignored), and `npm run prepare-geo` reproduces everything.
 - **`geo/lane-mapping.yaml`** maps 163 polygon names to lanes, a first pass over the main states of each lane, to be extended in M3. The validator checks that every name exists in the dataset and is mapped only once.
 - **The shaded-relief raster is deferred to M1**, where the painted map look is built.
+
+## 2026-12-13 — M1 Drop 1: interface and the Kingdom
+
+### Interface
+- **Svelte 5 with runes.** Shared state lives in `.svelte.ts` modules (`src/state/app.svelte.ts`, `src/data/store.svelte.ts`); navigation actions are in `src/state/nav.svelte.ts`. The map draws on two canvases (base and overlay) in a fixed world space (Equal Earth fitted to 4,096 units) under one d3-zoom transform.
+- **Shaded relief** is a pre-projected tile pyramid (levels 0–4, 512 px WebP tiles; level 4 only over Europe, North Africa and western Asia), recoloured per map mode with a canvas `filter`.
+- **Snapshot rule:** the borders shown are the latest historical-basemaps snapshot at or before the current year; the map says which ("snapshot of 700 BC (nearest available)"). A lane's hand-made keyframe replaces its snapshot polygons.
+- **Polygon winding:** keyframe files follow GeoJSON (RFC 7946, exterior rings anticlockwise). The loader rewinds rings for d3-geo, which needs the opposite.
+- **Markers declutter:** capitals first, then the open entry's markers, battles, cities, monuments. Overlapping markers fold into their neighbour ("+n") and fan out on a ring with leader lines when zoomed in. Monuments inside Rome (all within about 1 km) can only be told apart this way, because the world map's maximum zoom is 64×. A city inset map would be the real fix; it is not planned yet.
+- **Speeds 1–5** are rates in timeline units (piecewise scale), so a speed feels the same in prehistory and in the Roman period: 1, 5, 20, 50, 200 units per second.
+- **Character windows** open beside the window that was clicked; a family member's window opens next to the current one.
+- **Statesman entries** (`type: person`, e.g. Cicero) need the ruler headings (§11.2) and draw in the People sub-lane, not as bars.
+- **Glossary terms** are linked as `[[t:id]]` and defined in `content/glossary.yaml`; they show as tooltips.
+- **Port 4174** is used only for my visual checks (`vite preview`); `npm start` uses 4173.
+
+### Content (the Kingdom batch)
+- **Twelve entries at full depth:** the lane overview, the Kingdom, the founding, the seven kings, the fall of the monarchy and the Etruscan influence, 1,100–1,950 words each (about 18,400 in total). The kings are written as "very short reign / poorly documented" rulers with every heading present; the length sits at the top of or above that band (400–1,000) because tradition says a lot about them even if little is history. **This is the depth to check before the Republic is written.**
+- **Confidence:** the first four kings, the founding and the Kingdom period are `legendary`; the Tarquins, Servius and the fall of the monarchy are `low`; the Etruscan entry is `medium`.
+- **Map views** for entries inside Rome use zoom 64 (the maximum); entries about Latium use 28–36.
+- **Keyframes** for 753 BC (a schematic 8 km radius round the Palatine, `low`) and 509 BC (about 800 km², after Beloch's estimate, `low`). Rome's leadership of the Latins in 509 BC is hegemony, not territory, and is not drawn.
+- **Portraits:** eleven public-domain woodcut medallions from Guillaume Rouillé's *Promptuarii Iconum Insigniorum* (Lyon, 1553; Lucretia from the 1581 French edition), labelled "later imaginary depiction". Stored as one 384 px WebP each (the sources are about 400 px, so no 512 px copy). No Romulus or Brutus image was found; they use silhouettes.
+- **People:** Tier A records for the seven kings; Tier B entries for Lucius Junius Brutus and Lucretia; 30 Tier C cards; Tier D records for minor names. Key figures of later batches who are mentioned now (Livy, Polybius, Plutarch, Varro, Horatius Cocles…) get **planned Tier B records with a summary**, and the statesmen with stub entries get planned Tier A records. Emperors mentioned in passing are **Tier D placeholders** in `index-later.yaml`, to be promoted with the same id in Drop 2.
+- **Greek figures** mentioned in Roman texts go into the `greece` lane (`greece-p-…`), Cleopatra into `egypt`.
+- **Not added (could not verify):** the Italian TV series *Romulus* (no verified English release), any documentary or video game specifically about the kings. *Il primo re* is included: TMDB lists a UK DVD release (2020, BBFC 18) of the Latin-language film, which must be subtitled.

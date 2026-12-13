@@ -1,0 +1,127 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       12.5882,
+       41.8899
+      ],
+      [
+       12.5849,
+       41.9086
+      ],
+      [
+       12.5753,
+       41.9261
+      ],
+      [
+       12.56,
+       41.9411
+      ],
+      [
+       12.54,
+       41.9526
+      ],
+      [
+       12.5167,
+       41.9598
+      ],
+      [
+       12.4917,
+       41.9623
+      ],
+      [
+       12.4776,
+       41.9292
+      ],
+      [
+       12.4645,
+       41.9251
+      ],
+      [
+       12.4533,
+       41.9187
+      ],
+      [
+       12.4447,
+       41.9102
+      ],
+      [
+       12.4392,
+       41.9004
+      ],
+      [
+       12.4374,
+       41.8899
+      ],
+      [
+       12.4392,
+       41.8794
+      ],
+      [
+       12.4447,
+       41.8696
+      ],
+      [
+       12.4533,
+       41.8611
+      ],
+      [
+       12.4645,
+       41.8547
+      ],
+      [
+       12.4776,
+       41.8506
+      ],
+      [
+       12.4917,
+       41.8175
+      ],
+      [
+       12.5167,
+       41.82
+      ],
+      [
+       12.54,
+       41.8272
+      ],
+      [
+       12.56,
+       41.8387
+      ],
+      [
+       12.5753,
+       41.8537
+      ],
+      [
+       12.5849,
+       41.8712
+      ],
+      [
+       12.5882,
+       41.8899
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "lane": "rome",
+    "year": -753,
+    "label": "Early Rome and its territory (ager Romanus antiquus)",
+    "status": "core",
+    "confidence": "low",
+    "sources": [
+     "Cornell, The Beginnings of Rome (1995), ch. 2 and 8: the old Roman territory marked by festivals at the 5th\u20136th milestone",
+     "Strabo, Geography 5.3.2 (the boundary between the 5th and 6th milestone)"
+    ],
+    "notes": "Schematic: a radius of about 8 km round the Palatine, narrower on the right bank. The traditional date is legendary; the area is an approximation of the oldest Roman territory, not a known border."
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+id: duncan-history-of-rome-podcast
+kind: video
+format: podcast
+creator: "Mike Duncan"
+title: "The History of Rome"
+year: 2007
+length: "179 numbered episodes plus extras (2007–2012)"
+url: "https://podcasts.apple.com/us/podcast/the-history-of-rome/id261654474"
+academic: false
+note: "A popular narrative podcast from Aeneas to the fall of the West; the opening episodes cover the founding and the seven kings. Clear and well read, not a scholarly source."
+verified: { date: "2026-12-12", method: "Official Apple Podcasts listing (creator, title, episode list)" }
+language: en
+tags: [politics, warfare]
+periodCovered: { start: -753, end: 476 }

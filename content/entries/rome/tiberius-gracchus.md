@@ -3,6 +3,7 @@ id: rome-tiberius-gracchus
 lane: rome
 type: person
 subtype: tribune
+person: rome-p-tiberius-gracchus
 title: "Tiberius Gracchus"
 altNames: ["Tiberius Sempronius Gracchus"]
 start: { year: -133 }

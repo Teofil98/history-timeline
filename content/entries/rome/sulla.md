@@ -3,6 +3,7 @@ id: rome-sulla
 lane: rome
 type: person
 subtype: dictator
+person: rome-p-sulla
 title: "Lucius Cornelius Sulla"
 altNames: ["Sulla Felix"]
 start: { year: -88 }

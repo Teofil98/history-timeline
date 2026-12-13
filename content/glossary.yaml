@@ -1,0 +1,100 @@
+# Glossary terms, shown as tooltips where the text links them as [[t:id]] (PLAN.md 6.0).
+# One to three sentences each, in plain English.
+- id: rex
+  term: rex
+  language: latin
+  definition: "\"King\". The title of Rome's rulers before the Republic. Under the Republic the word became an insult, and aiming at kingship was a capital crime."
+  entry: rome-kingdom
+- id: interrex
+  term: interrex
+  language: latin
+  definition: "\"Between-king\": a senator who held supreme power for five days at a time when there was no king (later, no consuls), until a new ruler was chosen. The office survived into the Republic."
+- id: auspicia
+  term: auspices (auspicia)
+  language: latin
+  definition: "The taking of signs from the gods, mainly by watching birds, before any public act. The right to take the auspices belonged to kings and later to magistrates with imperium."
+- id: pomerium
+  term: pomerium
+  language: latin
+  definition: "The sacred boundary of the city of Rome, traditionally first ploughed by Romulus. Armed troops could not cross it, and the city's civil and religious powers applied inside it."
+- id: comitium
+  term: Comitium
+  language: latin
+  definition: "The open meeting place at the north-west corner of the Forum, beside the Senate house, where the people assembled and speakers addressed them. It was laid out in the late 7th century BC."
+- id: curia
+  term: curia (pl. curiae)
+  language: latin
+  definition: "One of the thirty oldest divisions of the Roman people, ten in each of the three original tribes. The word also means the Senate house, as in the Curia Hostilia."
+- id: comitia-curiata
+  term: comitia curiata
+  language: latin
+  definition: "The oldest Roman assembly, voting by curiae. It confirmed the kings' power and later handled adoptions and wills; by the late Republic it was a formality attended by thirty lictors."
+- id: comitia-centuriata
+  term: comitia centuriata
+  language: latin
+  definition: "The assembly of the Roman people organized by centuries, the units of the army, credited to Servius Tullius. It elected consuls and praetors and voted on war; the richest centuries voted first and held a majority."
+- id: century
+  term: century (centuria)
+  language: latin
+  definition: "A unit of the Roman army and of the centuriate assembly, in theory a hundred men. In the assembly each century had one vote, and the richer classes had many more centuries than the poor."
+- id: census
+  term: census
+  language: latin
+  definition: "The registration of Roman citizens and their property, credited to Servius Tullius. It determined each man's class, military duties, tax and vote; from 443 BC it was held by the censors, usually every five years."
+- id: tribus
+  term: tribe (tribus)
+  language: latin
+  definition: "A division of the Roman citizen body. The three original tribes were replaced, traditionally by Servius Tullius, with territorial tribes based on residence, which grew to 35 by 241 BC."
+- id: patricians
+  term: patricians
+  language: latin
+  definition: "Members of a closed group of old Roman families who claimed descent from the first senators (patres) and monopolized priesthoods and, early in the Republic, high office."
+- id: plebeians
+  term: plebeians (plebs)
+  language: latin
+  definition: "All Roman citizens who were not patricians. Over the 5th–3rd centuries BC the plebeians won access to every office in the 'Conflict of the Orders'."
+  entry: rome-conflict-of-the-orders
+- id: clientela
+  term: clientela (patronage)
+  language: latin
+  definition: "The bond between a patron and his clients: the patron gave protection, legal help and favours, the client gave loyalty, political support and service. It ran through all of Roman society."
+- id: imperium
+  term: imperium
+  language: latin
+  definition: "The supreme power to command armies and to enforce the law, including over life and death, held by the kings and later by consuls, praetors and dictators."
+- id: lictor
+  term: lictor
+  language: latin
+  definition: "Attendant who walked before a Roman magistrate carrying the fasces. Kings and consuls had twelve, a dictator twenty-four."
+- id: fasces
+  term: fasces
+  language: latin
+  definition: "A bundle of rods tied around an axe, carried by lictors as the symbol of a magistrate's power to punish. Said to be of Etruscan origin; iron fasces of the 7th century BC were found at Vetulonia."
+- id: curule-chair
+  term: curule chair (sella curulis)
+  language: latin
+  definition: "A folding ivory stool used by kings and later by senior magistrates when acting in office; said to have come from Etruria."
+- id: pontifex
+  term: pontifex
+  language: latin
+  definition: "Member of the chief college of Roman priests, which oversaw the state cult, the calendar and sacred law. The head of the college was the pontifex maximus."
+- id: vestal-virgins
+  term: Vestal Virgins
+  language: latin
+  definition: "Priestesses of Vesta who kept the sacred fire of Rome burning. Chosen as girls, they served for thirty years and had to remain chaste; an unchaste Vestal was buried alive."
+- id: fetiales
+  term: fetials (fetiales)
+  language: latin
+  definition: "A college of priests who declared war and made treaties according to an ancient ritual, so that Rome's wars would be just in the eyes of the gods."
+- id: aes-rude
+  term: aes rude
+  language: latin
+  definition: "\"Raw bronze\": unshaped lumps of bronze used as money by weight before Rome issued coins (around 300 BC). The word for paying out, expendere, comes from weighing it on scales."
+- id: consul
+  term: consul
+  language: latin
+  definition: "One of the two chief magistrates of the Roman Republic, elected for one year, holding imperium and commanding the armies. Years were named after the consuls."
+- id: rex-sacrorum
+  term: rex sacrorum
+  language: latin
+  definition: "\"King of the sacred rites\": a patrician priest who performed the religious duties of the old kings under the Republic, but was barred from all political office."

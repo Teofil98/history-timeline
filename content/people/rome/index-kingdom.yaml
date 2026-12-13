@@ -1,0 +1,428 @@
+description: Tier D records for the regal period (753–509 BC) and the first year of the Republic.
+records:
+- id: rome-p-latinus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Latinus
+  gender: male
+  roles:
+  - legendary
+  - foreign-ruler
+  family:
+    children:
+    - rome-p-lavinia
+  summary: Legendary king of the Latins (Laurentum) who received Aeneas and gave him his daughter Lavinia in marriage.
+  confidence: legendary
+- id: rome-p-lavinia
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lavinia
+  gender: female
+  roles:
+  - legendary
+  family:
+    father: rome-p-latinus
+    spouses:
+    - rome-p-aeneas
+  summary: Legendary daughter of King Latinus and wife of Aeneas; the town of Lavinium was said to be named after her.
+  confidence: legendary
+- id: rome-p-proculus-julius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Proculus Julius
+  gender: male
+  roles:
+  - legendary
+  summary: Roman who, in legend, swore that the vanished Romulus had appeared to him and asked to be worshipped as Quirinus.
+  confidence: legendary
+- id: rome-p-tatia
+  lane: rome
+  tier: D
+  importance: 1
+  name: Tatia
+  gender: female
+  roles:
+  - legendary
+  family:
+    father: rome-p-titus-tatius
+    spouses:
+    - rome-p-numa-pompilius
+  summary: Daughter of the Sabine king Titus Tatius and, in some sources, wife of King Numa.
+  confidence: legendary
+- id: rome-p-pompilia
+  lane: rome
+  tier: D
+  importance: 1
+  name: Pompilia
+  gender: female
+  roles:
+  - legendary
+  family:
+    father: rome-p-numa-pompilius
+    children:
+    - rome-p-ancus-marcius
+  summary: Daughter of King Numa and mother of King Ancus Marcius, according to most sources.
+  confidence: legendary
+- id: rome-p-ocrisia
+  lane: rome
+  tier: D
+  importance: 1
+  name: Ocrisia
+  gender: female
+  roles:
+  - legendary
+  - slave-freedman
+  family:
+    children:
+    - rome-p-servius-tullius
+  summary: Captive from Corniculum in the household of Tarquinius Priscus and, in tradition, mother of King Servius Tullius; some legends made his father a god of the hearth.
+  confidence: legendary
+- id: rome-p-tullia-maior
+  lane: rome
+  tier: D
+  importance: 1
+  name: Tullia
+  displayName: Tullia the Elder
+  disambiguation: the elder, daughter of Servius Tullius
+  gender: female
+  roles:
+  - legendary
+  family:
+    father: rome-p-servius-tullius
+    spouses:
+    - rome-p-tarquinius-superbus
+    siblings:
+    - rome-p-tullia-minor
+  summary: Elder daughter of Servius Tullius and first wife of Lucius Tarquinius (Superbus); her sudden death allowed him to marry her ambitious sister.
+  confidence: legendary
+- id: rome-p-arruns-tarquinius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Arruns Tarquinius
+  disambiguation: brother of Tarquinius Superbus
+  gender: male
+  roles:
+  - legendary
+  family:
+    father: rome-p-tarquinius-priscus
+    spouses:
+    - rome-p-tullia-minor
+    siblings:
+    - rome-p-tarquinius-superbus
+  summary: Gentle son (or grandson) of Tarquinius Priscus, married to the younger Tullia; he died suddenly, leaving her free to marry his brother.
+  confidence: legendary
+- id: rome-p-titus-tarquinius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Titus Tarquinius
+  disambiguation: son of Tarquinius Superbus
+  gender: male
+  roles:
+  - legendary
+  family:
+    father: rome-p-tarquinius-superbus
+    mother: rome-p-tullia-minor
+  summary: Eldest son of Tarquinius Superbus; went with his brother Arruns and Lucius Junius Brutus to consult the oracle at Delphi.
+  confidence: legendary
+- id: rome-p-arruns-son-of-superbus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Arruns Tarquinius
+  disambiguation: son of Tarquinius Superbus
+  died:
+    year: -509
+    dating: traditional
+  gender: male
+  roles:
+  - legendary
+  - general
+  family:
+    father: rome-p-tarquinius-superbus
+    mother: rome-p-tullia-minor
+  summary: Son of Tarquinius Superbus; he and Lucius Junius Brutus killed each other in single combat at the Silva Arsia in 509 BC (traditional).
+  confidence: legendary
+- id: rome-p-spurius-lucretius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Spurius Lucretius Tricipitinus
+  displayName: Spurius Lucretius
+  gender: male
+  roles:
+  - consul
+  - legendary
+  offices:
+  - office: consul
+    lane: rome
+    start: -509
+    end: -509
+    suffect: true
+    note: Elected after Brutus' death; died in office (traditional)
+  family:
+    children:
+    - rome-p-lucretia
+  summary: Father of Lucretia; witness to her death and, in Livy's account, suffect consul in 509 BC who died in office.
+  confidence: legendary
+- id: rome-p-horatius-pulvillus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Marcus Horatius Pulvillus
+  displayName: Horatius Pulvillus
+  gender: male
+  roles:
+  - consul
+  offices:
+  - office: consul
+    lane: rome
+    start: -509
+    end: -509
+    suffect: true
+  - office: consul
+    lane: rome
+    start: -507
+    end: -507
+    iteration: 2
+  summary: Consul in 509 BC who dedicated the temple of Jupiter on the Capitol on 13 September; named in the first treaty with Carthage.
+  confidence: medium
+- id: rome-p-turnus-herdonius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Turnus Herdonius
+  gender: male
+  roles:
+  - legendary
+  - foreign-ruler
+  summary: Latin noble of Aricia who spoke against Tarquinius Superbus at the meeting of the Latins; the king had him framed and drowned.
+  confidence: legendary
+- id: rome-p-octavius-mamilius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Octavius Mamilius
+  died:
+    year: -496
+    approx: true
+  gender: male
+  roles:
+  - foreign-general
+  - legendary
+  summary: Leading noble of Tusculum and son-in-law of Tarquinius Superbus; commanded the Latins against Rome and fell at Lake Regillus.
+  confidence: legendary
+- id: rome-p-arruns-porsenna
+  lane: rome
+  tier: D
+  importance: 1
+  name: Arruns Porsenna
+  died:
+    year: -504
+    approx: true
+  gender: male
+  roles:
+  - foreign-general
+  summary: Son of Lars Porsenna; killed when the Latins and Aristodemus of Cumae defeated his Etruscan army at Aricia, c. 504 BC.
+  confidence: medium
+- id: rome-p-cloelia
+  lane: rome
+  tier: D
+  importance: 1
+  name: Cloelia
+  gender: female
+  roles:
+  - legendary
+  summary: Roman girl given as a hostage to Lars Porsenna who, in legend, led the other hostages in escaping across the Tiber; Porsenna admired her and set her free. An equestrian statue of her stood on the Sacred Way.
+  confidence: legendary
+- id: rome-p-aulus-vibenna
+  lane: rome
+  tier: D
+  importance: 1
+  name: Aulus Vibenna
+  altNames:
+  - Avle Vipinas
+  gender: male
+  roles:
+  - foreign-general
+  summary: Etruscan warlord of the 6th century BC, brother of Caeles Vibenna; a dedication by an 'Avile Vipiiennas' from Veii and the François Tomb paintings attest the family.
+  confidence: medium
+- id: rome-p-acron
+  lane: rome
+  tier: D
+  importance: 1
+  name: Acron
+  gender: male
+  roles:
+  - legendary
+  - foreign-ruler
+  summary: Legendary king of Caenina, killed by Romulus in single combat; his armour was the first spolia opima, dedicated to Jupiter Feretrius.
+  confidence: legendary
+- id: rome-p-hostus-hostilius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Hostus Hostilius
+  gender: male
+  roles:
+  - legendary
+  - soldier
+  summary: Roman champion who fell in the battle with the Sabines under Romulus; grandfather of King Tullus Hostilius.
+  confidence: legendary
+- id: rome-p-cluilius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Cluilius
+  gender: male
+  roles:
+  - legendary
+  - foreign-ruler
+  summary: Legendary last king of Alba Longa, who died in camp during the war with Rome; the Fossa Cluilia was named after him.
+  confidence: legendary
+- id: rome-p-numa-marcius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Numa Marcius
+  gender: male
+  roles:
+  - legendary
+  - priest
+  summary: Roman noble whom King Numa appointed as the first pontifex, entrusting him with the written rules of the state cult.
+  confidence: legendary
+- id: rome-p-mamurius-veturius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Mamurius Veturius
+  gender: male
+  roles:
+  - legendary
+  summary: Legendary smith who made the eleven copies of the sacred shield (ancile) for King Numa; the Salii named him in their hymn.
+  confidence: legendary
+- id: rome-p-egerius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Egerius
+  gender: male
+  roles:
+  - legendary
+  family:
+    children:
+    - rome-p-tarquinius-collatinus
+  summary: Nephew of Tarquinius Priscus, placed in command of Collatia; father of Tarquinius Collatinus.
+  confidence: legendary
+- id: rome-p-gaius-rabirius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Rabirius
+  floruit:
+    start: -100
+    end: -63
+  gender: male
+  roles:
+  - senator
+  summary: Elderly senator prosecuted in 63 BC for his part in the killing of the tribune Saturninus in 100 BC, through the revived archaic procedure for treason; defended by Cicero.
+  confidence: medium
+- id: rome-p-piso-frugi
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Calpurnius Piso Frugi
+  displayName: Piso Frugi
+  disambiguation: annalist, consul 133 BC
+  gender: male
+  roles:
+  - historian
+  - consul
+  - censor
+  offices:
+  - office: consul
+    lane: rome
+    start: -133
+    end: -133
+  - office: censor
+    lane: rome
+    start: -120
+    end: -120
+    approx: true
+  summary: Consul in 133 BC and author of Annales, a moralizing history of Rome from its origins; often cited by Livy and Dionysius.
+  confidence: medium
+- id: rome-p-spurius-tarpeius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Spurius Tarpeius
+  gender: male
+  roles:
+  - legendary
+  - soldier
+  family:
+    children:
+    - rome-p-tarpeia
+  summary: Commander of the Capitoline citadel under Romulus and, in legend, father of Tarpeia, who betrayed it to the Sabines.
+  confidence: legendary
+- id: rome-p-gnaeus-tarquinius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gnaeus Tarquinius of Rome
+  altNames:
+  - Cneve Tarchunies Rumach
+  gender: male
+  roles:
+  - ruler
+  summary: Figure shown in the François Tomb paintings at Vulci (c. 340–310 BC) as 'Cneve Tarchunies Rumach', killed by Marce Camitlnas; evidence for an Etruscan tradition about the Roman Tarquins.
+  confidence: low
+- id: rome-p-quintus-marcius-rex
+  lane: rome
+  tier: D
+  importance: 1
+  name: Quintus Marcius Rex
+  disambiguation: praetor 144 BC
+  gender: male
+  roles:
+  - praetor
+  - builder
+  offices:
+  - office: praetor
+    lane: rome
+    start: -144
+    end: -144
+  summary: Praetor in 144 BC who built the Aqua Marcia, Rome's longest aqueduct at the time; his family claimed descent from King Ancus Marcius.
+  confidence: high
+- id: rome-p-marcius-censorinus
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gaius Marcius Censorinus
+  disambiguation: moneyer c. 88 BC
+  floruit:
+    start: -88
+    end: -82
+  gender: male
+  roles:
+  - general
+  summary: Moneyer around 88 BC whose denarius shows the heads of Numa and Ancus Marcius; a supporter of Marius, killed after the Colline Gate in 82 BC.
+  confidence: high
+- id: rome-p-marcius-philippus-56
+  lane: rome
+  tier: D
+  importance: 1
+  name: Lucius Marcius Philippus
+  disambiguation: moneyer 56 BC
+  floruit:
+    start: -56
+    end: -38
+  gender: male
+  roles:
+  - consul
+  summary: Moneyer in 56 BC whose denarius shows Ancus Marcius and the Aqua Marcia; later consul in 38 BC, stepbrother of Octavian.
+  confidence: high

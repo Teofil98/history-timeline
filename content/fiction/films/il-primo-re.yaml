@@ -1,0 +1,14 @@
+id: il-primo-re
+kind: film
+title: "Romulus & Remus: The First King (Il primo re)"
+year: 2019
+director: "Matteo Rovere"
+accuracy: loose
+accuracyNote: "Gritty, brutal retelling of the twins' story, spoken in a reconstructed archaic Latin; the plot is invented around the myth."
+content: { rating: "BBFC 18 (UK DVD, 2020)", pornographic: false, checkedWith: "TMDB release dates page (UK physical release 13 Jan 2020, certification 18); strong violence" }
+link: "https://www.themoviedb.org/movie/565179"
+note: "Italian film in Latin; released in the UK with English subtitles."
+verified: { date: "2026-12-13", method: "Wikidata Q60840436 (director, year, IMDb tt7278824, TMDB 565179); TMDB release page for the UK DVD" }
+language: en
+tags: [warfare, religion]
+periodCovered: { start: -753, end: -753 }
