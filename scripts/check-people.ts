@@ -26,8 +26,8 @@ const ROMAN_NAME = new RegExp(`\\b(?:${PRAENOMINA})(?:\\s+[A-Z][a-z]+){1,3}`, 'g
 
 let reports = 0;
 const sources = [
-  ...corpus.entries.map((e) => ({ file: e.file, body: e.body ?? '' })),
-  ...corpus.people.filter((p) => p.body).map((p) => ({ file: p.file, body: p.body ?? '' })),
+  ...corpus.entries.map((e) => ({ file: e.file, body: e.body ?? '', self: e.data.person })),
+  ...corpus.people.filter((p) => p.body).map((p) => ({ file: p.file, body: p.body ?? '', self: p.data.id })),
 ];
 for (const src of sources) {
   const found: string[] = [];
@@ -35,13 +35,18 @@ for (const src of sources) {
     const linkedIds = new Set(
       [...sec.markdown.matchAll(LINK_RE)].filter((m) => m[1] === 'p').map((m) => m[2]!),
     );
-    const plain = sec.markdown.replace(LINK_RE, ' ');
+    // Titles of works are italic (*Life of Romulus*, Corneille's *Horace*): not mentions of people.
+    const plain = sec.markdown.replace(LINK_RE, ' ').replace(/(?<!\*)\*[^*\n]+\*(?!\*)/g, ' ');
     const label = sec.title || '(intro)';
+    // A person's own card or entry need not link to itself; report each person once per section.
+    const done = new Set<string>(src.self ? [src.self] : []);
     for (const n of known) {
       const ids = [...names.get(n)!];
-      if (ids.some((id) => linkedIds.has(id))) continue;
-      if (new RegExp(`\\b${escape(n)}\\b`).test(plain))
+      if (ids.some((id) => linkedIds.has(id) || done.has(id))) continue;
+      if (new RegExp(`\\b${escape(n)}\\b`).test(plain)) {
         found.push(`  [${label}] "${n}" is not linked (→ ${ids.join(' or ')})`);
+        ids.forEach((id) => done.add(id));
+      }
     }
     for (const m of plain.matchAll(ROMAN_NAME)) {
       if (!names.has(m[0]))
