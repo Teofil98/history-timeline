@@ -1,0 +1,14 @@
+id: leroi-gourhan-treasures-of-prehistoric-art
+kind: book
+category: scholarly
+title: "Treasures of Prehistoric Art"
+authors: ["André Leroi-Gourhan"]
+year: 1967
+edition: "Harry N. Abrams, 1967"
+isbn: "9780810904262"
+link: "https://openlibrary.org/works/OL31662807W"
+note: "English edition of the great French prehistorian's survey of Palaeolithic art, with his structural reading of cave art and his four-style chronology. Classic; its chronology was overturned by the dating of Chauvet."
+verified: { date: "2026-12-13", method: "Open Library work record (Harry N. Abrams, New York, 1967; English edition)" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -35000, end: -10000 }

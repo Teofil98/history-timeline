@@ -1,0 +1,15 @@
+id: holliday-2023-younger-dryas-impact-refutation
+kind: article
+category: review
+title: "Comprehensive refutation of the Younger Dryas Impact Hypothesis (YDIH)"
+authors: ["Vance T. Holliday", "Tyrone L. Daulton", "Patrick J. Bartlein", "Mark B. Boslough", "et al."]
+journal: "Earth-Science Reviews"
+year: 2023
+doi: "10.1016/j.earscirev.2023.104502"
+openAccess: true
+link: "https://doi.org/10.1016/j.earscirev.2023.104502"
+note: "Long review by geologists, archaeologists and impact specialists concluding that none of the evidence offered for a Younger Dryas cosmic impact holds up. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, archaeology]
+periodCovered: { start: -11000, end: -10500 }

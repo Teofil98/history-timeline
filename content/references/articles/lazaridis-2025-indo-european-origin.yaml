@@ -1,0 +1,15 @@
+id: lazaridis-2025-indo-european-origin
+kind: article
+category: research
+title: "The genetic origin of the Indo-Europeans"
+authors: ["Iosif Lazaridis", "Nick Patterson", "David Anthony", "Leonid Vyazov", "et al."]
+journal: "Nature"
+year: 2025
+doi: "10.1038/s41586-024-08531-5"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-024-08531-5"
+note: "Genomes of 435 people trace the Yamnaya and Anatolian peoples to a shared 'Caucasus–Lower Volga' population of about 4500–4000 BC, which the authors argue spoke Proto-Indo-Anatolian. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration, art-literature]
+periodCovered: { start: -5000, end: -2500 }

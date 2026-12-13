@@ -1,0 +1,15 @@
+id: deschamps-2012-meltwater-pulse-1a
+kind: article
+category: research
+title: "Ice-sheet collapse and sea-level rise at the Bølling warming 14,600 years ago"
+authors: ["Pierre Deschamps", "Nicolas Durand", "Edouard Bard", "Bruno Hamelin", "et al."]
+journal: "Nature"
+year: 2012
+doi: "10.1038/nature10902"
+openAccess: true
+link: "https://doi.org/10.1038/nature10902"
+note: "Coral cores from Tahiti date 'Meltwater Pulse 1A', when sea level rose by some 14–18 m in less than 350 years as ice sheets collapsed at the start of the Bølling warming. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -12700, end: -12300 }

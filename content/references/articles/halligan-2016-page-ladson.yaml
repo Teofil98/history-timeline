@@ -1,0 +1,15 @@
+id: halligan-2016-page-ladson
+kind: article
+category: research
+title: "Pre-Clovis occupation 14,550 years ago at the Page-Ladson site, Florida, and the peopling of the Americas"
+authors: ["Jessi J. Halligan", "Michael R. Waters", "Angelina Perrotti", "Ivy J. Owens", "et al."]
+journal: "Science Advances"
+year: 2016
+doi: "10.1126/sciadv.1600375"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.1600375"
+note: "Underwater excavation in a Florida sinkhole: stone tools and a butchered mastodon tusk dated to 14,550 years ago, well before Clovis. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -12700, end: -12500 }

@@ -1,0 +1,15 @@
+id: mathieson-2018-southeastern-europe
+kind: article
+category: research
+title: "The genomic history of southeastern Europe"
+authors: ["Iain Mathieson", "Songül Alpaslan-Roodenberg", "Cosimo Posth", "Anna Szécsényi-Nagy", "et al."]
+journal: "Nature"
+year: 2018
+doi: "10.1038/nature25778"
+openAccess: true
+link: "https://doi.org/10.1038/nature25778"
+note: "Genomes of 225 people from the Balkans and neighbouring regions, 12,000–500 BC, including the Iron Gates foragers of Lepenski Vir, trace how hunter-gatherers, farmers and steppe peoples mixed. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -12000, end: -500 }

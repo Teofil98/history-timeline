@@ -1,0 +1,15 @@
+id: erlandson-2007-kelp-highway
+kind: article
+category: research
+title: "The Kelp Highway Hypothesis: Marine Ecology, the Coastal Migration Theory, and the Peopling of the Americas"
+authors: ["Jon M. Erlandson", "Michael H. Graham", "Bruce J. Bourque", "Debra Corbett", "et al."]
+journal: "The Journal of Island and Coastal Archaeology"
+year: 2007
+doi: "10.1080/15564890701628612"
+openAccess: false
+link: "https://doi.org/10.1080/15564890701628612"
+note: "Proposes that the first Americans followed a rich 'kelp highway' of coastal resources from north-east Asia around the North Pacific rim. Influential model."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [migration, climate-environment]
+periodCovered: { start: -16000, end: -12000 }

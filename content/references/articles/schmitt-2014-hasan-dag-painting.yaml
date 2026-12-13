@@ -1,0 +1,15 @@
+id: schmitt-2014-hasan-dag-painting
+kind: article
+category: research
+title: "Identifying the Volcanic Eruption Depicted in a Neolithic Painting at Çatalhöyük, Central Anatolia, Turkey"
+authors: ["Axel K. Schmitt", "Martin Danišík", "Erkan Aydar", "Erdal Şen", "et al."]
+journal: "PLOS ONE"
+year: 2014
+doi: "10.1371/journal.pone.0084711"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0084711"
+note: "Dates pumice from the summit of Hasan Dağ to about 8,900 years ago, so an eruption could have been seen from Çatalhöyük when the famous 'volcano' wall painting was made. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature, climate-environment]
+periodCovered: { start: -7600, end: -6300 }

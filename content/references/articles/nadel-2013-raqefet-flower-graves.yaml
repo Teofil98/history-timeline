@@ -1,0 +1,15 @@
+id: nadel-2013-raqefet-flower-graves
+kind: article
+category: research
+title: "Earliest floral grave lining from 13,700–11,700-y-old Natufian burials at Raqefet Cave, Mt. Carmel, Israel"
+authors: ["Dani Nadel", "Avinoam Danin", "Robert C. Power", "Arlene M. Rosen", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2013
+doi: "10.1073/pnas.1302277110"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1302277110"
+note: "Impressions of sage, mint and other flowering plants in the mud linings of Natufian graves: the oldest known use of flowers in burials. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, religion]
+periodCovered: { start: -11750, end: -9750 }

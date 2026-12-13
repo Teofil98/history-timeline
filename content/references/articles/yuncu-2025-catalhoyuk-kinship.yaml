@@ -1,0 +1,15 @@
+id: yuncu-2025-catalhoyuk-kinship
+kind: article
+category: research
+title: "Female lineages and changing kinship patterns in Neolithic Çatalhöyük"
+authors: ["Eren Yüncü", "Ayça Küçükakdağ Doğu", "Damla Kaptan", "Muhammed Sıddık Kılıç", "et al."]
+journal: "Science"
+year: 2025
+doi: "10.1126/science.adr2915"
+openAccess: true
+link: "https://doi.org/10.1126/science.adr2915"
+note: "Ancient DNA from 131 people buried under Çatalhöyük's houses shows household members were often unrelated in later phases, kin ties ran mostly through the female line, and girls received more grave goods. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, women, religion]
+periodCovered: { start: -7100, end: -5950 }

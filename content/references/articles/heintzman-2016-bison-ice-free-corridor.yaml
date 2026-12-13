@@ -1,0 +1,15 @@
+id: heintzman-2016-bison-ice-free-corridor
+kind: article
+category: research
+title: "Bison phylogeography constrains dispersal and viability of the Ice Free Corridor in western Canada"
+authors: ["Peter D. Heintzman", "Duane Froese", "John W. Ives", "André E. R. Soares", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2016
+doi: "10.1073/pnas.1601077113"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1601077113"
+note: "Bison DNA shows northern and southern herds met in the ice-free corridor about 13,000 years ago, when the route became passable. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, migration]
+periodCovered: { start: -11500, end: -10500 }

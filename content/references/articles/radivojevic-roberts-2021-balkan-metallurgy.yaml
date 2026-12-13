@@ -1,0 +1,15 @@
+id: radivojevic-roberts-2021-balkan-metallurgy
+kind: article
+category: review
+title: "Early Balkan Metallurgy: Origins, Evolution and Society, 6200–3700 BC"
+authors: ["Miljana Radivojević", "Benjamin W. Roberts"]
+journal: "Journal of World Prehistory"
+year: 2021
+doi: "10.1007/s10963-021-09155-7"
+openAccess: true
+link: "https://doi.org/10.1007/s10963-021-09155-7"
+note: "Review of the first two and a half thousand years of copper, gold and early bronze working in the Balkans, from first copper beads to the Varna gold and the collapse of the Balkan Copper Age. Open access."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology, trade]
+periodCovered: { start: -6200, end: -3700 }

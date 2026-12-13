@@ -1,0 +1,15 @@
+id: oktaviana-2026-muna-hand-stencil
+kind: article
+category: research
+title: "Rock art from at least 67,800 years ago in Sulawesi"
+authors: ["Adhi Agus Oktaviana", "Renaud Joannes-Boyau", "Budianto Hakim", "Basran Burhan", "et al."]
+journal: "Nature"
+year: 2026
+doi: "10.1038/s41586-025-09968-y"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-025-09968-y"
+note: "Laser-ablation uranium-series dating of a hand stencil in Liang Metanduno on Muna Island, south-east Sulawesi, gives a minimum age of about 67,800 years, the oldest dated cave art. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature, migration]
+periodCovered: { start: -65800, end: -65800 }

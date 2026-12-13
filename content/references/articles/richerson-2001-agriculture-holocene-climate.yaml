@@ -1,0 +1,15 @@
+id: richerson-2001-agriculture-holocene-climate
+kind: article
+category: research
+title: "Was Agriculture Impossible during the Pleistocene but Mandatory during the Holocene? A Climate Change Hypothesis"
+authors: ["Peter J. Richerson", "Robert Boyd", "Robert L. Bettinger"]
+journal: "American Antiquity"
+year: 2001
+doi: "10.2307/2694241"
+openAccess: false
+link: "https://doi.org/10.2307/2694241"
+note: "Influential argument that the unstable, low-CO2 climate of the Ice Age made farming impossible, while the stable Holocene made it almost inevitable once it began."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [agriculture, climate-environment]
+periodCovered: { start: -20000, end: -5000 }

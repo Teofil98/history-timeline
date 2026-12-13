@@ -1,0 +1,15 @@
+id: davis-valla-1978-natufian-dog
+kind: article
+category: research
+title: "Evidence for domestication of the dog 12,000 years ago in the Natufian of Israel"
+authors: ["Simon J. M. Davis", "François R. Valla"]
+journal: "Nature"
+year: 1978
+doi: "10.1038/276608a0"
+openAccess: false
+link: "https://doi.org/10.1038/276608a0"
+note: "Publication of the burial at Ain Mallaha (Eynan) of an old person with a hand resting on a puppy, about 12,000 years old, one of the earliest signs of close bonds between people and dogs. Short."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -10500, end: -9500 }

@@ -1,0 +1,15 @@
+id: stuart-2004-giant-deer-mammoth
+kind: article
+category: research
+title: "Pleistocene to Holocene extinction dynamics in giant deer and woolly mammoth"
+authors: ["A. J. Stuart", "P. A. Kosintsev", "T. F. G. Higham", "A. M. Lister"]
+journal: "Nature"
+year: 2004
+doi: "10.1038/nature02890"
+openAccess: false
+link: "https://doi.org/10.1038/nature02890"
+note: "Radiocarbon dates showing the giant deer ('Irish elk') survived in the Urals until about 7,700 years ago and woolly mammoths shrank to northern refuges, so extinctions were staggered rather than a single event. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -40000, end: -5700 }

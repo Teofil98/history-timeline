@@ -1,0 +1,15 @@
+id: derrico-2012-border-cave
+kind: article
+category: research
+title: "Early evidence of San material culture represented by organic artifacts from Border Cave, South Africa"
+authors: ["Francesco d'Errico", "Lucinda Backwell", "Paola Villa", "Ilaria Degano", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2012
+doi: "10.1073/pnas.1204213109"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1204213109"
+note: "Bone points, a digging-stick weight, beeswax and resin, and ostrich-eggshell beads at Border Cave about 44,000 years ago resemble the toolkit of recent San hunter-gatherers. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology]
+periodCovered: { start: -42000, end: -40000 }

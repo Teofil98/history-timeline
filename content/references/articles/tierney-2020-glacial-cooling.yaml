@@ -1,0 +1,15 @@
+id: tierney-2020-glacial-cooling
+kind: article
+category: research
+title: "Glacial cooling and climate sensitivity revisited"
+authors: ["Jessica E. Tierney", "Jiang Zhu", "Jonathan King", "Steven B. Malevich", "et al."]
+journal: "Nature"
+year: 2020
+doi: "10.1038/s41586-020-2617-x"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-020-2617-x"
+note: "Combines ocean temperature proxies with climate models to estimate that the world at the Last Glacial Maximum, about 21,000 years ago, was about 6 °C colder on average than before industrialisation. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -21000, end: -17000 }

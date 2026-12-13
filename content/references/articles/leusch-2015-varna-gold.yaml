@@ -1,0 +1,15 @@
+id: leusch-2015-varna-gold
+kind: article
+category: research
+title: "On the Invention of Gold Metallurgy: The Gold Objects from the Varna I Cemetery (Bulgaria)—Technological Consequence and Inventive Creativity"
+authors: ["Verena Leusch", "Barbara Armbruster", "Ernst Pernicka", "Vladimir Slavčev"]
+journal: "Cambridge Archaeological Journal"
+year: 2015
+doi: "10.1017/S0959774314001140"
+openAccess: false
+link: "https://doi.org/10.1017/S0959774314001140"
+note: "Technical and chemical study of the Varna gold objects, showing how they were made and arguing that gold working grew out of existing copper-working skills. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology]
+periodCovered: { start: -4600, end: -4400 }

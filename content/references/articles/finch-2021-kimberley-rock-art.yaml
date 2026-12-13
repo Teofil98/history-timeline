@@ -1,0 +1,15 @@
+id: finch-2021-kimberley-rock-art
+kind: article
+category: research
+title: "Ages for Australia's oldest rock paintings"
+authors: ["Damien Finch", "Andrew Gleadow", "Janet Hergt", "Pauline Heaney", "et al."]
+journal: "Nature Human Behaviour"
+year: 2021
+doi: "10.1038/s41562-020-01041-0"
+openAccess: false
+link: "https://doi.org/10.1038/s41562-020-01041-0"
+note: "Radiocarbon dating of mud-wasp nests over Kimberley paintings gives a naturalistic kangaroo an age of about 17,300 years, Australia's oldest dated rock painting. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -15300, end: -15300 }

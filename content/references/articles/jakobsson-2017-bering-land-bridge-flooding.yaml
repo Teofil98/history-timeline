@@ -1,0 +1,15 @@
+id: jakobsson-2017-bering-land-bridge-flooding
+kind: article
+category: research
+title: "Post-glacial flooding of the Bering Land Bridge dated to 11 cal ka BP based on new geophysical and sediment records"
+authors: ["Martin Jakobsson", "Christof Pearce", "Thomas M. Cronin", "Jan Backman", "et al."]
+journal: "Climate of the Past"
+year: 2017
+doi: "10.5194/cp-13-991-2017"
+openAccess: true
+link: "https://doi.org/10.5194/cp-13-991-2017"
+note: "Sediment cores from the Chukchi Sea show the Bering land bridge was finally flooded about 11,000 years ago, cutting Asia off from America. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, migration]
+periodCovered: { start: -9500, end: -8500 }

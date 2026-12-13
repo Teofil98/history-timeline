@@ -1,0 +1,15 @@
+id: ducasse-langlais-2019-lascaux-dating
+kind: article
+category: research
+title: "Twenty years on, a new date with Lascaux. Reassessing the chronology of the cave's Paleolithic occupations through new 14C AMS dating"
+authors: ["Sylvain Ducasse", "Mathieu Langlais"]
+journal: "Paléo"
+year: 2019
+doi: "10.4000/paleo.4558"
+openAccess: true
+link: "https://doi.org/10.4000/paleo.4558"
+note: "New radiocarbon dates on reindeer bones from the Nave, the Shaft and the Axial Gallery place the main human use of Lascaux, and probably its art, about 21,800–21,000 years ago, earlier than the old Magdalenian dating. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -19900, end: -19000 }

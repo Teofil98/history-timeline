@@ -1,0 +1,15 @@
+id: sikora-2019-northeastern-siberia
+kind: article
+category: research
+title: "The population history of northeastern Siberia since the Pleistocene"
+authors: ["Martin Sikora", "Vladimir V. Pitulko", "Vitor C. Sousa", "Morten E. Allentoft", "et al."]
+journal: "Nature"
+year: 2019
+doi: "10.1038/s41586-019-1279-z"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-019-1279-z"
+note: "Genomes from the Yana site (about 32,000 years ago) and later Siberians reveal the 'Ancient North Siberians' and their replacement and mixing in later millennia, linked to the ancestry of Native Americans. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, human-evolution, migration]
+periodCovered: { start: -30000, end: -1000 }

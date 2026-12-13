@@ -1,0 +1,15 @@
+id: trautmann-2023-yamnaya-horsemanship
+kind: article
+category: research
+title: "First bioanthropological evidence for Yamnaya horsemanship"
+authors: ["Martin Trautmann", "Alin Frînculeasa", "Bianca Preda-Bălănică", "Marta Petruneac", "et al."]
+journal: "Science Advances"
+year: 2023
+doi: "10.1126/sciadv.ade2451"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.ade2451"
+note: "Skeletal wear on Yamnaya and related people from Romania, Hungary and Bulgaria, about 3000–2500 BC, consistent with horse riding. Open access; disputed by some specialists."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -3000, end: -2500 }

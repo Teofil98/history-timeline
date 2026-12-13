@@ -1,0 +1,15 @@
+id: lesnek-2018-pacific-coastal-corridor
+kind: article
+category: research
+title: "Deglaciation of the Pacific coastal corridor directly preceded the human colonization of the Americas"
+authors: ["Alia J. Lesnek", "Jason P. Briner", "Charlotte Lindqvist", "James F. Baichtal", "Timothy H. Heaton"]
+journal: "Science Advances"
+year: 2018
+doi: "10.1126/sciadv.aar5040"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.aar5040"
+note: "Dates from south-east Alaska show the outer coast was free of ice and habitable by about 17,000 years ago, opening a coastal route into the Americas. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, migration]
+periodCovered: { start: -16000, end: -13000 }

@@ -1,0 +1,15 @@
+id: rasmussen-2015-early-plague
+kind: article
+category: research
+title: "Early Divergent Strains of Yersinia pestis in Eurasia 5,000 Years Ago"
+authors: ["Simon Rasmussen", "Morten Erik Allentoft", "Kasper Nielsen", "Ludovic Orlando", "et al."]
+journal: "Cell"
+year: 2015
+doi: "10.1016/j.cell.2015.10.009"
+openAccess: true
+link: "https://doi.org/10.1016/j.cell.2015.10.009"
+note: "Plague bacterium DNA in the teeth of Bronze Age people from Siberia to Europe, from about 2800 BC: plague existed thousands of years before the first recorded epidemics. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, disease-plague]
+periodCovered: { start: -3000, end: -800 }

@@ -1,0 +1,15 @@
+id: steffensen-2008-abrupt-climate-change
+kind: article
+category: research
+title: "High-Resolution Greenland Ice Core Data Show Abrupt Climate Change Happens in Few Years"
+authors: ["Jørgen Peder Steffensen", "Katrine K. Andersen", "Matthias Bigler", "Henrik B. Clausen", "et al."]
+journal: "Science"
+year: 2008
+doi: "10.1126/science.1157707"
+openAccess: true
+link: "https://doi.org/10.1126/science.1157707"
+note: "Year-by-year data from the NGRIP ice core show that the shifts into and out of the Younger Dryas and at the Bølling warming happened within one to three years in some measures. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -12800, end: -9600 }

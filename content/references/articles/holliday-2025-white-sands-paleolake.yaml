@@ -1,0 +1,15 @@
+id: holliday-2025-white-sands-paleolake
+kind: article
+category: research
+title: "Paleolake geochronology supports Last Glacial Maximum (LGM) age for human tracks at White Sands, New Mexico"
+authors: ["Vance T. Holliday", "Jason D. Windingstad", "Jordon Bright", "Bruce G. Phillips", "et al."]
+journal: "Science Advances"
+year: 2025
+doi: "10.1126/sciadv.adv4951"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.adv4951"
+note: "Independent dating of the ancient lake beds around the White Sands footprints supports their age of about 23,000–21,000 years. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration, climate-environment]
+periodCovered: { start: -21000, end: -19000 }

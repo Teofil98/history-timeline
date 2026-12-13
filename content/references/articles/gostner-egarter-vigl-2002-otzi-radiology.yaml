@@ -1,0 +1,15 @@
+id: gostner-egarter-vigl-2002-otzi-radiology
+kind: article
+category: research
+title: "INSIGHT: Report of Radiological-Forensic Findings on the Iceman"
+authors: ["P. Gostner", "E. Egarter Vigl"]
+journal: "Journal of Archaeological Science"
+year: 2002
+doi: "10.1006/jasc.2002.0824"
+openAccess: false
+link: "https://doi.org/10.1006/jasc.2002.0824"
+note: "The CT and X-ray study that reported the flint arrowhead lodged in Ötzi's left shoulder, discovered in 2001, showing he was shot. Short."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -3350, end: -3100 }

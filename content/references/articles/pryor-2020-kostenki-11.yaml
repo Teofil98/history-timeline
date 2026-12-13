@@ -1,0 +1,15 @@
+id: pryor-2020-kostenki-11
+kind: article
+category: research
+title: "The chronology and function of a new circular mammoth-bone structure at Kostenki 11"
+authors: ["Alexander J. E. Pryor", "David G. Beresford-Jones", "Alexander E. Dudin", "Ekaterina M. Ikonnikova", "et al."]
+journal: "Antiquity"
+year: 2020
+doi: "10.15184/aqy.2020.7"
+openAccess: false
+link: "https://doi.org/10.15184/aqy.2020.7"
+note: "A ring of mammoth bones 12.5 m across at Kostenki on the Don, about 25,000 years old; flotation recovered charcoal and burnt bone, prompting debate on whether such rings were dwellings."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, building-architecture]
+periodCovered: { start: -23000, end: -22000 }

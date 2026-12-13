@@ -1,0 +1,15 @@
+id: bergstrom-2026-early-dogs-europe
+kind: article
+category: research
+title: "Genomic history of early dogs in Europe"
+authors: ["Anders Bergström", "Anja Furtwängler", "Sarah Johnston", "Erika Rosengren", "et al."]
+journal: "Nature"
+year: 2026
+doi: "10.1038/s41586-026-10112-7"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-026-10112-7"
+note: "Genome-wide data from 216 canid remains, including a 14,200-year-old dog from Kesslerloch (Switzerland), trace the origins of Europe's first dogs and how they changed when Neolithic farmers arrived. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -12300, end: -4000 }

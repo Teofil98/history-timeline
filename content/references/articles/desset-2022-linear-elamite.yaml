@@ -1,0 +1,15 @@
+id: desset-2022-linear-elamite
+kind: article
+category: research
+title: "The Decipherment of Linear Elamite Writing"
+authors: ["François Desset", "Kambiz Tabibzadeh", "Matthieu Kervran", "Gian Pietro Basello", "Gianni Marchesi"]
+journal: "Zeitschrift für Assyriologie und vorderasiatische Archäologie"
+year: 2022
+doi: "10.1515/za-2022-0003"
+openAccess: true
+link: "https://doi.org/10.1515/za-2022-0003"
+note: "Claims the decipherment of Linear Elamite, a script of Iran used about 2300–1880 BC, and links it to the older proto-Elamite script of about 3300 BC. Open access; technical; not universally accepted."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -3300, end: -1880 }

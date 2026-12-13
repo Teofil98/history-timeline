@@ -1,0 +1,15 @@
+id: bourgeon-2017-bluefish-caves
+kind: article
+category: research
+title: "Earliest Human Presence in North America Dated to the Last Glacial Maximum: New Radiocarbon Dates from Bluefish Caves, Canada"
+authors: ["Lauriane Bourgeon", "Ariane Burke", "Thomas Higham"]
+journal: "PLOS ONE"
+year: 2017
+doi: "10.1371/journal.pone.0169486"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0169486"
+note: "Cut-marked animal bones from Bluefish Caves in the Yukon dated to about 24,000 years ago, interpreted as evidence of people in eastern Beringia during the Last Glacial Maximum. Open access; debated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -22000, end: -10000 }

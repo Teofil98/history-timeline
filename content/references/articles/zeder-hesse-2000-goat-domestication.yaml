@@ -1,0 +1,15 @@
+id: zeder-hesse-2000-goat-domestication
+kind: article
+category: research
+title: "The Initial Domestication of Goats (Capra hircus) in the Zagros Mountains 10,000 Years Ago"
+authors: ["Melinda A. Zeder", "Brian Hesse"]
+journal: "Science"
+year: 2000
+doi: "10.1126/science.287.5461.2254"
+openAccess: false
+link: "https://doi.org/10.1126/science.287.5461.2254"
+note: "Goat bones from Ganj Dareh in western Iran show herd management (young males culled) about 10,000 years ago, before any change in body size. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -8200, end: -7800 }

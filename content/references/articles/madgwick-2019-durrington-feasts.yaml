@@ -1,0 +1,15 @@
+id: madgwick-2019-durrington-feasts
+kind: article
+category: research
+title: "Multi-isotope analysis reveals that feasts in the Stonehenge environs and across Wessex drew people and animals from throughout Britain"
+authors: ["R. Madgwick", "A. L. Lamb", "H. Sloane", "A. J. Nederbragt", "et al."]
+journal: "Science Advances"
+year: 2019
+doi: "10.1126/sciadv.aau6078"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.aau6078"
+note: "Isotopes in pig bones from feasts at Durrington Walls and other henges show animals were brought from as far as Scotland and Wales around 2500 BC. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, religion, trade]
+periodCovered: { start: -2800, end: -2400 }

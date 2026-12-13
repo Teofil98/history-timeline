@@ -1,0 +1,15 @@
+id: politis-2016-arroyo-seco-2
+kind: article
+category: research
+title: "The Arrival of Homo sapiens into the Southern Cone at 14,000 Years Ago"
+authors: ["Gustavo G. Politis", "María A. Gutiérrez", "Daniel J. Rafuse", "Adriana Blasi"]
+journal: "PLOS ONE"
+year: 2016
+doi: "10.1371/journal.pone.0162870"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0162870"
+note: "Butchered bones of extinct megafauna at Arroyo Seco 2 in the Argentine pampas, dated to about 14,000 years ago, show people in southern South America before Clovis. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -12200, end: -11800 }

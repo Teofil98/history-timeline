@@ -1,0 +1,15 @@
+id: osullivan-2016-otzi-clothing
+kind: article
+category: research
+title: "A whole mitochondria analysis of the Tyrolean Iceman's leather provides insights into the animal sources of Copper Age clothing"
+authors: ["Niall J. O'Sullivan", "Matthew D. Teasdale", "Valeria Mattiangeli", "Frank Maixner", "et al."]
+journal: "Scientific Reports"
+year: 2016
+doi: "10.1038/srep31279"
+openAccess: true
+link: "https://doi.org/10.1038/srep31279"
+note: "DNA from Ötzi's clothes: sheep and goat leather for his coat and leggings, a brown bear fur hat and a cattle-leather shoelace and quiver of roe deer. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -3350, end: -3100 }

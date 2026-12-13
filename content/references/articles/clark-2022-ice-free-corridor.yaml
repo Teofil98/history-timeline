@@ -1,0 +1,15 @@
+id: clark-2022-ice-free-corridor
+kind: article
+category: research
+title: "The age of the opening of the Ice-Free Corridor and implications for the peopling of the Americas"
+authors: ["Jorie Clark", "Anders E. Carlson", "Alberto V. Reyes", "Elizabeth C. B. Carlson", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2022
+doi: "10.1073/pnas.2118558119"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.2118558119"
+note: "Exposure dating of boulders shows the ice-free corridor between the Laurentide and Cordilleran ice sheets opened about 13,800 years ago, too late for the first Americans, who must have come down the Pacific coast. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, migration]
+periodCovered: { start: -12500, end: -11500 }

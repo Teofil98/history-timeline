@@ -1,0 +1,15 @@
+id: roberts-2001-australian-megafauna
+kind: article
+category: research
+title: "New Ages for the Last Australian Megafauna: Continent-Wide Extinction About 46,000 Years Ago"
+authors: ["Richard G. Roberts", "Timothy F. Flannery", "Linda K. Ayliffe", "Hiroyuki Yoshida", "et al."]
+journal: "Science"
+year: 2001
+doi: "10.1126/science.1060264"
+openAccess: false
+link: "https://doi.org/10.1126/science.1060264"
+note: "Luminescence dates from 28 sites suggest Australia's giant marsupials, birds and reptiles died out across the continent about 46,000 years ago, soon after people arrived. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, migration]
+periodCovered: { start: -50000, end: -42000 }

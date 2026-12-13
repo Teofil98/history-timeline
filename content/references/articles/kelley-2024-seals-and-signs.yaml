@@ -1,0 +1,15 @@
+id: kelley-2024-seals-and-signs
+kind: article
+category: research
+title: "Seals and signs: tracing the origins of writing in ancient South-west Asia"
+authors: ["Kathryn Kelley", "Mattia Cartolano", "Silvia Ferrara"]
+journal: "Antiquity"
+year: 2024
+doi: "10.15184/aqy.2024.165"
+openAccess: true
+link: "https://doi.org/10.15184/aqy.2024.165"
+note: "Compares signs on Uruk-period cylinder seals with the earliest proto-cuneiform signs and argues some seal imagery fed into the invention of writing about 3300 BC. Open access."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature, administration]
+periodCovered: { start: -4000, end: -3000 }

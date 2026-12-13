@@ -1,0 +1,15 @@
+id: saltre-2016-australian-megafauna
+kind: article
+category: research
+title: "Climate change not to blame for late Quaternary megafauna extinctions in Australia"
+authors: ["Frédérik Saltré", "Marta Rodríguez-Rey", "Barry W. Brook", "Christopher N. Johnson", "et al."]
+journal: "Nature Communications"
+year: 2016
+doi: "10.1038/ncomms10511"
+openAccess: true
+link: "https://doi.org/10.1038/ncomms10511"
+note: "Re-analysis of the dated fossil record finds no link between climate shifts and Australian megafaunal extinctions, which instead follow human arrival. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, migration]
+periodCovered: { start: -60000, end: -40000 }

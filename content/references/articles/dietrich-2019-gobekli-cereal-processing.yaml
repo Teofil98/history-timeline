@@ -1,0 +1,15 @@
+id: dietrich-2019-gobekli-cereal-processing
+kind: article
+category: research
+title: "Cereal processing at Early Neolithic Göbekli Tepe, southeastern Turkey"
+authors: ["Laura Dietrich", "Julia Meister", "Oliver Dietrich", "Jens Notroff", "et al."]
+journal: "PLOS ONE"
+year: 2019
+doi: "10.1371/journal.pone.0215214"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0215214"
+note: "Thousands of grinding stones and stone vessels show large-scale processing of (probably wild) cereals at Göbekli Tepe, perhaps for porridge, bread or beer for feasts. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -9600, end: -8200 }

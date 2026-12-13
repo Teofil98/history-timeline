@@ -1,0 +1,15 @@
+id: rule-2012-australia-megafauna-aftermath
+kind: article
+category: research
+title: "The Aftermath of Megafaunal Extinction: Ecosystem Transformation in Pleistocene Australia"
+authors: ["Susan Rule", "Barry W. Brook", "Simon G. Haberle", "Chris S. M. Turney", "et al."]
+journal: "Science"
+year: 2012
+doi: "10.1126/science.1214261"
+openAccess: false
+link: "https://doi.org/10.1126/science.1214261"
+note: "A lake core from Queensland shows dung-fungus spores (a sign of large herbivores) collapsing about 41,000 years ago, followed by more fire and a change from rainforest to sclerophyll vegetation. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -48000, end: -38000 }

@@ -1,0 +1,15 @@
+id: radivojevic-2013-tin-bronze
+kind: article
+category: research
+title: "Tainted ores and the rise of tin bronzes in Eurasia, c. 6500 years ago"
+authors: ["Miljana Radivojević", "Thilo Rehren", "Julka Kuzmanović-Cvetković", "Marija Jovanović", "J. Peter Northover"]
+journal: "Antiquity"
+year: 2013
+doi: "10.1017/S0003598X0004984X"
+openAccess: true
+link: "https://doi.org/10.1017/S0003598X0004984X"
+note: "A tin-bronze foil from Pločnik, Serbia, about 4650 BC, made by smelting mixed copper–tin ores: tin bronze 1,500 years earlier than once thought. Open access."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology]
+periodCovered: { start: -4700, end: -4500 }

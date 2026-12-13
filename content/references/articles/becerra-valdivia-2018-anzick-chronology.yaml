@@ -1,0 +1,15 @@
+id: becerra-valdivia-2018-anzick-chronology
+kind: article
+category: research
+title: "Reassessing the chronology of the archaeological site of Anzick"
+authors: ["Lorena Becerra-Valdivia", "Michael R. Waters", "Thomas W. Stafford", "Sarah L. Anzick", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2018
+doi: "10.1073/pnas.1803624115"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1803624115"
+note: "Re-dates the Anzick Clovis burial in Montana to about 12,900 years ago, showing the child and the Clovis antler tools are the same age. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -11000, end: -10900 }

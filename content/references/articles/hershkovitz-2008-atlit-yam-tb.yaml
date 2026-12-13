@@ -1,0 +1,15 @@
+id: hershkovitz-2008-atlit-yam-tb
+kind: article
+category: research
+title: "Detection and Molecular Characterization of 9000-Year-Old Mycobacterium tuberculosis from a Neolithic Settlement in the Eastern Mediterranean"
+authors: ["Israel Hershkovitz", "Helen D. Donoghue", "David E. Minnikin", "Gurdyal S. Besra", "et al."]
+journal: "PLoS ONE"
+year: 2008
+doi: "10.1371/journal.pone.0003426"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0003426"
+note: "A woman and child buried at Atlit-Yam, a Neolithic village now under the sea off Israel, had tuberculosis about 9,000 years ago. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, disease-plague]
+periodCovered: { start: -7250, end: -6750 }

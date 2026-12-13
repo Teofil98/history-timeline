@@ -1,0 +1,15 @@
+id: muller-2003-otzi-origin
+kind: article
+category: research
+title: "Origin and Migration of the Alpine Iceman"
+authors: ["Wolfgang Müller", "Henry Fricke", "Alex N. Halliday", "Malcolm T. McCulloch", "Jo-Anne Wartho"]
+journal: "Science"
+year: 2003
+doi: "10.1126/science.1089837"
+openAccess: false
+link: "https://doi.org/10.1126/science.1089837"
+note: "Isotopes in Ötzi's teeth and bones show he grew up in the Eisack valley area south of where he died and spent his adult life in the lower Vinschgau. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -3350, end: -3100 }

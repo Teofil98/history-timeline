@@ -1,0 +1,15 @@
+id: chu-2025-mezhyrich-chronology
+kind: article
+category: research
+title: "A revised radiocarbon chronology for the mammoth bone structures and associated features at Mezhyrich, Ukraine"
+authors: ["Wei Chu", "Pavlo Shydlovskyi", "Andreas Maier"]
+journal: "Open Research Europe"
+year: 2025
+doi: "10.12688/openreseurope.20112.1"
+openAccess: true
+link: "https://doi.org/10.12688/openreseurope.20112.1"
+note: "New radiocarbon dates for the mammoth-bone dwellings of Mezhyrich, dating mammoth-bone structure 4 to about 18,200–17,800 years ago, probably a single occupation or a few within a few centuries. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, building-architecture]
+periodCovered: { start: -16300, end: -15800 }

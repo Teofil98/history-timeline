@@ -1,0 +1,15 @@
+id: firestone-2007-younger-dryas-impact
+kind: article
+category: research
+title: "Evidence for an extraterrestrial impact 12,900 years ago that contributed to the megafaunal extinctions and the Younger Dryas cooling"
+authors: ["R. B. Firestone", "A. West", "J. P. Kennett", "L. Becker", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2007
+doi: "10.1073/pnas.0706977104"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.0706977104"
+note: "The original paper proposing the 'Younger Dryas impact hypothesis': that a comet or airburst 12,900 years ago caused the cold spell, megafaunal extinctions and the end of Clovis. Widely rejected since; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, archaeology]
+periodCovered: { start: -10950, end: -10850 }

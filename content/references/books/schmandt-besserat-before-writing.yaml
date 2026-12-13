@@ -1,0 +1,14 @@
+id: schmandt-besserat-before-writing
+kind: book
+category: scholarly
+title: "Before Writing"
+authors: ["Denise Schmandt-Besserat"]
+year: 1992
+edition: "University of Texas Press, 1992"
+isbn: "9780292707832"
+link: "https://openlibrary.org/works/OL2966259W"
+note: "Full two-volume statement of the theory that clay tokens used for counting goods in the Near East from about 8000 BC led to writing. Influential but criticised in detail; the 1996 'How Writing Came About' is the short version."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (University of Texas Press, 1992; by Denise Schmandt-Besserat, foreword by William W. Hallo)" }
+language: en
+tags: [archaeology, administration, art-literature]
+periodCovered: { start: -8000, end: -3000 }

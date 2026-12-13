@@ -1,0 +1,15 @@
+id: tanno-willcox-2006-wheat-domestication
+kind: article
+category: research
+title: "How Fast Was Wild Wheat Domesticated?"
+authors: ["Ken-ichi Tanno", "George Willcox"]
+journal: "Science"
+year: 2006
+doi: "10.1126/science.1124635"
+openAccess: false
+link: "https://doi.org/10.1126/science.1124635"
+note: "Wheat spikelet bases from Syrian and Turkish sites show non-shattering domestic wheat increased only slowly over some 3,000 years after cultivation began. Short; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -9500, end: -6500 }

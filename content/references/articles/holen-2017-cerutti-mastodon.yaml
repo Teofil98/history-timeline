@@ -1,0 +1,15 @@
+id: holen-2017-cerutti-mastodon
+kind: article
+category: research
+title: "A 130,000-year-old archaeological site in southern California, USA"
+authors: ["Steven R. Holen", "Thomas A. Deméré", "Daniel C. Fisher", "Richard Fullagar", "et al."]
+journal: "Nature"
+year: 2017
+doi: "10.1038/nature22065"
+openAccess: false
+link: "https://doi.org/10.1038/nature22065"
+note: "Claims that broken mastodon bones and cobbles at the Cerutti Mastodon site show human activity 130,000 years ago. The claim is rejected by most archaeologists; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -128000, end: -128000 }

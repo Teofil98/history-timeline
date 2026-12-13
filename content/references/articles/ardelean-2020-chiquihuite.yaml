@@ -1,0 +1,15 @@
+id: ardelean-2020-chiquihuite
+kind: article
+category: research
+title: "Evidence of human occupation in Mexico around the Last Glacial Maximum"
+authors: ["Ciprian F. Ardelean", "Lorena Becerra-Valdivia", "Mikkel Winther Pedersen", "Jean-Luc Schwenninger", "et al."]
+journal: "Nature"
+year: 2020
+doi: "10.1038/s41586-020-2509-0"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-020-2509-0"
+note: "Claims stone tools in Chiquihuite Cave, Mexico, from about 33,000–31,000 years ago; whether the 'tools' are really human-made is disputed. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -31000, end: -11000 }

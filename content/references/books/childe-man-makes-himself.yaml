@@ -1,0 +1,13 @@
+id: childe-man-makes-himself
+kind: book
+category: popular
+title: "Man Makes Himself"
+authors: ["V. Gordon Childe"]
+year: 1936
+edition: "Watts & Co., 1936"
+link: "https://openlibrary.org/works/OL1138719W"
+note: "The book that popularised the idea of a 'Neolithic Revolution' followed by an 'Urban Revolution'. Classic; dated in its theories and evidence, but historically important."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Watts, London, 1936; revised editions 1941–1965)" }
+language: en
+tags: [archaeology, agriculture, urbanization]
+periodCovered: { start: -10000, end: -2500 }

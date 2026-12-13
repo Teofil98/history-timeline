@@ -1,0 +1,15 @@
+id: skoglund-2015-population-y
+kind: article
+category: research
+title: "Genetic evidence for two founding populations of the Americas"
+authors: ["Pontus Skoglund", "Swapan Mallick", "Maria Cátira Bortolini", "Niru Chennagiri", "et al."]
+journal: "Nature"
+year: 2015
+doi: "10.1038/nature14895"
+openAccess: true
+link: "https://doi.org/10.1038/nature14895"
+note: "Finds that some Amazonian peoples carry a trace of ancestry related to Australasians ('Population Y'), suggesting more than one founding population of the Americas. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, migration]
+periodCovered: { start: -20000, end: -10000 }

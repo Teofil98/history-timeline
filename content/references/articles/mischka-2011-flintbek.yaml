@@ -1,0 +1,15 @@
+id: mischka-2011-flintbek
+kind: article
+category: research
+title: "The Neolithic burial sequence at Flintbek LA 3, north Germany, and its cart tracks: a precise chronology"
+authors: ["Doris Mischka"]
+journal: "Antiquity"
+year: 2011
+doi: "10.1017/S0003598X00068289"
+openAccess: false
+link: "https://doi.org/10.1017/S0003598X00068289"
+note: "Dates the paired wheel ruts under a long barrow at Flintbek near Kiel to about 3420–3385 BC, among the oldest evidence of wheeled vehicles in Europe. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology]
+periodCovered: { start: -3500, end: -3300 }

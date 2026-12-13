@@ -1,0 +1,15 @@
+id: higham-2012-geissenklosterle
+kind: article
+category: research
+title: "Testing models for the beginnings of the Aurignacian and the advent of figurative art and music: The radiocarbon chronology of Geißenklösterle"
+authors: ["Thomas Higham", "Laura Basell", "Roger Jacobi", "Rachel Wood", "et al."]
+journal: "Journal of Human Evolution"
+year: 2012
+doi: "10.1016/j.jhevol.2012.03.003"
+openAccess: false
+link: "https://doi.org/10.1016/j.jhevol.2012.03.003"
+note: "New radiocarbon dates for Geißenklösterle in the Swabian Jura put the start of the Aurignacian, with its ivory figurines and flutes, at about 42,000–43,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -41000, end: -33000 }

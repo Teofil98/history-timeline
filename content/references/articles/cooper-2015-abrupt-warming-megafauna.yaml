@@ -1,0 +1,15 @@
+id: cooper-2015-abrupt-warming-megafauna
+kind: article
+category: research
+title: "Abrupt warming events drove Late Pleistocene Holarctic megafaunal turnover"
+authors: ["Alan Cooper", "Chris Turney", "Konrad A. Hughen", "Barry W. Brook", "et al."]
+journal: "Science"
+year: 2015
+doi: "10.1126/science.aac4315"
+openAccess: false
+link: "https://doi.org/10.1126/science.aac4315"
+note: "Matches dated megafaunal extinctions and population turnovers in Eurasia and North America to abrupt warming events (interstadials), arguing climate and humans acted together. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -55000, end: -9000 }

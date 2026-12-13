@@ -1,0 +1,15 @@
+id: paquay-2009-no-impact-geochemistry
+kind: article
+category: research
+title: "Absence of geochemical evidence for an impact event at the Bølling–Allerød/Younger Dryas transition"
+authors: ["François S. Paquay", "Steven Goderis", "Greg Ravizza", "Frank Vanhaeck", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2009
+doi: "10.1073/pnas.0908874106"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.0908874106"
+note: "Finds none of the chemical signatures (osmium isotopes, platinum-group elements) an extraterrestrial impact should leave at the start of the Younger Dryas. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -10950, end: -10850 }

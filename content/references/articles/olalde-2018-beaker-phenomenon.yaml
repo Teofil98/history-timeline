@@ -1,0 +1,15 @@
+id: olalde-2018-beaker-phenomenon
+kind: article
+category: research
+title: "The Beaker phenomenon and the genomic transformation of northwest Europe"
+authors: ["Iñigo Olalde", "Selina Brace", "Morten E. Allentoft", "Ian Armit", "et al."]
+journal: "Nature"
+year: 2018
+doi: "10.1038/nature25738"
+openAccess: true
+link: "https://doi.org/10.1038/nature25738"
+note: "Genomes of 400 people show the Beaker culture spread mostly by ideas in Iberia but by migration into Britain, where newcomers with steppe ancestry replaced about 90% of the Neolithic gene pool after 2500 BC. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -2750, end: -2000 }

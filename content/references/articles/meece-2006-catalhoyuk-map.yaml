@@ -1,0 +1,15 @@
+id: meece-2006-catalhoyuk-map
+kind: article
+category: research
+title: "A bird's eye view – of a leopard's spots. The Çatalhöyük 'map' and the development of cartographic representation in prehistory"
+authors: ["Stephanie Meece"]
+journal: "Anatolian Studies"
+year: 2006
+doi: "10.1017/S0066154600000727"
+openAccess: false
+link: "https://doi.org/10.1017/S0066154600000727"
+note: "Argues that the famous Çatalhöyük wall painting is not a town plan with an erupting volcano but a leopard skin over a geometric pattern."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -6600, end: -6500 }

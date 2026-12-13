@@ -1,0 +1,15 @@
+id: gilligan-2024-eyed-needles
+kind: article
+category: review
+title: "Paleolithic eyed needles and the evolution of dress"
+authors: ["Ian Gilligan", "Francesco d'Errico", "Luc Doyon", "Wei Wang", "et al."]
+journal: "Science Advances"
+year: 2024
+doi: "10.1126/sciadv.adp2887"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.adp2887"
+note: "Reviews the earliest bone needles with eyes, from Siberia and China about 40,000 years ago to western Europe by about 26,000, linking them to fitted, layered clothing and decorative dress. Open access."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology]
+periodCovered: { start: -43000, end: -10000 }

@@ -1,0 +1,15 @@
+id: twiss-2024-catalhoyuk-inequality
+kind: article
+category: research
+title: "“But some were more equal than others:” Exploring inequality at Neolithic Çatalhöyük"
+authors: ["Katheryn C. Twiss", "Amy Bogaard", "Scott Haddow", "Marco Milella", "et al."]
+journal: "PLOS ONE"
+year: 2024
+doi: "10.1371/journal.pone.0307067"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0307067"
+note: "Tests the idea that Çatalhöyük was egalitarian using houses, storage, diet and burials: differences between households existed but stayed small for over a thousand years. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, economy, urbanization]
+periodCovered: { start: -7100, end: -5950 }

@@ -1,0 +1,15 @@
+id: williams-2018-gault
+kind: article
+category: research
+title: "Evidence of an early projectile point technology in North America at the Gault Site, Texas, USA"
+authors: ["Thomas J. Williams", "Michael B. Collins", "Kathleen Rodrigues", "William Jack Rink", "et al."]
+journal: "Science Advances"
+year: 2018
+doi: "10.1126/sciadv.aar5954"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.aar5954"
+note: "Stemmed projectile points and other tools below the Clovis layer at the Gault site, dated to about 16,000–20,000 years ago. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -18000, end: -11000 }

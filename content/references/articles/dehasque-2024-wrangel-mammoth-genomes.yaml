@@ -1,0 +1,15 @@
+id: dehasque-2024-wrangel-mammoth-genomes
+kind: article
+category: research
+title: "Temporal dynamics of woolly mammoth genome erosion prior to extinction"
+authors: ["Marianne Dehasque", "Hernán E. Morales", "David Díez-del-Molino", "Patrícia Pečnerová", "et al."]
+journal: "Cell"
+year: 2024
+doi: "10.1016/j.cell.2024.05.033"
+openAccess: true
+link: "https://doi.org/10.1016/j.cell.2024.05.033"
+note: "Genomes from the Wrangel Island mammoths show the population was founded by a few animals, stayed inbred but stable for some 6,000 years, and died out suddenly about 4,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -8000, end: -2000 }

@@ -1,0 +1,15 @@
+id: gowan-2021-paleomist-ice-sheets
+kind: article
+category: research
+title: "A new global ice sheet reconstruction for the past 80 000 years"
+authors: ["Evan J. Gowan", "Xu Zhang", "Sara Khosravi", "Alessio Rovere", "et al."]
+journal: "Nature Communications"
+year: 2021
+doi: "10.1038/s41467-021-21469-w"
+openAccess: true
+link: "https://doi.org/10.1038/s41467-021-21469-w"
+note: "PaleoMIST, a reconstruction of the world's ice sheets every 2,500 years since 80,000 years ago, used for the app's Ice Age map layer. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -78000, end: 1950 }

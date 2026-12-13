@@ -1,0 +1,15 @@
+id: higham-2018-varna-dating
+kind: article
+category: research
+title: "AMS Dating of the Late Copper Age Varna Cemetery, Bulgaria"
+authors: ["Thomas Higham", "Vladimir Slavchev", "Bisserka Gaydarska", "John Chapman"]
+journal: "Radiocarbon"
+year: 2018
+doi: "10.1017/RDC.2018.9"
+openAccess: true
+link: "https://doi.org/10.1017/RDC.2018.9"
+note: "New radiocarbon dates placing the Varna cemetery and its gold about 4600–4400 BC. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -4600, end: -4400 }

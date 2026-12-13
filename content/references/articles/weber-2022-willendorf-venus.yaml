@@ -1,0 +1,15 @@
+id: weber-2022-willendorf-venus
+kind: article
+category: research
+title: "The microstructure and the origin of the Venus from Willendorf"
+authors: ["Gerhard W. Weber", "Alexander Lukeneder", "Mathias Harzhauser", "Philipp Mitteroecker", "et al."]
+journal: "Scientific Reports"
+year: 2022
+doi: "10.1038/s41598-022-06799-z"
+openAccess: true
+link: "https://doi.org/10.1038/s41598-022-06799-z"
+note: "Micro-CT scanning of the Venus of Willendorf (about 30,000 years old) shows its oolite stone most likely came from northern Italy, hundreds of kilometres from where it was found in Austria. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature, women]
+periodCovered: { start: -28000, end: -28000 }

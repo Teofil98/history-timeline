@@ -1,0 +1,15 @@
+id: gill-2009-megafaunal-collapse
+kind: article
+category: research
+title: "Pleistocene Megafaunal Collapse, Novel Plant Communities, and Enhanced Fire Regimes in North America"
+authors: ["Jacquelyn L. Gill", "John W. Williams", "Stephen T. Jackson", "Katherine B. Lininger", "Guy S. Robinson"]
+journal: "Science"
+year: 2009
+doi: "10.1126/science.1179504"
+openAccess: false
+link: "https://doi.org/10.1126/science.1179504"
+note: "Dung-fungus spores in a lake core from Indiana show large herbivores declining from about 14,800 years ago, before the Younger Dryas, and the decline then reshaped vegetation and fire. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -13000, end: -11000 }

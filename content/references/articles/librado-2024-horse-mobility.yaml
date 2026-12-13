@@ -1,0 +1,15 @@
+id: librado-2024-horse-mobility
+kind: article
+category: research
+title: "Widespread horse-based mobility arose around 2200 BCE in Eurasia"
+authors: ["Pablo Librado", "Gaetan Tressières", "Lorelei Chauvey", "Antoine Fages", "et al."]
+journal: "Nature"
+year: 2024
+doi: "10.1038/s41586-024-07597-5"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-024-07597-5"
+note: "Horse genomes show modern domestic horses were bred from about 2200 BC, after the Yamnaya expansion, so horses did not drive the Yamnaya migrations of about 3000 BC. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -3000, end: -1500 }

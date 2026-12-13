@@ -1,0 +1,15 @@
+id: schmidt-zimmermann-2019-aurignacian-population
+kind: article
+category: research
+title: "Population dynamics and socio-spatial organization of the Aurignacian: Scalable quantitative demographic data for western and central Europe"
+authors: ["Isabell Schmidt", "Andreas Zimmermann"]
+journal: "PLOS ONE"
+year: 2019
+doi: "10.1371/journal.pone.0211562"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0211562"
+note: "Estimates that only about 1,500 people (800–3,300) lived in all of western and central Europe in the Aurignacian, about 42,000–33,000 years ago. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -40000, end: -31000 }

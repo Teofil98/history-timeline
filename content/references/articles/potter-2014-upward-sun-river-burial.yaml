@@ -1,0 +1,15 @@
+id: potter-2014-upward-sun-river-burial
+kind: article
+category: research
+title: "New insights into Eastern Beringian mortuary behavior: A terminal Pleistocene double infant burial at Upward Sun River"
+authors: ["Ben A. Potter", "Joel D. Irish", "Joshua D. Reuther", "Holly J. McKinney"]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2014
+doi: "10.1073/pnas.1413131111"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1413131111"
+note: "Two infants buried with red ochre and antler points beneath a house hearth in Alaska about 11,500 years ago; one later yielded the 'Ancient Beringian' genome. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -9600, end: -9400 }

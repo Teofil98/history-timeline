@@ -1,0 +1,15 @@
+id: pedersen-2016-ice-free-corridor
+kind: article
+category: research
+title: "Postglacial viability and colonization in North America's ice-free corridor"
+authors: ["Mikkel W. Pedersen", "Anthony Ruter", "Charles Schweger", "Harvey Friebe", "et al."]
+journal: "Nature"
+year: 2016
+doi: "10.1038/nature19085"
+openAccess: true
+link: "https://doi.org/10.1038/nature19085"
+note: "Ancient DNA from lake sediments shows the ice-free corridor could not support people until about 12,600 years ago, so it was not the first route south. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, migration]
+periodCovered: { start: -11600, end: -8000 }

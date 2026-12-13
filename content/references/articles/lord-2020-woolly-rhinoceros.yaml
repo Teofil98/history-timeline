@@ -1,0 +1,15 @@
+id: lord-2020-woolly-rhinoceros
+kind: article
+category: research
+title: "Pre-extinction Demographic Stability and Genomic Signatures of Adaptation in the Woolly Rhinoceros"
+authors: ["Edana Lord", "Nicolas Dussex", "Marcin Kierczak", "David Díez-del-Molino", "et al."]
+journal: "Current Biology"
+year: 2020
+doi: "10.1016/j.cub.2020.07.046"
+openAccess: true
+link: "https://doi.org/10.1016/j.cub.2020.07.046"
+note: "Woolly rhinoceros genomes show a stable population long after people arrived in north-east Siberia, with decline only close to extinction about 14,000 years ago, pointing to climate warming. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -30000, end: -12000 }

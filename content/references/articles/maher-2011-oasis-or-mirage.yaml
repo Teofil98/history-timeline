@@ -1,0 +1,15 @@
+id: maher-2011-oasis-or-mirage
+kind: article
+category: review
+title: "Oasis or Mirage? Assessing the Role of Abrupt Climate Change in the Prehistory of the Southern Levant"
+authors: ["Lisa A. Maher", "E. B. Banning", "Michael Chazan"]
+journal: "Cambridge Archaeological Journal"
+year: 2011
+doi: "10.1017/S0959774311000011"
+openAccess: false
+link: "https://doi.org/10.1017/S0959774311000011"
+note: "Critical review of claims that the Younger Dryas or the 8.2-kiloyear event caused the Natufian, the start of farming or other cultural changes in the Levant; finds the links weak."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, climate-environment]
+periodCovered: { start: -13000, end: -6000 }

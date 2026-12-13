@@ -1,0 +1,15 @@
+id: larsen-2019-catalhoyuk-bioarchaeology
+kind: article
+category: research
+title: "Bioarchaeology of Neolithic Çatalhöyük reveals fundamental transitions in health, mobility, and lifestyle in early farmers"
+authors: ["Clark Spencer Larsen", "Christopher J. Knüsel", "Scott D. Haddow", "Marin A. Pilloud", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2019
+doi: "10.1073/pnas.1904345116"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1904345116"
+note: "Study of hundreds of skeletons from Çatalhöyük: crowding brought infections and tooth decay, workloads and travel to fields grew over time, and healed head wounds show violence was common. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, disease-plague, urbanization]
+periodCovered: { start: -7100, end: -5950 }

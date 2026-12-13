@@ -1,0 +1,14 @@
+id: whittle-healy-bayliss-gathering-time
+kind: book
+category: scholarly
+title: "Gathering Time: Dating the Early Neolithic Enclosures of Southern Britain and Ireland"
+authors: ["Alasdair Whittle", "Frances Healy", "Alex Bayliss"]
+year: 2011
+edition: "Oxbow Books, 2011"
+isbn: "9781842174258"
+link: "https://openlibrary.org/works/OL16183832W"
+note: "Bayesian modelling of hundreds of radiocarbon dates showing Neolithic farming arrived in south-east England about 4050 BC, spread over the next two centuries, and causewayed enclosures were built in a burst after 3700 BC. Two volumes; technical."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Oxbow Books, 2011; Whittle, Healy and Bayliss)" }
+language: en
+tags: [archaeology, agriculture, building-architecture]
+periodCovered: { start: -4100, end: -3300 }

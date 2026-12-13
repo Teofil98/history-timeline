@@ -1,0 +1,15 @@
+id: gresky-2017-gobekli-skull-cult
+kind: article
+category: research
+title: "Modified human crania from Göbekli Tepe provide evidence for a new form of Neolithic skull cult"
+authors: ["Julia Gresky", "Juliane Haelm", "Lee Clare"]
+journal: "Science Advances"
+year: 2017
+doi: "10.1126/sciadv.1700564"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.1700564"
+note: "Fragments of three human skulls from Göbekli Tepe with deep carved grooves and a drilled hole, apparently prepared to be displayed. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, religion]
+periodCovered: { start: -9600, end: -8200 }

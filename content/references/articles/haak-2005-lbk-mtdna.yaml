@@ -1,0 +1,15 @@
+id: haak-2005-lbk-mtdna
+kind: article
+category: research
+title: "Ancient DNA from the First European Farmers in 7500-Year-Old Neolithic Sites"
+authors: ["Wolfgang Haak", "Peter Forster", "Barbara Bramanti", "Shuichi Matsumura", "et al."]
+journal: "Science"
+year: 2005
+doi: "10.1126/science.1118725"
+openAccess: false
+link: "https://doi.org/10.1126/science.1118725"
+note: "Early mitochondrial DNA study of Linear Pottery (LBK) farmers in central Europe, finding a lineage (N1a) rare today; an early step in ancient-DNA studies of farming's spread. Superseded by genome studies."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -5500, end: -5000 }

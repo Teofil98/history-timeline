@@ -1,0 +1,15 @@
+id: larsen-1995-agriculture-health
+kind: article
+category: review
+title: "Biological Changes in Human Populations with Agriculture"
+authors: ["Clark Spencer Larsen"]
+journal: "Annual Review of Anthropology"
+year: 1995
+doi: "10.1146/annurev.an.24.100195.001153"
+openAccess: false
+link: "https://doi.org/10.1146/annurev.an.24.100195.001153"
+note: "Classic review of skeletons from around the world: early farmers often had more tooth decay, infection, growth stunting and hard work than foragers."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, disease-plague]
+periodCovered: { start: -10000, end: 1500 }

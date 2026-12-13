@@ -1,0 +1,14 @@
+id: clottes-chauvet-cave
+kind: book
+category: scholarly
+title: "Chauvet Cave: The Art of Earliest Times"
+authors: ["Jean Clottes"]
+year: 2003
+edition: "University of Utah Press, 2003"
+isbn: "9780874807585"
+link: "https://openlibrary.org/works/OL1809159W"
+note: "The research team's illustrated monograph on Chauvet Cave, edited by its first scientific director: the paintings, engravings, animal remains and dating. English edition."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (University of Utah Press, 2003)" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -35000, end: -32000 }

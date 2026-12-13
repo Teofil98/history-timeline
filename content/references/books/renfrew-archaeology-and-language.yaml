@@ -1,0 +1,14 @@
+id: renfrew-archaeology-and-language
+kind: book
+category: scholarly
+title: "Archaeology and Language: The Puzzle of Indo-European Origins"
+authors: ["Colin Renfrew"]
+year: 1987
+edition: "Jonathan Cape, 1987"
+isbn: "9780224024952"
+link: "https://openlibrary.org/works/OL526705W"
+note: "Proposed that Indo-European languages spread from Anatolia with the first farmers about 7000 BC, the 'Anatolian hypothesis'. Classic; ancient DNA now favours a steppe spread for most branches."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition records (Jonathan Cape, 1987; Cambridge University Press)" }
+language: en
+tags: [archaeology, migration, art-literature]
+periodCovered: { start: -7000, end: -1000 }

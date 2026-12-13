@@ -1,0 +1,15 @@
+id: ammerman-cavalli-sforza-1971-spread-of-farming
+kind: article
+category: research
+title: "Measuring the Rate of Spread of Early Farming in Europe"
+authors: ["A. J. Ammerman", "L. L. Cavalli-Sforza"]
+journal: "Man"
+year: 1971
+doi: "10.2307/2799190"
+openAccess: false
+link: "https://doi.org/10.2307/2799190"
+note: "First use of radiocarbon dates to measure the spread of farming across Europe, at about 1 km a year; the basis of the later 'wave of advance' model."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -7000, end: -4000 }

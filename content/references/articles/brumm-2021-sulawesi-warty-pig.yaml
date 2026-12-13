@@ -1,0 +1,15 @@
+id: brumm-2021-sulawesi-warty-pig
+kind: article
+category: research
+title: "Oldest cave art found in Sulawesi"
+authors: ["Adam Brumm", "Adhi Agus Oktaviana", "Basran Burhan", "Budianto Hakim", "et al."]
+journal: "Science Advances"
+year: 2021
+doi: "10.1126/sciadv.abd4648"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.abd4648"
+note: "A painting of a Sulawesi warty pig at Leang Tedongnge dated to at least 45,500 years ago, then the oldest known figurative art. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -43500, end: -43500 }

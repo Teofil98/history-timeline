@@ -1,0 +1,15 @@
+id: coles-1998-doggerland
+kind: article
+category: research
+title: "Doggerland: a Speculative Survey"
+authors: ["B. J. Coles"]
+journal: "Proceedings of the Prehistoric Society"
+year: 1998
+doi: "10.1017/S0079497X00002176"
+openAccess: false
+link: "https://doi.org/10.1017/S0079497X00002176"
+note: "The paper that named Doggerland and first sketched the drowned landscape between Britain and the continent and its likely Mesolithic inhabitants."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, climate-environment]
+periodCovered: { start: -10000, end: -6000 }

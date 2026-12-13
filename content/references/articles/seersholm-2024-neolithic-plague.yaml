@@ -1,0 +1,15 @@
+id: seersholm-2024-neolithic-plague
+kind: article
+category: research
+title: "Repeated plague infections across six generations of Neolithic Farmers"
+authors: ["Frederik Valeur Seersholm", "Karl-Göran Sjögren", "Julia Koelman", "Malou Blank", "et al."]
+journal: "Nature"
+year: 2024
+doi: "10.1038/s41586-024-07651-2"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-024-07651-2"
+note: "Genomes from Neolithic Scandinavian farmers of about 3200–2900 BC show plague in about one in six people, across several outbreaks; possibly a factor in the Neolithic decline. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, disease-plague]
+periodCovered: { start: -3300, end: -2800 }

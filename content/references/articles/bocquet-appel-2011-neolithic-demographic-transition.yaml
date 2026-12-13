@@ -1,0 +1,15 @@
+id: bocquet-appel-2011-neolithic-demographic-transition
+kind: article
+category: review
+title: "When the World's Population Took Off: The Springboard of the Neolithic Demographic Transition"
+authors: ["Jean-Pierre Bocquet-Appel"]
+journal: "Science"
+year: 2011
+doi: "10.1126/science.1208880"
+openAccess: false
+link: "https://doi.org/10.1126/science.1208880"
+note: "Review showing that farming raised birth rates, visible in cemeteries as more young children, and set off fast population growth worldwide. Short."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, economy]
+periodCovered: { start: -10000, end: -3000 }
