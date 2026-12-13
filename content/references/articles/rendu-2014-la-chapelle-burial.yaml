@@ -1,0 +1,15 @@
+id: rendu-2014-la-chapelle-burial
+kind: article
+category: research
+title: "Evidence supporting an intentional Neandertal burial at La Chapelle-aux-Saints"
+authors: ["William Rendu", "Cédric Beauval", "Isabelle Crevecoeur", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2014
+doi: "10.1073/pnas.1316780110"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.1316780110"
+note: "New excavations at La Chapelle-aux-Saints support the deliberate burial of the 'Old Man' Neanderthal in a dug pit. Technical (published online December 2013)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, religion]
+periodCovered: { start: -60000, end: -47000 }

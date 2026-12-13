@@ -1,0 +1,15 @@
+id: brown-2009-heat-treatment
+kind: article
+category: research
+title: "Fire As an Engineering Tool of Early Modern Humans"
+authors: ["Kyle S. Brown", "Curtis W. Marean", "Andy I. R. Herries", "et al."]
+journal: "Science"
+year: 2009
+doi: "10.1126/science.1175028"
+openAccess: false
+link: "https://doi.org/10.1126/science.1175028"
+note: "Shows that South African Middle Stone Age people heat-treated silcrete to improve it for knapping, from about 164,000 and routinely by 72,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -164000, end: -72000 }

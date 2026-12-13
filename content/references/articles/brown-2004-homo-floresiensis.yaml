@@ -1,0 +1,15 @@
+id: brown-2004-homo-floresiensis
+kind: article
+category: research
+title: "A new small-bodied hominin from the Late Pleistocene of Flores, Indonesia"
+authors: ["P. Brown", "T. Sutikna", "M. J. Morwood", "et al."]
+journal: "Nature"
+year: 2004
+doi: "10.1038/nature02999"
+openAccess: false
+link: "https://doi.org/10.1038/nature02999"
+note: "Names Homo floresiensis ('the hobbit') from the LB1 skeleton at Liang Bua. Technical; the original very young date was later revised (see Sutikna et al. 2016)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -100000, end: -50000 }

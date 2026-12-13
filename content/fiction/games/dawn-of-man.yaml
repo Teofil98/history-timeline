@@ -1,0 +1,16 @@
+id: dawn-of-man
+kind: game
+title: "Dawn of Man"
+year: 2019
+developer: "Madruga Works"
+publisher: "Madruga Works"
+platforms: ["Windows", "macOS"]
+accuracy: mixed
+accuracyNote: "A settlement builder that walks through real technological stages from Stone Age hunting to farming, metallurgy and the Iron Age; the pace and the mix of technologies are simplified."
+content: { rating: "Steam age rating 16 (Germany)", pornographic: false, checkedWith: "Steam store listing (age rating 16 in Germany, 14 in Brazil, for violence)" }
+link: "https://store.steampowered.com/app/858810/"
+note: "Did you know? You can lead a band of Ice Age hunters through domestication, farming and the first metalworking, over more than 10,000 years."
+verified: { date: "2026-12-13", method: "Steam store app 858810 (developer, publisher, release 1 Mar 2019, platforms, description)" }
+language: en
+tags: [agriculture, science-technology]
+periodCovered: { start: -10000, end: -500 }

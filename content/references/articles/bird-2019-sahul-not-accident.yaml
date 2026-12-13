@@ -1,0 +1,15 @@
+id: bird-2019-sahul-not-accident
+kind: article
+category: research
+title: "Early human settlement of Sahul was not an accident"
+authors: ["Michael I. Bird", "Scott A. Condie", "Sue O'Connor", "et al."]
+journal: "Scientific Reports"
+year: 2019
+doi: "10.1038/s41598-019-42946-9"
+openAccess: true
+link: "https://doi.org/10.1038/s41598-019-42946-9"
+note: "Models sea levels and island visibility to argue that the crossing to Sahul was deliberate, planned voyaging. Free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, migration, exploration]
+periodCovered: { start: -75000, end: -50000 }

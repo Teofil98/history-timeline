@@ -1,0 +1,15 @@
+id: shen-2009-zhoukoudian
+kind: article
+category: research
+title: "Age of Zhoukoudian Homo erectus determined with 26Al/10Be burial dating"
+authors: ["Guanjun Shen", "Xing Gao", "Bin Gao", "Darryl E. Granger"]
+journal: "Nature"
+year: 2009
+doi: "10.1038/nature07741"
+openAccess: false
+link: "https://doi.org/10.1038/nature07741"
+note: "Cosmogenic burial dating puts 'Peking Man' at Zhoukoudian at about 770,000 years ago, much older than previously thought. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -780000, end: -680000 }

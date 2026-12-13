@@ -1,0 +1,15 @@
+id: alemseged-2026-mille-logya-paranthropus
+kind: article
+category: research
+title: "Afar fossil shows broad distribution and versatility of Paranthropus"
+authors: ["Zeresenay Alemseged", "Fred Spoor", "Denné Reed", "et al."]
+journal: "Nature"
+year: 2026
+doi: "10.1038/s41586-025-09826-x"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-025-09826-x"
+note: "The MLP-3000 jaw from Mille-Logya, about 2.6 million years old, is the first Paranthropus from the Afar, far north of its known range. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status; abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -2600000, end: -2600000 }

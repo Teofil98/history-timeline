@@ -1,0 +1,15 @@
+id: snir-2015-ohalo
+kind: article
+category: research
+title: "The Origin of Cultivation and Proto-Weeds, Long Before Neolithic Farming"
+authors: ["Ainit Snir", "Dani Nadel", "Iris Groman-Yaroslavski", "et al."]
+journal: "PLOS ONE"
+year: 2015
+doi: "10.1371/journal.pone.0131422"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0131422"
+note: "Weeds among the plant remains at Ohalo II, a 23,000-year-old camp by the Sea of Galilee, suggest small-scale trial cultivation 11,000 years before farming. Free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -21000, end: -21000 }

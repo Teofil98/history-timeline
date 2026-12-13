@@ -1,0 +1,14 @@
+id: berger-hawks-cave-of-bones
+kind: book
+category: popular
+title: "Cave of Bones: A True Story of Discovery, Adventure, and Human Origins"
+authors: ["Lee Berger", "John Hawks"]
+year: 2023
+edition: "National Geographic, 2023"
+isbn: "9781426223884"
+link: "https://openlibrary.org/works/OL35720432W"
+note: "The Homo naledi team's account of the Rising Star cave, arguing that this small-brained species buried its dead and engraved the walls. Gripping, but the burial and engraving claims are disputed by many specialists."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (authors, title, 2023, National Geographic Society)" }
+language: en
+tags: [human-evolution, archaeology, religion]
+periodCovered: { start: -335000, end: -236000 }

@@ -1,0 +1,15 @@
+id: jaubert-2016-bruniquel
+kind: article
+category: research
+title: "Early Neanderthal constructions deep in Bruniquel Cave in southwestern France"
+authors: ["Jacques Jaubert", "Sophie Verheyden", "Dominique Genty", "et al."]
+journal: "Nature"
+year: 2016
+doi: "10.1038/nature18291"
+openAccess: false
+link: "https://doi.org/10.1038/nature18291"
+note: "Rings of broken stalagmites built deep inside Bruniquel Cave about 176,000 years ago, attributed to early Neanderthals. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, building-architecture]
+periodCovered: { start: -176000, end: -176000 }

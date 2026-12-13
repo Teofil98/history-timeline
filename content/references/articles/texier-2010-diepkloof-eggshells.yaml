@@ -1,0 +1,15 @@
+id: texier-2010-diepkloof-eggshells
+kind: article
+category: research
+title: "A Howiesons Poort tradition of engraving ostrich eggshell containers dated to 60,000 years ago at Diepkloof Rock Shelter, South Africa"
+authors: ["Pierre-Jean Texier", "Guillaume Porraz", "John Parkington", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2010
+doi: "10.1073/pnas.0913047107"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.0913047107"
+note: "Hundreds of engraved ostrich-eggshell fragments from water containers show a shared graphic tradition about 60,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, art-literature]
+periodCovered: { start: -60000, end: -60000 }

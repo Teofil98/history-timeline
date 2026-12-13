@@ -1,0 +1,15 @@
+id: wadley-2011-sibudu-bedding
+kind: article
+category: research
+title: "Middle Stone Age Bedding Construction and Settlement Patterns at Sibudu, South Africa"
+authors: ["Lyn Wadley", "Christine Sievers", "Marion Bamford", "et al."]
+journal: "Science"
+year: 2011
+doi: "10.1126/science.1213317"
+openAccess: false
+link: "https://doi.org/10.1126/science.1213317"
+note: "Plant bedding of sedges, including insect-repellent leaves, laid down at Sibudu from about 77,000 years ago, the oldest known. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -77000, end: -77000 }

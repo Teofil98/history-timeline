@@ -1,0 +1,15 @@
+id: neubauer-2018-brain-shape
+kind: article
+category: research
+title: "The evolution of modern human brain shape"
+authors: ["Simon Neubauer", "Jean-Jacques Hublin", "Philipp Gunz"]
+journal: "Science Advances"
+year: 2018
+doi: "10.1126/sciadv.aao5961"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.aao5961"
+note: "Fossil braincases show modern brain size was reached by about 300,000 years ago, but the globular modern shape developed gradually until about 100,000–35,000 years ago. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -300000, end: -35000 }

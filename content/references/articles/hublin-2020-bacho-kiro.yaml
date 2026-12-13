@@ -1,0 +1,15 @@
+id: hublin-2020-bacho-kiro
+kind: article
+category: research
+title: "Initial Upper Palaeolithic Homo sapiens from Bacho Kiro Cave, Bulgaria"
+authors: ["Jean-Jacques Hublin", "Nikolay Sirakov", "Vera Aldeias", "et al."]
+journal: "Nature"
+year: 2020
+doi: "10.1038/s41586-020-2259-z"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-020-2259-z"
+note: "Homo sapiens remains and Initial Upper Palaeolithic tools from Bacho Kiro, Bulgaria, dated to about 46,000–44,000 years ago, among the earliest modern humans in Europe. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -46000, end: -44000 }

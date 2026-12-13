@@ -1,0 +1,15 @@
+id: granger-2015-little-foot-age
+kind: article
+category: research
+title: "New cosmogenic burial ages for Sterkfontein Member 2 Australopithecus and Member 5 Oldowan"
+authors: ["Darryl E. Granger", "Ryan J. Gibbon", "Kathleen Kuman", "et al."]
+journal: "Nature"
+year: 2015
+doi: "10.1038/nature14268"
+openAccess: false
+link: "https://doi.org/10.1038/nature14268"
+note: "Cosmogenic burial dating puts the 'Little Foot' skeleton at about 3.67 million years and Sterkfontein's Oldowan tools at about 2.2 million years. Technical; the Little Foot age is debated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -3700000, end: -3600000 }

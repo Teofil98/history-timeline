@@ -1,0 +1,15 @@
+id: mathieson-2015-ancient-eurasians
+kind: article
+category: research
+title: "Genome-wide patterns of selection in 230 ancient Eurasians"
+authors: ["Iain Mathieson", "Iosif Lazaridis", "Nadin Rohland", "et al."]
+journal: "Nature"
+year: 2015
+doi: "10.1038/nature16152"
+openAccess: false
+link: "https://doi.org/10.1038/nature16152"
+note: "230 ancient genomes show Anatolian farmers carrying farming into Europe and trace natural selection on traits such as lactase persistence and skin pigmentation. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, agriculture, migration]
+periodCovered: { start: -6500, end: -300 }

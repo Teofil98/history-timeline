@@ -1,0 +1,15 @@
+id: brunet-2002-sahelanthropus
+kind: article
+category: research
+title: "A new hominid from the Upper Miocene of Chad, Central Africa"
+authors: ["Michel Brunet", "Franck Guy", "David Pilbeam", "et al."]
+journal: "Nature"
+year: 2002
+doi: "10.1038/nature00879"
+openAccess: false
+link: "https://doi.org/10.1038/nature00879"
+note: "Announces Sahelanthropus tchadensis ('Toumaï'), a cranium from the Djurab desert of Chad dated to about 7–6 million years ago and proposed as one of the earliest hominins. Technical; whether it was truly a human-line ancestor is still debated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -7000000, end: -6000000 }

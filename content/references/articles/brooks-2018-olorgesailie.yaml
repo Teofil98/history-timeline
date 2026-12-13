@@ -1,0 +1,15 @@
+id: brooks-2018-olorgesailie
+kind: article
+category: research
+title: "Long-distance stone transport and pigment use in the earliest Middle Stone Age"
+authors: ["Alison S. Brooks", "John E. Yellen", "Richard Potts", "et al."]
+journal: "Science"
+year: 2018
+doi: "10.1126/science.aao2646"
+openAccess: false
+link: "https://doi.org/10.1126/science.aao2646"
+note: "Olorgesailie, Kenya: Middle Stone Age tools about 320,000 years old made of obsidian carried over long distances, plus pigment use, hinting at early exchange networks. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, trade]
+periodCovered: { start: -320000, end: -290000 }

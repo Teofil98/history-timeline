@@ -1,0 +1,15 @@
+id: thieme-1997-schoningen
+kind: article
+category: research
+title: "Lower Palaeolithic hunting spears from Germany"
+authors: ["Hartmut Thieme"]
+journal: "Nature"
+year: 1997
+doi: "10.1038/385807a0"
+openAccess: false
+link: "https://doi.org/10.1038/385807a0"
+note: "Announces the wooden throwing spears of Schöningen, found with butchered horses, proof of planned big-game hunting by archaic humans. The original 400,000-year date has since been revised to about 300,000."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -400000, end: -300000 }

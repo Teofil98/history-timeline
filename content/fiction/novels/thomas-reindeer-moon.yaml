@@ -1,0 +1,15 @@
+id: thomas-reindeer-moon
+kind: novel
+title: "Reindeer Moon"
+year: 1987
+authors: ["Elizabeth Marshall Thomas"]
+publisher: "Houghton Mifflin"
+accuracy: mixed
+accuracyNote: "An anthropologist draws on her fieldwork with Kalahari hunter-gatherers to imagine a Siberian band 20,000 years ago; the spirit-narrator and beliefs are invented."
+content: { pornographic: false, checkedWith: "Publisher description; general-market novel" }
+link: "https://openlibrary.org/works/OL3295009W"
+note: "Coming-of-age story of a young woman in a Palaeolithic hunting band, narrated after her death; praised for its realism about foraging life."
+verified: { date: "2026-12-13", method: "Open Library work record (author, title, 1987, Houghton Mifflin); Publishers Weekly and Kirkus review pages (setting)" }
+language: en
+tags: [religion, women]
+periodCovered: { start: -18000, end: -18000 }

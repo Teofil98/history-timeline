@@ -1,0 +1,15 @@
+id: yellen-1995-katanda
+kind: article
+category: research
+title: "A Middle Stone Age Worked Bone Industry from Katanda, Upper Semliki Valley, Zaire"
+authors: ["John E. Yellen", "Alison S. Brooks", "Els Cornelissen", "et al."]
+journal: "Science"
+year: 1995
+doi: "10.1126/science.7725100"
+openAccess: false
+link: "https://doi.org/10.1126/science.7725100"
+note: "Barbed bone harpoon points from Katanda, DR Congo, possibly about 90,000 years old, used to catch catfish. Technical; the dating has been questioned."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -90000, end: -90000 }

@@ -1,0 +1,15 @@
+id: hamm-2016-warratyi
+kind: article
+category: research
+title: "Cultural innovation and megafauna interaction in the early settlement of arid Australia"
+authors: ["Giles Hamm", "Peter Mitchell", "Lee J. Arnold", "et al."]
+journal: "Nature"
+year: 2016
+doi: "10.1038/nature20125"
+openAccess: false
+link: "https://doi.org/10.1038/nature20125"
+note: "Warratyi rock shelter in the Flinders Ranges shows people in arid Australia by about 49,000 years ago, with early ochre, bone tools and a Diprotodon bone. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -49000, end: -10000 }

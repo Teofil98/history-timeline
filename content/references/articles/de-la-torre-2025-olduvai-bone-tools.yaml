@@ -1,0 +1,15 @@
+id: de-la-torre-2025-olduvai-bone-tools
+kind: article
+category: research
+title: "Systematic bone tool production at 1.5 million years ago"
+authors: ["Ignacio de la Torre", "Luc Doyon", "Alfonso Benito-Calvo", "et al."]
+journal: "Nature"
+year: 2025
+doi: "10.1038/s41586-025-08652-5"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-025-08652-5"
+note: "Knapped bone tools from Olduvai Gorge, about 1.5 million years old, show systematic shaping of bone a million years earlier than once thought. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -1500000, end: -1500000 }

@@ -1,0 +1,14 @@
+id: krause-trappe-short-history-of-humanity
+kind: book
+category: popular
+title: "A Short History of Humanity: A New History of Old Europe"
+authors: ["Johannes Krause", "Thomas Trappe"]
+translator: "Caroline Waight"
+year: 2021
+edition: "Random House, 2021 (UK: WH Allen, 2021)"
+link: "https://openlibrary.org/works/OL25278794W"
+note: "An ancient-DNA researcher retells European prehistory through genetics: hunter-gatherers, Anatolian farmers, steppe migrants and plague. Readable; translated from German."
+verified: { date: "2026-12-13", method: "Open Library work record (2021 Random House and Ebury editions); Kirkus review page (translator Caroline Waight, 13 Apr 2021)" }
+language: en
+tags: [human-evolution, archaeology, migration, agriculture]
+periodCovered: { start: -45000, end: -1000 }

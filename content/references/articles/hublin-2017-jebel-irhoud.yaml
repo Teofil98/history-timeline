@@ -1,0 +1,15 @@
+id: hublin-2017-jebel-irhoud
+kind: article
+category: research
+title: "New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens"
+authors: ["Jean-Jacques Hublin", "Abdelouahed Ben-Ncer", "Shara E. Bailey", "et al."]
+journal: "Nature"
+year: 2017
+doi: "10.1038/nature22336"
+openAccess: false
+link: "https://doi.org/10.1038/nature22336"
+note: "New skulls and teeth from Jebel Irhoud, Morocco, with a modern face but an archaic braincase; argues that Homo sapiens emerged across Africa by about 300,000 years ago. Technical; a key paper on our species' origin."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -320000, end: -280000 }

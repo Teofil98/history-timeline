@@ -1,0 +1,15 @@
+id: golding-the-inheritors
+kind: novel
+title: "The Inheritors"
+year: 1955
+authors: ["William Golding"]
+publisher: "Faber and Faber"
+accuracy: mixed
+accuracyNote: "Imagines the last Neanderthals meeting modern humans, told mostly through Neanderthal minds; reflects 1950s ideas of Neanderthals as innocent and limited, which later research complicates."
+content: { pornographic: false, checkedWith: "Publisher description (Faber and Faber); literary classic" }
+link: "https://openlibrary.org/works/OL2430152W"
+note: "Golding's second novel, a literary classic about the extinction of a Neanderthal band at the hands of Homo sapiens."
+verified: { date: "2026-12-13", method: "Open Library work record (author, title, 1955, Faber); Wikipedia (Faber and Faber, 1955)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -40000, end: -40000 }

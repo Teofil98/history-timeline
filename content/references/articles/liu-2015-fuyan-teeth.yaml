@@ -1,0 +1,15 @@
+id: liu-2015-fuyan-teeth
+kind: article
+category: research
+title: "The earliest unequivocally modern humans in southern China"
+authors: ["Wu Liu", "María Martinón-Torres", "Yan-jun Cai", "et al."]
+journal: "Nature"
+year: 2015
+doi: "10.1038/nature15696"
+openAccess: false
+link: "https://doi.org/10.1038/nature15696"
+note: "Forty-seven modern human teeth from Fuyan Cave, China, dated to 120,000–80,000 years ago. Technical; later dating challenged this age (see Sun et al. 2021)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -120000, end: -80000 }

@@ -1,0 +1,15 @@
+id: beyene-2013-konso-acheulean
+kind: article
+category: research
+title: "The characteristics and chronology of the earliest Acheulean at Konso, Ethiopia"
+authors: ["Yonas Beyene", "Shigehiro Katoh", "Giday WoldeGabriel", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2013
+doi: "10.1073/pnas.1221285110"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.1221285110"
+note: "Acheulean tools at Konso from about 1.75 million years ago and how the handaxe tradition was refined over the following million years. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -1750000, end: -850000 }

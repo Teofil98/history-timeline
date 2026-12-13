@@ -1,0 +1,14 @@
+id: pettitt-palaeolithic-origins-of-burial
+kind: book
+category: scholarly
+title: "The Palaeolithic Origins of Human Burial"
+authors: ["Paul Pettitt"]
+year: 2011
+edition: "Routledge, 2011"
+isbn: "9780415354905"
+link: "https://openlibrary.org/works/OL9351722W"
+note: "Surveys how hominins treated their dead, from chimpanzee responses to death through Neanderthal and early modern human burials to the Upper Palaeolithic. Academic and careful about weak evidence."
+verified: { date: "2026-12-13", method: "Open Library work record; Routledge product page (Paul Pettitt, 1st edition, copyright 2011)" }
+language: en
+tags: [human-evolution, archaeology, religion]
+periodCovered: { start: -500000, end: -10000 }

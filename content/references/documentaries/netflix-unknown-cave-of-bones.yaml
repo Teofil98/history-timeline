@@ -1,0 +1,16 @@
+id: netflix-unknown-cave-of-bones
+kind: documentary
+format: film
+docudrama: false
+title: "Unknown: Cave of Bones"
+year: 2023
+broadcaster: "Netflix"
+director: "Mark Mannucci"
+runtime: "94 min"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.themoviedb.org/movie/1128720"
+note: "Follows Lee Berger's team in the Rising Star cave as they argue that Homo naledi buried its dead and engraved the walls. Gripping, but presents claims that many scientists dispute with little counter-argument."
+verified: { date: "2026-12-13", method: "Wikidata Q120802787 (2023, 94 min); Wikipedia and Netflix Tudum (Netflix, released 17 July 2023, director Mark Mannucci)" }
+language: en
+tags: [human-evolution, archaeology, religion]
+periodCovered: { start: -335000, end: -236000 }

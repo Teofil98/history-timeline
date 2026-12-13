@@ -1,0 +1,15 @@
+id: sumer-2024-neanderthal-admixture-timing
+kind: article
+category: research
+title: "Earliest modern human genomes constrain timing of Neanderthal admixture"
+authors: ["Arev P. Sümer", "Hélène Rougier", "Vanessa Villalba-Mouco", "et al."]
+journal: "Nature"
+year: 2024
+doi: "10.1038/s41586-024-08420-x"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-024-08420-x"
+note: "Genomes of people from Ranis and Zlatý kůň, about 45,000 years old, date the main Neanderthal admixture to about 45,000–49,000 years ago. Technical; free to read (published online December 2024)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -49000, end: -43000 }

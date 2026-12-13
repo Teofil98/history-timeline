@@ -1,0 +1,14 @@
+id: fagan-long-summer
+kind: book
+category: popular
+title: "The Long Summer: How Climate Changed Civilization"
+authors: ["Brian Fagan"]
+year: 2004
+edition: "Basic Books, 2004"
+isbn: "9780465022816"
+link: "https://openlibrary.org/works/OL12060855W"
+note: "How climate shifts since the last Ice Age, such as the Younger Dryas and the 6200 BC cold event, shaped hunter-gatherers, early farmers and the first cities. Popular synthesis."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition records (author, title, Basic Books, 2003–2004)" }
+language: en
+tags: [climate-environment, agriculture, urbanization]
+periodCovered: { start: -16000, end: 500 }

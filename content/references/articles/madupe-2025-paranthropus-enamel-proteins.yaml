@@ -1,0 +1,15 @@
+id: madupe-2025-paranthropus-enamel-proteins
+kind: article
+category: research
+title: "Enamel proteins reveal biological sex and genetic variability in southern African Paranthropus"
+authors: ["Palesa P. Madupe", "Claire Koenig", "Ioannis Patramanis", "et al."]
+journal: "Science"
+year: 2025
+doi: "10.1126/science.adt9539"
+openAccess: false
+link: "https://doi.org/10.1126/science.adt9539"
+note: "Ancient enamel proteins from four Swartkrans teeth about 2 million years old reveal two males and two females and hints of genetic subgroups within Paranthropus robustus. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status; abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -2000000, end: -2000000 }

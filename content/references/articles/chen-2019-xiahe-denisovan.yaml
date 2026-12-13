@@ -1,0 +1,15 @@
+id: chen-2019-xiahe-denisovan
+kind: article
+category: research
+title: "A late Middle Pleistocene Denisovan mandible from the Tibetan Plateau"
+authors: ["Fahu Chen", "Frido Welker", "Chuan-Chou Shen", "et al."]
+journal: "Nature"
+year: 2019
+doi: "10.1038/s41586-019-1139-x"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-019-1139-x"
+note: "Identifies the Xiahe jaw from Baishiya Karst Cave, Tibetan Plateau, about 160,000 years old, as Denisovan using ancient proteins; the first Denisovan fossil found outside Siberia. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -170000, end: -150000 }

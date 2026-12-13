@@ -1,0 +1,15 @@
+id: leakey-1995-anamensis
+kind: article
+category: research
+title: "New four-million-year-old hominid species from Kanapoi and Allia Bay, Kenya"
+authors: ["Meave G. Leakey", "Craig S. Feibel", "Ian McDougall", "Alan Walker"]
+journal: "Nature"
+year: 1995
+doi: "10.1038/376565a0"
+openAccess: false
+link: "https://doi.org/10.1038/376565a0"
+note: "Names Australopithecus anamensis from fossils about 4.2–3.9 million years old, with a tibia showing upright walking. Technical primary report."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -4200000, end: -3900000 }

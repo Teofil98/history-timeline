@@ -1,0 +1,16 @@
+id: far-cry-primal
+kind: game
+title: "Far Cry Primal"
+year: 2016
+developer: "Ubisoft Montreal"
+publisher: "Ubisoft"
+platforms: ["PlayStation 4", "Xbox One", "Windows"]
+accuracy: loose
+accuracyNote: "Open-world hunting and tribal war in a fictional Carpathian valley in 10,000 BC with mammoths and cave lions; the Neanderthal-like Udam and the dialogue in invented languages based on reconstructed Proto-Indo-European are creative licence."
+content: { rating: "PEGI 18; ESRB M", pornographic: false, checkedWith: "Steam store listing (PEGI 18 for violence; ESRB M for blood and gore, intense violence, nudity, sexual content)" }
+link: "https://store.steampowered.com/app/371660/"
+note: "Did you know? You can play a Mesolithic hunter taming wolves and owls and speaking a language built from reconstructed Proto-Indo-European."
+verified: { date: "2026-12-13", method: "Steam store app 371660 (title, publisher, release 29 Feb 2016 PC); Wikipedia (developer Ubisoft Montreal, platforms, 10,000 BC setting); Wikidata Q21072291" }
+language: en
+tags: [warfare]
+periodCovered: { start: -10000, end: -10000 }

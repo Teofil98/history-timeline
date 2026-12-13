@@ -1,0 +1,15 @@
+id: ferring-2011-dmanisi-dates
+kind: article
+category: research
+title: "Earliest human occupations at Dmanisi (Georgian Caucasus) dated to 1.85–1.78 Ma"
+authors: ["Reid Ferring", "Oriol Oms", "Jordi Agustí", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2011
+doi: "10.1073/pnas.1106638108"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.1106638108"
+note: "Dates the oldest artefact-bearing layers at Dmanisi to 1.85–1.78 million years ago, early in the first dispersal from Africa. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -1850000, end: -1780000 }

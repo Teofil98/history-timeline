@@ -1,0 +1,15 @@
+id: sun-2021-fuyan-dating
+kind: article
+category: research
+title: "Ancient DNA and multimethod dating confirm the late arrival of anatomically modern humans in southern China"
+authors: ["Xue-feng Sun", "Shao-qing Wen", "Cheng-qiu Lu", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2021
+doi: "10.1073/pnas.2019158118"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.2019158118"
+note: "Direct dating and ancient DNA of teeth from Fuyan and other caves give Holocene or much younger ages, arguing modern humans reached southern China after about 50,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -120000, end: -1000 }

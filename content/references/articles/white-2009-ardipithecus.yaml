@@ -1,0 +1,15 @@
+id: white-2009-ardipithecus
+kind: article
+category: research
+title: "Ardipithecus ramidus and the Paleobiology of Early Hominids"
+authors: ["Tim D. White", "Berhane Asfaw", "Yonas Beyene", "et al."]
+journal: "Science"
+year: 2009
+doi: "10.1126/science.1175802"
+openAccess: false
+link: "https://doi.org/10.1126/science.1175802"
+note: "Overview paper of the 2009 Science special issue on 'Ardi', a 4.4-million-year-old partial skeleton from Aramis, Ethiopia; argues that early hominins did not pass through a chimpanzee-like stage. Technical; the authors' interpretation of Ardi's locomotion is disputed by some."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -4500000, end: -4300000 }

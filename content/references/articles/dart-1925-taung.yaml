@@ -1,0 +1,15 @@
+id: dart-1925-taung
+kind: article
+category: research
+title: "Australopithecus africanus: The Man-Ape of South Africa"
+authors: ["Raymond A. Dart"]
+journal: "Nature"
+year: 1925
+doi: "10.1038/115195a0"
+openAccess: false
+link: "https://doi.org/10.1038/115195a0"
+note: "The founding paper of the australopiths: Dart's description of the Taung child skull. Historic; its claim that Africa was the cradle of humankind was widely rejected for two decades and later vindicated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -3000000, end: -2500000 }

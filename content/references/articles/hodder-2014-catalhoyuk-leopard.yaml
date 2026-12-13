@@ -1,0 +1,15 @@
+id: hodder-2014-catalhoyuk-leopard
+kind: article
+category: review
+title: "Çatalhöyük: the leopard changes its spots. A summary of recent work"
+authors: ["Ian Hodder"]
+journal: "Anatolian Studies"
+year: 2014
+doi: "10.1017/s0066154614000027"
+openAccess: false
+link: "https://doi.org/10.1017/s0066154614000027"
+note: "Summary of twenty years of Hodder's excavations at Çatalhöyük: houses, burials, art and an egalitarian society that changed over time. Academic."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, urbanization, religion]
+periodCovered: { start: -7100, end: -5950 }

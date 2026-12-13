@@ -1,0 +1,15 @@
+id: dillehay-2015-monte-verde
+kind: article
+category: research
+title: "New Archaeological Evidence for an Early Human Presence at Monte Verde, Chile"
+authors: ["Tom D. Dillehay", "Carlos Ocampo", "José Saavedra", "et al."]
+journal: "PLOS ONE"
+year: 2015
+doi: "10.1371/journal.pone.0141923"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0141923"
+note: "New excavations report stone tools and burnt features at Monte Verde from about 18,500 to 14,500 years ago. Free to read; the older layer is debated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -16500, end: -12500 }

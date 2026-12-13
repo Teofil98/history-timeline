@@ -1,0 +1,15 @@
+id: cann-1987-mitochondrial-eve
+kind: article
+category: research
+title: "Mitochondrial DNA and human evolution"
+authors: ["Rebecca L. Cann", "Mark Stoneking", "Allan C. Wilson"]
+journal: "Nature"
+year: 1987
+doi: "10.1038/325031a0"
+openAccess: false
+link: "https://doi.org/10.1038/325031a0"
+note: "The 'Mitochondrial Eve' paper: mitochondrial DNA of living people traced to a common African ancestor some 200,000 years ago. Historic; the methods are dated but it launched the genetic case for a recent African origin."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -290000, end: -140000 }

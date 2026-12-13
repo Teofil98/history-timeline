@@ -1,0 +1,15 @@
+id: grun-1996-florisbad
+kind: article
+category: research
+title: "Direct dating of Florisbad hominid"
+authors: ["Rainer Grün", "James S. Brink", "Nigel A. Spooner", "et al."]
+journal: "Nature"
+year: 1996
+doi: "10.1038/382500a0"
+openAccess: false
+link: "https://doi.org/10.1038/382500a0"
+note: "ESR dating of a tooth puts the Florisbad skull, South Africa, at about 259,000 years old, an early near-modern human. Short technical report."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -259000, end: -259000 }

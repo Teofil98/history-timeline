@@ -1,0 +1,15 @@
+id: arsuaga-2014-sima-de-los-huesos
+kind: article
+category: research
+title: "Neandertal roots: Cranial and chronological evidence from Sima de los Huesos"
+authors: ["J. L. Arsuaga", "I. Martínez", "L. J. Arnold", "et al."]
+journal: "Science"
+year: 2014
+doi: "10.1126/science.1253958"
+openAccess: false
+link: "https://doi.org/10.1126/science.1253958"
+note: "Seventeen skulls from the Sima de los Huesos, about 430,000 years old, show Neanderthal features evolving piecemeal. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -430000, end: -430000 }

@@ -1,0 +1,14 @@
+id: gamble-origins-and-revolutions
+kind: book
+category: scholarly
+title: "Origins and Revolutions: Human Identity in Earliest Prehistory"
+authors: ["Clive Gamble"]
+year: 2007
+edition: "Cambridge University Press, 2007"
+isbn: "9780521677493"
+link: "https://openlibrary.org/works/OL1956372W"
+note: "A theoretical archaeologist questions the idea of sudden 'revolutions' (the 'human revolution', the Neolithic) and traces how human identity was built through objects and bodies. Academic and argumentative."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 2007, Cambridge University Press)" }
+language: en
+tags: [human-evolution, archaeology, philosophy-ideas]
+periodCovered: { start: -2600000, end: -5000 }

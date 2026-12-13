@@ -1,0 +1,15 @@
+id: marean-2007-pinnacle-point
+kind: article
+category: research
+title: "Early human use of marine resources and pigment in South Africa during the Middle Pleistocene"
+authors: ["Curtis W. Marean", "Miryam Bar-Matthews", "Jocelyn Bernatchez", "et al."]
+journal: "Nature"
+year: 2007
+doi: "10.1038/nature06204"
+openAccess: false
+link: "https://doi.org/10.1038/nature06204"
+note: "Shellfish, ochre and bladelets at Pinnacle Point Cave 13B about 164,000 years ago, the earliest systematic coastal foraging. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -164000, end: -164000 }

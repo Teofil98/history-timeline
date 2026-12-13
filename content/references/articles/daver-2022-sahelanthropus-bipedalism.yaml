@@ -1,0 +1,15 @@
+id: daver-2022-sahelanthropus-bipedalism
+kind: article
+category: research
+title: "Postcranial evidence of late Miocene hominin bipedalism in Chad"
+authors: ["G. Daver", "F. Guy", "H. T. Mackaye", "et al."]
+journal: "Nature"
+year: 2022
+doi: "10.1038/s41586-022-04901-z"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-022-04901-z"
+note: "Describes a femur and two ulnae from Toros-Ménalla, attributed to Sahelanthropus, as evidence for habitual bipedalism with retained climbing. Technical; the attribution and interpretation have been challenged."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -7000000, end: -7000000 }

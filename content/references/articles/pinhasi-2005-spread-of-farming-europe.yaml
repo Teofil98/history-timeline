@@ -1,0 +1,15 @@
+id: pinhasi-2005-spread-of-farming-europe
+kind: article
+category: research
+title: "Tracing the Origin and Spread of Agriculture in Europe"
+authors: ["Ron Pinhasi", "Joaquim Fort", "Albert J. Ammerman"]
+journal: "PLOS Biology"
+year: 2005
+doi: "10.1371/journal.pbio.0030410"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pbio.0030410"
+note: "Models radiocarbon dates of early Neolithic sites to trace farming spreading from the Near East across Europe at about one kilometre a year. Free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -9000, end: -4000 }

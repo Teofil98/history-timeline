@@ -1,0 +1,15 @@
+id: slon-2018-denny
+kind: article
+category: research
+title: "The genome of the offspring of a Neanderthal mother and a Denisovan father"
+authors: ["Viviane Slon", "Fabrizio Mafessoni", "Benjamin Vernot", "et al."]
+journal: "Nature"
+year: 2018
+doi: "10.1038/s41586-018-0455-x"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-018-0455-x"
+note: "'Denny', a girl from Denisova Cave about 90,000 years ago, was the first-generation child of a Neanderthal and a Denisovan. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -100000, end: -90000 }

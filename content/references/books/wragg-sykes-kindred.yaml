@@ -1,0 +1,14 @@
+id: wragg-sykes-kindred
+kind: book
+category: popular
+title: "Kindred: Neanderthal Life, Love, Death and Art"
+authors: ["Rebecca Wragg Sykes"]
+year: 2020
+edition: "Bloomsbury Sigma, 2020"
+isbn: "9781472937490"
+link: "https://openlibrary.org/works/OL22360660W"
+note: "Vivid, up-to-date portrait of Neanderthals as people — tools, food, homes, art and burial — by a Palaeolithic archaeologist. Well regarded by specialists."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 2020, Bloomsbury Sigma)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -400000, end: -40000 }

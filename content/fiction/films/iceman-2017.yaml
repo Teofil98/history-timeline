@@ -1,0 +1,14 @@
+id: iceman-2017
+kind: film
+title: "Iceman (Der Mann aus dem Eis)"
+year: 2017
+director: "Felix Randau"
+accuracy: mixed
+accuracyNote: "Uses Ötzi's real clothing, tools and arrow wound, but his revenge story is invented; the little dialogue is in reconstructed, untranslated speech, and his blue eyes contradict his DNA (brown)."
+content: { rating: "BBFC 15 (UK)", pornographic: false, checkedWith: "TMDB release dates page (UK limited release 27 Jul 2018 and home media, certificate 15)" }
+link: "https://www.themoviedb.org/movie/467546"
+note: "German film imagining the last days of Ötzi in the Alps about 5,300 years ago; released in the UK and US as 'Iceman'."
+verified: { date: "2026-12-13", method: "Wikipedia (director Felix Randau, Locarno 8 Aug 2017, setting, language); TMDB movie 467546 release page (UK and US releases)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -3300, end: -3300 }

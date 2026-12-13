@@ -1,0 +1,14 @@
+id: nova-decoding-neanderthals
+kind: documentary
+format: episode
+docudrama: false
+title: "Decoding Neanderthals"
+year: 2013
+broadcaster: "PBS (NOVA)"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.pbs.org/wgbh/nova/video/decoding-neanderthals/"
+note: "NOVA on the Neanderthal genome and the discovery that modern humans interbred with Neanderthals, with evidence for Neanderthal language and symbolism."
+verified: { date: "2026-12-13", method: "PBS NOVA video page; TheTVDB NOVA listing (aired 9 Jan 2013)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -400000, end: -40000 }

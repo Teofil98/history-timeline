@@ -1,0 +1,15 @@
+id: henshilwood-2002-blombos-engravings
+kind: article
+category: research
+title: "Emergence of Modern Human Behavior: Middle Stone Age Engravings from South Africa"
+authors: ["Christopher S. Henshilwood", "Francesco d'Errico", "Royden Yates", "et al."]
+journal: "Science"
+year: 2002
+doi: "10.1126/science.1067575"
+openAccess: false
+link: "https://doi.org/10.1126/science.1067575"
+note: "Two pieces of ochre with engraved cross-hatching from Blombos Cave, about 77,000 years old, among the earliest abstract designs. Short technical report; central to the debate on 'modern behaviour'."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, art-literature]
+periodCovered: { start: -77000, end: -75000 }

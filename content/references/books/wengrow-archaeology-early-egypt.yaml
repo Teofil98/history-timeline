@@ -1,0 +1,14 @@
+id: wengrow-archaeology-early-egypt
+kind: book
+category: scholarly
+title: "The Archaeology of Early Egypt: Social Transformations in North-East Africa, c. 10,000 to 2,650 BC"
+authors: ["David Wengrow"]
+year: 2006
+edition: "Cambridge University Press, 2006"
+isbn: "9780521543743"
+link: "https://openlibrary.org/works/OL8324454W"
+note: "Traces how Neolithic herders and farmers of the Nile valley and Sahara became the Egyptian state, with attention to cattle, burial and display. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, June 2006, Cambridge University Press)" }
+language: en
+tags: [archaeology, agriculture, urbanization, religion]
+periodCovered: { start: -10000, end: -2650 }

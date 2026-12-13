@@ -1,0 +1,15 @@
+id: lordkipanidze-2013-dmanisi
+kind: article
+category: research
+title: "A Complete Skull from Dmanisi, Georgia, and the Evolutionary Biology of Early Homo"
+authors: ["David Lordkipanidze", "Marcia S. Ponce de León", "Ann Margvelashvili", "et al."]
+journal: "Science"
+year: 2013
+doi: "10.1126/science.1238484"
+openAccess: false
+link: "https://doi.org/10.1126/science.1238484"
+note: "Presents Skull 5 from Dmanisi, about 1.8 million years old, the best evidence of the first hominins outside Africa; argues that early Homo species were one variable lineage. Technical; the 'single lineage' claim is contested."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -1850000, end: -1770000 }

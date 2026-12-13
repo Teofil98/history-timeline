@@ -1,0 +1,13 @@
+id: 10000-bc-2008
+kind: film
+title: "10,000 BC"
+year: 2008
+director: "Roland Emmerich"
+accuracy: fantastical
+accuracyNote: "Mammoth hunters, terror birds and a pyramid-building god-king civilisation all in 10,000 BC: the cities, metal and monuments are thousands of years too early."
+content: { rating: "MPAA PG-13 (US); BBFC 12A (UK)", pornographic: false, checkedWith: "TMDB release dates page (US PG-13, 7 Mar 2008; UK 12A, 14 Mar 2008)" }
+link: "https://www.themoviedb.org/movie/7840"
+note: "Action adventure in which a young mammoth hunter pursues slavers to a mysterious empire. Entertainment only."
+verified: { date: "2026-12-13", method: "Wikipedia (director Roland Emmerich, Warner Bros., US release 7 Mar 2008); TMDB movie 7840 release page" }
+language: en
+periodCovered: { start: -10000, end: -10000 }

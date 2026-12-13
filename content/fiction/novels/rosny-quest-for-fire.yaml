@@ -1,0 +1,16 @@
+id: rosny-quest-for-fire
+kind: novel
+title: "The Quest for Fire (La Guerre du feu)"
+year: 1911
+authors: ["J.-H. Rosny aîné"]
+translator: "Harold Talbott"
+publisher: "Pantheon Books (English translation, 1967)"
+accuracy: loose
+accuracyNote: "An adventure among imagined Palaeolithic tribes, ape-men and mammoths; reflects early-twentieth-century ideas of 'savage' prehistory rather than modern evidence."
+content: { pornographic: false, checkedWith: "Publisher description; adventure classic" }
+link: "https://openlibrary.org/works/OL3030034W"
+note: "Belgian-French classic of prehistoric fiction (serialised 1909, book 1911) in which three warriors seek fire for their tribe; the English translation is abridged. Basis of the 1981 film."
+verified: { date: "2026-12-13", method: "Open Library edition record (Pantheon 1967, translation by Harold Talbott); SF Encyclopedia and Wikipedia (serialised 1909, Fasquelle 1911)" }
+language: en
+tags: [human-evolution, science-technology]
+periodCovered: { start: -100000, end: -10000 }

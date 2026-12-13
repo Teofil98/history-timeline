@@ -1,0 +1,15 @@
+id: lazaridis-2016-near-east-farmers
+kind: article
+category: research
+title: "Genomic insights into the origin of farming in the ancient Near East"
+authors: ["Iosif Lazaridis", "Dani Nadel", "Gary Rollefson", "et al."]
+journal: "Nature"
+year: 2016
+doi: "10.1038/nature19310"
+openAccess: false
+link: "https://doi.org/10.1038/nature19310"
+note: "Genomes of 44 ancient Near Easterners show that the first farmers of the Levant, Iran and Anatolia were genetically distinct, so farming spread among several populations. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, agriculture, migration]
+periodCovered: { start: -12000, end: -1400 }

@@ -1,0 +1,15 @@
+id: leakey-1964-homo-habilis
+kind: article
+category: research
+title: "A New Species of The Genus Homo From Olduvai Gorge"
+authors: ["L. S. B. Leakey", "P. V. Tobias", "J. R. Napier"]
+journal: "Nature"
+year: 1964
+doi: "10.1038/202007a0"
+openAccess: false
+link: "https://doi.org/10.1038/202007a0"
+note: "Names Homo habilis from Olduvai Gorge fossils about 1.8 million years old, linking early Homo with the Oldowan tools. Historic primary paper; the species' definition is still argued over."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -1900000, end: -1600000 }

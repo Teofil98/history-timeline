@@ -1,0 +1,15 @@
+id: prufer-2014-altai-neanderthal
+kind: article
+category: research
+title: "The complete genome sequence of a Neanderthal from the Altai Mountains"
+authors: ["Kay Prüfer", "Fernando Racimo", "Nick Patterson", "et al."]
+journal: "Nature"
+year: 2014
+doi: "10.1038/nature12886"
+openAccess: false
+link: "https://doi.org/10.1038/nature12886"
+note: "A high-quality Neanderthal genome from Denisova Cave reveals inbreeding and gene flow among Neanderthals, Denisovans, modern humans and an unknown archaic group. Technical (published online December 2013)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -120000, end: -50000 }

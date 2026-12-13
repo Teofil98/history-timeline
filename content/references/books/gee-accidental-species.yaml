@@ -1,0 +1,14 @@
+id: gee-accidental-species
+kind: book
+category: popular
+title: "The Accidental Species: Misunderstandings of Human Evolution"
+authors: ["Henry Gee"]
+year: 2013
+edition: "University of Chicago Press, 2013"
+isbn: "9780226284880"
+link: "https://openlibrary.org/works/OL16810955W"
+note: "A Nature editor challenges the idea of evolution as a ladder leading to humans and the hunt for 'missing links'. Witty, opinionated essay rather than a survey."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 2013, University of Chicago Press)" }
+language: en
+tags: [human-evolution, philosophy-ideas]
+periodCovered: { start: -7000000, end: -10000 }

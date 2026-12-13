@@ -1,0 +1,15 @@
+id: mcbrearty-brooks-2000-revolution-that-wasnt
+kind: article
+category: review
+title: "The revolution that wasn't: a new interpretation of the origin of modern human behavior"
+authors: ["Sally McBrearty", "Alison S. Brooks"]
+journal: "Journal of Human Evolution"
+year: 2000
+doi: "10.1006/jhev.2000.0435"
+openAccess: false
+link: "https://doi.org/10.1006/jhev.2000.0435"
+note: "Landmark review arguing that 'modern' behaviours appeared gradually in the African Middle Stone Age, not in a sudden European revolution 40,000 years ago. Academic; long and influential."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -300000, end: -40000 }

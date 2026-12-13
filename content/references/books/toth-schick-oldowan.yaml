@@ -1,0 +1,15 @@
+id: toth-schick-oldowan
+kind: book
+category: scholarly
+title: "The Oldowan: Case Studies into the Earliest Stone Age"
+authors: ["Nicholas Toth (ed.)", "Kathy Schick (ed.)"]
+year: 2006
+edition: "Stone Age Institute Press, 2006 (Stone Age Institute Publication Series 1)"
+isbn: "9780979227608"
+link: "https://stoneageinstitute.org/oldowancasestudies.html"
+freeOnline: "https://stoneageinstitute.org/pdfs/theoldowan.pdf"
+note: "Specialist chapters on the earliest stone tools, from Gona and Olduvai to North Africa and Europe, plus experiments, ape comparisons and brain-imaging studies of toolmaking. Academic; free from the publisher."
+verified: { date: "2026-12-13", method: "Stone Age Institute Press book page (editors, title, 340 pp., free PDF); library catalogue record (2006); Open Library ISBN record" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -2600000, end: -500000 }

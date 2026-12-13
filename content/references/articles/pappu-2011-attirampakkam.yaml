@@ -1,0 +1,15 @@
+id: pappu-2011-attirampakkam
+kind: article
+category: research
+title: "Early Pleistocene Presence of Acheulian Hominins in South India"
+authors: ["Shanti Pappu", "Yanni Gunnell", "Kumar Akhilesh", "et al."]
+journal: "Science"
+year: 2011
+doi: "10.1126/science.1200183"
+openAccess: false
+link: "https://doi.org/10.1126/science.1200183"
+note: "Acheulean tools at Attirampakkam, south India, dated to about 1.5 million years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -1500000, end: -1070000 }

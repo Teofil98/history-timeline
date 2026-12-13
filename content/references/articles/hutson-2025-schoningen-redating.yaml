@@ -1,0 +1,15 @@
+id: hutson-2025-schoningen-redating
+kind: article
+category: research
+title: "Revised age for Schöningen hunting spears indicates intensification of Neanderthal cooperative behavior around 200,000 years ago"
+authors: ["Jarod M. Hutson", "Felix Bittmann", "Peter Fischer", "et al."]
+journal: "Science Advances"
+year: 2025
+doi: "10.1126/sciadv.adv0752"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.adv0752"
+note: "Redates the Schöningen spears to about 200,000 years ago, younger than the 300,000–400,000 years previously accepted, and links them to early Neanderthals. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -200000, end: -200000 }

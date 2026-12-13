@@ -1,0 +1,14 @@
+id: mithen-after-the-ice
+kind: book
+category: popular
+title: "After the Ice: A Global Human History, 20,000–5000 BC"
+authors: ["Steven Mithen"]
+year: 2003
+edition: "Weidenfeld & Nicolson, 2003"
+isbn: "9780297643180"
+link: "https://openlibrary.org/works/OL8264860W"
+note: "A tour of the world from the end of the Ice Age to the spread of farming, told through an imaginary time-traveller visiting real sites. Readable and scholarly."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 2003, Weidenfeld & Nicolson)" }
+language: en
+tags: [archaeology, agriculture, climate-environment]
+periodCovered: { start: -20000, end: -5000 }

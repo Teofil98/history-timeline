@@ -1,0 +1,15 @@
+id: bar-yosef-1998-natufian
+kind: article
+category: review
+title: "The Natufian culture in the Levant, threshold to the origins of agriculture"
+authors: ["Ofer Bar-Yosef"]
+journal: "Evolutionary Anthropology"
+year: 1998
+doi: "10.1002/(sici)1520-6505(1998)6:5<159::aid-evan4>3.0.co;2-7"
+openAccess: false
+link: "https://doi.org/10.1002/(sici)1520-6505(1998)6:5%3C159::aid-evan4%3E3.0.co;2-7"
+note: "Classic overview of the Natufians, the first sedentary foragers of the Levant, and of why their villages led towards farming. Academic review; dated in details but still a standard starting point."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, urbanization]
+periodCovered: { start: -13000, end: -9700 }

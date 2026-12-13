@@ -1,0 +1,16 @@
+id: herzog-cave-of-forgotten-dreams
+kind: documentary
+format: film
+docudrama: false
+title: "Cave of Forgotten Dreams"
+year: 2010
+broadcaster: "IFC Films (US release)"
+director: "Werner Herzog"
+runtime: "90 min"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.themoviedb.org/movie/59490"
+note: "Werner Herzog films inside the sealed Chauvet cave with rare permission, in 3D, with interviews with the research team. Visually unique; Herzog's personal musings colour the commentary."
+verified: { date: "2026-12-13", method: "Wikidata Q582979 (director Werner Herzog, 2010 premiere, IFC Films, IMDb tt1664894, TMDB 59490)" }
+language: en
+tags: [archaeology, art-literature, religion]
+periodCovered: { start: -37000, end: -28000 }

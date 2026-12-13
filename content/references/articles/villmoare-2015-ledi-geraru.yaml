@@ -1,0 +1,15 @@
+id: villmoare-2015-ledi-geraru
+kind: article
+category: research
+title: "Early Homo at 2.8 Ma from Ledi-Geraru, Afar, Ethiopia"
+authors: ["Brian Villmoare", "William H. Kimbel", "Chalachew Seyoum", "et al."]
+journal: "Science"
+year: 2015
+doi: "10.1126/science.aaa1343"
+openAccess: false
+link: "https://doi.org/10.1126/science.aaa1343"
+note: "Describes the LD 350-1 jaw, about 2.8 million years old, the earliest fossil usually assigned to the genus Homo. Technical primary report."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -2800000, end: -2750000 }

@@ -1,0 +1,15 @@
+id: fu-2025-harbin-proteome
+kind: article
+category: research
+title: "The proteome of the late Middle Pleistocene Harbin individual"
+authors: ["Qiaomei Fu", "Fan Bai", "Huiyun Rao", "et al."]
+journal: "Science"
+year: 2025
+doi: "10.1126/science.adu9677"
+openAccess: false
+link: "https://doi.org/10.1126/science.adu9677"
+note: "Ancient proteins from the Harbin skull ('Homo longi'), at least 146,000 years old, identify it as a Denisovan. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -146000, end: -146000 }

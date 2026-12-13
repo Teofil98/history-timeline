@@ -1,0 +1,14 @@
+id: barker-agricultural-revolution-prehistory
+kind: book
+category: scholarly
+title: "The Agricultural Revolution in Prehistory: Why Did Foragers Become Farmers?"
+authors: ["Graeme Barker"]
+year: 2006
+edition: "Oxford University Press, 2006"
+isbn: "9780199281091"
+link: "https://openlibrary.org/works/OL2665497W"
+note: "A global, region-by-region study of the transition to farming that stresses foragers' gradual choices rather than a single revolution. Academic and comprehensive."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 13 Nov 2006, Oxford University Press)" }
+language: en
+tags: [archaeology, agriculture, climate-environment]
+periodCovered: { start: -20000, end: -2000 }

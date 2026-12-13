@@ -1,0 +1,15 @@
+id: larson-2014-domestication
+kind: article
+category: review
+title: "Current perspectives and the future of domestication studies"
+authors: ["Greger Larson", "Dolores R. Piperno", "Robin G. Allaby", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2014
+doi: "10.1073/pnas.1323964111"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1323964111"
+note: "Global review of where, when and how plants and animals were domesticated, with a map of the independent centres. Academic; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -11000, end: -3000 }

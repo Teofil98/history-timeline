@@ -1,0 +1,15 @@
+id: harvati-2019-apidima
+kind: article
+category: research
+title: "Apidima Cave fossils provide earliest evidence of Homo sapiens in Eurasia"
+authors: ["Katerina Harvati", "Carolin Röding", "Abel M. Bosman", "et al."]
+journal: "Nature"
+year: 2019
+doi: "10.1038/s41586-019-1376-z"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-019-1376-z"
+note: "Argues that a partial skull from Apidima, Greece, over 210,000 years old, belongs to Homo sapiens. Technical; the identification has been challenged."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -210000, end: -170000 }

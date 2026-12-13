@@ -1,0 +1,15 @@
+id: davis-2025-barnham-fire-making
+kind: article
+category: research
+title: "Earliest evidence of making fire"
+authors: ["Rob Davis", "Marcus Hatch", "Sally Hoare", "et al."]
+journal: "Nature"
+year: 2025
+doi: "10.1038/s41586-025-09855-6"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-025-09855-6"
+note: "Heated sediment, fire-cracked handaxes and imported iron pyrite at Barnham, Suffolk, about 400,000 years old, read as the earliest evidence of deliberately making fire. Technical; the fire-making interpretation is debated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status; abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -400000, end: -400000 }

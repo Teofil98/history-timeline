@@ -1,0 +1,15 @@
+id: scerri-2018-subdivided-populations
+kind: article
+category: review
+title: "Did Our Species Evolve in Subdivided Populations across Africa, and Why Does It Matter?"
+authors: ["Eleanor M. L. Scerri", "Mark G. Thomas", "Andrea Manica", "et al."]
+journal: "Trends in Ecology & Evolution"
+year: 2018
+doi: "10.1016/j.tree.2018.05.005"
+openAccess: true
+link: "https://doi.org/10.1016/j.tree.2018.05.005"
+note: "Interdisciplinary review arguing that Homo sapiens emerged across Africa from subdivided, intermittently connected populations ('African multiregionalism'). Academic; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -500000, end: -50000 }

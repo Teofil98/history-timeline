@@ -1,0 +1,15 @@
+id: henshilwood-2018-blombos-drawing
+kind: article
+category: research
+title: "An abstract drawing from the 73,000-year-old levels at Blombos Cave, South Africa"
+authors: ["Christopher S. Henshilwood", "Francesco d'Errico", "Karen L. van Niekerk", "et al."]
+journal: "Nature"
+year: 2018
+doi: "10.1038/s41586-018-0514-3"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-018-0514-3"
+note: "A cross-hatched pattern drawn with an ochre crayon on a silcrete flake, about 73,000 years old, the oldest known drawing. Short technical report."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, art-literature]
+periodCovered: { start: -74000, end: -72000 }

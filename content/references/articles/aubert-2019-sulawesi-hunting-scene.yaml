@@ -1,0 +1,15 @@
+id: aubert-2019-sulawesi-hunting-scene
+kind: article
+category: research
+title: "Earliest hunting scene in prehistoric art"
+authors: ["Maxime Aubert", "Rustan Lebe", "Adhi Agus Oktaviana", "et al."]
+journal: "Nature"
+year: 2019
+doi: "10.1038/s41586-019-1806-y"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-019-1806-y"
+note: "A painted panel at Leang Bulu' Sipong 4, Sulawesi, at least 43,900 years old, showing part-human figures hunting pigs and buffalo. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, art-literature, religion]
+periodCovered: { start: -44000, end: -44000 }

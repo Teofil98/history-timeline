@@ -1,0 +1,15 @@
+id: aubert-2014-sulawesi-cave-art
+kind: article
+category: research
+title: "Pleistocene cave art from Sulawesi, Indonesia"
+authors: ["M. Aubert", "A. Brumm", "M. Ramli", "et al."]
+journal: "Nature"
+year: 2014
+doi: "10.1038/nature13422"
+openAccess: false
+link: "https://doi.org/10.1038/nature13422"
+note: "Hand stencils and animal paintings in the Maros karsts dated to at least 40,000–35,000 years ago, showing that cave art was not a European invention. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, art-literature]
+periodCovered: { start: -40000, end: -35000 }

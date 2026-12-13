@@ -1,0 +1,15 @@
+id: welker-2020-antecessor-proteome
+kind: article
+category: research
+title: "The dental proteome of Homo antecessor"
+authors: ["Frido Welker", "Jazmín Ramos-Madrigal", "Petra Gutenbrunner", "et al."]
+journal: "Nature"
+year: 2020
+doi: "10.1038/s41586-020-2153-8"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-020-2153-8"
+note: "Enamel proteins from 800,000-year-old Homo antecessor at Atapuerca place it as a close relative of the lineage leading to Neanderthals, Denisovans and modern humans. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -850000, end: -800000 }

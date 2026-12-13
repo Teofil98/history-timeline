@@ -1,0 +1,14 @@
+id: scarre-human-past
+kind: book
+category: scholarly
+title: "The Human Past: World Prehistory and the Development of Human Societies"
+authors: ["Chris Scarre (ed.)"]
+year: 2005
+edition: "4th ed., Thames & Hudson, 2018"
+isbn: "9780500294208"
+link: "https://openlibrary.org/works/OL1872336W"
+note: "A multi-author university textbook of world prehistory, from human origins and the Ice Age to farming and the first states on every continent. Clear and well illustrated; the standard one-volume survey."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition records (editor, title, first ed. 2005, Thames & Hudson; 2018 edition)" }
+language: en
+tags: [human-evolution, archaeology, agriculture, urbanization]
+periodCovered: { start: -7000000, end: 1500 }

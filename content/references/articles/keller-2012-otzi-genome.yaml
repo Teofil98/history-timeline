@@ -1,0 +1,15 @@
+id: keller-2012-otzi-genome
+kind: article
+category: research
+title: "New insights into the Tyrolean Iceman's origin and phenotype as inferred by whole-genome sequencing"
+authors: ["Andreas Keller", "Angela Graefen", "Markus Ball", "et al."]
+journal: "Nature Communications"
+year: 2012
+doi: "10.1038/ncomms1701"
+openAccess: true
+link: "https://doi.org/10.1038/ncomms1701"
+note: "The genome of Ötzi, the Copper Age man found in the Alps, shows ancestry closest to Neolithic farmers (and modern Sardinians), brown eyes, lactose intolerance and Lyme disease bacteria. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -3350, end: -3100 }

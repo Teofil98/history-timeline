@@ -1,0 +1,15 @@
+id: arranz-otaegui-2018-shubayqa-bread
+kind: article
+category: research
+title: "Archaeobotanical evidence reveals the origins of bread 14,400 years ago in northeastern Jordan"
+authors: ["Amaia Arranz-Otaegui", "Lara Gonzalez Carretero", "Monica N. Ramsey", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2018
+doi: "10.1073/pnas.1801071115"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1801071115"
+note: "Charred bread-like remains at the Natufian site Shubayqa 1, about 14,400 years old, made from wild cereals before farming began. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -12400, end: -12400 }

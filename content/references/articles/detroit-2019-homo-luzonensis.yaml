@@ -1,0 +1,15 @@
+id: detroit-2019-homo-luzonensis
+kind: article
+category: research
+title: "A new species of Homo from the Late Pleistocene of the Philippines"
+authors: ["Florent Détroit", "Armand Salvador Mijares", "Julien Corny", "et al."]
+journal: "Nature"
+year: 2019
+doi: "10.1038/s41586-019-1067-9"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-019-1067-9"
+note: "Names Homo luzonensis from teeth and bones in Callao Cave, Luzon, at least 50,000 years old, another small island hominin. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -67000, end: -50000 }

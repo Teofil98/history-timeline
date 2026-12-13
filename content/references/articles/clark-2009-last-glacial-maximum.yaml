@@ -1,0 +1,15 @@
+id: clark-2009-last-glacial-maximum
+kind: article
+category: research
+title: "The Last Glacial Maximum"
+authors: ["Peter U. Clark", "Arthur S. Dyke", "Jeremy D. Shakun", "et al."]
+journal: "Science"
+year: 2009
+doi: "10.1126/science.1172873"
+openAccess: false
+link: "https://doi.org/10.1126/science.1172873"
+note: "Uses dated ice-sheet margins to fix the Last Glacial Maximum, when ice sheets were largest, at about 26,500–19,000 years ago. Technical climate science; background for Ice Age human history."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -24500, end: -17000 }

@@ -1,0 +1,15 @@
+id: oktaviana-2024-sulawesi-narrative-art
+kind: article
+category: research
+title: "Narrative cave art in Indonesia by 51,200 years ago"
+authors: ["Adhi Agus Oktaviana", "Renaud Joannes-Boyau", "Budianto Hakim", "et al."]
+journal: "Nature"
+year: 2024
+doi: "10.1038/s41586-024-07541-7"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-024-07541-7"
+note: "Laser-ablation dating puts a painted scene of humans and a pig at Leang Karampuang, Sulawesi, at least 51,200 years ago, the oldest known figurative art when published. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, art-literature]
+periodCovered: { start: -51200, end: -51200 }

@@ -1,0 +1,15 @@
+id: oconnor-2011-jerimalai-fishing
+kind: article
+category: research
+title: "Pelagic Fishing at 42,000 Years Before the Present and the Maritime Skills of Modern Humans"
+authors: ["Sue O'Connor", "Rintaro Ono", "Chris Clarkson"]
+journal: "Science"
+year: 2011
+doi: "10.1126/science.1207703"
+openAccess: false
+link: "https://doi.org/10.1126/science.1207703"
+note: "Tuna and other pelagic fish bones at Jerimalai, East Timor, show open-sea fishing about 42,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology, exploration]
+periodCovered: { start: -40000, end: -40000 }

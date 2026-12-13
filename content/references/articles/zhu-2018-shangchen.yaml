@@ -1,0 +1,15 @@
+id: zhu-2018-shangchen
+kind: article
+category: research
+title: "Hominin occupation of the Chinese Loess Plateau since about 2.1 million years ago"
+authors: ["Zhaoyu Zhu", "Robin Dennell", "Weiwen Huang", "et al."]
+journal: "Nature"
+year: 2018
+doi: "10.1038/s41586-018-0299-4"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-018-0299-4"
+note: "Stone tools at Shangchen, China, in loess layers from about 2.1 to 1.3 million years ago, older than Dmanisi. Technical; the makers are unknown."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -2100000, end: -1300000 }

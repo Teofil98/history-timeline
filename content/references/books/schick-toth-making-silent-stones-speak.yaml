@@ -1,0 +1,14 @@
+id: schick-toth-making-silent-stones-speak
+kind: book
+category: popular
+title: "Making Silent Stones Speak: Human Evolution and the Dawn of Technology"
+authors: ["Kathy D. Schick", "Nicholas Toth"]
+year: 1993
+edition: "Simon & Schuster, 1993"
+isbn: "9780671693718"
+link: "https://openlibrary.org/works/OL4307283W"
+note: "Two archaeologists who learned to make stone tools explain how experiments and site evidence reveal early hominin technology, from the Oldowan to the Acheulean. Readable; dated on the earliest tools."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (authors, title, 1993, Simon & Schuster)" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -2600000, end: -100000 }

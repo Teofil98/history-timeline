@@ -1,0 +1,15 @@
+id: piperno-2009-balsas-maize
+kind: article
+category: research
+title: "Starch grain and phytolith evidence for early ninth millennium B.P. maize from the Central Balsas River Valley, Mexico"
+authors: ["Dolores R. Piperno", "Anthony J. Ranere", "Irene Holst", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2009
+doi: "10.1073/pnas.0812525106"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.0812525106"
+note: "Maize starch and phytoliths on grinding tools at Xihuatoxtla shelter, about 8,700 years old, the earliest evidence of maize near its wild ancestor's home. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -6900, end: -6700 }

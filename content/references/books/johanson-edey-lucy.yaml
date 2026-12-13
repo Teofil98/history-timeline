@@ -1,0 +1,14 @@
+id: johanson-edey-lucy
+kind: book
+category: popular
+title: "Lucy: The Beginnings of Humankind"
+authors: ["Donald C. Johanson", "Maitland A. Edey"]
+year: 1981
+edition: "Simon and Schuster, 1981"
+isbn: "9780671250362"
+link: "https://openlibrary.org/works/OL3064189W"
+note: "The discoverer's own story of finding Lucy and naming Australopithecus afarensis, with the rivalries of 1970s palaeoanthropology. Classic; dated in its science."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (authors, title, 1981, Simon and Schuster)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -3500000, end: -2900000 }

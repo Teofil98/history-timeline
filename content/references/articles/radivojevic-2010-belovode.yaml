@@ -1,0 +1,15 @@
+id: radivojevic-2010-belovode
+kind: article
+category: research
+title: "On the origins of extractive metallurgy: new evidence from Europe"
+authors: ["Miljana Radivojević", "Thilo Rehren", "Ernst Pernicka", "et al."]
+journal: "Journal of Archaeological Science"
+year: 2010
+doi: "10.1016/j.jas.2010.06.012"
+openAccess: false
+link: "https://doi.org/10.1016/j.jas.2010.06.012"
+note: "Copper smelting slag at Belovode, Serbia, about 7,000 years old, the earliest securely dated evidence of metal smelting. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology]
+periodCovered: { start: -5000, end: -5000 }

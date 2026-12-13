@@ -1,0 +1,15 @@
+id: mongle-2025-paranthropus-boisei-hand
+kind: article
+category: research
+title: "New fossils reveal the hand of Paranthropus boisei"
+authors: ["Carrie S. Mongle", "Caley M. Orr", "Matthew W. Tocheri", "et al."]
+journal: "Nature"
+year: 2025
+doi: "10.1038/s41586-025-09594-8"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-025-09594-8"
+note: "Hand and foot bones of KNM-ER 101000 from Koobi Fora, about 1.5 million years old, the first securely linked to P. boisei skulls and teeth: a powerful grip with some Homo-like traits. Technical; does not claim the species made tools."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status; abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -1520000, end: -1520000 }

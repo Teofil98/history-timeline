@@ -1,0 +1,14 @@
+id: deacon-human-beginnings-south-africa
+kind: book
+category: scholarly
+title: "Human Beginnings in South Africa: Uncovering the Secrets of the Stone Age"
+authors: ["H. J. Deacon", "Janette Deacon"]
+year: 1999
+edition: "David Philip / AltaMira Press, 1999"
+isbn: "9780761990864"
+link: "https://openlibrary.org/works/OL6475570W"
+note: "Two leading South African archaeologists trace the Stone Age from the earliest hominins through the Middle Stone Age to Khoisan hunter-gatherers and herders. Accessible academic survey; dated on recent finds."
+verified: { date: "2026-12-13", method: "Open Library ISBN edition record (authors, title, 1999, AltaMira Press); HathiTrust record; American Antiquity review" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -2000000, end: 1652 }

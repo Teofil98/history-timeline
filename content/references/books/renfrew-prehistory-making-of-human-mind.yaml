@@ -1,0 +1,14 @@
+id: renfrew-prehistory-making-of-human-mind
+kind: book
+category: popular
+title: "Prehistory: The Making of the Human Mind"
+authors: ["Colin Renfrew"]
+year: 2007
+edition: "Weidenfeld & Nicolson, 2007"
+isbn: "9780297851202"
+link: "https://openlibrary.org/works/OL526704W"
+note: "A short, thoughtful book by a leading archaeologist on how prehistory was discovered and on the 'sapient paradox': why settled life came so long after modern humans appeared."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 2007, Weidenfeld & Nicolson)" }
+language: en
+tags: [archaeology, philosophy-ideas, agriculture]
+periodCovered: { start: -200000, end: -1000 }

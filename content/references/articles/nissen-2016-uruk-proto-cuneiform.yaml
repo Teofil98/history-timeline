@@ -1,0 +1,15 @@
+id: nissen-2016-uruk-proto-cuneiform
+kind: article
+category: review
+title: "Uruk: Early Administration Practices and the Development of Proto-Cuneiform Writing"
+authors: ["Hans J. Nissen"]
+journal: "Archéo-Nil"
+year: 2016
+doi: "10.3406/arnil.2016.1102"
+openAccess: true
+link: "https://doi.org/10.3406/arnil.2016.1102"
+note: "A leading excavator of Uruk explains how proto-cuneiform grew out of administrative bookkeeping in the late fourth millennium BC. Academic, in English; free to read on Persée."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [archaeology, urbanization, art-literature, administration]
+periodCovered: { start: -3500, end: -3000 }

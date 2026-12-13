@@ -1,0 +1,15 @@
+id: demeter-2022-cobra-cave
+kind: article
+category: research
+title: "A Middle Pleistocene Denisovan molar from the Annamite Chain of northern Laos"
+authors: ["Fabrice Demeter", "Clément Zanolli", "Kira E. Westaway", "et al."]
+journal: "Nature Communications"
+year: 2022
+doi: "10.1038/s41467-022-29923-z"
+openAccess: true
+link: "https://doi.org/10.1038/s41467-022-29923-z"
+note: "A molar from Tam Ngu Hao 2 (Cobra Cave), Laos, about 164,000–131,000 years old, probably a Denisovan girl's. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -164000, end: -131000 }

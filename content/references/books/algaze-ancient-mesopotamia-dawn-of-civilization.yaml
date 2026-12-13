@@ -1,0 +1,14 @@
+id: algaze-ancient-mesopotamia-dawn-of-civilization
+kind: book
+category: scholarly
+title: "Ancient Mesopotamia at the Dawn of Civilization: The Evolution of an Urban Landscape"
+authors: ["Guillermo Algaze"]
+year: 2008
+edition: "University of Chicago Press, 2008"
+isbn: "9780226013770"
+link: "https://openlibrary.org/works/OL4299610W"
+note: "Explains why the first cities arose in southern Mesopotamia in the Uruk period, stressing trade, river transport and new forms of labour and record-keeping. Academic."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 2008, University of Chicago Press)" }
+language: en
+tags: [archaeology, urbanization, trade, economy]
+periodCovered: { start: -4000, end: -3000 }

@@ -1,0 +1,15 @@
+id: barham-2023-kalambo-falls
+kind: article
+category: research
+title: "Evidence for the earliest structural use of wood at least 476,000 years ago"
+authors: ["L. Barham", "G. A. T. Duller", "I. Candy", "et al."]
+journal: "Nature"
+year: 2023
+doi: "10.1038/s41586-023-06557-9"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-023-06557-9"
+note: "Two interlocking worked logs at Kalambo Falls, Zambia, at least 476,000 years old, the oldest known wooden structure. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -480000, end: -470000 }

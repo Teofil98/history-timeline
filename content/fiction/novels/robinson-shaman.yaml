@@ -1,0 +1,15 @@
+id: robinson-shaman
+kind: novel
+title: "Shaman"
+year: 2013
+authors: ["Kim Stanley Robinson"]
+publisher: "Orbit"
+accuracy: mixed
+accuracyNote: "Grounded in research on Upper Palaeolithic life and the Chauvet paintings, with Neanderthals as a minor presence; the characters and society are imagined."
+content: { pornographic: false, checkedWith: "Publisher description (Hachette/Orbit); general-market novel" }
+link: "https://openlibrary.org/works/OL19086393W"
+note: "A boy apprenticed to a shaman-painter near the Chauvet cave about 30,000 years ago."
+verified: { date: "2026-12-13", method: "Open Library work record (author, title, 2013, Orbit); Hachette page and NPR review (setting near Chauvet, about 30,000 years ago)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -30000, end: -30000 }

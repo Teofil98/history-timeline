@@ -1,0 +1,15 @@
+id: leakey-hay-1979-laetoli
+kind: article
+category: research
+title: "Pliocene footprints in the Laetolil Beds at Laetoli, northern Tanzania"
+authors: ["M. D. Leakey", "R. L. Hay"]
+journal: "Nature"
+year: 1979
+doi: "10.1038/278317a0"
+openAccess: false
+link: "https://doi.org/10.1038/278317a0"
+note: "First publication of the Laetoli footprints, preserved in volcanic ash about 3.6 million years ago, the oldest direct evidence of upright walking. Short primary report."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -3700000, end: -3500000 }

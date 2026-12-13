@@ -1,0 +1,15 @@
+id: shahack-gross-2014-qesem-hearth
+kind: article
+category: research
+title: "Evidence for the repeated use of a central hearth at Middle Pleistocene (300 ky ago) Qesem Cave, Israel"
+authors: ["R. Shahack-Gross", "F. Berna", "P. Karkanas", "et al."]
+journal: "Journal of Archaeological Science"
+year: 2014
+doi: "10.1016/j.jas.2013.11.015"
+openAccess: false
+link: "https://doi.org/10.1016/j.jas.2013.11.015"
+note: "Micromorphology of a large ash deposit at Qesem Cave, about 300,000 years old, shows a hearth used repeatedly at the centre of activity. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -300000, end: -300000 }

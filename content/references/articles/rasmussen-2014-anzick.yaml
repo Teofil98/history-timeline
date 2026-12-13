@@ -1,0 +1,15 @@
+id: rasmussen-2014-anzick
+kind: article
+category: research
+title: "The genome of a Late Pleistocene human from a Clovis burial site in western Montana"
+authors: ["Morten Rasmussen", "Sarah L. Anzick", "Michael R. Waters", "et al."]
+journal: "Nature"
+year: 2014
+doi: "10.1038/nature13025"
+openAccess: false
+link: "https://doi.org/10.1038/nature13025"
+note: "Genome of the Anzick-1 infant buried with Clovis tools about 12,600 years ago, directly ancestral to many living Native Americans. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -10800, end: -10600 }

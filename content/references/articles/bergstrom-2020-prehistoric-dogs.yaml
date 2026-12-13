@@ -1,0 +1,15 @@
+id: bergstrom-2020-prehistoric-dogs
+kind: article
+category: research
+title: "Origins and genetic legacy of prehistoric dogs"
+authors: ["Anders Bergström", "Laurent Frantz", "Ryan Schmidt", "et al."]
+journal: "Science"
+year: 2020
+doi: "10.1126/science.aba9572"
+openAccess: false
+link: "https://doi.org/10.1126/science.aba9572"
+note: "Genomes of 27 ancient dogs show that by 11,000 years ago there were already several dog lineages, and that dogs share one origin from an extinct wolf population. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -9000, end: -1000 }

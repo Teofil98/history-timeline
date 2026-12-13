@@ -1,0 +1,14 @@
+id: hawks-rise-of-humans
+kind: video
+format: lecture-course
+creator: "John Hawks (The Great Courses)"
+title: "The Rise of Humans: Great Scientific Debates"
+year: 2011
+length: "24 lectures"
+url: "https://shop.thegreatcourses.com/the-rise-of-humans-great-scientific-debates"
+academic: true
+note: "University-level course by a Wisconsin palaeoanthropologist built around the field's big debates: Lucy, Out of Africa, Neanderthal interbreeding, Homo floresiensis, pre-Clovis Americans and the spread of farming. Paid course."
+verified: { date: "2026-12-13", method: "Official The Great Courses course page (professor, 24 lectures, topics); library catalogue and Audible listings (course no. 1612, © 2011 The Teaching Company)" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -7000000, end: -5000 }

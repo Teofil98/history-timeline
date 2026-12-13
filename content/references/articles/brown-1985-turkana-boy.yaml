@@ -1,0 +1,15 @@
+id: brown-1985-turkana-boy
+kind: article
+category: research
+title: "Early Homo erectus skeleton from west Lake Turkana, Kenya"
+authors: ["Frank Brown", "John Harris", "Richard Leakey", "Alan Walker"]
+journal: "Nature"
+year: 1985
+doi: "10.1038/316788a0"
+openAccess: false
+link: "https://doi.org/10.1038/316788a0"
+note: "First report of the 'Turkana Boy' (KNM-WT 15000), a nearly complete Homo erectus skeleton about 1.5 million years old with a strikingly modern body plan. Technical primary report."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -1600000, end: -1500000 }

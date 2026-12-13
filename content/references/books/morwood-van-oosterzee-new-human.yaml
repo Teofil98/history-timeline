@@ -1,0 +1,14 @@
+id: morwood-van-oosterzee-new-human
+kind: book
+category: popular
+title: "A New Human: The Startling Discovery and Strange Story of the 'Hobbits' of Flores, Indonesia"
+authors: ["Mike Morwood", "Penny van Oosterzee"]
+year: 2007
+edition: "Smithsonian Books/Collins, 2007 (UK: The Discovery of the Hobbit)"
+isbn: "9780060899080"
+link: "https://openlibrary.org/works/OL16289662W"
+note: "The co-leader of the Liang Bua excavation tells the story of finding Homo floresiensis and defends it as a new species against critics. Insider account; predates the revised dates of 2016."
+verified: { date: "2026-12-13", method: "Open Library ISBN edition record (title, 8 May 2007, Collins); WorldCat and Routledge pages (co-author Penny van Oosterzee); Nature review" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -1000000, end: -50000 }

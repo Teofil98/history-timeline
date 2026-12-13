@@ -1,0 +1,15 @@
+id: williams-2026-sahelanthropus-femoral-tubercle
+kind: article
+category: research
+title: "Earliest evidence of hominin bipedalism in Sahelanthropus tchadensis"
+authors: ["Scott A. Williams", "Xue Wang", "Isabella Araiza", "et al."]
+journal: "Science Advances"
+year: 2026
+doi: "10.1126/sciadv.adv0130"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.adv0130"
+note: "Re-analyses the Sahelanthropus femur and ulnae: chimpanzee-like in shape but hominin-like in proportions, with a femoral tubercle linked to upright walking. Technical; free to read; the debate is not closed."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher); abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -7000000, end: -7000000 }

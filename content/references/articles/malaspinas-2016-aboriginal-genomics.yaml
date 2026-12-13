@@ -1,0 +1,15 @@
+id: malaspinas-2016-aboriginal-genomics
+kind: article
+category: research
+title: "A genomic history of Aboriginal Australia"
+authors: ["Anna-Sapfo Malaspinas", "Michael C. Westaway", "Craig Muller", "et al."]
+journal: "Nature"
+year: 2016
+doi: "10.1038/nature18299"
+openAccess: false
+link: "https://doi.org/10.1038/nature18299"
+note: "Genomes of 83 Aboriginal Australians and 25 Papuans point to a single founding population about 50,000 years ago, diverging early within Sahul. Technical; carried out with community consent."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, migration]
+periodCovered: { start: -60000, end: 1800 }

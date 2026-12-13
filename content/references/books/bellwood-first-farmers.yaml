@@ -1,0 +1,14 @@
+id: bellwood-first-farmers
+kind: book
+category: scholarly
+title: "First Farmers: The Origins of Agricultural Societies"
+authors: ["Peter Bellwood"]
+year: 2005
+edition: "Blackwell, 2005; 2nd ed. Wiley, 2023"
+isbn: "9780631205661"
+link: "https://openlibrary.org/works/OL3344510W"
+note: "Argues that farming spread across the world mainly by the migration of farming populations, carrying their language families with them. Scholarly; the 'farming–language dispersal' thesis is influential and debated."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Blackwell, released Nov 2004); library catalogue imprint [2005]; Wiley page for 2nd ed. (2023)" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -10000, end: -1000 }

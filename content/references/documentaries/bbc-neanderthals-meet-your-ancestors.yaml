@@ -1,0 +1,15 @@
+id: bbc-neanderthals-meet-your-ancestors
+kind: documentary
+format: series
+docudrama: false
+title: "Neanderthals – Meet Your Ancestors"
+year: 2018
+broadcaster: "BBC Two"
+presenter: "Ella Al-Shamahi"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.tvmaze.com/shows/36731"
+note: "Palaeoanthropologist Ella Al-Shamahi and performance-capture actor Andy Serkis build a scientifically based 3D Neanderthal while exploring their life and extinction. Popular and lively."
+verified: { date: "2026-12-13", method: "TVmaze and TheTVDB listings (two parts, 13 and 20 May 2018, BBC Two); University of Dundee news release" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -400000, end: -40000 }

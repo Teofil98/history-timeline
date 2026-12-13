@@ -1,0 +1,15 @@
+id: outram-2009-botai-horses
+kind: article
+category: research
+title: "The Earliest Horse Harnessing and Milking"
+authors: ["Alan K. Outram", "Natalie A. Stear", "Robin Bendrey", "et al."]
+journal: "Science"
+year: 2009
+doi: "10.1126/science.1168594"
+openAccess: false
+link: "https://doi.org/10.1126/science.1168594"
+note: "Evidence from the Botai culture of Kazakhstan, about 3500 BC, for bridled horses and mare's milk. Technical; later genetics showed Botai horses were not ancestors of modern domestic horses."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -3700, end: -3100 }

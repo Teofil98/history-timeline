@@ -1,0 +1,20 @@
+id: bbc-prehistoric-autopsy
+kind: documentary
+format: series
+docudrama: false
+title: "Prehistoric Autopsy"
+year: 2012
+broadcaster: "BBC Two"
+presenter: "Alice Roberts and George McGavin"
+episodes:
+  - { n: 1, title: "Neanderthal", year: 2012 }
+  - { n: 2, title: "Homo Erectus", year: 2012 }
+  - { n: 3, title: "Lucy", year: 2012 }
+runtime: "3 × 60 min"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.imdb.com/title/tt2507240/"
+note: "Each episode builds a life-size reconstruction of an ancestor (Neanderthal, Homo erectus, Lucy) from the fossil evidence. Accessible; the reconstructions are informed artistic choices."
+verified: { date: "2026-12-13", method: "Wikidata Q29378781 (IMDb tt2507240); TheTVDB episode list (22–24 Oct 2012, BBC Two); University of Birmingham news release (presenters)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -3200000, end: -40000 }

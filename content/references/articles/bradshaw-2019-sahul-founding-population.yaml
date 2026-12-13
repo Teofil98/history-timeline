@@ -1,0 +1,15 @@
+id: bradshaw-2019-sahul-founding-population
+kind: article
+category: research
+title: "Minimum founding populations for the first peopling of Sahul"
+authors: ["Corey J. A. Bradshaw", "Sean Ulm", "Alan N. Williams", "et al."]
+journal: "Nature Ecology & Evolution"
+year: 2019
+doi: "10.1038/s41559-019-0902-6"
+openAccess: false
+link: "https://doi.org/10.1038/s41559-019-0902-6"
+note: "Demographic modelling suggests at least 1,300–1,550 people were needed to found a viable population in Sahul. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, migration]
+periodCovered: { start: -75000, end: -50000 }

@@ -1,0 +1,14 @@
+id: alpha-2018
+kind: film
+title: "Alpha"
+year: 2018
+director: "Albert Hughes"
+accuracy: mixed
+accuracyNote: "A plausible-looking Upper Palaeolithic world about 20,000 years ago with an invented, subtitled language; the bond between a boy and a wolf dramatises dog domestication in a simplified, romantic way."
+content: { rating: "MPAA PG-13 (US); BBFC 12A (UK)", pornographic: false, checkedWith: "TMDB release dates page (US PG-13, 17 Aug 2018; UK 12A, 24 Aug 2018)" }
+link: "https://www.themoviedb.org/movie/399360"
+note: "An injured young hunter and a wounded wolf survive together in Ice Age Europe."
+verified: { date: "2026-12-13", method: "Wikipedia (director Albert Hughes, Sony release 17 Aug 2018, constructed language); TMDB movie 399360 release page" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -18000, end: -18000 }

@@ -1,0 +1,15 @@
+id: kurten-dance-of-the-tiger
+kind: novel
+title: "Dance of the Tiger: A Novel of the Ice Age"
+year: 1978
+authors: ["Björn Kurtén"]
+publisher: "Pantheon (English edition, 1980); University of California Press (1995)"
+accuracy: mixed
+accuracyNote: "Written by a palaeontologist and full of real Ice Age fauna and ecology; its theory that Neanderthal–modern human hybrids were sterile is speculation that genetics has since disproved."
+content: { pornographic: false, checkedWith: "Publisher description (University of California Press)" }
+link: "https://www.ucpress.edu/books/dance-of-the-tiger/paper"
+note: "A Cro-Magnon seeks revenge and allies with Neanderthals in Scandinavia about 35,000 years ago; first published in Swedish in 1978, English edition 1980 with an introduction by Stephen Jay Gould."
+verified: { date: "2026-12-13", method: "University of California Press book page (author, title, introduction by Stephen Jay Gould, setting); Open Library edition records (1980–1995 English editions); Wikipedia (Swedish original 1978)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -35000, end: -35000 }

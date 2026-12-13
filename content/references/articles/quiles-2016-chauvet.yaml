@@ -1,0 +1,15 @@
+id: quiles-2016-chauvet
+kind: article
+category: research
+title: "A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d'Arc, Ardèche, France"
+authors: ["Anita Quiles", "Hélène Valladas", "Hervé Bocherens", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2016
+doi: "10.1073/pnas.1523158113"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1523158113"
+note: "Over 250 radiocarbon dates model two phases of human visits to Chauvet, about 37,000–33,500 and 31,000–28,000 years ago. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -37000, end: -28000 }

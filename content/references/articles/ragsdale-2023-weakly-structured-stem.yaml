@@ -1,0 +1,15 @@
+id: ragsdale-2023-weakly-structured-stem
+kind: article
+category: research
+title: "A weakly structured stem for human origins in Africa"
+authors: ["Aaron P. Ragsdale", "Timothy D. Weaver", "Elizabeth G. Atkinson", "et al."]
+journal: "Nature"
+year: 2023
+doi: "10.1038/s41586-023-06055-y"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-023-06055-y"
+note: "Models African genomes and finds best support for modern humans arising from several loosely connected populations rather than one cradle or archaic admixture. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -1000000, end: -100000 }

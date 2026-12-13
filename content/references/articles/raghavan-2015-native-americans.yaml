@@ -1,0 +1,15 @@
+id: raghavan-2015-native-americans
+kind: article
+category: research
+title: "Genomic evidence for the Pleistocene and recent population history of Native Americans"
+authors: ["Maanasa Raghavan", "Matthias Steinrücken", "Kelley Harris", "et al."]
+journal: "Science"
+year: 2015
+doi: "10.1126/science.aab3884"
+openAccess: false
+link: "https://doi.org/10.1126/science.aab3884"
+note: "Ancient and modern genomes indicate that Native American ancestors split from East Asians no earlier than about 23,000 years ago and spread south in a single main wave. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, migration]
+periodCovered: { start: -21000, end: -10000 }

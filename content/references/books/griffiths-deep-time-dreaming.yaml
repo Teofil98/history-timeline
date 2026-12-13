@@ -1,0 +1,14 @@
+id: griffiths-deep-time-dreaming
+kind: book
+category: popular
+title: "Deep Time Dreaming: Uncovering Ancient Australia"
+authors: ["Billy Griffiths"]
+year: 2018
+edition: "Black Inc., 2018"
+isbn: "9781760640446"
+link: "https://openlibrary.org/works/OL22510066W"
+note: "Prize-winning history of how archaeologists and Aboriginal communities uncovered Australia's deep past, from Lake Mungo to Madjedbebe. Narrative history of the discipline as much as of the past."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 26 Feb 2018, Black Inc.)" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -65000, end: 1788 }

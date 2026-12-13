@@ -1,0 +1,15 @@
+id: matsuura-2020-sangiran
+kind: article
+category: research
+title: "Age control of the first appearance datum for Javanese Homo erectus in the Sangiran area"
+authors: ["Shuji Matsu'ura", "Megumi Kondo", "Tohru Danhara", "et al."]
+journal: "Science"
+year: 2020
+doi: "10.1126/science.aau8556"
+openAccess: false
+link: "https://doi.org/10.1126/science.aau8556"
+note: "Revised dating suggests Homo erectus reached Sangiran, Java, no earlier than about 1.3 million years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -1300000, end: -1300000 }

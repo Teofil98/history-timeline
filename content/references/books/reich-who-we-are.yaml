@@ -1,0 +1,13 @@
+id: reich-who-we-are
+kind: book
+category: popular
+title: "Who We Are and How We Got Here: Ancient DNA and the New Science of the Human Past"
+authors: ["David Reich"]
+year: 2018
+edition: "Pantheon Books, 2018"
+link: "https://openlibrary.org/works/OL19742015W"
+note: "A pioneer of ancient-DNA research explains how genomes reveal archaic interbreeding and repeated prehistoric migrations, from Neanderthals to the Yamnaya. Authoritative; its claims sometimes run ahead of the archaeology."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition records (author, title, 2018, Pantheon Books)" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -500000, end: -1000 }

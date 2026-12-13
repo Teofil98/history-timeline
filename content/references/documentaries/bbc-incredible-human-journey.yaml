@@ -1,0 +1,21 @@
+id: bbc-incredible-human-journey
+kind: documentary
+format: series
+docudrama: false
+title: "The Incredible Human Journey"
+year: 2009
+broadcaster: "BBC Two"
+presenter: "Alice Roberts"
+episodes:
+  - { n: 1, title: "Out of Africa", year: 2009 }
+  - { n: 2, title: "Asia", year: 2009 }
+  - { n: 3, title: "Europe", year: 2009 }
+  - { n: 4, title: "Australia", year: 2009 }
+  - { n: 5, title: "The Americas", year: 2009 }
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.imdb.com/title/tt1397256/"
+note: "Anatomist Alice Roberts follows the spread of modern humans out of Africa to every continent, visiting key sites and researchers. Accessible; predates the Neanderthal and Denisovan genomes."
+verified: { date: "2026-12-13", method: "Wikidata Q7741738 (BBC Two, IMDb tt1397256); TVmaze episode list (5 episodes, 10 May – 14 June 2009); Sky listing (presenter)" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -200000, end: -12000 }

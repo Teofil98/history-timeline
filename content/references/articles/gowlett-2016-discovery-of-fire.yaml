@@ -1,0 +1,15 @@
+id: gowlett-2016-discovery-of-fire
+kind: article
+category: review
+title: "The discovery of fire by humans: a long and convoluted process"
+authors: ["J. A. J. Gowlett"]
+journal: "Philosophical Transactions of the Royal Society B: Biological Sciences"
+year: 2016
+doi: "10.1098/rstb.2015.0164"
+openAccess: true
+link: "https://doi.org/10.1098/rstb.2015.0164"
+note: "Readable review of the evidence for when and how hominins came to use, keep and make fire, from the first traces to regular use. Academic but accessible; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -1500000, end: -10000 }

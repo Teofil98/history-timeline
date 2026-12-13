@@ -1,0 +1,13 @@
+id: higham-world-before-us
+kind: book
+category: popular
+title: "The World Before Us: How Science Is Revealing a New Story of Our Human Origins"
+authors: ["Tom Higham"]
+year: 2021
+edition: "Viking, 2021; Yale University Press, 2021 (US)"
+link: "https://openlibrary.org/works/OL21711120W"
+note: "A radiocarbon specialist's account of Denisovans, Neanderthals and modern humans, and of the dating, DNA and protein methods that revealed them. Up to date as of 2021."
+verified: { date: "2026-12-13", method: "Open Library work record and edition list (author, title, 2021 Penguin and Yale University Press editions)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -400000, end: -30000 }

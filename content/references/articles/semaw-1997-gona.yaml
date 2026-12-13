@@ -1,0 +1,15 @@
+id: semaw-1997-gona
+kind: article
+category: research
+title: "2.5-million-year-old stone tools from Gona, Ethiopia"
+authors: ["S. Semaw", "P. Renne", "J. W. K. Harris", "et al."]
+journal: "Nature"
+year: 1997
+doi: "10.1038/385333a0"
+openAccess: false
+link: "https://doi.org/10.1038/385333a0"
+note: "Long the oldest securely dated Oldowan stone tools, about 2.6–2.5 million years old, from Gona in the Afar. Short technical report."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -2600000, end: -2500000 }

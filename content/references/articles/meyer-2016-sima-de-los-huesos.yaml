@@ -1,0 +1,15 @@
+id: meyer-2016-sima-de-los-huesos
+kind: article
+category: research
+title: "Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins"
+authors: ["Matthias Meyer", "Juan-Luis Arsuaga", "Cesare de Filippo", "et al."]
+journal: "Nature"
+year: 2016
+doi: "10.1038/nature17405"
+openAccess: false
+link: "https://doi.org/10.1038/nature17405"
+note: "The oldest human nuclear DNA yet sequenced, from the 430,000-year-old 'Pit of Bones' at Atapuerca, Spain, showing those people were early relatives of Neanderthals. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -440000, end: -420000 }

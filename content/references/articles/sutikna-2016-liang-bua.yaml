@@ -1,0 +1,15 @@
+id: sutikna-2016-liang-bua
+kind: article
+category: research
+title: "Revised stratigraphy and chronology for Homo floresiensis at Liang Bua in Indonesia"
+authors: ["Thomas Sutikna", "Matthew W. Tocheri", "Michael J. Morwood", "et al."]
+journal: "Nature"
+year: 2016
+doi: "10.1038/nature17179"
+openAccess: false
+link: "https://doi.org/10.1038/nature17179"
+note: "Re-dates the Homo floresiensis bones to about 100,000–60,000 years ago and their tools to about 190,000–50,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -100000, end: -50000 }

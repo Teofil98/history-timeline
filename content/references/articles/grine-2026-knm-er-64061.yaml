@@ -1,0 +1,15 @@
+id: grine-2026-knm-er-64061
+kind: article
+category: research
+title: "New partial skeleton of Homo habilis from the upper Burgi Member, Koobi Fora Formation"
+authors: ["Frederick E. Grine", "Deming Yang", "Ashley S. Hammond", "et al."]
+journal: "The Anatomical Record"
+year: 2026
+doi: "10.1002/ar.70100"
+openAccess: false
+link: "https://doi.org/10.1002/ar.70100"
+note: "KNM-ER 64061, about 2.04 million years old, the most complete Homo habilis skeleton yet, with arm bones and a hip hinting at Homo-like legs. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status; abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -2060000, end: -2020000 }

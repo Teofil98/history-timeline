@@ -1,0 +1,15 @@
+id: rizal-2020-ngandong
+kind: article
+category: research
+title: "Last appearance of Homo erectus at Ngandong, Java, 117,000–108,000 years ago"
+authors: ["Yan Rizal", "Kira E. Westaway", "Yahdi Zaim", "et al."]
+journal: "Nature"
+year: 2020
+doi: "10.1038/s41586-019-1863-2"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-019-1863-2"
+note: "Dates the Ngandong bonebed to 117,000–108,000 years ago, the last known Homo erectus. Technical (published online December 2019)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -117000, end: -108000 }

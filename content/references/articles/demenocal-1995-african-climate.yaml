@@ -1,0 +1,15 @@
+id: demenocal-1995-african-climate
+kind: article
+category: review
+title: "Plio-Pleistocene African Climate"
+authors: ["Peter B. deMenocal"]
+journal: "Science"
+year: 1995
+doi: "10.1126/science.270.5233.53"
+openAccess: false
+link: "https://doi.org/10.1126/science.270.5233.53"
+note: "Classic paper linking shifts in African climate, read from ocean sediments, to steps in hominin evolution around 2.8, 1.7 and 1.0 million years ago. Academic; influential and partly revised since."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, climate-environment]
+periodCovered: { start: -5300000, end: -10000 }

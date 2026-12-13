@@ -1,0 +1,15 @@
+id: green-2010-neanderthal-genome
+kind: article
+category: research
+title: "A Draft Sequence of the Neandertal Genome"
+authors: ["Richard E. Green", "Johannes Krause", "Adrian W. Briggs", "et al."]
+journal: "Science"
+year: 2010
+doi: "10.1126/science.1188021"
+openAccess: false
+link: "https://doi.org/10.1126/science.1188021"
+note: "The first Neanderthal genome, showing that people outside Africa carry a small share of Neanderthal DNA from interbreeding. Technical; a landmark of ancient-DNA research."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -100000, end: -40000 }

@@ -1,0 +1,14 @@
+id: carta-ucsd
+kind: video
+format: youtube-channel
+creator: "CARTA (Center for Academic Research and Training in Anthropogeny, UC San Diego)"
+title: "CARTA at UCSD"
+year: 2012
+url: "https://www.youtube.com/@CARTAucsd"
+embed: false
+academic: true
+note: "Recorded symposium talks by leading researchers on human origins: fossils, genetics, cognition, language and culture. Academic level; short talks grouped by theme."
+verified: { date: "2026-12-13", method: "Official YouTube channel page (title, description, joined 17 Oct 2012); CARTA and UCSD-TV pages" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -7000000, end: -5000 }

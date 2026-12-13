@@ -1,0 +1,15 @@
+id: henshilwood-2004-blombos-beads
+kind: article
+category: research
+title: "Middle Stone Age Shell Beads from South Africa"
+authors: ["Christopher Henshilwood", "Francesco d'Errico", "Marian Vanhaeren", "et al."]
+journal: "Science"
+year: 2004
+doi: "10.1126/science.1095905"
+openAccess: false
+link: "https://doi.org/10.1126/science.1095905"
+note: "Perforated Nassarius shells worn as beads at Blombos Cave about 75,000 years ago. Short technical report."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, art-literature]
+periodCovered: { start: -75000, end: -75000 }

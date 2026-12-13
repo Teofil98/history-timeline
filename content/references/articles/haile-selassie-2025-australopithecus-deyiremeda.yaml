@@ -1,0 +1,15 @@
+id: haile-selassie-2025-australopithecus-deyiremeda
+kind: article
+category: research
+title: "New finds shed light on diet and locomotion in Australopithecus deyiremeda"
+authors: ["Yohannes Haile-Selassie", "Gary T. Schwartz", "Thomas C. Prang", "et al."]
+journal: "Nature"
+year: 2025
+doi: "10.1038/s41586-025-09714-4"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-025-09714-4"
+note: "New jaws and teeth from Woranso-Mille let the team assign the 3.4-million-year-old Burtele foot, with its grasping big toe, to A. deyiremeda, a tree-food eater living alongside A. afarensis. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status; abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -3470000, end: -3330000 }

@@ -1,0 +1,15 @@
+id: schlebusch-2017-southern-african-genomes
+kind: article
+category: research
+title: "Southern African ancient genomes estimate modern human divergence to 350,000 to 260,000 years ago"
+authors: ["Carina M. Schlebusch", "Helena Malmström", "Torsten Günther", "et al."]
+journal: "Science"
+year: 2017
+doi: "10.1126/science.aao6266"
+openAccess: false
+link: "https://doi.org/10.1126/science.aao6266"
+note: "Genomes of seven people from KwaZulu-Natal who lived 2,000–300 years ago push the deepest split among living humans back to 350,000–260,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -350000, end: -260000 }

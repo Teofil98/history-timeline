@@ -1,0 +1,15 @@
+id: dirks-2017-homo-naledi-age
+kind: article
+category: research
+title: "The age of Homo naledi and associated sediments in the Rising Star Cave, South Africa"
+authors: ["Paul H. G. M. Dirks", "Eric M. Roberts", "Hannah Hilbert-Wolf", "et al."]
+journal: "eLife"
+year: 2017
+doi: "10.7554/eLife.24231"
+openAccess: true
+link: "https://doi.org/10.7554/eLife.24231"
+note: "Dates the Homo naledi fossils to about 335,000–236,000 years ago, showing that a small-brained species lived alongside early Homo sapiens. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -335000, end: -236000 }

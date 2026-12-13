@@ -1,0 +1,14 @@
+id: spinney-proto
+kind: book
+category: popular
+title: "Proto: How One Ancient Language Went Global"
+authors: ["Laura Spinney"]
+year: 2025
+edition: "William Collins, 2025"
+isbn: "9780008626549"
+link: "https://openlibrary.org/works/OL42393317W"
+note: "A science journalist tells the story of Proto-Indo-European and its spread from the steppe, combining linguistics, archaeology and ancient DNA. Recent and readable."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 2025, HarperCollins)" }
+language: en
+tags: [migration, archaeology, art-literature]
+periodCovered: { start: -5000, end: 1000 }

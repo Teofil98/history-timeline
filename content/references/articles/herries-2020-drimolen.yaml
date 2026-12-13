@@ -1,0 +1,15 @@
+id: herries-2020-drimolen
+kind: article
+category: research
+title: "Contemporaneity of Australopithecus, Paranthropus, and early Homo erectus in South Africa"
+authors: ["Andy I. R. Herries", "Jesse M. Martin", "A. B. Leece", "et al."]
+journal: "Science"
+year: 2020
+doi: "10.1126/science.aaw7293"
+openAccess: false
+link: "https://doi.org/10.1126/science.aaw7293"
+note: "A Homo erectus skullcap and the oldest Paranthropus robustus skull from Drimolen, about 2 million years old, showing three hominin genera side by side. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -2040000, end: -1950000 }

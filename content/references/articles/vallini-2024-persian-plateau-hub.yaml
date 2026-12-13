@@ -1,0 +1,15 @@
+id: vallini-2024-persian-plateau-hub
+kind: article
+category: research
+title: "The Persian plateau served as hub for Homo sapiens after the main out of Africa dispersal"
+authors: ["Leonardo Vallini", "Carlo Zampieri", "Mohamed Javad Shoaee", "et al."]
+journal: "Nature Communications"
+year: 2024
+doi: "10.1038/s41467-024-46161-7"
+openAccess: true
+link: "https://doi.org/10.1038/s41467-024-46161-7"
+note: "Combines genetic and palaeoecological evidence to argue that people leaving Africa lingered on the Persian plateau before spreading across Eurasia. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, migration]
+periodCovered: { start: -70000, end: -45000 }

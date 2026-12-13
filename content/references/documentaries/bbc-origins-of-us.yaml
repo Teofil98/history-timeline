@@ -1,0 +1,20 @@
+id: bbc-origins-of-us
+kind: documentary
+format: series
+docudrama: false
+title: "Origins of Us"
+year: 2011
+broadcaster: "BBC Two"
+presenter: "Alice Roberts"
+episodes:
+  - { n: 1, title: "Bones", year: 2011 }
+  - { n: 2, title: "Guts", year: 2011 }
+  - { n: 3, title: "Brains", year: 2011 }
+runtime: "3 × 60 min"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.imdb.com/title/tt2088447/"
+note: "Alice Roberts uses the human body — skeleton, gut and brain — to explain how evolution shaped us. Clear popular science."
+verified: { date: "2026-12-13", method: "Wikidata Q7102632 (IMDb tt2088447); TheTVDB episode list (Bones 17 Oct, Guts 24 Oct, Brains 31 Oct 2011); Wikipedia (BBC Two, Alice Roberts)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -7000000, end: -10000 }

@@ -1,0 +1,15 @@
+id: huerta-sanchez-2014-epas1
+kind: article
+category: research
+title: "Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA"
+authors: ["Emilia Huerta-Sánchez", "Xin Jin", "Asan", "et al."]
+journal: "Nature"
+year: 2014
+doi: "10.1038/nature13408"
+openAccess: false
+link: "https://doi.org/10.1038/nature13408"
+note: "Tibetans' high-altitude variant of the EPAS1 gene came from Denisovans, an example of useful archaic DNA. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, climate-environment]
+periodCovered: { start: -50000, end: 2014 }

@@ -1,0 +1,15 @@
+id: goren-inbar-2004-gesher-benot-yaaqov
+kind: article
+category: research
+title: "Evidence of Hominin Control of Fire at Gesher Benot Ya'aqov, Israel"
+authors: ["Naama Goren-Inbar", "Nira Alperson", "Mordechai E. Kislev", "et al."]
+journal: "Science"
+year: 2004
+doi: "10.1126/science.1095443"
+openAccess: false
+link: "https://doi.org/10.1126/science.1095443"
+note: "Clusters of burnt flint, seeds and wood at an Acheulean lakeside site about 790,000 years old, suggesting controlled fire. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -790000, end: -790000 }

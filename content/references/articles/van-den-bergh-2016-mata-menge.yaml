@@ -1,0 +1,15 @@
+id: van-den-bergh-2016-mata-menge
+kind: article
+category: research
+title: "Homo floresiensis-like fossils from the early Middle Pleistocene of Flores"
+authors: ["Gerrit D. van den Bergh", "Yousuke Kaifu", "Iwan Kurniawan", "et al."]
+journal: "Nature"
+year: 2016
+doi: "10.1038/nature17999"
+openAccess: false
+link: "https://doi.org/10.1038/nature17999"
+note: "A jaw fragment and teeth from Mata Menge, about 700,000 years old, show small-bodied hominins on Flores long before Homo floresiensis. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -700000, end: -700000 }

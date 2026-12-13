@@ -1,0 +1,14 @@
+id: harari-sapiens
+kind: book
+category: popular
+title: "Sapiens: A Brief History of Humankind"
+authors: ["Yuval Noah Harari"]
+year: 2014
+edition: "Harvill Secker, 2014 (English edition; Hebrew original 2011)"
+isbn: "9781846558238"
+link: "https://openlibrary.org/works/OL17075811W"
+note: "Global bestseller sweeping from the 'cognitive revolution' to the present, with the agricultural revolution as 'history's biggest fraud'. Entertaining, but specialists criticise its speculative claims and factual slips."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 4 Sep 2014, Harvill Secker)" }
+language: en
+tags: [human-evolution, agriculture, philosophy-ideas]
+periodCovered: { start: -70000, end: 2014 }

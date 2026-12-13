@@ -1,0 +1,15 @@
+id: spoor-2015-oh7-homo-habilis
+kind: article
+category: research
+title: "Reconstructed Homo habilis type OH 7 suggests deep-rooted species diversity in early Homo"
+authors: ["Fred Spoor", "Philipp Gunz", "Simon Neubauer", "et al."]
+journal: "Nature"
+year: 2015
+doi: "10.1038/nature14224"
+openAccess: false
+link: "https://doi.org/10.1038/nature14224"
+note: "A virtual reconstruction of the Homo habilis type jaw shows a primitive dental arcade, implying that several lineages of early Homo had split before 2 million years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -1800000, end: -1800000 }

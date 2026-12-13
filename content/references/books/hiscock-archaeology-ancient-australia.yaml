@@ -1,0 +1,14 @@
+id: hiscock-archaeology-ancient-australia
+kind: book
+category: scholarly
+title: "The Archaeology of Ancient Australia"
+authors: ["Peter Hiscock"]
+year: 2008
+edition: "Routledge, 2008"
+isbn: "9780415338110"
+link: "https://openlibrary.org/works/OL5744695W"
+note: "University textbook on Aboriginal Australia from the first arrival to the eighteenth century AD, using archaeology, genetics and environmental science. Written before the Madjedbebe 65,000-year dates."
+verified: { date: "2026-12-13", method: "Open Library work record; Routledge product page (Peter Hiscock, 1st edition, copyright 2008)" }
+language: en
+tags: [archaeology, migration, climate-environment]
+periodCovered: { start: -65000, end: 1788 }

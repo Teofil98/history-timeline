@@ -1,0 +1,15 @@
+id: xia-2024-baishiya-rib
+kind: article
+category: research
+title: "Middle and Late Pleistocene Denisovan subsistence at Baishiya Karst Cave"
+authors: ["Huan Xia", "Dongju Zhang", "Jian Wang", "et al."]
+journal: "Nature"
+year: 2024
+doi: "10.1038/s41586-024-07612-9"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-024-07612-9"
+note: "Animal bones and a Denisovan rib, identified by proteins, from Baishiya Karst Cave show Denisovans hunting and using many species on the Tibetan Plateau. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -200000, end: -40000 }

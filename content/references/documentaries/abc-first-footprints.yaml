@@ -1,0 +1,20 @@
+id: abc-first-footprints
+kind: documentary
+format: series
+docudrama: false
+title: "First Footprints"
+year: 2013
+broadcaster: "ABC (Australia)"
+presenter: "Ernie Dingo"
+episodes:
+  - { n: 1, title: "Super Nomads", year: 2013 }
+  - { n: 2, title: "The Great Drought", year: 2013 }
+  - { n: 3, title: "The Great Flood", year: 2013 }
+  - { n: 4, title: "The Biggest Estate", year: 2013 }
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.tvmaze.com/shows/95176/first-footprints"
+note: "Four-part series made with Aboriginal communities on 50,000 years of Australian history: the first arrivals, the Ice Age drought, rising seas, and the managed landscapes met in 1788. Produced by Martin Butler and Bentley Dean."
+verified: { date: "2026-12-13", method: "TVmaze listing; TV Tonight airdate notice (ABC, 14 July – 4 Aug 2013); University of WA news release; episode titles from listings and University of Sydney review" }
+language: en
+tags: [archaeology, migration, climate-environment]
+periodCovered: { start: -50000, end: 1788 }

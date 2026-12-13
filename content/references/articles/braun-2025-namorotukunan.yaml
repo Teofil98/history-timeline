@@ -1,0 +1,15 @@
+id: braun-2025-namorotukunan
+kind: article
+category: research
+title: "Early Oldowan technology thrived during Pliocene environmental change in the Turkana Basin, Kenya"
+authors: ["David R. Braun", "Dan V. Palcu Rolier", "Eldert L. Advokaat", "et al."]
+journal: "Nature Communications"
+year: 2025
+doi: "10.1038/s41467-025-64244-x"
+openAccess: true
+link: "https://doi.org/10.1038/s41467-025-64244-x"
+note: "At Namorotukunan, Kenya, Oldowan toolmaking persisted for some 300,000 years from about 2.75 million years ago through environmental upheaval. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher); abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution, archaeology, science-technology, climate-environment]
+periodCovered: { start: -2750000, end: -2440000 }

@@ -1,0 +1,14 @@
+id: scott-against-the-grain
+kind: book
+category: scholarly
+title: "Against the Grain: A Deep History of the Earliest States"
+authors: ["James C. Scott"]
+year: 2017
+edition: "Yale University Press, 2017"
+isbn: "9780300182910"
+link: "https://openlibrary.org/works/OL19721496W"
+note: "A political scientist's provocative synthesis arguing that grain farming and the first states, especially in Mesopotamia, made most people's lives worse. Stimulating and contested; it builds on others' research rather than new evidence."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 2017, Yale University Press)" }
+language: en
+tags: [agriculture, urbanization, politics]
+periodCovered: { start: -10000, end: -1000 }

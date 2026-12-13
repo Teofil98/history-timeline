@@ -1,0 +1,15 @@
+id: waters-2019-peopling-americas
+kind: article
+category: review
+title: "Late Pleistocene exploration and settlement of the Americas by modern humans"
+authors: ["Michael R. Waters"]
+journal: "Science"
+year: 2019
+doi: "10.1126/science.aat5447"
+openAccess: false
+link: "https://doi.org/10.1126/science.aat5447"
+note: "Synthesis of archaeological and genetic evidence for the peopling of the Americas, arguing for pre-Clovis arrival by about 16,000 years ago. Academic review; written before the White Sands footprints."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -20000, end: -11000 }

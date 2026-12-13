@@ -1,0 +1,14 @@
+id: lieberman-story-of-the-human-body
+kind: book
+category: popular
+title: "The Story of the Human Body: Evolution, Health, and Disease"
+authors: ["Daniel E. Lieberman"]
+year: 2013
+edition: "Pantheon Books, 2013"
+isbn: "9780307379412"
+link: "https://openlibrary.org/works/OL17078342W"
+note: "A Harvard evolutionary biologist explains how bipedalism, endurance running, hunting and farming shaped the body, and why modern lifestyles cause 'mismatch' diseases. Popular science."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, Oct 2013, Pantheon)" }
+language: en
+tags: [human-evolution, agriculture, disease-plague]
+periodCovered: { start: -7000000, end: 2013 }

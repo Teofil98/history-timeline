@@ -1,0 +1,20 @@
+id: walking-with-cavemen
+kind: documentary
+format: series
+docudrama: true
+title: "Walking with Cavemen"
+year: 2003
+broadcaster: "BBC"
+presenter: "Robert Winston"
+episodes:
+  - { n: 1, title: "First Ancestors", year: 2003 }
+  - { n: 2, title: "Blood Brothers", year: 2003 }
+  - { n: 3, title: "Savage Family", year: 2003 }
+  - { n: 4, title: "The Survivors", year: 2003 }
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.imdb.com/title/tt0370053/"
+note: "BBC docudrama with costumed actors and prosthetics showing hominin life from Australopithecus afarensis to Homo sapiens, presented by Robert Winston (narrated by Alec Baldwin in the US version). Vivid but much is speculative reconstruction and now dated."
+verified: { date: "2026-12-13", method: "Wikidata Q923497 (BBC, 2003, IMDb tt0370053); TMDB season 1 episode list (4 episodes, 27 Mar – 24 Apr 2003); Wikipedia (Robert Winston presenter)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -3200000, end: -30000 }

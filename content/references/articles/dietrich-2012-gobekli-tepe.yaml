@@ -1,0 +1,15 @@
+id: dietrich-2012-gobekli-tepe
+kind: article
+category: research
+title: "The role of cult and feasting in the emergence of Neolithic communities. New evidence from Göbekli Tepe, south-eastern Turkey"
+authors: ["Oliver Dietrich", "Manfred Heun", "Jens Notroff", "et al."]
+journal: "Antiquity"
+year: 2012
+doi: "10.1017/S0003598X00047840"
+openAccess: true
+link: "https://doi.org/10.1017/S0003598X00047840"
+note: "The excavators argue from huge stone vessels and grain-processing tools that feasting brought hunter-gatherers together to build Göbekli Tepe's monumental enclosures. Academic; free to read. Later work has questioned the site's 'temple only' interpretation."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [archaeology, religion, agriculture]
+periodCovered: { start: -9600, end: -8200 }

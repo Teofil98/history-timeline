@@ -1,0 +1,14 @@
+id: fagan-human-prehistory-first-civilizations
+kind: video
+format: lecture-course
+creator: "Brian M. Fagan (The Great Courses)"
+title: "Human Prehistory and the First Civilizations"
+year: 2003
+length: "36 lectures"
+url: "https://shop.thegreatcourses.com/human-prehistory-and-the-first-civilizations"
+academic: true
+note: "Survey course by a UC Santa Barbara archaeologist from the first toolmakers through the Ice Age, farming and the first civilizations of the Old and New Worlds. Paid course; dated in places."
+verified: { date: "2026-12-13", method: "Official The Great Courses course page (professor, 36 lectures, topics); library catalogue records (Teaching Company, 2002–2003)" }
+language: en
+tags: [human-evolution, archaeology, agriculture, urbanization]
+periodCovered: { start: -2600000, end: 1500 }

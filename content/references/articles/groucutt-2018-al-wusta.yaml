@@ -1,0 +1,15 @@
+id: groucutt-2018-al-wusta
+kind: article
+category: research
+title: "Homo sapiens in Arabia by 85,000 years ago"
+authors: ["Huw S. Groucutt", "Rainer Grün", "Iyad A. S. Zalmout", "et al."]
+journal: "Nature Ecology & Evolution"
+year: 2018
+doi: "10.1038/s41559-018-0518-2"
+openAccess: false
+link: "https://doi.org/10.1038/s41559-018-0518-2"
+note: "A Homo sapiens finger bone from Al Wusta, Saudi Arabia, about 88,000–86,000 years old, when the interior was green. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -88000, end: -86000 }

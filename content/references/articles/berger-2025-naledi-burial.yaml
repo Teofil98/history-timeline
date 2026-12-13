@@ -1,0 +1,15 @@
+id: berger-2025-naledi-burial
+kind: article
+category: research
+title: "Evidence for deliberate burial of the dead by Homo naledi"
+authors: ["Lee R. Berger", "Tebogo Vincent Makhubela", "Keneiloe Molopyane", "et al."]
+journal: "eLife"
+year: 2025
+doi: "10.7554/eLife.89106"
+openAccess: true
+link: "https://doi.org/10.7554/eLife.89106"
+note: "The Rising Star team's case that Homo naledi dug graves for its dead in the Dinaledi system. Free to read; many specialists are unconvinced (see Martinón-Torres et al. 2024)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, religion]
+periodCovered: { start: -335000, end: -236000 }

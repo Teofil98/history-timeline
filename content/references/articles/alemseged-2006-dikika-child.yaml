@@ -1,0 +1,15 @@
+id: alemseged-2006-dikika-child
+kind: article
+category: research
+title: "A juvenile early hominin skeleton from Dikika, Ethiopia"
+authors: ["Zeresenay Alemseged", "Fred Spoor", "William H. Kimbel", "et al."]
+journal: "Nature"
+year: 2006
+doi: "10.1038/nature05047"
+openAccess: false
+link: "https://doi.org/10.1038/nature05047"
+note: "Describes 'Selam', the remarkably complete skeleton of a three-year-old Australopithecus afarensis about 3.3 million years old, with ape-like shoulders and a walking lower body. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -3300000, end: -3300000 }

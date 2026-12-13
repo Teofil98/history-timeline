@@ -1,0 +1,21 @@
+id: bbc-human-2025
+kind: documentary
+format: series
+docudrama: false
+title: "Human"
+year: 2025
+broadcaster: "BBC"
+presenter: "Ella Al-Shamahi"
+episodes:
+  - { n: 1, title: "The First of Us", year: 2025 }
+  - { n: 2, title: "Into the Unknown", year: 2025 }
+  - { n: 3, title: "Last Humans Standing", year: 2025 }
+  - { n: 4, title: "Discovering the Americas", year: 2025 }
+  - { n: 5, title: "A Great Gamble", year: 2025 }
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.tvmaze.com/shows/74410"
+note: "Five-part series with dramatised reconstructions on 300,000 years of Homo sapiens, from African origins and meetings with other humans to the Americas and the gamble of farming. Recent and up to date."
+verified: { date: "2026-12-13", method: "TVmaze episode list (5 episodes, premiered 14 July 2025); Scotsman and WhatToWatch articles (BBC series presented by Ella Al-Shamahi)" }
+language: en
+tags: [human-evolution, archaeology, migration, agriculture]
+periodCovered: { start: -300000, end: -3000 }

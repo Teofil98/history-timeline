@@ -1,0 +1,14 @@
+id: fagan-cro-magnon
+kind: book
+category: popular
+title: "Cro-Magnon: How the Ice Age Gave Birth to the First Modern Humans"
+authors: ["Brian Fagan"]
+year: 2010
+edition: "Bloomsbury Press, 2010"
+isbn: "9781596915824"
+link: "https://openlibrary.org/works/OL15078308W"
+note: "A veteran popular archaeologist describes life in Ice Age Europe, the arrival of modern humans and their encounter with Neanderthals. Readable; written just before the Neanderthal genome reshaped the story."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 2010, Bloomsbury Press)" }
+language: en
+tags: [human-evolution, archaeology, climate-environment]
+periodCovered: { start: -45000, end: -10000 }

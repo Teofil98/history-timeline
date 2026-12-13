@@ -1,0 +1,15 @@
+id: villmoare-2025-ledi-geraru-teeth
+kind: article
+category: research
+title: "New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia"
+authors: ["Brian Villmoare", "Lucas K. Delezene", "Amy L. Rector", "et al."]
+journal: "Nature"
+year: 2025
+doi: "10.1038/s41586-025-09390-4"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-025-09390-4"
+note: "Thirteen teeth show early Homo at 2.78 and 2.59 million years ago alongside an unnamed Australopithecus at 2.63 million years, in an Afar region shared by several hominin lineages. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status; abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -2780000, end: -2590000 }

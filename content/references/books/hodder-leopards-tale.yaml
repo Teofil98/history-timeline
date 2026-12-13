@@ -1,0 +1,14 @@
+id: hodder-leopards-tale
+kind: book
+category: scholarly
+title: "The Leopard's Tale: Revealing the Mysteries of Çatalhöyük"
+authors: ["Ian Hodder"]
+year: 2006
+edition: "Thames & Hudson, 2006"
+isbn: "9780500051412"
+link: "https://openlibrary.org/works/OL1902571W"
+note: "The excavation director's account of Çatalhöyük for a wide readership: houses, burials, wall paintings, daily life and the town's apparent equality. Accessible and well illustrated."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 12 June 2006, Thames & Hudson)" }
+language: en
+tags: [archaeology, urbanization, religion]
+periodCovered: { start: -7100, end: -5950 }

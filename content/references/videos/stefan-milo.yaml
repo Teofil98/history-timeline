@@ -1,0 +1,14 @@
+id: stefan-milo
+kind: video
+format: youtube-channel
+creator: "Stefan Milo"
+title: "Stefan Milo"
+year: 2016
+url: "https://www.youtube.com/@StefanMilo"
+embed: false
+academic: false
+note: "Popular YouTube channel on human evolution and prehistory (hominin species, Neanderthals, early migrations), presented by a science communicator who summarises recent papers. Engaging; not an academic source."
+verified: { date: "2026-12-13", method: "Official YouTube channel page (title, description 'Bringing the deep past to life', joined 19 Feb 2016)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -7000000, end: -3000 }

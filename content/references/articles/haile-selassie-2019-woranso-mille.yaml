@@ -1,0 +1,15 @@
+id: haile-selassie-2019-woranso-mille
+kind: article
+category: research
+title: "A 3.8-million-year-old hominin cranium from Woranso-Mille, Ethiopia"
+authors: ["Yohannes Haile-Selassie", "Stephanie M. Melillo", "Antonino Vazzana", "et al."]
+journal: "Nature"
+year: 2019
+doi: "10.1038/s41586-019-1513-8"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-019-1513-8"
+note: "Describes the first nearly complete cranium of Australopithecus anamensis ('MRD'), showing that it overlapped in time with A. afarensis. Technical primary report."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -3900000, end: -3700000 }

@@ -1,0 +1,15 @@
+id: henshilwood-2011-blombos-ochre-workshop
+kind: article
+category: research
+title: "A 100,000-Year-Old Ochre-Processing Workshop at Blombos Cave, South Africa"
+authors: ["Christopher S. Henshilwood", "Francesco d'Errico", "Karen L. van Niekerk", "et al."]
+journal: "Science"
+year: 2011
+doi: "10.1126/science.1211535"
+openAccess: false
+link: "https://doi.org/10.1126/science.1211535"
+note: "Two abalone-shell 'toolkits' with ochre, bone and charcoal for mixing a pigment compound about 100,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, art-literature, science-technology]
+periodCovered: { start: -100000, end: -100000 }

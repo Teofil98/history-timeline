@@ -1,0 +1,16 @@
+id: nova-dawn-of-humanity
+kind: documentary
+format: episode
+docudrama: false
+title: "Dawn of Humanity"
+year: 2015
+broadcaster: "PBS (NOVA) / National Geographic"
+director: "Graham Townsley"
+runtime: "2 hours"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.pbs.org/wgbh/nova/video/dawn-of-humanity/"
+note: "Two-hour NOVA/National Geographic special following the 2013 Rising Star expedition that recovered Homo naledi, set within the wider story of human origins. Shown in the UK as 'First Humans: The Cave Discovery'. Made before naledi was dated."
+verified: { date: "2026-12-13", method: "Wikidata Q20967597 (director Graham Townsley, PBS, 2015, IMDb tt5016956); PBS NOVA page; WorldCat record; Channel 4 press release (UK title)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -3000000, end: -236000 }

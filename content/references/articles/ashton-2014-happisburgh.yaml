@@ -1,0 +1,15 @@
+id: ashton-2014-happisburgh
+kind: article
+category: research
+title: "Hominin Footprints from Early Pleistocene Deposits at Happisburgh, UK"
+authors: ["Nick Ashton", "Simon G. Lewis", "Isabelle De Groote", "et al."]
+journal: "PLOS ONE"
+year: 2014
+doi: "10.1371/journal.pone.0088329"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0088329"
+note: "Footprints of a small group, perhaps Homo antecessor, exposed on the Norfolk coast and dated to about 950,000–850,000 years ago, the oldest human traces in northern Europe. Free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -950000, end: -850000 }

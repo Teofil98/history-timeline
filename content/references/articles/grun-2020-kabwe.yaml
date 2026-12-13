@@ -1,0 +1,15 @@
+id: grun-2020-kabwe
+kind: article
+category: research
+title: "Dating the skull from Broken Hill, Zambia, and its position in human evolution"
+authors: ["Rainer Grün", "Alistair Pike", "Frank McDermott", "et al."]
+journal: "Nature"
+year: 2020
+doi: "10.1038/s41586-020-2165-4"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-020-2165-4"
+note: "Dates the Kabwe (Broken Hill) skull of Homo heidelbergensis/rhodesiensis to about 299,000 years ago, overlapping with early Homo sapiens and H. naledi. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -324000, end: -274000 }

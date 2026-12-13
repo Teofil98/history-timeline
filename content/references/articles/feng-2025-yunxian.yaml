@@ -1,0 +1,15 @@
+id: feng-2025-yunxian
+kind: article
+category: research
+title: "The phylogenetic position of the Yunxian cranium elucidates the origin of Homo longi and the Denisovans"
+authors: ["Xiaobo Feng", "Qiyu Yin", "Feng Gao", "et al."]
+journal: "Science"
+year: 2025
+doi: "10.1126/science.ado9202"
+openAccess: false
+link: "https://doi.org/10.1126/science.ado9202"
+note: "A virtual reconstruction of the Yunxian skull, about 1 million years old, places it early on the Homo longi/Denisovan branch, implying deep splits among later humans. Technical; contested."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -1000000, end: -1000000 }

@@ -1,0 +1,15 @@
+id: kaifu-2024-mata-menge-humerus
+kind: article
+category: research
+title: "Early evolution of small body size in Homo floresiensis"
+authors: ["Yousuke Kaifu", "Iwan Kurniawan", "Soichiro Mizushima", "et al."]
+journal: "Nature Communications"
+year: 2024
+doi: "10.1038/s41467-024-50649-7"
+openAccess: true
+link: "https://doi.org/10.1038/s41467-024-50649-7"
+note: "A tiny humerus from Mata Menge, about 700,000 years old, shows the Flores hominins were already very small by then. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -700000, end: -700000 }

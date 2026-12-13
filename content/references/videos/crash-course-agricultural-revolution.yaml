@@ -1,0 +1,15 @@
+id: crash-course-agricultural-revolution
+kind: video
+format: youtube-video
+creator: "CrashCourse"
+title: "The Agricultural Revolution: Crash Course World History #1"
+year: 2012
+length: "11 min"
+url: "https://www.youtube.com/watch?v=Yocja_N5s1I"
+embed: true
+academic: false
+note: "John Green's fast, funny introduction to why people started farming and what it cost them. Simplified; a good first video for students."
+verified: { date: "2026-12-13", method: "YouTube oEmbed for the official CrashCourse channel (title, channel); video page (published 26 Jan 2012, 670 s)" }
+language: en
+tags: [agriculture]
+periodCovered: { start: -10000, end: -3000 }

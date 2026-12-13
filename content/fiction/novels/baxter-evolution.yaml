@@ -1,0 +1,15 @@
+id: baxter-evolution
+kind: novel
+title: "Evolution"
+year: 2002
+authors: ["Stephen Baxter"]
+publisher: "Gollancz"
+accuracy: fantastical
+accuracyNote: "Science fiction that dramatises primate and human evolution through a chain of imagined individuals, from the age of dinosaurs into the far future; the prehistoric chapters follow the science of c. 2000 loosely."
+content: { pornographic: false, checkedWith: "Publisher description; general-market science fiction" }
+link: "https://openlibrary.org/works/OL72843W"
+note: "An epic of linked episodes spanning some 165 million years; its middle sections cover the hominins and early humans."
+verified: { date: "2026-12-13", method: "Open Library work record (author, title, 2002, Gollancz and Del Rey; description)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -10000000, end: -10000 }

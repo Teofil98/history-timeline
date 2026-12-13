@@ -1,0 +1,16 @@
+id: paver-wolf-brother
+kind: novel
+title: "Wolf Brother"
+year: 2004
+authors: ["Michelle Paver"]
+series: "Chronicles of Ancient Darkness"
+publisher: "Orion Children's Books"
+accuracy: loose
+accuracyNote: "Careful about Mesolithic/Neolithic forest life, tools and clothing (the author researched in Scandinavia), but the plot involves spirits and a demon-possessed bear."
+content: { pornographic: false, checkedWith: "Publisher description; children's/young-adult novel" }
+link: "https://openlibrary.org/works/OL5708851W"
+note: "A boy and an orphaned wolf cub in the forests of northern Europe about 6,000 years ago; first of a popular children's series."
+verified: { date: "2026-12-13", method: "Open Library work record (author, title, 2004, Orion); Wikipedia (series, 6,000-years-ago setting)" }
+language: en
+tags: [religion]
+periodCovered: { start: -4000, end: -4000 }

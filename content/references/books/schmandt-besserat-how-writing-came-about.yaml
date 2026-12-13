@@ -1,0 +1,14 @@
+id: schmandt-besserat-how-writing-came-about
+kind: book
+category: scholarly
+title: "How Writing Came About"
+authors: ["Denise Schmandt-Besserat"]
+year: 1996
+edition: "University of Texas Press, 1996"
+isbn: "9780292777040"
+link: "https://openlibrary.org/works/OL2966262W"
+note: "Abridged version of her 'Before Writing', arguing that cuneiform grew out of clay counting tokens used since the early Neolithic. Influential; specialists accept the accounting origin but criticise parts of the token theory."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 1996, University of Texas Press, abridged ed.)" }
+language: en
+tags: [archaeology, art-literature, administration, economy]
+periodCovered: { start: -8000, end: -3000 }

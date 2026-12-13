@@ -1,0 +1,15 @@
+id: reich-2010-denisovans
+kind: article
+category: research
+title: "Genetic history of an archaic hominin group from Denisova Cave in Siberia"
+authors: ["David Reich", "Richard E. Green", "Martin Kircher", "et al."]
+journal: "Nature"
+year: 2010
+doi: "10.1038/nature09710"
+openAccess: true
+link: "https://doi.org/10.1038/nature09710"
+note: "Sequences the genome of a finger bone from Denisova Cave and defines the Denisovans as a sister group of Neanderthals who contributed DNA to the ancestors of Melanesians. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -100000, end: -40000 }

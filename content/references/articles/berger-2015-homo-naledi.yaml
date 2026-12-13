@@ -1,0 +1,15 @@
+id: berger-2015-homo-naledi
+kind: article
+category: research
+title: "Homo naledi, a new species of the genus Homo from the Dinaledi Chamber, South Africa"
+authors: ["Lee R. Berger", "John Hawks", "Darryl J. de Ruiter", "et al."]
+journal: "eLife"
+year: 2015
+doi: "10.7554/eLife.09560"
+openAccess: true
+link: "https://doi.org/10.7554/eLife.09560"
+note: "Names Homo naledi from more than 1,500 fossils in the Rising Star cave system. Technical; free to read. The paper did not yet date the bones (see Dirks et al. 2017)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -335000, end: -236000 }

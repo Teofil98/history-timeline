@@ -1,0 +1,15 @@
+id: senut-2001-orrorin
+kind: article
+category: research
+title: "First hominid from the Miocene (Lukeino Formation, Kenya)"
+authors: ["Brigitte Senut", "Martin Pickford", "Dominique Gommery", "et al."]
+journal: "Comptes Rendus de l'Académie des Sciences, Series IIA – Earth and Planetary Science"
+year: 2001
+doi: "10.1016/S1251-8050(01)01529-4"
+openAccess: false
+link: "https://doi.org/10.1016/S1251-8050(01)01529-4"
+note: "Names Orrorin tugenensis ('Millennium Man') from about 6-million-year-old femora, teeth and jaws in the Tugen Hills, Kenya, arguing for early bipedalism. Technical; in English."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -6100000, end: -5700000 }

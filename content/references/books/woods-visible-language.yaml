@@ -1,0 +1,15 @@
+id: woods-visible-language
+kind: book
+category: scholarly
+title: "Visible Language: Inventions of Writing in the Ancient Middle East and Beyond"
+authors: ["Christopher Woods (ed.)", "Geoff Emberling", "Emily Teeter"]
+year: 2010
+edition: "Oriental Institute Museum Publications 32, Oriental Institute of the University of Chicago, 2010"
+isbn: "9781885923769"
+link: "https://isac.uchicago.edu/node/2954"
+freeOnline: "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/oimp32.pdf"
+note: "Exhibition volume in which specialists explain the invention of writing in Mesopotamia, Egypt, China and Mesoamerica, with a long chapter on the earliest cuneiform. Authoritative and well illustrated; free from the publisher."
+verified: { date: "2026-12-13", method: "Open Library ISBN edition record (editors, title, 2010, Oriental Institute); ISAC catalogue page with free download" }
+language: en
+tags: [archaeology, art-literature, administration]
+periodCovered: { start: -3500, end: 900 }

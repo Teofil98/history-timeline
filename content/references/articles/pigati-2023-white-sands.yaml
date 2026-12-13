@@ -1,0 +1,15 @@
+id: pigati-2023-white-sands
+kind: article
+category: research
+title: "Independent age estimates resolve the controversy of ancient human footprints at White Sands"
+authors: ["Jeffrey S. Pigati", "Kathleen B. Springer", "Jeffrey S. Honke", "et al."]
+journal: "Science"
+year: 2023
+doi: "10.1126/science.adh5007"
+openAccess: false
+link: "https://doi.org/10.1126/science.adh5007"
+note: "Confirms the White Sands footprint ages with radiocarbon on conifer pollen and luminescence dating of the sediments. Short technical report."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -21000, end: -19000 }

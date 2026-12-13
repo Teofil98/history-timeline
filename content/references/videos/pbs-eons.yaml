@@ -1,0 +1,14 @@
+id: pbs-eons
+kind: video
+format: youtube-channel
+creator: "PBS Eons (PBS Digital Studios)"
+title: "PBS Eons"
+year: 2017
+url: "https://www.youtube.com/@eons"
+embed: false
+academic: false
+note: "Well-researched animated channel on the history of life, with many episodes on primates, hominins and human evolution; episodes cite their sources."
+verified: { date: "2026-12-13", method: "Official YouTube channel page (title, description, joined 18 May 2017)" }
+language: en
+tags: [human-evolution, climate-environment]
+periodCovered: { start: -7000000, end: -10000 }

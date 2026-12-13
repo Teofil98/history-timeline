@@ -1,0 +1,15 @@
+id: kappelman-2024-shinfa-metema-toba
+kind: article
+category: research
+title: "Adaptive foraging behaviours in the Horn of Africa during Toba supereruption"
+authors: ["John Kappelman", "Lawrence C. Todd", "Christopher A. Davis", "et al."]
+journal: "Nature"
+year: 2024
+doi: "10.1038/s41586-024-07208-3"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-024-07208-3"
+note: "Toba glass shards at Shinfa-Metema 1, Ethiopia, show people coped with the eruption's dry aftermath by fishing in seasonal river pools, with possible early evidence of archery. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status; abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution, archaeology, climate-environment, migration]
+periodCovered: { start: -74000, end: -74000 }

@@ -1,0 +1,16 @@
+id: auel-clan-of-the-cave-bear
+kind: novel
+title: "The Clan of the Cave Bear"
+year: 1980
+authors: ["Jean M. Auel"]
+series: "Earth's Children"
+publisher: "Crown"
+accuracy: mixed
+accuracyNote: "Carefully researched Ice Age material culture, but its Neanderthals (nearly speechless, with racial 'memories') are a fictional construct; set by the author about 28,000–25,000 years ago."
+content: { pornographic: false, checkedWith: "Publisher description; mainstream bestseller with a scene of sexual violence" }
+link: "https://openlibrary.org/works/OL2746369W"
+note: "A Cro-Magnon girl, Ayla, is raised by Neanderthals; first of the six-volume Earth's Children series."
+verified: { date: "2026-12-13", method: "Open Library work record (Crown, 1980 editions); Wikipedia (first published 4 May 1980 by Crown; author's timeframe)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -28000, end: -25000 }

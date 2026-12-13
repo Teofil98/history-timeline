@@ -1,0 +1,20 @@
+id: pbs-first-peoples
+kind: documentary
+format: series
+docudrama: false
+title: "First Peoples"
+year: 2015
+broadcaster: "PBS"
+episodes:
+  - { n: 1, title: "Americas", year: 2015 }
+  - { n: 2, title: "Africa", year: 2015 }
+  - { n: 3, title: "Asia", year: 2015 }
+  - { n: 4, title: "Australia", year: 2015 }
+  - { n: 5, title: "Europe", year: 2015 }
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://cm-pressroom.pbs.org/programs/f/first-peoples"
+note: "Five-part series on how Homo sapiens spread and met other humans on each continent, combining fossils, archaeology and ancient DNA. Accessible; good on interbreeding."
+verified: { date: "2026-12-13", method: "PBS pressroom programme page; TheTVDB and TVmaze episode lists (5 episodes, June–July 2015)" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -200000, end: -10000 }

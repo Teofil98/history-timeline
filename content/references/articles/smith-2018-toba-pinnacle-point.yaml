@@ -1,0 +1,15 @@
+id: smith-2018-toba-pinnacle-point
+kind: article
+category: research
+title: "Humans thrived in South Africa through the Toba eruption about 74,000 years ago"
+authors: ["Eugene I. Smith", "Zenobia Jacobs", "Racheal Johnsen", "et al."]
+journal: "Nature"
+year: 2018
+doi: "10.1038/nature25967"
+openAccess: false
+link: "https://doi.org/10.1038/nature25967"
+note: "Microscopic glass shards from the Toba super-eruption found at Pinnacle Point show human occupation continued without a crash, against the 'volcanic winter bottleneck' idea. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, climate-environment]
+periodCovered: { start: -80000, end: -70000 }

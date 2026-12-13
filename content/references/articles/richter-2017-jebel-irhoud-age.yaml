@@ -1,0 +1,15 @@
+id: richter-2017-jebel-irhoud-age
+kind: article
+category: research
+title: "The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age"
+authors: ["Daniel Richter", "Rainer Grün", "Renaud Joannes-Boyau", "et al."]
+journal: "Nature"
+year: 2017
+doi: "10.1038/nature22335"
+openAccess: false
+link: "https://doi.org/10.1038/nature22335"
+note: "Companion dating paper: thermoluminescence on burnt flints puts the Jebel Irhoud fossils at about 315,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -320000, end: -280000 }

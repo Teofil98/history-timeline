@@ -1,0 +1,15 @@
+id: martin-2025-little-foot-species
+kind: article
+category: research
+title: "The StW 573 Little Foot Fossil Should Not Be Attributed to Australopithecus prometheus"
+authors: ["Jesse M. Martin", "Luca Morris-Obst", "A. B. Leece", "et al."]
+journal: "American Journal of Biological Anthropology"
+year: 2025
+doi: "10.1002/ajpa.70177"
+openAccess: false
+link: "https://doi.org/10.1002/ajpa.70177"
+note: "Compares Little Foot with the A. prometheus type specimen and argues it does not belong to that species. Technical; part of an ongoing taxonomic debate."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status; abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -3700000, end: -2600000 }

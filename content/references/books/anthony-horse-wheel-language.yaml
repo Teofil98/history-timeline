@@ -1,0 +1,14 @@
+id: anthony-horse-wheel-language
+kind: book
+category: scholarly
+title: "The Horse, the Wheel, and Language: How Bronze-Age Riders from the Eurasian Steppes Shaped the Modern World"
+authors: ["David W. Anthony"]
+year: 2007
+edition: "Princeton University Press, 2007"
+isbn: "9780691058870"
+link: "https://openlibrary.org/works/OL9561422W"
+note: "Links the spread of Indo-European languages to steppe herders, horse domestication and wheeled vehicles, combining archaeology and historical linguistics. Scholarly but readable; later ancient-DNA studies broadly supported its steppe model."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 19 Nov 2007, Princeton University Press)" }
+language: en
+tags: [archaeology, migration, science-technology]
+periodCovered: { start: -4500, end: -1500 }

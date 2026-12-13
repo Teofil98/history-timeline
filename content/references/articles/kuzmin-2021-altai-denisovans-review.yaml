@@ -1,0 +1,15 @@
+id: kuzmin-2021-altai-denisovans-review
+kind: article
+category: review
+title: "Denisovans, Neanderthals, and Early Modern Humans: A Review of the Pleistocene Hominin Fossils from the Altai Mountains (Southern Siberia)"
+authors: ["Yaroslav V. Kuzmin", "Vyacheslav S. Slavinsky", "Aleksander A. Tsybankov", "Susan G. Keates"]
+journal: "Journal of Archaeological Research"
+year: 2021
+doi: "10.1007/s10814-021-09164-2"
+openAccess: false
+link: "https://doi.org/10.1007/s10814-021-09164-2"
+note: "Review of the hominin fossils and their dating from Denisova and other Altai caves, the core evidence for Denisovans and Neanderthals in Siberia. Academic."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -300000, end: -30000 }

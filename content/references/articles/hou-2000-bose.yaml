@@ -1,0 +1,15 @@
+id: hou-2000-bose
+kind: article
+category: research
+title: "Mid-Pleistocene Acheulean-like Stone Technology of the Bose Basin, South China"
+authors: ["Hou Yamei", "Richard Potts", "Yuan Baoyin", "et al."]
+journal: "Science"
+year: 2000
+doi: "10.1126/science.287.5458.1622"
+openAccess: false
+link: "https://doi.org/10.1126/science.287.5458.1622"
+note: "Large bifaces in the Bose Basin dated by tektites to about 800,000 years ago, challenging the idea that East Asia lacked handaxes. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -803000, end: -803000 }

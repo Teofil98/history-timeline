@@ -1,0 +1,14 @@
+id: desilva-first-steps
+kind: book
+category: popular
+title: "First Steps: How Upright Walking Made Us Human"
+authors: ["Jeremy DeSilva"]
+year: 2021
+edition: "Harper, 2021"
+isbn: "9780062938497"
+link: "https://openlibrary.org/works/OL24610677W"
+note: "A palaeoanthropologist's engaging history of bipedalism, from Sahelanthropus and Lucy to the costs of walking upright today. Popular science."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 6 Apr 2021, Harper)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -7000000, end: 2021 }

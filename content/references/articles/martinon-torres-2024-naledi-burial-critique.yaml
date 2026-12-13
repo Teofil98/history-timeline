@@ -1,0 +1,15 @@
+id: martinon-torres-2024-naledi-burial-critique
+kind: article
+category: research
+title: "No scientific evidence that Homo naledi buried their dead and produced rock art"
+authors: ["María Martinón-Torres", "Diego Garate", "Andy I. R. Herries", "Michael D. Petraglia"]
+journal: "Journal of Human Evolution"
+year: 2024
+doi: "10.1016/j.jhevol.2023.103464"
+openAccess: false
+link: "https://doi.org/10.1016/j.jhevol.2023.103464"
+note: "Critique arguing that the Rising Star evidence does not demonstrate burial or engraving by Homo naledi. Short and technical; essential for balance (online 2023, in the 2024 volume)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, religion]
+periodCovered: { start: -335000, end: -236000 }

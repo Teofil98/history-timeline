@@ -1,0 +1,14 @@
+id: graeber-wengrow-dawn-of-everything
+kind: book
+category: popular
+title: "The Dawn of Everything: A New History of Humanity"
+authors: ["David Graeber", "David Wengrow"]
+year: 2021
+edition: "Farrar, Straus and Giroux / Allen Lane, 2021"
+isbn: "9780374157357"
+link: "https://openlibrary.org/works/OL24663287W"
+note: "An anthropologist and an archaeologist argue that prehistoric societies experimented freely with very different social and political arrangements, against a simple path from bands to states. Stimulating and widely debated; many specialists dispute parts of it."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (authors, title, 9 Nov 2021, Farrar, Straus and Giroux)" }
+language: en
+tags: [archaeology, politics, agriculture, urbanization]
+periodCovered: { start: -40000, end: 1800 }

@@ -1,0 +1,16 @@
+id: ancestors-humankind-odyssey
+kind: game
+title: "Ancestors: The Humankind Odyssey"
+year: 2019
+developer: "Panache Digital Games"
+publisher: "Private Division"
+platforms: ["Windows", "PlayStation 4", "Xbox One"]
+accuracy: loose
+accuracyNote: "Survival game following early hominins in Africa from about 10 million to 2 million years ago; evolution is gamified and some species and behaviours are exaggerated."
+content: { rating: "PEGI 16; ESRB T", pornographic: false, checkedWith: "Steam store listing (PEGI 16 for violence; ESRB T for violence, blood, partial nudity)" }
+link: "https://store.steampowered.com/app/536270/"
+note: "Did you know? You can guide a clan of early apes and hominins through millions of years of evolution in Neogene Africa."
+verified: { date: "2026-12-13", method: "Wikidata Q55080111 (developer, publisher Private Division, release 27 Aug 2019); Steam store app 536270 (developer, platforms, ratings); Wikipedia" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -10000000, end: -2000000 }

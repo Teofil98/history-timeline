@@ -1,0 +1,18 @@
+id: nova-becoming-human
+kind: documentary
+format: series
+docudrama: false
+title: "Becoming Human"
+year: 2009
+broadcaster: "PBS (NOVA)"
+episodes:
+  - { n: 1, title: "First Steps", year: 2009 }
+  - { n: 2, title: "Birth of Humanity", year: 2009 }
+  - { n: 3, title: "Last Human Standing", year: 2009 }
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.pbs.org/wgbh/nova/series/becoming-human/"
+note: "Three-part NOVA series on human evolution: the Selam (Lucy's child) fossil and the first upright walkers, Turkana Boy and Homo erectus, and the fate of the Neanderthals. Solid science television, now somewhat dated."
+verified: { date: "2026-12-13", method: "PBS NOVA series and episode pages (titles, parts 1–3); GPB and KPBS listings (premiere November 2009)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -7000000, end: -30000 }

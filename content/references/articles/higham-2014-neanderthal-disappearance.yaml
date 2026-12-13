@@ -1,0 +1,15 @@
+id: higham-2014-neanderthal-disappearance
+kind: article
+category: research
+title: "The timing and spatiotemporal patterning of Neanderthal disappearance"
+authors: ["Tom Higham", "Katerina Douka", "Rachel Wood", "et al."]
+journal: "Nature"
+year: 2014
+doi: "10.1038/nature13621"
+openAccess: false
+link: "https://doi.org/10.1038/nature13621"
+note: "Radiocarbon dates from 40 sites suggest Neanderthals vanished across Europe by about 41,000–39,000 years ago, after millennia of overlap with modern humans. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -45000, end: -39000 }

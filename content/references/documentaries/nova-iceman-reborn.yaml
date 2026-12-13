@@ -1,0 +1,14 @@
+id: nova-iceman-reborn
+kind: documentary
+format: episode
+docudrama: false
+title: "Iceman Reborn"
+year: 2016
+broadcaster: "PBS (NOVA)"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.pbs.org/wgbh/nova/video/iceman-reborn/"
+note: "NOVA follows the making of a 3D-printed replica of Ötzi and reviews what science has learned about his life, health and death about 5,300 years ago."
+verified: { date: "2026-12-13", method: "PBS NOVA video page; PBS press fact sheet (premiere 17 Feb 2016)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -3350, end: -3100 }

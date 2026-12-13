@@ -1,0 +1,14 @@
+id: willoughby-evolution-modern-humans-africa
+kind: book
+category: scholarly
+title: "The Evolution of Modern Humans in Africa: A Comprehensive Guide"
+authors: ["Pamela R. Willoughby"]
+year: 2007
+edition: "AltaMira Press, 2007 (African Archaeology Series)"
+isbn: "9780759101197"
+link: "https://openlibrary.org/works/OL5017382W"
+note: "Site-by-site guide to the fossil, genetic and archaeological evidence for modern human origins in the African Middle Stone Age. Academic reference; closer to a gazetteer than a synthesis."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition records (AltaMira, Dec 2006 release); library catalogue (©2007); review in PaleoAnthropology" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -300000, end: -30000 }

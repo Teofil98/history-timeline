@@ -1,0 +1,15 @@
+id: fu-2025-harbin-mtdna
+kind: article
+category: research
+title: "Denisovan mitochondrial DNA from dental calculus of the >146,000-year-old Harbin cranium"
+authors: ["Qiaomei Fu", "Peng Cao", "Qingyan Dai", "et al."]
+journal: "Cell"
+year: 2025
+doi: "10.1016/j.cell.2025.05.040"
+openAccess: true
+link: "https://doi.org/10.1016/j.cell.2025.05.040"
+note: "Mitochondrial DNA recovered from dental calculus of the Harbin skull matches Denisovans, giving the first Denisovan skull. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -146000, end: -146000 }

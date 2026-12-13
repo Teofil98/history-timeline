@@ -1,0 +1,15 @@
+id: lambeck-2014-sea-level
+kind: article
+category: research
+title: "Sea level and global ice volumes from the Last Glacial Maximum to the Holocene"
+authors: ["Kurt Lambeck", "Hélène Rouby", "Anthony Purcell", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2014
+doi: "10.1073/pnas.1411762111"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1411762111"
+note: "Reconstructs global sea level over the last 35,000 years: about 130 metres lower at the glacial peak, then rising until roughly 7,000 years ago, which opened and drowned land bridges. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [climate-environment, migration]
+periodCovered: { start: -33000, end: -4000 }

@@ -1,0 +1,14 @@
+id: klein-human-career
+kind: book
+category: scholarly
+title: "The Human Career: Human Biological and Cultural Origins"
+authors: ["Richard G. Klein"]
+year: 1989
+edition: "3rd ed., University of Chicago Press, 2009"
+isbn: "9780226439655"
+link: "https://openlibrary.org/works/OL1931296W"
+note: "The standard advanced textbook on human evolution and Palaeolithic archaeology, from the earliest primates to the end of the Ice Age. Dense and technical, but authoritative; the 3rd edition (2009) predates the ancient-genome era."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 3rd ed. 2009, University of Chicago Press)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -7000000, end: -10000 }

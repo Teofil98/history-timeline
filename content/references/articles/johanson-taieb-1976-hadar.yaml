@@ -1,0 +1,15 @@
+id: johanson-taieb-1976-hadar
+kind: article
+category: research
+title: "Plio—Pleistocene hominid discoveries in Hadar, Ethiopia"
+authors: ["D. C. Johanson", "M. Taieb"]
+journal: "Nature"
+year: 1976
+doi: "10.1038/260293a0"
+openAccess: false
+link: "https://doi.org/10.1038/260293a0"
+note: "The first report of the Hadar hominin finds of 1973–74, including the 'Lucy' partial skeleton (AL 288-1). Short, technical and historically important; the species name A. afarensis came later."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -3400000, end: -2900000 }

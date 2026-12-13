@@ -1,0 +1,15 @@
+id: stringer-andrews-1988-modern-human-origins
+kind: article
+category: review
+title: "Genetic and Fossil Evidence for the Origin of Modern Humans"
+authors: ["C. B. Stringer", "P. Andrews"]
+journal: "Science"
+year: 1988
+doi: "10.1126/science.3125610"
+openAccess: false
+link: "https://doi.org/10.1126/science.3125610"
+note: "The classic statement of the 'Out of Africa' model against regional continuity, combining fossils and early genetics. Historic review; later genetics added interbreeding with Neanderthals and Denisovans."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, migration]
+periodCovered: { start: -200000, end: -40000 }

@@ -1,0 +1,14 @@
+id: stringer-lone-survivors
+kind: book
+category: popular
+title: "Lone Survivors: How We Came to Be the Only Humans on Earth"
+authors: ["Chris Stringer"]
+year: 2011
+edition: "Times Books, 2012 (US); published in the UK as The Origin of Our Species, Allen Lane, 2011"
+isbn: "9780805088915"
+link: "https://openlibrary.org/works/OL16686871W"
+note: "A leading proponent of 'Out of Africa' explains the evidence for modern human origins and how he revised his views after the Neanderthal genome. Clear and fair-minded."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition records (Times Books 2012; UK edition The Origin of Our Species, Allen Lane 2011)" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -500000, end: -10000 }

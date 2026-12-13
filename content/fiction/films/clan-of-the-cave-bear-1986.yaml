@@ -1,0 +1,14 @@
+id: clan-of-the-cave-bear-1986
+kind: film
+title: "The Clan of the Cave Bear"
+year: 1986
+director: "Michael Chapman"
+accuracy: loose
+accuracyNote: "Adapts Auel's novel with sign language and subtitled grunts for the Neanderthals; costumes and portrayal are stylised Hollywood prehistory."
+content: { rating: "MPAA R (US)", pornographic: false, checkedWith: "TMDB release dates page (US R, 17 Jan 1986); BBFC record: strong violence and sexual violence" }
+link: "https://www.themoviedb.org/movie/13853"
+note: "Film of Jean M. Auel's novel, starring Daryl Hannah as Ayla; poorly received."
+verified: { date: "2026-12-13", method: "Wikidata Q749578 (director, 1986, IMDb tt0090848, TMDB 13853, MPAA R); BBFC classification page" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -28000, end: -25000 }

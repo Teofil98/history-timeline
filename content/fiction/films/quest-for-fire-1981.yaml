@@ -1,0 +1,14 @@
+id: quest-for-fire-1981
+kind: film
+title: "Quest for Fire (La Guerre du feu)"
+year: 1981
+director: "Jean-Jacques Annaud"
+accuracy: loose
+accuracyNote: "Set about 80,000 years ago, it compresses fire-making, language and other 'firsts' into one journey and puts very different hominins side by side; the invented languages (Anthony Burgess) and body language (Desmond Morris) are imaginative, not evidence-based."
+content: { rating: "MPAA R (US); BBFC 15 (UK)", pornographic: false, checkedWith: "TMDB release dates page (US R, 11 Feb 1982; UK 15, 8 Apr 1982); BBFC consumer advice: strong sex and violence" }
+link: "https://www.themoviedb.org/movie/62204"
+note: "French–Canadian film with no modern spoken language, about three tribesmen seeking fire; based on Rosny's novel."
+verified: { date: "2026-12-13", method: "Wikidata Q451196 (director, 1981, IMDb tt0082484, TMDB 62204); Wikipedia (languages, reception)" }
+language: en
+tags: [human-evolution, science-technology]
+periodCovered: { start: -80000, end: -80000 }

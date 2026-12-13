@@ -1,0 +1,15 @@
+id: slimak-2024-thorin
+kind: article
+category: research
+title: "Long genetic and social isolation in Neanderthals before their extinction"
+authors: ["Ludovic Slimak", "Tharsika Vimala", "Andaine Seguin-Orlando", "et al."]
+journal: "Cell Genomics"
+year: 2024
+doi: "10.1016/j.xgen.2024.100593"
+openAccess: true
+link: "https://doi.org/10.1016/j.xgen.2024.100593"
+note: "The genome of 'Thorin', a late Neanderthal from Grotte Mandrin, belongs to a lineage isolated from other Neanderthals for some 50,000 years. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -50000, end: -42000 }

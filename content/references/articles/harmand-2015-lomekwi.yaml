@@ -1,0 +1,15 @@
+id: harmand-2015-lomekwi
+kind: article
+category: research
+title: "3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya"
+authors: ["Sonia Harmand", "Jason E. Lewis", "Craig S. Feibel", "et al."]
+journal: "Nature"
+year: 2015
+doi: "10.1038/nature14464"
+openAccess: false
+link: "https://doi.org/10.1038/nature14464"
+note: "Reports knapped stone tools about 3.3 million years old, older than the genus Homo and the Oldowan. Technical; the dating and context have been questioned by some researchers."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -3300000, end: -3200000 }

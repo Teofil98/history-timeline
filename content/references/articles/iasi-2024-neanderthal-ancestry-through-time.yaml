@@ -1,0 +1,15 @@
+id: iasi-2024-neanderthal-ancestry-through-time
+kind: article
+category: research
+title: "Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans"
+authors: ["Leonardo N. M. Iasi", "Manjusha Chintalapati", "Laurits Skov", "et al."]
+journal: "Science"
+year: 2024
+doi: "10.1126/science.adq3010"
+openAccess: false
+link: "https://doi.org/10.1126/science.adq3010"
+note: "Models Neanderthal segments in ancient and living genomes and finds a single extended period of gene flow about 50,500–43,500 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, migration]
+periodCovered: { start: -50000, end: -43000 }

@@ -1,0 +1,14 @@
+id: meltzer-first-peoples-new-world
+kind: book
+category: scholarly
+title: "First Peoples in a New World: Colonizing Ice Age America"
+authors: ["David J. Meltzer"]
+year: 2009
+edition: "University of California Press, 2009; 2nd ed. Cambridge University Press, 2021"
+isbn: "9780520250529"
+link: "https://openlibrary.org/works/OL3938640W"
+note: "Balanced, readable scholarly account of when and how people first reached the Americas and adapted to Ice Age landscapes, weighing the Clovis and pre-Clovis evidence."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition records (author, title, 2009 University of California Press; 2021 Cambridge edition)" }
+language: en
+tags: [archaeology, migration, climate-environment]
+periodCovered: { start: -25000, end: -8000 }

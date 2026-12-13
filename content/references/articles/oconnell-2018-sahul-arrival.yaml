@@ -1,0 +1,15 @@
+id: oconnell-2018-sahul-arrival
+kind: article
+category: review
+title: "When did Homo sapiens first reach Southeast Asia and Sahul?"
+authors: ["James F. O'Connell", "Jim Allen", "Martin A. J. Williams", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2018
+doi: "10.1073/pnas.1808385115"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1808385115"
+note: "Critical review arguing that secure evidence puts modern humans in Southeast Asia and Sahul no earlier than about 50,000 years ago, questioning older claims such as Madjedbebe. Academic; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -75000, end: -45000 }

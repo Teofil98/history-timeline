@@ -1,0 +1,14 @@
+id: wrangham-catching-fire
+kind: book
+category: popular
+title: "Catching Fire: How Cooking Made Us Human"
+authors: ["Richard Wrangham"]
+year: 2009
+edition: "Basic Books, 2009"
+isbn: "9780465013623"
+link: "https://openlibrary.org/works/OL3271678W"
+note: "Argues that cooking, from about 1.8 million years ago, drove the evolution of Homo erectus's bigger brain and smaller gut. Engaging; the early date for controlled fire is not supported by most archaeologists."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 2009, Basic Books)" }
+language: en
+tags: [human-evolution, science-technology]
+periodCovered: { start: -2000000, end: -10000 }

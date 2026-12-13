@@ -1,0 +1,15 @@
+id: bennett-2021-white-sands
+kind: article
+category: research
+title: "Evidence of humans in North America during the Last Glacial Maximum"
+authors: ["Matthew R. Bennett", "David Bustos", "Jeffrey S. Pigati", "et al."]
+journal: "Science"
+year: 2021
+doi: "10.1126/science.abg7586"
+openAccess: false
+link: "https://doi.org/10.1126/science.abg7586"
+note: "Human footprints at White Sands, New Mexico, dated by seeds above and below them to about 23,000–21,000 years ago, before the ice-free corridor opened. Technical; the seed dates were first questioned, then supported (see Pigati et al. 2023)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -21000, end: -19000 }

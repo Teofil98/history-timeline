@@ -1,0 +1,15 @@
+id: white-2003-herto
+kind: article
+category: research
+title: "Pleistocene Homo sapiens from Middle Awash, Ethiopia"
+authors: ["Tim D. White", "Berhane Asfaw", "David DeGusta", "et al."]
+journal: "Nature"
+year: 2003
+doi: "10.1038/nature01669"
+openAccess: false
+link: "https://doi.org/10.1038/nature01669"
+note: "Skulls from Herto, Ethiopia, about 160,000–154,000 years old, named Homo sapiens idaltu; for years the oldest well-dated modern humans. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -160000, end: -154000 }

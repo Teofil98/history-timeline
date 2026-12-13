@@ -1,0 +1,15 @@
+id: joordens-2015-trinil-shell
+kind: article
+category: research
+title: "Homo erectus at Trinil on Java used shells for tool production and engraving"
+authors: ["Josephine C. A. Joordens", "Francesco d'Errico", "Frank P. Wesselingh", "et al."]
+journal: "Nature"
+year: 2015
+doi: "10.1038/nature13962"
+openAccess: false
+link: "https://doi.org/10.1038/nature13962"
+note: "A freshwater mussel shell from Trinil with a zigzag engraving made about 500,000 years ago, plausibly by Homo erectus. Technical (published online December 2014)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, art-literature]
+periodCovered: { start: -540000, end: -430000 }

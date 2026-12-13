@@ -1,0 +1,15 @@
+id: fuller-2009-rice-domestication
+kind: article
+category: research
+title: "The Domestication Process and Domestication Rate in Rice: Spikelet Bases from the Lower Yangtze"
+authors: ["Dorian Q. Fuller", "Ling Qin", "Yunfei Zheng", "et al."]
+journal: "Science"
+year: 2009
+doi: "10.1126/science.1166605"
+openAccess: false
+link: "https://doi.org/10.1126/science.1166605"
+note: "Rice spikelet bases from Tianluoshan show non-shattering domestic rice slowly replacing wild forms between about 4900 and 4600 BC. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -4900, end: -4600 }

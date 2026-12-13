@@ -1,0 +1,15 @@
+id: berger-2010-australopithecus-sediba
+kind: article
+category: research
+title: "Australopithecus sediba: A New Species of Homo-Like Australopith from South Africa"
+authors: ["Lee R. Berger", "Darryl J. de Ruiter", "Steven E. Churchill", "et al."]
+journal: "Science"
+year: 2010
+doi: "10.1126/science.1184944"
+openAccess: false
+link: "https://doi.org/10.1126/science.1184944"
+note: "Names Australopithecus sediba from two partial skeletons at Malapa, about 1.98 million years old, with a mosaic of australopith and Homo-like traits. Technical; its place in our ancestry is debated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -1980000, end: -1970000 }

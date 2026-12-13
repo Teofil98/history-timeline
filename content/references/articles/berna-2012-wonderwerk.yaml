@@ -1,0 +1,15 @@
+id: berna-2012-wonderwerk
+kind: article
+category: research
+title: "Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave, Northern Cape province, South Africa"
+authors: ["Francesco Berna", "Paul Goldberg", "Liora Kolska Horwitz", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2012
+doi: "10.1073/pnas.1117620109"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1117620109"
+note: "Microscopic traces of burnt bone and plant ash about one million years old inside Wonderwerk Cave, among the earliest good evidence for controlled fire. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -1100000, end: -900000 }

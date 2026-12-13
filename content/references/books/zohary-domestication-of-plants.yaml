@@ -1,0 +1,14 @@
+id: zohary-domestication-of-plants
+kind: book
+category: scholarly
+title: "Domestication of Plants in the Old World: The Origin and Spread of Domesticated Plants in Southwest Asia, Europe, and the Mediterranean Basin"
+authors: ["Daniel Zohary", "Maria Hopf", "Ehud Weiss"]
+year: 1988
+edition: "4th ed., Oxford University Press, 2012"
+isbn: "9780199549061"
+link: "https://openlibrary.org/works/OL5278522W"
+note: "The standard reference on the wild ancestors, domestication and spread of Old World crops such as wheat, barley, lentils and olives. Technical; for looking things up rather than reading straight through."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (authors, title, first ed. 1988, 4th ed. 2012, Oxford University Press)" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -12000, end: -3000 }

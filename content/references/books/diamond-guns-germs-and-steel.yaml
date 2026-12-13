@@ -1,0 +1,14 @@
+id: diamond-guns-germs-and-steel
+kind: book
+category: popular
+title: "Guns, Germs, and Steel: The Fates of Human Societies"
+authors: ["Jared Diamond"]
+year: 1997
+edition: "W. W. Norton, 1997"
+isbn: "9780393038910"
+link: "https://openlibrary.org/works/OL276558W"
+note: "Pulitzer-winning argument that geography, domesticable plants and animals, and germs explain why farming and states arose where they did. Hugely influential; historians and anthropologists criticise its environmental determinism."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, 1997, W. W. Norton)" }
+language: en
+tags: [agriculture, disease-plague, climate-environment]
+periodCovered: { start: -11000, end: 1600 }

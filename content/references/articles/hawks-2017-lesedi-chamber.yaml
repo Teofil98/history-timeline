@@ -1,0 +1,15 @@
+id: hawks-2017-lesedi-chamber
+kind: article
+category: research
+title: "New fossil remains of Homo naledi from the Lesedi Chamber, South Africa"
+authors: ["John Hawks", "Marina Elliott", "Peter Schmid", "et al."]
+journal: "eLife"
+year: 2017
+doi: "10.7554/eLife.24232"
+openAccess: true
+link: "https://doi.org/10.7554/eLife.24232"
+note: "More Homo naledi remains, including the partial skeleton 'Neo', from a second chamber of the Rising Star system. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -335000, end: -236000 }

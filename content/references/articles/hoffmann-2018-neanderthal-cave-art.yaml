@@ -1,0 +1,15 @@
+id: hoffmann-2018-neanderthal-cave-art
+kind: article
+category: research
+title: "U-Th dating of carbonate crusts reveals Neandertal origin of Iberian cave art"
+authors: ["D. L. Hoffmann", "C. D. Standish", "M. García-Diez", "et al."]
+journal: "Science"
+year: 2018
+doi: "10.1126/science.aap7778"
+openAccess: false
+link: "https://doi.org/10.1126/science.aap7778"
+note: "Uranium-thorium dates of more than 64,000 years for red markings in three Spanish caves, which would make Neanderthals the artists. Technical; the dates are contested."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, art-literature]
+periodCovered: { start: -65000, end: -64000 }

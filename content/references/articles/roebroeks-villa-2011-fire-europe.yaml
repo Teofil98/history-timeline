@@ -1,0 +1,15 @@
+id: roebroeks-villa-2011-fire-europe
+kind: article
+category: review
+title: "On the earliest evidence for habitual use of fire in Europe"
+authors: ["Wil Roebroeks", "Paola Villa"]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2011
+doi: "10.1073/pnas.1018116108"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.1018116108"
+note: "Surveys European sites and finds that habitual fire use appears only from about 400,000–300,000 years ago; earlier colonists apparently lived without it. Academic."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -1000000, end: -40000 }

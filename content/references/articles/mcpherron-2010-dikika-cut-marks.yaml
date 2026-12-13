@@ -1,0 +1,15 @@
+id: mcpherron-2010-dikika-cut-marks
+kind: article
+category: research
+title: "Evidence for stone-tool-assisted consumption of animal tissues before 3.39 million years ago at Dikika, Ethiopia"
+authors: ["Shannon P. McPherron", "Zeresenay Alemseged", "Curtis W. Marean", "et al."]
+journal: "Nature"
+year: 2010
+doi: "10.1038/nature09248"
+openAccess: false
+link: "https://doi.org/10.1038/nature09248"
+note: "Two animal bones with cut and percussion marks older than 3.39 million years, suggesting meat-eating with stone tools by A. afarensis. Technical; whether the marks were made by hominins is disputed."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -3400000, end: -3390000 }

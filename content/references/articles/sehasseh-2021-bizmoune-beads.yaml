@@ -1,0 +1,15 @@
+id: sehasseh-2021-bizmoune-beads
+kind: article
+category: research
+title: "Early Middle Stone Age personal ornaments from Bizmoune Cave, Essaouira, Morocco"
+authors: ["El Mehdi Sehasseh", "Philippe Fernandez", "Steven Kuhn", "et al."]
+journal: "Science Advances"
+year: 2021
+doi: "10.1126/sciadv.abi8620"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.abi8620"
+note: "Perforated Tritia shells at Bizmoune Cave, Morocco, at least 142,000 years old, the oldest known beads. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, art-literature]
+periodCovered: { start: -142000, end: -142000 }

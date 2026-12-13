@@ -1,0 +1,15 @@
+id: tsutaya-2025-penghu-denisovan
+kind: article
+category: research
+title: "A male Denisovan mandible from Pleistocene Taiwan"
+authors: ["Takumi Tsutaya", "Rikai Sawafuji", "Alberto J. Taurozzi", "et al."]
+journal: "Science"
+year: 2025
+doi: "10.1126/science.ads3888"
+openAccess: false
+link: "https://doi.org/10.1126/science.ads3888"
+note: "Ancient proteins identify the Penghu 1 jaw, dredged from the Taiwan Strait, as a male Denisovan, extending their known range to warm, humid East Asia. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -190000, end: -10000 }

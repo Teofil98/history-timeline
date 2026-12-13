@@ -1,0 +1,15 @@
+id: cerling-2011-paranthropus-boisei-diet
+kind: article
+category: research
+title: "Diet of Paranthropus boisei in the early Pleistocene of East Africa"
+authors: ["Thure E. Cerling", "Emma Mbua", "Francis M. Kirera", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2011
+doi: "10.1073/pnas.1104627108"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.1104627108"
+note: "Carbon isotopes in tooth enamel show that 'Nutcracker Man' ate mostly grasses or sedges rather than nuts. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -1900000, end: -1400000 }

@@ -1,0 +1,14 @@
+id: wood-human-evolution-vsi
+kind: book
+category: scholarly
+title: "Human Evolution: A Very Short Introduction"
+authors: ["Bernard Wood"]
+year: 2005
+edition: "2nd ed., Oxford University Press, 2019"
+isbn: "9780198831747"
+link: "https://openlibrary.org/works/OL4063238W"
+note: "A compact, cautious overview by a leading palaeoanthropologist of the hominin fossil record and how species are recognised. Good first book; deliberately sceptical about neat family trees."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition records (author, title, Oxford University Press, 2005 and 2019)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -7000000, end: -30000 }

@@ -1,0 +1,15 @@
+id: dillehay-2008-monte-verde
+kind: article
+category: research
+title: "Monte Verde: Seaweed, Food, Medicine, and the Peopling of South America"
+authors: ["Tom D. Dillehay", "C. Ramírez", "M. Pino", "et al."]
+journal: "Science"
+year: 2008
+doi: "10.1126/science.1156533"
+openAccess: false
+link: "https://doi.org/10.1126/science.1156533"
+note: "Seaweeds at Monte Verde, Chile, dated to about 14,000 years ago, support early, coastal settlement of the Americas before Clovis. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -12600, end: -12100 }

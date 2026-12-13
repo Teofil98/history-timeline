@@ -1,0 +1,15 @@
+id: macho-2026-taung-child
+kind: article
+category: research
+title: "The Taung child and the biogeographic and palaeoclimatic drivers of southern African hominin diversity"
+authors: ["Gabriele A. Macho", "Simon Neubauer", "Clement Zanolli", "et al."]
+journal: "npj Palaeoecosystems"
+year: 2026
+doi: "10.1038/s44513-026-00008-2"
+openAccess: true
+link: "https://doi.org/10.1038/s44513-026-00008-2"
+note: "Reassesses the Taung site's age and the child's development, argues that Australopithecus africanus is poorly defined, and links southern African hominin diversity to climate-driven range shifts. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher); abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution, climate-environment]
+periodCovered: { start: -3000000, end: -2000000 }

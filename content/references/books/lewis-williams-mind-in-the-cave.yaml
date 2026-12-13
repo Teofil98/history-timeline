@@ -1,0 +1,14 @@
+id: lewis-williams-mind-in-the-cave
+kind: book
+category: scholarly
+title: "The Mind in the Cave: Consciousness and the Origins of Art"
+authors: ["J. David Lewis-Williams"]
+year: 2002
+edition: "Thames & Hudson, 2002"
+isbn: "9780500051177"
+link: "https://openlibrary.org/works/OL8264205W"
+note: "Argues that Upper Palaeolithic cave art grew out of altered states of consciousness and shamanistic religion, drawing on southern African San rock art. Influential and readable, but its shamanism thesis is contested."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (author, title, December 2002, Thames & Hudson)" }
+language: en
+tags: [archaeology, art-literature, religion]
+periodCovered: { start: -40000, end: -10000 }

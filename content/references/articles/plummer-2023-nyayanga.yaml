@@ -1,0 +1,15 @@
+id: plummer-2023-nyayanga
+kind: article
+category: research
+title: "Expanded geographic distribution and dietary strategies of the earliest Oldowan hominins and Paranthropus"
+authors: ["Thomas W. Plummer", "James S. Oliver", "Emma M. Finestone", "et al."]
+journal: "Science"
+year: 2023
+doi: "10.1126/science.abo7452"
+openAccess: false
+link: "https://doi.org/10.1126/science.abo7452"
+note: "Oldowan tools and butchered hippo bones at Nyayanga, Kenya, about 3.0–2.6 million years old, found with Paranthropus teeth. Technical; raises the question of who made the first Oldowan tools."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -3000000, end: -2600000 }

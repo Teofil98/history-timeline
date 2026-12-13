@@ -1,0 +1,15 @@
+id: hershkovitz-2018-misliya
+kind: article
+category: research
+title: "The earliest modern humans outside Africa"
+authors: ["Israel Hershkovitz", "Gerhard W. Weber", "Rolf Quam", "et al."]
+journal: "Science"
+year: 2018
+doi: "10.1126/science.aap8369"
+openAccess: false
+link: "https://doi.org/10.1126/science.aap8369"
+note: "A Homo sapiens upper jaw from Misliya Cave, Israel, dated to about 194,000–177,000 years ago, evidence of early, perhaps failed, dispersals out of Africa. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -194000, end: -177000 }

@@ -1,0 +1,15 @@
+id: slimak-2022-mandrin
+kind: article
+category: research
+title: "Modern human incursion into Neanderthal territories 54,000 years ago at Mandrin, France"
+authors: ["Ludovic Slimak", "Clément Zanolli", "Tom Higham", "et al."]
+journal: "Science Advances"
+year: 2022
+doi: "10.1126/sciadv.abj9496"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.abj9496"
+note: "A modern human tooth and Neronian tools at Grotte Mandrin, about 54,000 years ago, between Neanderthal layers. Technical; free to read; the identification of the tooth is debated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -54000, end: -54000 }

@@ -1,0 +1,15 @@
+id: tobler-2017-aboriginal-mitogenomes
+kind: article
+category: research
+title: "Aboriginal mitogenomes reveal 50,000 years of regionalism in Australia"
+authors: ["Ray Tobler", "Adam Rohrlach", "Julien Soubrier", "et al."]
+journal: "Nature"
+year: 2017
+doi: "10.1038/nature21416"
+openAccess: false
+link: "https://doi.org/10.1038/nature21416"
+note: "Mitochondrial genomes from historical hair samples show Aboriginal populations stayed in their regions for some 50,000 years after a rapid initial spread. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, migration]
+periodCovered: { start: -50000, end: 1800 }

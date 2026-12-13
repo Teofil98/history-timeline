@@ -1,0 +1,15 @@
+id: fu-2015-oase
+kind: article
+category: research
+title: "An early modern human from Romania with a recent Neanderthal ancestor"
+authors: ["Qiaomei Fu", "Mateja Hajdinjak", "Oana Teodora Moldovan", "et al."]
+journal: "Nature"
+year: 2015
+doi: "10.1038/nature14558"
+openAccess: false
+link: "https://doi.org/10.1038/nature14558"
+note: "The Oase 1 jaw from Romania, about 40,000 years old, had a Neanderthal ancestor only four to six generations back. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -42000, end: -37000 }

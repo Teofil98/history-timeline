@@ -1,0 +1,15 @@
+id: bowler-2003-lake-mungo
+kind: article
+category: research
+title: "New ages for human occupation and climatic change at Lake Mungo, Australia"
+authors: ["James M. Bowler", "Harvey Johnston", "Jon M. Olley", "et al."]
+journal: "Nature"
+year: 2003
+doi: "10.1038/nature01383"
+openAccess: false
+link: "https://doi.org/10.1038/nature01383"
+note: "Dates the Mungo Lady and Mungo Man burials to about 40,000 years ago and human presence at Lake Mungo to about 50,000–46,000 years. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, religion, climate-environment]
+periodCovered: { start: -48000, end: -38000 }

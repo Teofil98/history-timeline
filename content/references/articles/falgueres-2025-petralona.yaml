@@ -1,0 +1,15 @@
+id: falgueres-2025-petralona
+kind: article
+category: research
+title: "New U-series dates on the Petralona cranium, a key fossil in European human evolution"
+authors: ["Christophe Falguères", "Qingfeng Shao", "Christian Perrenoud", "et al."]
+journal: "Journal of Human Evolution"
+year: 2025
+doi: "10.1016/j.jhevol.2025.103732"
+openAccess: false
+link: "https://doi.org/10.1016/j.jhevol.2025.103732"
+note: "Uranium-series dating of calcite on the Petralona skull, Greece, gives a minimum age of about 286,000 years. Technical; commentators argue the uncertainty is understated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status; abstract or publisher/institutional press release checked for content" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -539000, end: -277000 }
