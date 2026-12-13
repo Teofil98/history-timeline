@@ -278,10 +278,17 @@ export function validateCorpus(
     }
   };
 
+  /** Astronomical end year of a lane, for spotting date links to modern discovery dates. */
+  const laneEnd = (lane: string | undefined): number | undefined => {
+    const end = lane ? lanes.get(lane)?.data.end?.year : undefined;
+    return end !== undefined && isHistYear(end) ? toAstro(end) : undefined;
+  };
+
   const checkBodyText = (
     file: string,
     body: string | undefined,
     completeness: Completeness | undefined,
+    lane?: string,
   ) => {
     const text = (body ?? '').trim();
     if (completeness === 'planned' && text)
@@ -309,6 +316,10 @@ export function validateCorpus(
       if (d.year === 0) err(file, `${d.raw}: there is no year 0 (use -1 for 1 BC)`);
       else if (d.month !== undefined && (d.month < 1 || d.month > 12)) err(file, `${d.raw}: month must be 1–12`);
       else if (d.day !== undefined && (d.day < 1 || d.day > dim)) err(file, `${d.raw}: invalid day`);
+      // Date links are for the events of the lane; a modern discovery or publication date is text.
+      const end = laneEnd(lane);
+      if (d.year !== 0 && end !== undefined && toAstro(d.year) > end + 500)
+        warn(file, `${d.raw}: date link long after the lane ends; discovery and publication dates should be plain text`);
     }
     if (text && /\[\[d:/.test(text.replace(DATE_LINK_RE, '')))
       err(file, 'Malformed date link: use [[d:YEAR]], [[d:YEAR-MM]] or [[d:YEAR-MM-DD]], with an optional |text');
@@ -401,7 +412,7 @@ export function validateCorpus(
       );
 
     checkCites(f, d.references, d.fiction);
-    checkBodyText(f, e.body, d.completeness);
+    checkBodyText(f, e.body, d.completeness, d.lane);
     if (d.summary && PLACEHOLDER_RE.test(d.summary)) err(f, 'Placeholder text in summary');
 
     const required = requiredSections(d.lane, d.type);
@@ -479,7 +490,7 @@ export function validateCorpus(
     }
     if (p.summary && PLACEHOLDER_RE.test(p.summary)) err(f, 'Placeholder text in summary');
     if (!isIndex) {
-      checkBodyText(f, pr.body, p.completeness);
+      checkBodyText(f, pr.body, p.completeness, p.lane);
       if (p.completeness !== 'planned') {
         const wc = wordCount(pr.body ?? '');
         if (p.tier === 'B') {
