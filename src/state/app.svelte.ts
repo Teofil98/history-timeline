@@ -120,6 +120,8 @@ class AppState {
   officesLane = $state<string | null>(null);
   officesOpen = $state(false);
   coverageOpen = $state(false);
+  /** The story book (choose a story by region or period). */
+  storyBookOpen = $state(false);
   filtersOpen = $state(false);
   markerCard = $state<string | null>(null);
 
@@ -230,6 +232,7 @@ class AppState {
   closeTopmost(): boolean {
     if (this.searchOpen) return !(this.searchOpen = false);
     if (this.helpOpen) return !(this.helpOpen = false);
+    if (this.storyBookOpen) return !(this.storyBookOpen = false);
     if (this.storyEventOpen) return !(this.storyEventOpen = false);
     if (this.markerCard) return !(this.markerCard = null);
     if (this.windows.length) {

@@ -19,6 +19,7 @@
   import OfficesView from './people/OfficesView.svelte';
   import CoverageView from './progress/CoverageView.svelte';
   import StoryEvent from './story/StoryEvent.svelte';
+  import StoryBook from './story/StoryBook.svelte';
   import Search from './search/Search.svelte';
   import Filters from './filters/Filters.svelte';
   import MarkerCard from './map/MarkerCard.svelte';
@@ -129,6 +130,10 @@
       case 'C':
         app.coverageOpen = !app.coverageOpen;
         break;
+      case 'b':
+      case 'B':
+        app.storyBookOpen = !app.storyBookOpen;
+        break;
       case 'l':
       case 'L':
         app.drawerOpen = !app.drawerOpen;
@@ -170,6 +175,7 @@
     <Filters />
     <MarkerCard />
     <StoryEvent />
+    <StoryBook />
     <Search />
     <Help />
     <TooltipLayer />
