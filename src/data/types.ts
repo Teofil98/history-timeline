@@ -214,21 +214,11 @@ export interface Marker {
   tags: string[];
 }
 
-export interface Subchapter {
-  title: string;
-  date?: HistDate;
-  when?: string;
-  section?: string;
-  find?: string;
-  place?: string;
-  text?: string;
-}
-
 export interface Story {
   id: string;
   title: string;
   lane: string;
-  chapters: { entry: string; bridge?: string; year?: number; subchapters?: Subchapter[] }[];
+  chapters: { entry: string; bridge?: string; year?: number }[];
   endings?: { successors?: string[] };
 }
 

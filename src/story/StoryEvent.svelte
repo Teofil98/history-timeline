@@ -1,20 +1,8 @@
 <script lang="ts">
   import { app } from '../state/app.svelte';
   import { data } from '../data/store.svelte';
-  import {
-    chapterYear,
-    followLane,
-    goToChapter,
-    goToSubchapter,
-    isLastChapter,
-    nextChapter,
-    nextStop,
-    prevChapter,
-    prevStop,
-    returnFromCrossover,
-    takeCrossover,
-  } from '../state/nav.svelte';
-  import { formatYear, type HistDate } from '../util/years';
+  import { chapterYear, followLane, isLastChapter, nextChapter, prevChapter, returnFromCrossover, takeCrossover } from '../state/nav.svelte';
+  import { formatYear } from '../util/years';
   import { formatRange, COMPLETENESS_LABEL } from '../util/format';
   import Window from '../ui/Window.svelte';
 
@@ -26,17 +14,6 @@
   const last = $derived(isLastChapter());
   const successors = $derived(last ? (story?.endings?.successors ?? lane?.successors ?? []) : []);
   const ret = $derived(app.returnStack[app.returnStack.length - 1]);
-  const subs = $derived(chapter?.subchapters ?? []);
-  const sub = $derived(app.subchapter >= 0 ? subs[app.subchapter] : undefined);
-  const nextSub = $derived(subs[app.subchapter + 1]);
-  const subWhen = (sc: { date?: HistDate; when?: string }) =>
-    sc.date ? formatRange(sc.date) : (sc.when ?? 'Date not recorded');
-
-  function readPart() {
-    app.storyEventOpen = false;
-    app.panelCollapsed = false;
-    if (chapter && sub?.section) app.openEntry(chapter.entry, { section: sub.section, find: sub.find });
-  }
 
   function roman(n: number): string {
     const map: [number, string][] = [[1000, 'M'], [900, 'CM'], [500, 'D'], [400, 'CD'], [100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']];
@@ -53,99 +30,47 @@
 </script>
 
 {#if app.storyEventOpen && story && entry}
-  <Window
-    title="{lane?.name ?? story.title} · Chapter {app.chapter + 1}{sub ? `, part ${app.subchapter + 1} of ${subs.length}` : ''}"
-    icon="story"
-    bind:x
-    bind:y
-    width={560}
-    z={60}
-    onclose={() => (app.storyEventOpen = false)}
-    variant="event"
-  >
+  <Window title="{lane?.name ?? story.title} · Chapter {app.chapter + 1}" icon="story" bind:x bind:y width={560} z={60} onclose={() => (app.storyEventOpen = false)} variant="event">
     <div class="event">
       <div class="banner" style="--lane:{lane?.color ?? '#8a6d3b'}">
-        <div class="num display">{roman(app.chapter + 1)}{#if sub}<span class="subnum">·{app.subchapter + 1}</span>{/if}</div>
-        <div class="when">{sub ? subWhen(sub) : year !== null ? formatYear(year) : ''}</div>
+        <div class="num display">{roman(app.chapter + 1)}</div>
+        <div class="when">{year !== null ? formatYear(year) : ''}</div>
       </div>
-      {#if sub}
-        <div class="kicker">{entry.title}</div>
-        <h2 class="display">{sub.title}</h2>
-        {#if sub.text}<p class="teaser">{sub.text}</p>{/if}
-        <div class="options">
-          {#if sub.section}<button class="opt primary" onclick={readPart}>Read this part</button>{/if}
-          {#if nextSub}
-            <button class="opt" onclick={nextStop}>Next: {nextSub.title} →</button>
-          {:else if !last}
-            <button class="opt" onclick={nextChapter}>Continue to the next chapter →</button>
-          {/if}
-          {#each entry.links.crossovers ?? [] as c (c.entry)}
-            <button class="opt cross" onclick={() => takeCrossover(c)}>⇄ {c.label}</button>
-          {/each}
-          <button class="opt minor" onclick={prevStop}>← {app.subchapter > 0 ? subs[app.subchapter - 1]!.title : 'Back to the start of the chapter'}</button>
-          <button class="opt minor" onclick={() => goToChapter(story.id, app.chapter)}>↑ {entry.title}: all parts</button>
-        </div>
-      {:else}
-        <h2 class="display">{entry.title}</h2>
-        <div class="dates">{formatRange(entry.start, entry.end)}</div>
-        {#if chapter?.bridge}<p class="bridge">{chapter.bridge}</p>{/if}
-        {#if entry.summary}<p class="teaser">{entry.summary}</p>{/if}
-        {#if entry.completeness !== 'full'}<p class="comp">{COMPLETENESS_LABEL[entry.completeness]}{entry.completenessNote ? `. ${entry.completenessNote}` : ''}</p>{/if}
+      <h2 class="display">{entry.title}</h2>
+      <div class="dates">{formatRange(entry.start, entry.end)}</div>
+      {#if chapter?.bridge}<p class="bridge">{chapter.bridge}</p>{/if}
+      {#if entry.summary}<p class="teaser">{entry.summary}</p>{/if}
+      {#if entry.completeness !== 'full'}<p class="comp">{COMPLETENESS_LABEL[entry.completeness]}{entry.completenessNote ? `. ${entry.completenessNote}` : ''}</p>{/if}
 
-        {#if subs.length}
-          <div class="parts">
-            <div class="partshead">In this chapter</div>
-            <ol>
-              {#each subs as sc, j (j)}
-                <li>
-                  <button onclick={() => goToSubchapter(story.id, app.chapter, j)}>
-                    <span class="ptitle">{sc.title}</span>
-                    <span class="pwhen">{sc.date ? formatRange(sc.date) : (sc.when ?? '')}</span>
-                  </button>
-                </li>
-              {/each}
-            </ol>
+      <div class="options">
+        <button class="opt primary" onclick={() => {
+          app.storyEventOpen = false;
+          app.panelCollapsed = false;
+        }}>Read the full chapter</button>
+        {#if !last}
+          <button class="opt" onclick={nextChapter}>Continue to the next chapter →</button>
+        {/if}
+        {#each entry.links.crossovers ?? [] as c (c.entry)}
+          <button class="opt cross" onclick={() => takeCrossover(c)}>⇄ {c.label}</button>
+        {/each}
+        {#if ret}
+          <button class="opt cross" onclick={returnFromCrossover}>← Back to {data.laneById.get(data.storyById.get(ret.storyId)?.lane ?? '')?.name}, chapter {ret.chapter + 1}</button>
+        {/if}
+        {#if last}
+          <div class="end">
+            <div class="endtitle display">The story continues…</div>
+            {#each successors as s (s)}
+              {@const l = data.laneById.get(s)}
+              {#if l}
+                <button class="opt cross" onclick={() => followLane(s)}>Follow {l.name}{data.storyByLane.has(s) ? '' : ' (overview; story not yet written)'}</button>
+              {/if}
+            {/each}
           </div>
         {/if}
-
-        <div class="options">
-          {#if subs.length}
-            <button class="opt primary" onclick={nextStop}>Begin: {subs[0]!.title} →</button>
-            <button class="opt" onclick={() => {
-              app.storyEventOpen = false;
-              app.panelCollapsed = false;
-            }}>Read the full chapter</button>
-          {:else}
-            <button class="opt primary" onclick={() => {
-              app.storyEventOpen = false;
-              app.panelCollapsed = false;
-            }}>Read the full chapter</button>
-          {/if}
-          {#if !last}
-            <button class="opt" onclick={nextChapter}>{subs.length ? 'Skip to the next chapter →' : 'Continue to the next chapter →'}</button>
-          {/if}
-          {#each entry.links.crossovers ?? [] as c (c.entry)}
-            <button class="opt cross" onclick={() => takeCrossover(c)}>⇄ {c.label}</button>
-          {/each}
-          {#if ret}
-            <button class="opt cross" onclick={returnFromCrossover}>← Back to {data.laneById.get(data.storyById.get(ret.storyId)?.lane ?? '')?.name}, chapter {ret.chapter + 1}</button>
-          {/if}
-          {#if last}
-            <div class="end">
-              <div class="endtitle display">The story continues…</div>
-              {#each successors as s (s)}
-                {@const l = data.laneById.get(s)}
-                {#if l}
-                  <button class="opt cross" onclick={() => followLane(s)}>Follow {l.name}{data.storyByLane.has(s) ? '' : ' (overview; story not yet written)'}</button>
-                {/if}
-              {/each}
-            </div>
-          {/if}
-          {#if app.chapter > 0}
-            <button class="opt minor" onclick={prevChapter}>← Previous chapter</button>
-          {/if}
-        </div>
-      {/if}
+        {#if app.chapter > 0}
+          <button class="opt minor" onclick={prevChapter}>← Previous chapter</button>
+        {/if}
+      </div>
     </div>
   </Window>
 {/if}
@@ -233,58 +158,6 @@
     flex-direction: column;
     gap: 0.35rem;
     margin-top: 0.3rem;
-  }
-  .subnum {
-    font-size: 1.6rem;
-    margin-left: 0.15rem;
-  }
-  .kicker {
-    margin: 0.7rem 1.2rem 0;
-    font-size: 0.8rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-  }
-  .kicker + h2 {
-    margin-top: 0.1rem;
-  }
-  .parts {
-    margin: 0.8rem 1.2rem 0;
-    border-top: 1px solid var(--frame-border);
-    padding-top: 0.5rem;
-  }
-  .partshead {
-    font-size: 0.8rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 0.25rem;
-  }
-  .parts ol {
-    margin: 0;
-    padding-left: 1.4rem;
-  }
-  .parts button {
-    background: none;
-    border: none;
-    color: var(--text);
-    font: inherit;
-    padding: 0.1rem 0;
-    cursor: pointer;
-    display: flex;
-    gap: 0.6rem;
-    justify-content: space-between;
-    width: 100%;
-    text-align: left;
-  }
-  .parts button:hover .ptitle {
-    color: #f0cf74;
-    text-decoration: underline;
-  }
-  .pwhen {
-    color: var(--text-dim);
-    font-size: 0.85rem;
-    white-space: nowrap;
   }
   .endtitle {
     color: var(--accent);

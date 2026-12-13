@@ -1,7 +1,7 @@
 <script lang="ts">
   import { app } from '../state/app.svelte';
   import { data, personName } from '../data/store.svelte';
-  import { goToChapter, goToSubchapter, nextChapter, openEntry, openPerson, prevChapter, returnFromCrossover, startStory } from '../state/nav.svelte';
+  import { goToChapter, nextChapter, openEntry, openPerson, prevChapter, returnFromCrossover, startStory } from '../state/nav.svelte';
   import { formatYear } from '../util/years';
   import { tip } from '../ui/tooltip.svelte';
   import Icon from '../ui/Icon.svelte';
@@ -49,7 +49,6 @@
   let chapterList = $state<HTMLOListElement | null>(null);
   $effect(() => {
     void app.chapter;
-    void app.subchapter;
     chapterList?.querySelector('.current')?.scrollIntoView({ block: 'nearest' });
   });
 </script>
@@ -82,24 +81,13 @@
             <ol class="chapters" bind:this={chapterList}>
               {#each story.chapters as ch, i (ch.entry)}
                 {@const e = data.entryById.get(ch.entry)}
-                {@const here = i === app.chapter && app.mode === 'story'}
-                <li class:current={here && app.subchapter < 0} class:planned={e?.completeness === 'planned'}>
+                <li class:current={i === app.chapter && app.mode === 'story'} class:planned={e?.completeness === 'planned'}>
                   <button onclick={() => goToChapter(story.id, i)} use:tip={{ kind: 'entry', id: ch.entry }}>
-                    <span class="n">{i + 1}</span>{e?.title}{#if ch.subchapters && !here}<span class="nsub"> · {ch.subchapters.length} parts</span>{/if}
+                    <span class="n">{i + 1}</span>{e?.title}
                   </button>
                 </li>
-                {#if here}
-                  {#each ch.subchapters ?? [] as sc, j (j)}
-                    <li class="sub" class:current={app.subchapter === j}>
-                      <button onclick={() => goToSubchapter(story.id, i, j)}><span class="n">{i + 1}.{j + 1}</span>{sc.title}</button>
-                    </li>
-                  {/each}
-                {/if}
               {/each}
             </ol>
-            <label class="stopsub" title="When on, Play stops at each part of a chapter (episodes such as a war or a king's death)">
-              <input type="checkbox" bind:checked={app.stopAtSubchapters} /> Play stops at parts of chapters
-            </label>
           {:else}
             <p class="dim">Follow a civilization chapter by chapter:</p>
             {#each data.stories as s (s.id)}
@@ -307,26 +295,6 @@
   .chapters li.current button {
     color: var(--text);
     background: rgba(201, 166, 90, 0.18);
-  }
-  .chapters li.sub button {
-    padding-left: 1rem;
-    font-size: 0.8rem;
-  }
-  .chapters li.sub .n {
-    width: 2.4rem;
-  }
-  .nsub {
-    color: #8f8269;
-    font-size: 0.75rem;
-  }
-  .stopsub {
-    display: flex;
-    align-items: center;
-    gap: 0.35rem;
-    margin-top: 0.35rem;
-    font-size: 0.8rem;
-    color: var(--text-dim);
-    cursor: pointer;
   }
   .chapters li.planned button {
     font-style: italic;

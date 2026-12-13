@@ -100,7 +100,6 @@ export function goToChapter(storyId: string, index: number, opts: { showEvent?: 
   app.mode = 'story';
   app.storyId = storyId;
   app.chapter = i;
-  app.subchapter = -1;
   const e = data.entryById.get(ch.entry);
   if (ch.year !== undefined) app.setYear(ch.year);
   else if (e) app.setDate(e.start);
@@ -125,42 +124,6 @@ export function startStory(storyId: string): void {
   });
   app.returnStack = [];
   goToChapter(storyId, idx);
-}
-
-/**
- * Go to a subchapter: an episode inside a chapter. Time moves to its date if it has one (otherwise
- * it stays), the reading panel shows its section and paragraph, and the map flies to its place.
- */
-export function goToSubchapter(storyId: string, index: number, sub: number, opts: { showEvent?: boolean } = {}): void {
-  const s = data.storyById.get(storyId);
-  const ch = s?.chapters[index];
-  const sc = ch?.subchapters?.[sub];
-  if (!s || !ch || !sc) return;
-  if (app.storyId !== storyId || app.chapter !== index || app.mode !== 'story') goToChapter(storyId, index, { showEvent: false });
-  app.subchapter = sub;
-  if (sc.date) app.setDate(sc.date);
-  if (sc.section) app.openEntry(ch.entry, { section: sc.section, find: sc.find });
-  else app.openEntry(ch.entry);
-  if (sc.place && data.placeById.get(sc.place)?.location) showPlace(sc.place);
-  app.storyEventOpen = opts.showEvent ?? true;
-}
-
-/** Next stop in the story: the next subchapter of this chapter, else the next chapter. */
-export function nextStop(): void {
-  if (!app.storyId) return;
-  const subs = data.storyById.get(app.storyId)?.chapters[app.chapter]?.subchapters ?? [];
-  if (app.subchapter + 1 < subs.length) goToSubchapter(app.storyId, app.chapter, app.subchapter + 1);
-  else nextChapter();
-}
-
-/** Previous stop: the previous subchapter or the chapter's start, else the previous chapter's last subchapter. */
-export function prevStop(): void {
-  if (!app.storyId) return;
-  if (app.subchapter > 0) return goToSubchapter(app.storyId, app.chapter, app.subchapter - 1);
-  if (app.subchapter === 0) return goToChapter(app.storyId, app.chapter);
-  const prev = data.storyById.get(app.storyId)?.chapters[app.chapter - 1];
-  if (prev?.subchapters?.length) goToSubchapter(app.storyId, app.chapter - 1, prev.subchapters.length - 1);
-  else prevChapter();
 }
 
 export function nextChapter(): void {

@@ -2,7 +2,7 @@
   import { onMount } from 'svelte';
   import { app } from './state/app.svelte';
   import { data } from './data/store.svelte';
-  import { nextStop, prevStop, stepEntry } from './state/nav.svelte';
+  import { nextChapter, prevChapter, stepEntry } from './state/nav.svelte';
   import { applyHash, useHashRouting } from './routing/hash.svelte';
   import { tooltips } from './ui/tooltip.svelte';
   import { tToU } from './timeline/scale';
@@ -80,7 +80,7 @@
         ev.preventDefault();
         const dir = ev.key === 'ArrowLeft' ? -1 : 1;
         if (ev.shiftKey) app.stepYears(dir * 10);
-        else if (app.mode === 'story') (dir < 0 ? prevStop : nextStop)();
+        else if (app.mode === 'story') (dir < 0 ? prevChapter : nextChapter)();
         else stepEntry(dir);
         break;
       }

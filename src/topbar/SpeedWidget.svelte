@@ -3,7 +3,7 @@
   import { app, SPEED_RATES } from '../state/app.svelte';
   import { tToU, uToT, T_MAX } from '../timeline/scale';
   import { dateLabel } from '../timeline/view';
-  import { chapterT, goToChapter, goToSubchapter } from '../state/nav.svelte';
+  import { chapterT, goToChapter } from '../state/nav.svelte';
   import { datePoint } from '../util/years';
   import { data } from '../data/store.svelte';
   import Icon from '../ui/Icon.svelte';
@@ -13,30 +13,22 @@
   /** Entry types that stop story playback even when they are not chapters. */
   const STOP_TYPES = new Set(['war', 'battle', 'siege', 'event']);
 
-  type Stop = { storyId: string; index: number; t: number; sub?: number; entry?: string };
+  type Stop = { storyId: string; index: number; t: number; entry?: string };
 
   /**
-   * Where story playback stops next, if Story mode is on: the next subchapter (when that option is
-   * on) or the next chapter, or an earlier war, battle, siege or event of the story's lane.
+   * Where story playback stops next, if Story mode is on: the next chapter, or an earlier war,
+   * battle, siege or event of the story's lane.
    */
   function storyStop(): Stop | null {
     if (app.mode !== 'story' || !app.storyId) return null;
     const s = data.storyById.get(app.storyId);
     if (!s) return null;
     let stop: Stop | null = null;
-    const subs = app.stopAtSubchapters ? (s.chapters[app.chapter]?.subchapters ?? []) : [];
-    const si = app.subchapter + 1;
-    if (si < subs.length) {
-      // An undated subchapter stops at once: time stands still while the episode is read.
-      const d = subs[si]!.date;
-      stop = { storyId: app.storyId, index: app.chapter, sub: si, t: d ? Math.max(datePoint(d), app.t) : app.t };
-    } else {
-      const index = app.chapter + 1;
-      const ct = index < s.chapters.length ? chapterT(app.storyId, index) : null;
-      // A chapter that starts before now (an era overview, a theme) does not stop time; play then
-      // simply moves on to it.
-      if (ct !== null) stop = { storyId: app.storyId, index, t: Math.max(ct, app.t) };
-    }
+    const index = app.chapter + 1;
+    const ct = index < s.chapters.length ? chapterT(app.storyId, index) : null;
+    // A chapter that starts before now (an era overview, a theme) does not stop time; play then
+    // simply moves on to it.
+    if (ct !== null) stop = { storyId: app.storyId, index, t: Math.max(ct, app.t) };
     const eps = 0.5 / 365;
     const chapterEntries = new Set(s.chapters.map((c) => c.entry));
     for (const e of data.entriesByLane.get(s.lane) ?? []) {
@@ -67,8 +59,7 @@
             app.openEntry(e.id);
             app.setDate(e.start);
             if (e.mapView) app.requestFlyTo(e.mapView.center, e.mapView.zoom);
-          } else if (stop.sub !== undefined) goToSubchapter(stop.storyId, stop.index, stop.sub);
-          else goToChapter(stop.storyId, stop.index);
+          } else goToChapter(stop.storyId, stop.index);
         } else if (next >= T_MAX - 0.01) {
           app.setT(T_MAX - 0.01);
           app.playing = false;

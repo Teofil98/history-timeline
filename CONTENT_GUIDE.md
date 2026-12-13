@@ -126,28 +126,6 @@ Hard rules (PLAN.md §12.3):
 
 `npm run check:references` reports coverage gaps against the targets in `PLAN.md` §12.4, and suggests catalog items whose `periodCovered` overlaps an entry. Attach a suggestion only if the item really covers the entry.
 
-## Stories and subchapters
-
-A story (`content/stories/<lane>.yaml`) is a list of chapters, each an entry. A chapter can have **subchapters**: the episodes of a reign or an event (a war, a famous story, a death). Story playback stops at each one when "Play stops at parts of chapters" is on.
-
-```yaml
-  - entry: rome-romulus
-    subchapters:
-      - title: "The Sabine women"
-        section: reign-and-domestic-politics   # id of a "## " heading of the chapter's entry
-        find: "The Sabine women."              # start of the paragraph or list item to highlight, as displayed
-        place: circus-maximus                  # optional: content/places id to fly to and pin
-        text: "One or two sentences of original prose for the story window."
-      - title: "The disappearance of Romulus"
-        date: { year: -716, month: 7, day: 7, dating: traditional }
-        section: death
-        text: "…"
-```
-
-- **Dates:** give `date` only when the entry (and its sources) gives one; never invent a year to space episodes out. Without a date, playback stops without moving time, and the window says "Date not recorded" (or shows `when`, a short label such as "Legend, before the founding"). Dated subchapters must lie inside the entry's span and be in time order.
-- `section` and `find` must match the entry; the validator checks both. Write `find` as the reader sees it: link labels, no `**`.
-- `text` repeats only what the entry says.
-
 ## Commands
 
 | Command | What it does |

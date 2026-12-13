@@ -46,31 +46,11 @@
       full = e;
       loading = false;
       await tick();
-      // A requested section is scrolled to by the effect below.
-      if (!app.pendingSection && scroller) scroller.scrollTop = 0;
-    });
-  });
-
-  // Scroll to a requested section (and paragraph), also when the entry is already open.
-  $effect(() => {
-    const sec = app.pendingSection;
-    const find = app.pendingFind;
-    if (!sec || !full || full.id !== app.entryId || !scroller) return;
-    const root = scroller;
-    void tick().then(() => {
-      const el = root.querySelector<HTMLElement>(`#sec-${CSS.escape(sec)}`);
-      let target: HTMLElement | null | undefined = el;
-      if (el && find) {
-        target = [...el.querySelectorAll<HTMLElement>('p, li')].find((p) => (p.textContent ?? '').replace(/\s+/g, ' ').trim().startsWith(find)) ?? el;
-      }
-      target?.scrollIntoView({ block: target === el ? 'start' : 'center' });
-      if (target && target !== el) {
-        target.classList.remove('flash');
-        void target.offsetWidth; // restart the animation
-        target.classList.add('flash');
-      }
-      app.pendingSection = null;
-      app.pendingFind = null;
+      const sec = app.pendingSection;
+      if (sec && scroller) {
+        scroller.querySelector(`#sec-${CSS.escape(sec)}`)?.scrollIntoView({ block: 'start' });
+        app.pendingSection = null;
+      } else if (scroller) scroller.scrollTop = 0;
     });
   });
 
@@ -453,21 +433,6 @@
   }
   .body:empty {
     display: none;
-  }
-  .body :global(.flash) {
-    animation: flash 2.8s ease-out;
-    border-radius: 2px;
-  }
-  @keyframes flash {
-    0%,
-    30% {
-      background: rgba(240, 207, 116, 0.22);
-      box-shadow: 0 0 0 6px rgba(240, 207, 116, 0.22);
-    }
-    100% {
-      background: transparent;
-      box-shadow: 0 0 0 6px transparent;
-    }
   }
   .body :global(h2) {
     font-family: var(--font-display);
