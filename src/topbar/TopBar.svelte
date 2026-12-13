@@ -40,19 +40,19 @@
   </label>
   <div class="spacer"></div>
   <button class="tb" class:on={app.peopleOpen} onclick={() => (app.peopleOpen = !app.peopleOpen)} title="People browser (P)">
-    <Icon name="people" size={16} /> People
+    <Icon name="people" size={16} /> <span class="lbl">People</span>
   </button>
   <button class="tb" class:on={app.officesOpen} onclick={() => (app.officesOpen = !app.officesOpen)} title="Offices (O)">
-    <Icon name="offices" size={16} /> Offices
+    <Icon name="offices" size={16} /> <span class="lbl">Offices</span>
   </button>
   <button class="tb" class:on={app.coverageOpen} onclick={() => (app.coverageOpen = !app.coverageOpen)} title="Coverage: what is written in full depth (C)">
-    <Icon name="coverage" size={16} /> Coverage
+    <Icon name="coverage" size={16} /> <span class="lbl">Coverage</span>
   </button>
   <button class="tb" class:on={app.filtersOpen} onclick={() => (app.filtersOpen = !app.filtersOpen)} title="Filters">
-    <Icon name="filter" size={16} /> Filters{#if activeFilters}<span class="badge">{activeFilters}</span>{/if}
+    <Icon name="filter" size={16} /> <span class="lbl">Filters</span>{#if activeFilters}<span class="badge">{activeFilters}</span>{/if}
   </button>
   <button class="search" onclick={() => (app.searchOpen = true)} title="Search (Ctrl+K)">
-    <Icon name="search" size={15} /> Search people, places, events… <kbd>Ctrl K</kbd>
+    <Icon name="search" size={15} /> <span class="long">Search people, places, events…</span><span class="short">Search…</span> <kbd>Ctrl K</kbd>
   </button>
   <button class="tb" onclick={() => (app.helpOpen = true)} title="Keyboard shortcuts (?)" aria-label="Help">
     <Icon name="help" size={16} />
@@ -73,6 +73,13 @@
     height: 46px;
     box-sizing: border-box;
   }
+  /* Everything but the search box keeps its size; the search box gives way first. */
+  .brand,
+  .seg,
+  .follow,
+  .tb {
+    flex-shrink: 0;
+  }
   .brand {
     color: var(--accent);
     font-size: 0.95rem;
@@ -92,6 +99,7 @@
     padding: 0.15rem 0.7rem;
     cursor: pointer;
     font-size: 0.88rem;
+    white-space: nowrap;
   }
   .seg button.on {
     background: rgba(201, 166, 90, 0.25);
@@ -115,6 +123,8 @@
     font: inherit;
     font-size: 0.88rem;
     padding: 0.1rem 0.3rem;
+    max-width: 210px;
+    text-overflow: ellipsis;
   }
   .spacer {
     flex: 1;
@@ -170,9 +180,26 @@
     border-radius: 2px;
     padding: 0 3px;
   }
+  .search .short {
+    display: none;
+  }
   @media (max-width: 1500px) {
+    .search .long {
+      display: none;
+    }
+    .search .short {
+      display: inline;
+    }
+  }
+  @media (max-width: 1360px) {
+    .tb .lbl {
+      display: none;
+    }
+    .search .short {
+      display: none;
+    }
     .search {
-      max-width: 230px;
+      flex-shrink: 0;
     }
   }
 </style>

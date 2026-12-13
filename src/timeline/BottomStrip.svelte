@@ -163,8 +163,10 @@
   >
     <div class="axis"></div>
     {#each tickList as tk (tk.u)}
-      <div class="tick" class:major={tk.major} class:minor={tk.minor} style="left:{uToX(tk.u, width)}px">
-        <span>{tk.label}</span>
+      {@const tx = uToX(tk.u, width)}
+      <div class="tick" class:major={tk.major} class:minor={tk.minor} style="left:{tx}px">
+        <!-- Labels near the ends are aligned inwards so they are not cut off. -->
+        <span class:start={tx < 45} class:end={tx > width - 45}>{tk.label}</span>
       </div>
     {/each}
     {#each BREAKPOINTS as bp (bp.u)}
@@ -331,6 +333,12 @@
     font-size: 0.72rem;
     color: var(--text-dim);
     white-space: nowrap;
+  }
+  .tick span.start {
+    transform: translateX(-2px);
+  }
+  .tick span.end {
+    transform: translateX(calc(-100% + 2px));
   }
   .breakpoint {
     position: absolute;

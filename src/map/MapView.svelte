@@ -1038,7 +1038,11 @@
     </div>
   {/if}
 
-  <div class="bordernote frame" style="left:{app.panelCollapsed || !app.entryId ? 16 : app.panelWidth + 24}px; top:62px">
+  <!-- Beside the reading panel; with the panel collapsed, below its tab (which sits top left). -->
+  <div
+    class="bordernote frame"
+    style="left:{app.panelCollapsed || !app.entryId ? 16 : app.panelWidth + 24}px; top:{app.panelCollapsed && app.entryId ? 112 : 62}px"
+  >
     {#if snapshotYear !== null}
       Borders: snapshot of {formatYear(snapshotYear)} (nearest available)
     {/if}

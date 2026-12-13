@@ -183,10 +183,14 @@ export function loadPalaeo(): Promise<Palaeo | null> {
   return palaeoPromise;
 }
 
-/** The ice-sheet step (age BP) nearest to time t, or null after 1,250 BP or before the record. */
+/**
+ * The ice-sheet step (age BP) nearest to time t, or null outside the Ice Age. The steps of the
+ * last 7,500 years show essentially today's ice (Greenland, Antarctica), which the relief already
+ * shows, so ice is drawn only from the 10,000 BP step back (from about 6800 BC).
+ */
 export function iceStep(ice: IceIndex, t: number): number | null {
   const bp = 1950 - t;
-  if (bp < 1250) return null;
+  if (bp < 8750) return null;
   let best: number | null = null;
   for (const s of ice.steps) if (best === null || Math.abs(s.age - bp) < Math.abs(best - bp)) best = s.age;
   return best !== null && Math.abs(best - bp) <= 1250 ? best : null;

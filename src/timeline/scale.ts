@@ -69,18 +69,22 @@ const STEPS = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 50
 /** Year ticks for the visible window [u0, u1] drawn across `width` pixels. */
 export function ticks(u0: number, u1: number, width: number, minSpacing = 80): Tick[] {
   const out: Tick[] = [];
+  const seen = new Set<number>();
   const pxPerU = width / (u1 - u0);
   const push = (histYear: number, major: boolean) => {
     const t = toAstro(histYear);
     const u = tToU(t);
     if (u < u0 || u > u1) return;
+    // Neighbouring segments can both produce a tick at their shared breakpoint (e.g. 3500 BC).
+    if (seen.has(t)) return;
+    seen.add(t);
     if (out.length && Math.abs((u - out[out.length - 1]!.u) * pxPerU) < minSpacing * 0.6) return;
     out.push({ t, u, label: formatYear(histYear), major });
   };
 
   // Logarithmic segment: fixed round values.
   if (u0 < U_AT_B_LOG) {
-    for (const y of [7000000, 5000000, 3000000, 2000000, 1000000, 500000, 300000, 200000, 100000, 50000, 30000, 20000]) push(-y, true);
+    for (const y of [7000000, 3000000, 2000000, 1000000, 500000, 300000, 200000, 100000, 50000, 30000, 20000]) push(-y, true);
   }
   // Linear-ish segments: choose a step per segment from its pixels-per-year.
   const segments: [number, number, number][] = [
