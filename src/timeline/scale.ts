@@ -8,7 +8,7 @@
  *
  * The breakpoints are exported so the UI can mark them; the compression is never hidden.
  */
-import { fromAstro, toAstro, formatYear } from '../util/years';
+import { fromAstro, toAstro, formatYear, monthShort, yearFraction } from '../util/years';
 
 export const T_MIN = toAstro(-300000); // c. 300,000 BC
 export const T_MAX = 2031; // end of AD 2030
@@ -60,6 +60,8 @@ export interface Tick {
   u: number;
   label: string;
   major: boolean;
+  /** Month ticks inside a year. */
+  minor?: boolean;
 }
 
 const STEPS = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 50000, 100000];
@@ -102,6 +104,17 @@ export function ticks(u0: number, u1: number, width: number, minSpacing = 80): T
       const hy = k === 0 ? 1 : k * step;
       if (hy === 1 && step > 1 && Math.abs(pxPerYear * step) < minSpacing) continue;
       push(hy, k % (step >= 1000 ? 5 : 10) === 0 || step >= 100);
+    }
+  }
+  // Zoomed in to a few years: month ticks between the years (linear part of the scale only).
+  if (pxPerU >= (minSpacing * 12) / 6 && uToT(u0) >= B_LINEAR) {
+    const every = [1, 2, 3, 6].find((m) => (pxPerU / 12) * m >= minSpacing * 0.75) ?? 6;
+    for (let a = Math.floor(uToT(u0)); a <= Math.ceil(uToT(u1)); a++) {
+      for (let m = every; m < 12; m += every) {
+        const t = a + yearFraction(m + 1);
+        const u = tToU(t);
+        if (u >= u0 && u <= u1) out.push({ t, u, label: monthShort(m + 1), major: false, minor: true });
+      }
     }
   }
   out.sort((a, b) => a.u - b.u);

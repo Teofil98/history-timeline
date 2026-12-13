@@ -2,10 +2,24 @@
   import { onMount } from 'svelte';
   import { app, SPEED_RATES } from '../state/app.svelte';
   import { tToU, uToT, T_MAX } from '../timeline/scale';
-  import { formatYear } from '../util/years';
+  import { dateLabel } from '../timeline/view';
+  import { chapterT, goToChapter } from '../state/nav.svelte';
+  import { data } from '../data/store.svelte';
   import Icon from '../ui/Icon.svelte';
 
   const DECADE_VIEW = 15; // timeline units; playback drops to speed 1 inside this zoom
+
+  /** The next chapter of the followed story, if Story mode is on. */
+  function storyStop(): { storyId: string; index: number; t: number } | null {
+    if (app.mode !== 'story' || !app.storyId) return null;
+    const s = data.storyById.get(app.storyId);
+    const index = app.chapter + 1;
+    if (!s || index >= s.chapters.length) return null;
+    const t = chapterT(app.storyId, index);
+    // A chapter that starts before now (an era overview, a theme) does not stop time; play then
+    // simply moves on to it.
+    return t === null ? null : { storyId: app.storyId, index, t: Math.max(t, app.t) };
+  }
 
   onMount(() => {
     let last = performance.now();
@@ -17,7 +31,12 @@
         if (app.viewU1 - app.viewU0 <= DECADE_VIEW && app.speed > 1) app.speed = 1;
         const rate = SPEED_RATES[app.speed - 1] ?? 1;
         const next = uToT(tToU(app.t) + rate * dt);
-        if (next >= T_MAX - 0.01) {
+        // Story mode: time runs to the next chapter's event, stops there and opens it.
+        const stop = storyStop();
+        if (stop && next >= stop.t) {
+          app.playing = false;
+          goToChapter(stop.storyId, stop.index);
+        } else if (next >= T_MAX - 0.01) {
           app.setT(T_MAX - 0.01);
           app.playing = false;
         } else app.setT(next);
@@ -34,7 +53,7 @@
     <Icon name={app.playing ? 'pause' : 'play'} size={16} />
   </button>
   <div class="right">
-    <div class="date display">{formatYear(app.year)}</div>
+    <div class="date display">{dateLabel()}</div>
     <div class="pips" role="radiogroup" aria-label="Speed">
       {#each [1, 2, 3, 4, 5] as s (s)}
         <button

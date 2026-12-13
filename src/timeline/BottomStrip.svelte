@@ -1,10 +1,10 @@
 <script lang="ts">
   import { app } from '../state/app.svelte';
-  import { data, spanOf } from '../data/store.svelte';
+  import { data } from '../data/store.svelte';
   import { jumpToEvent } from '../state/nav.svelte';
   import { BREAKPOINTS, ticks, tToU } from './scale';
-  import { GUTTER_LEFT, GUTTER_RIGHT, panBy, tToX, uToX, xToT, xToU, zoomAround } from './view';
-  import { formatYear, parseYear } from '../util/years';
+  import { dateLabel, GUTTER_LEFT, GUTTER_RIGHT, panBy, tToX, uToX, xToT, xToU, zoomAround } from './view';
+  import { datePoint, formatYear, parseYear } from '../util/years';
   import { tip } from '../ui/tooltip.svelte';
   import Icon from '../ui/Icon.svelte';
 
@@ -21,7 +21,7 @@
     const minImp = span > 3000 ? 5 : span > 600 ? 4 : 3;
     return data.entries
       .filter((e) => ['battle', 'siege', 'event', 'war'].includes(e.type) && e.importance >= minImp && !app.hiddenLanes.includes(e.lane))
-      .map((e) => ({ e, x: tToX(spanOf(e)[0] + 0.5, width) }))
+      .map((e) => ({ e, x: tToX(datePoint(e.start), width) }))
       .filter((p) => p.x >= 0 && p.x <= width);
   });
 
@@ -135,16 +135,16 @@
         {#if parseError}<div class="error" role="alert">{parseError}</div>{/if}
       </form>
     {:else}
-      <button class="year display" onclick={startEdit} title="Click to type a year">{formatYear(app.year)}</button>
+      <button class="year display" onclick={startEdit} title="Click to type a year">{dateLabel()}</button>
     {/if}
     <div class="steps" role="group" aria-label="Step through time">
       <button onclick={() => jumpToEvent(-1)} title="Previous event in the selected lane"><Icon name="stepBack" size={13} /></button>
-      <button onclick={() => app.stepYears(-100)} title="−100 years">100</button>
-      <button onclick={() => app.stepYears(-10)} title="−10 years (Shift+←)">10</button>
-      <button onclick={() => app.stepYears(-1)} title="−1 year"><Icon name="back" size={12} /></button>
-      <button onclick={() => app.stepYears(1)} title="+1 year"><Icon name="forward" size={12} /></button>
-      <button onclick={() => app.stepYears(10)} title="+10 years (Shift+→)">10</button>
-      <button onclick={() => app.stepYears(100)} title="+100 years">100</button>
+      <button onclick={() => app.stepYears(-100)} title="Back 100 years">−100</button>
+      <button onclick={() => app.stepYears(-10)} title="Back 10 years (Shift+←)">−10</button>
+      <button onclick={() => app.stepYears(-1)} title="Back 1 year (←)">−1</button>
+      <button onclick={() => app.stepYears(1)} title="Forward 1 year (→)">+1</button>
+      <button onclick={() => app.stepYears(10)} title="Forward 10 years (Shift+→)">+10</button>
+      <button onclick={() => app.stepYears(100)} title="Forward 100 years">+100</button>
       <button onclick={() => jumpToEvent(1)} title="Next event in the selected lane"><Icon name="stepForward" size={13} /></button>
     </div>
   </div>
@@ -163,7 +163,7 @@
   >
     <div class="axis"></div>
     {#each tickList as tk (tk.u)}
-      <div class="tick" class:major={tk.major} style="left:{uToX(tk.u, width)}px">
+      <div class="tick" class:major={tk.major} class:minor={tk.minor} style="left:{uToX(tk.u, width)}px">
         <span>{tk.label}</span>
       </div>
     {/each}
@@ -267,9 +267,10 @@
     gap: 2px;
   }
   .steps button {
-    flex: 1;
+    flex: 1 1 auto;
     min-width: 0;
-    font-size: 0.7rem;
+    font-size: 0.66rem;
+    letter-spacing: -0.02em;
     padding: 1px 0;
     background: rgba(201, 166, 90, 0.1);
     border: 1px solid rgba(138, 109, 59, 0.6);
@@ -279,6 +280,16 @@
     display: flex;
     align-items: center;
     justify-content: center;
+  }
+  .tick.minor {
+    height: 7px;
+    top: 28px;
+    background: rgba(201, 166, 90, 0.3);
+  }
+  .tick.minor span {
+    top: 12px;
+    font-size: 0.65rem;
+    opacity: 0.8;
   }
   .steps button:hover {
     color: var(--text);

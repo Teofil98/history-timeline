@@ -50,10 +50,16 @@ export function buildContent(): boolean {
 
   const entryById = new Map(corpus.entries.map((e) => [e.data.id, e]));
   const personById = new Map(corpus.people.map((p) => [p.data.id, p]));
+  const placeById = new Map(corpus.places.map((p) => [p.data.id, p.data]));
+  const termById = new Map((corpus.glossary?.data ?? []).map((g) => [g.id, g]));
   const md = createRenderer((kind, id) =>
     kind === 'p'
       ? (personById.get(id)?.data.displayName ?? personById.get(id)?.data.name)
-      : entryById.get(id)?.data.title,
+      : kind === 'l'
+        ? placeById.get(id)?.name
+        : kind === 't'
+          ? termById.get(id)?.term
+          : entryById.get(id)?.data.title,
   );
   const render = (body: string | undefined) =>
     splitSections(body ?? '').map((s) => ({
@@ -166,6 +172,10 @@ export function buildContent(): boolean {
   writeJson(
     path.join(OUT, 'glossary.json'),
     (corpus.glossary?.data ?? []).map((g) => ({ ...g, html: md.renderInline(g.definition) })),
+  );
+  writeJson(
+    path.join(OUT, 'places.json'),
+    corpus.places.map((p) => ({ ...p.data, html: md.renderInline(p.data.description) })),
   );
   writeJson(
     path.join(OUT, 'offices.json'),

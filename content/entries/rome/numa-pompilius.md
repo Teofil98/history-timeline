@@ -41,7 +41,7 @@ Numa Pompilius is the second of Rome's seven traditional kings, said to have rei
 
 ## Background and rise to power
 
-After [[p:rome-p-romulus|Romulus]] vanished the Senate governed for a year by [[t:interrex|interregnum]], each senator holding power in turn. The Romans and the Sabines, who had merged under Romulus and [[p:rome-p-titus-tatius|Titus Tatius]], then agreed that one people would choose the king from the other. The choice fell on Numa, a Sabine from Cures, about 35 km north-east of Rome, known for his justice and his austere life. Several sources make him the son-in-law of Titus Tatius.
+After [[p:rome-p-romulus|Romulus]] vanished the Senate governed for a year by [[t:interrex|interregnum]], each senator holding power in turn. The Romans and the [[l:sabine-country|Sabines]], who had merged under Romulus and [[p:rome-p-titus-tatius|Titus Tatius]], then agreed that one people would choose the king from the other. The choice fell on Numa, a Sabine from [[l:cures|Cures]], about 35 km north-east of Rome, known for his justice and his austere life. Several sources make him the son-in-law of Titus Tatius.
 
 Numa at first refused. When he accepted, [[p:rome-p-livy|Livy]] says, he insisted that the gods confirm the choice: an augur placed his hand on Numa's head on the citadel and asked Jupiter for a sign, and the birds appeared. This became the model for the inauguration of later priests and kings. The people then confirmed him in the [[t:comitia-curiata|comitia curiata]]. The procedure (choice by an *interrex*, approval of the people, approval of the gods) is probably a back-projection of later practice, but the elective character of Roman kingship may be real.
 
@@ -49,13 +49,13 @@ Ancient writers liked to make Numa a pupil of the Greek philosopher Pythagoras. 
 
 ## Reign and domestic politics
 
-Numa's reign is presented as a deliberate taming of a warlike people. [[p:rome-p-livy|Livy]] says he judged that a city founded by force needed to be refounded on law and religion, and that fear of the gods would keep the Romans in order once the fear of enemies was gone. [[p:rome-p-plutarch|Plutarch]] adds that he broke down the old division between Romans and Sabines by organizing citizens into craft associations (*collegia*): flute players, goldsmiths, carpenters, dyers, shoemakers, tanners, bronze-workers and potters, with a ninth group for all other trades. He also divided the land into rural districts (*pagi*) with overseers.
+Numa's reign is presented as a deliberate taming of a warlike people. [[p:rome-p-livy|Livy]] says he judged that a city founded by force needed to be refounded on law and religion, and that fear of the gods would keep the Romans in order once the fear of enemies was gone. [[p:rome-p-plutarch|Plutarch]] adds that he broke down the old division between Romans and [[l:sabine-country|Sabines]] by organizing citizens into craft associations (*collegia*): flute players, goldsmiths, carpenters, dyers, shoemakers, tanners, bronze-workers and potters, with a ninth group for all other trades. He also divided the land into rural districts (*pagi*) with overseers.
 
 The Senate and the people play no recorded part in his reign, which is telling: the sources had nothing to say about politics, so they wrote about religion.
 
 ## Wars and foreign policy
 
-There were none. The defining symbol of Numa's reign was the shrine of **Janus** at the north end of the Forum, whose doors were open in wartime and closed in peace. Numa closed them, and they stayed shut throughout his 43 years. Later Romans counted only two other closures before the Empire: in 235 BC, after the First Punic War, and by [[p:rome-p-augustus|Augustus]], who closed them three times and made the fact a centrepiece of his propaganda of peace.
+There were none. The defining symbol of Numa's reign was the shrine of **Janus** at the north end of the [[l:forum-romanum|Forum]], whose doors were open in wartime and closed in peace. Numa closed them, and they stayed shut throughout his 43 years. Later Romans counted only two other closures before the Empire: in 235 BC, after the First Punic War, and by [[p:rome-p-augustus|Augustus]], who closed them three times and made the fact a centrepiece of his propaganda of peace.
 
 ## Economy, finance and coinage
 
@@ -69,7 +69,7 @@ Little is known. Rome had no coinage until about 300 BC: exchange used weighed b
 
 ## Building and culture
 
-Numa was said to have built the **Regia** in the Forum as his house; it later served as the office of the [[t:pontifex|pontifex maximus]]. Archaeology shows a building on the site from the late 7th century BC, rebuilt several times in the 6th, with a plan that remained distinctive into imperial times. He was also credited with the small round **temple of Vesta** nearby, imitating the shape of an early hut, and the **shrine of Janus**. The grove of the Camenae outside the later Porta Capena, where he met [[p:rome-p-egeria|Egeria]], was still shown in imperial Rome.
+Numa was said to have built the **Regia** in the [[l:forum-romanum|Forum]] as his house; it later served as the office of the [[t:pontifex|pontifex maximus]]. Archaeology shows a building on the site from the late 7th century BC, rebuilt several times in the 6th, with a plan that remained distinctive into imperial times. He was also credited with the small round **temple of Vesta** nearby, imitating the shape of an early hut, and the **shrine of Janus**. The grove of the Camenae outside the later Porta Capena, where he met [[p:rome-p-egeria|Egeria]], was still shown in imperial Rome.
 
 ## Religion
 
@@ -77,7 +77,7 @@ Numa's religious foundations make up nearly all of his story:
 
 - **The pontiffs.** He appointed a [[t:pontifex|pontifex]], [[p:rome-p-numa-marcius|Numa Marcius]], to supervise the state cult and keep its records.
 - **The flamines.** Priests dedicated to single gods: the *flamen Dialis* for Jupiter, the *flamen Martialis* for Mars and the *flamen Quirinalis* for Quirinus, the deified [[p:rome-p-romulus|Romulus]]. The *flamen Dialis* was bound by archaic taboos (he could not touch iron or ride a horse) that survived into the Empire and show how old the office was.
-- **The [[t:vestal-virgins|Vestal Virgins]].** Brought from Alba Longa, they kept the sacred fire of the city burning, paid by the state.
+- **The [[t:vestal-virgins|Vestal Virgins]].** Brought from [[l:alba-longa|Alba Longa]], they kept the sacred fire of the city burning, paid by the state.
 - **The Salii.** Twelve "leaping" priests of Mars who danced through the city in March and October carrying archaic figure-of-eight shields. One shield, the *ancile*, was said to have fallen from heaven during a plague as a pledge of Rome's safety; Numa had eleven identical copies made by the smith [[p:rome-p-mamurius-veturius|Mamurius Veturius]], so that no thief could tell which was the true one. The Salian hymn was so old that by the 1st century BC its words were unintelligible to the priests who sang it.
 - **The fetials.** Some sources credit Numa with the *fetiales*, the priests who declared war and made treaties; [[p:rome-p-livy|Livy]] gives the fetial ritual to his grandson [[p:rome-p-ancus-marcius|Ancus Marcius]].
 - **[[p:rome-p-egeria|Egeria]].** Numa claimed to meet the nymph Egeria at night in her grove and to take her advice on the rituals. Livy treats this as a device to make his reforms acceptable to an unruly people; others took it literally. A related story has Numa bargaining with Jupiter to replace human sacrifice with onions, hair and fish.
@@ -88,7 +88,7 @@ Numa married [[p:rome-p-tatia|Tatia]], daughter of [[p:rome-p-titus-tatius|Titus
 
 ## Death
 
-Numa died of old age, in his eighties according to [[p:rome-p-plutarch|Plutarch]], and was buried on the Janiculum hill. Plutarch says that at his request his sacred books were buried with him. In 181 BC, according to [[p:rome-p-livy|Livy]] (40.29), two stone chests were found on the Janiculum during ploughing: one empty, said to be Numa's coffin, and one containing books in Latin and Greek on religious law and philosophy. The urban praetor judged them dangerous to religion, and the Senate had them burned. The episode is real Republican history, whatever the books actually were, and shows that Numa's reputation as a philosopher-king was already established by the early 2nd century BC.
+Numa died of old age, in his eighties according to [[p:rome-p-plutarch|Plutarch]], and was buried on the [[l:janiculum|Janiculum]] hill. Plutarch says that at his request his sacred books were buried with him. In 181 BC, according to [[p:rome-p-livy|Livy]] (40.29), two stone chests were found on the Janiculum during ploughing: one empty, said to be Numa's coffin, and one containing books in Latin and Greek on religious law and philosophy. The urban praetor judged them dangerous to religion, and the Senate had them burned. The episode is real Republican history, whatever the books actually were, and shows that Numa's reputation as a philosopher-king was already established by the early 2nd century BC.
 
 ## Legacy and historiography
 

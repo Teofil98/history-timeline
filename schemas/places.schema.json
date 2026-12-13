@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/places.schema.json",
+  "title": "Gazetteer of places linked from text as [[l:id]] (content/places/*.yaml)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "name", "kind", "description", "source"],
+    "properties": {
+      "id": { "$ref": "common.schema.json#/$defs/id" },
+      "name": { "type": "string" },
+      "altNames": { "type": "array", "items": { "type": "string" } },
+      "kind": { "enum": ["hill", "mountain", "city", "town", "site", "district", "building", "river", "lake", "island", "region", "people", "road"] },
+      "lane": { "$ref": "common.schema.json#/$defs/id" },
+      "location": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["lon", "lat", "confidence"],
+        "properties": {
+          "lon": { "type": "number", "minimum": -180, "maximum": 180 },
+          "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+          "confidence": { "enum": ["high", "medium", "low"] }
+        }
+      },
+      "zoom": { "type": "number", "minimum": 1, "maximum": 64, "description": "Map zoom for 'show on map'; defaults by kind." },
+      "pleiades": { "type": "string", "pattern": "^\\d+$" },
+      "description": { "type": "string", "minLength": 10, "description": "One or two sentences; may use [[p:]], [[e:]], [[t:]], [[l:]] links." },
+      "marker": { "$ref": "common.schema.json#/$defs/id" },
+      "entry": { "$ref": "common.schema.json#/$defs/id" },
+      "source": { "type": "string" }
+    }
+  }
+}

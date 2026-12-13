@@ -1,0 +1,440 @@
+# Places in Rome, Latium and neighbouring regions, linked from text as [[l:id]].
+# Coordinates: Pleiades representative points (pleiades: id). Hills and districts of Rome are
+# shown at the map's maximum zoom; the city is only a few pixels across at that scale.
+
+# ---------- the city of Rome ----------
+- id: palatine
+  name: Palatine Hill
+  altNames: [Palatium, Palatinus]
+  kind: hill
+  lane: rome
+  location: { lon: 12.4871, lat: 41.8893, confidence: high }
+  pleiades: "971691208"
+  description: "The central hill of Rome, above the Forum and the Circus valley. Tradition put Romulus' founding here, and Iron Age huts have been excavated on its south-western corner; later it held the houses of the elite and the emperors' palace."
+  source: "Pleiades 971691208 (Palatinus Mons)"
+- id: capitoline
+  name: Capitoline Hill
+  altNames: [Capitol, Capitolium, Mons Capitolinus]
+  kind: hill
+  lane: rome
+  location: { lon: 12.4822, lat: 41.8926, confidence: high }
+  pleiades: "347036492"
+  description: "The smallest of Rome's hills and its religious and defensive heart, with two summits: the citadel (Arx) and the Capitolium, site of the temple of Jupiter, Juno and Minerva. The Tarpeian Rock was on its cliff."
+  marker: monument-capitoline-temple
+  source: "Pleiades 347036492 (Capitolinus Mons)"
+- id: aventine
+  name: Aventine Hill
+  altNames: [Aventinus]
+  kind: hill
+  lane: rome
+  location: { lon: 12.4833, lat: 41.8833, confidence: high }
+  pleiades: "865014139"
+  description: "The southernmost hill of Rome, by the river. Remus took the auspices here; tradition says Ancus Marcius settled conquered Latins on it, and Servius Tullius built a temple of Diana here for the Latin League. Long associated with the plebs."
+  source: "Pleiades 865014139 (Aventinus mons)"
+- id: quirinal
+  name: Quirinal Hill
+  altNames: [Quirinalis]
+  kind: hill
+  lane: rome
+  location: { lon: 12.4833, lat: 41.9, confidence: high }
+  pleiades: "125119394"
+  description: "The northernmost of the seven hills, linked in tradition with the Sabines of Titus Tatius and the god Quirinus, the deified Romulus."
+  source: "Pleiades 125119394 (Quirinal Hill)"
+- id: viminal
+  name: Viminal Hill
+  altNames: [Viminalis]
+  kind: hill
+  lane: rome
+  location: { lon: 12.4939, lat: 41.8995, confidence: high }
+  pleiades: "755385623"
+  description: "The smallest of the seven hills, a ridge between the Quirinal and the Esquiline."
+  source: "Pleiades 755385623 (Viminal Hill)"
+- id: esquiline
+  name: Esquiline Hill
+  altNames: [Esquiliae, Esquilinus]
+  kind: hill
+  lane: rome
+  location: { lon: 12.4996, lat: 41.8945, confidence: high }
+  pleiades: "679976755"
+  description: "A broad plateau on the east of Rome. Its Iron Age cemeteries are among the earliest evidence for the city, and Servius Tullius was said to have lived here."
+  source: "Pleiades 679976755 (Esquilinus Mons)"
+- id: caelian
+  name: Caelian Hill
+  altNames: [Caelius]
+  kind: hill
+  lane: rome
+  location: { lon: 12.5027, lat: 41.8852, confidence: high }
+  pleiades: "695491849"
+  description: "A hill in the south-east of Rome. Roman antiquarians said it was named after the Etruscan warlord Caeles Vibenna, and that Tullus Hostilius settled the people of Alba Longa on it."
+  source: "Pleiades 695491849 (Caelius Mons)"
+- id: janiculum
+  name: Janiculum
+  altNames: [Ianiculum]
+  kind: hill
+  lane: rome
+  location: { lon: 12.4667, lat: 41.8833, confidence: high }
+  pleiades: "430827518"
+  description: "A long ridge on the right (west) bank of the Tiber, outside the early city and not one of the seven hills. Ancus Marcius was said to have fortified it; King Numa was buried there."
+  source: "Pleiades 430827518 (Janiculum)"
+- id: velia
+  name: Velia
+  kind: hill
+  lane: rome
+  location: { lon: 12.4897, lat: 41.8909, confidence: high }
+  pleiades: "157710058"
+  description: "A spur running from the Palatine towards the Esquiline, levelled in antiquity. Publius Valerius pulled down the house he was building here when the people suspected him of wanting to be king."
+  source: "Pleiades 157710058 (Velia)"
+- id: forum-romanum
+  name: Roman Forum
+  altNames: [Forum Romanum, the Forum]
+  kind: district
+  lane: rome
+  location: { lon: 12.4872, lat: 41.8916, confidence: high }
+  pleiades: "502866838"
+  description: "The valley between the Palatine and the Capitoline, drained and paved in the late 7th century BC to become Rome's political, religious and commercial centre, with the Comitium, the Senate house and the Regia."
+  source: "Pleiades 502866838 (Forum Romanum)"
+- id: forum-boarium
+  name: Forum Boarium
+  altNames: [cattle market]
+  kind: district
+  lane: rome
+  location: { lon: 12.4809, lat: 41.8889, confidence: high }
+  pleiades: "207271756"
+  description: "The cattle market by the Tiber crossing and the river harbour, a place of trade with Greeks, Etruscans and Phoenicians from the 8th century BC. The archaic sanctuary at Sant'Omobono stands here."
+  marker: monument-sant-omobono
+  source: "Pleiades 207271756 (Forum Boarium)"
+- id: campus-martius
+  name: Campus Martius
+  altNames: [Field of Mars]
+  kind: district
+  lane: rome
+  location: { lon: 12.4775, lat: 41.8983, confidence: high }
+  pleiades: "422863"
+  description: "The flood plain in the bend of the Tiber north of the Capitoline, outside the sacred boundary. Romulus vanished here; after 509 BC the Tarquins' land here was consecrated to Mars, and the army and the centuriate assembly met on it."
+  source: "Pleiades 422863 (Campus Martius)"
+- id: circus-maximus
+  name: Circus Maximus
+  kind: building
+  lane: rome
+  location: { lon: 12.4855, lat: 41.8861, confidence: high }
+  description: "The valley between the Palatine and the Aventine, used for chariot races from the regal period; tradition credits Tarquinius Priscus with laying it out."
+  source: "Site of the Circus Maximus (Murcia valley)"
+- id: tiber
+  name: Tiber
+  altNames: [Tiberis]
+  kind: river
+  location: { lon: 12.4757, lat: 41.8895, confidence: high }
+  zoom: 20
+  pleiades: "423080"
+  description: "Central Italy's main river, about 400 km long, dividing Etruria from Latium. Rome grew at its lowest easy crossing, by an island about 25 km from the sea."
+  source: "Pleiades 423080 (Tiberis); pinned at Rome"
+- id: tiber-island
+  name: Tiber Island
+  altNames: [Insula Tiberina]
+  kind: island
+  lane: rome
+  location: { lon: 12.4772, lat: 41.8907, confidence: high }
+  pleiades: "771725842"
+  description: "The small island in the Tiber at Rome that made the river easy to cross here, the reason the city grew where it did."
+  source: "Pleiades 771725842 (Tiber Island)"
+- id: anio
+  name: Anio
+  altNames: [Aniene]
+  kind: river
+  location: { lon: 12.9001, lat: 41.9429, confidence: high }
+  zoom: 16
+  pleiades: "422834"
+  description: "A tributary that joins the Tiber just north of Rome, the boundary between early Roman territory and the Sabines and Latins to the north-east."
+  source: "Pleiades 422834 (Anio)"
+
+# ---------- Latium ----------
+- id: latium
+  name: Latium
+  kind: region
+  location: { lon: 12.8, lat: 41.75, confidence: medium }
+  description: "The land of the Latins south of the Tiber, from the coast to the Apennines, with the Alban Hills at its centre. Its towns shared a language, cults and a league, which Rome came to lead."
+  source: "Approximate centre of Latium vetus"
+- id: alban-hills
+  name: Alban Hills
+  altNames: [Mons Albanus, Alban Mount]
+  kind: mountain
+  location: { lon: 12.7101, lat: 41.7522, confidence: high }
+  pleiades: "422826"
+  description: "An extinct volcano south-east of Rome, the sacred centre of the Latins. The Latin Festival (Feriae Latinae) was held on its summit, the Alban Mount (Monte Cavo)."
+  source: "Pleiades 422826 (Albanus M.)"
+- id: alban-lake
+  name: Alban Lake
+  altNames: [Lacus Albanus]
+  kind: lake
+  location: { lon: 12.6691, lat: 41.7475, confidence: high }
+  pleiades: "422825"
+  description: "A crater lake in the Alban Hills; legendary Alba Longa was placed on its shore."
+  source: "Pleiades 422825 (Albanus lacus)"
+- id: lake-nemi
+  name: Lake Nemi
+  altNames: [Lacus Nemorensis, Mirror of Diana]
+  kind: lake
+  location: { lon: 12.7033, lat: 41.7133, confidence: high }
+  pleiades: "422984"
+  description: "A small crater lake near Aricia with the ancient sanctuary of Diana Nemorensis, a shared cult of the Latins; the nymph Egeria was also worshipped here."
+  source: "Pleiades 422984 (Nemorensis lacus)"
+- id: alba-longa
+  name: Alba Longa
+  kind: city
+  location: { lon: 12.6497, lat: 41.7445, confidence: low }
+  pleiades: "422824"
+  description: "The legendary mother city of Rome in the Alban Hills, said to have been founded by Ascanius and destroyed by Tullus Hostilius. No city has been securely identified; the area had many small Iron Age villages."
+  marker: city-alba-longa
+  source: "Pleiades 422824 (Alba Longa)"
+- id: lavinium
+  name: Lavinium
+  kind: city
+  location: { lon: 12.4807, lat: 41.6645, confidence: high }
+  pleiades: "422960"
+  description: "Latin town near the coast south of Rome (modern Pratica di Mare), said to have been founded by Aeneas; a 4th-century BC shrine there was probably honoured as his tomb. Titus Tatius was killed here."
+  source: "Pleiades 422960 (Lavinium)"
+- id: ostia
+  name: Ostia
+  kind: city
+  location: { lon: 12.2894, lat: 41.7536, confidence: medium }
+  pleiades: "422995"
+  description: "Rome's port at the mouth of the Tiber. Tradition credits Ancus Marcius with founding it and its salt works; the excavated town begins as a fort of the 4th century BC."
+  marker: city-ostia
+  source: "Pleiades 422995 (Ostia)"
+- id: ficana
+  name: Ficana
+  kind: town
+  location: { lon: 12.3593, lat: 41.7979, confidence: high }
+  pleiades: "422921"
+  description: "A small Latin settlement on the Monte Cugno ridge above the lower Tiber, said to have been taken by Ancus Marcius; excavated since the 1970s."
+  marker: city-ficana
+  source: "Pleiades 422921 (Ficana)"
+- id: fidenae
+  name: Fidenae
+  kind: town
+  location: { lon: 12.5154, lat: 41.9821, confidence: high }
+  pleiades: "422923"
+  description: "A town on the Tiber about 8 km upstream from Rome, often allied with Veii against Rome until its destruction in 426 BC."
+  source: "Pleiades 422923 (Fidenae)"
+- id: antemnae
+  name: Antemnae
+  kind: town
+  location: { lon: 12.5007, lat: 41.9375, confidence: high }
+  pleiades: "422836"
+  description: "A Latin settlement just north of Rome where the Anio meets the Tiber, one of the towns that fought Romulus after the seizure of the Sabine women."
+  source: "Pleiades 422836 (Antemnae)"
+- id: crustumerium
+  name: Crustumerium
+  kind: town
+  location: { lon: 12.5504, lat: 42.0153, confidence: high }
+  pleiades: "422914"
+  description: "A town at the head of the Allia valley north of Rome, defeated by Romulus in legend; its large Iron Age cemeteries have been excavated."
+  source: "Pleiades 422914 (Crustumerium)"
+- id: caenina
+  name: Caenina
+  kind: town
+  pleiades: "438703"
+  description: "A Latin town near Rome whose king, Acron, Romulus killed in single combat. Its site is unknown."
+  source: "Pleiades 438703 (Caenina, unlocated)"
+- id: gabii
+  name: Gabii
+  kind: city
+  location: { lon: 12.7197, lat: 41.8874, confidence: high }
+  pleiades: "422932"
+  description: "A large Latin city 18 km east of Rome, taken by Tarquinius Superbus through his son Sextus' ruse; excavations have revealed an archaic town and a monumental early building."
+  marker: city-gabii
+  source: "Pleiades 422932 (Gabii)"
+- id: collatia
+  name: Collatia
+  kind: town
+  location: { lon: 12.6671, lat: 41.9252, confidence: medium }
+  pleiades: "422898"
+  description: "A small town between Gabii and the Anio, home of Tarquinius Collatinus and Lucretia."
+  marker: city-collatia
+  source: "Pleiades 422898 (Collatia)"
+- id: tusculum
+  name: Tusculum
+  kind: city
+  location: { lon: 12.7072, lat: 41.7981, confidence: high }
+  pleiades: "423108"
+  description: "A Latin city in the Alban Hills, home of Octavius Mamilius, who led the Latins for the exiled Tarquins."
+  source: "Pleiades 423108 (Tusculum)"
+- id: aricia
+  name: Aricia
+  kind: city
+  location: { lon: 12.6733, lat: 41.7214, confidence: high }
+  pleiades: "422844"
+  description: "A Latin city on the Alban Hills near Lake Nemi, where the Latins and Aristodemus of Cumae defeated the Etruscans under Arruns Porsenna around 504 BC."
+  source: "Pleiades 422844 (Aricia)"
+- id: ardea
+  name: Ardea
+  kind: city
+  location: { lon: 12.547, lat: 41.6094, confidence: high }
+  pleiades: "422843"
+  description: "The city of the Rutuli near the coast south of Rome; Tarquinius Superbus was besieging it when the monarchy fell."
+  source: "Pleiades 422843 (Ardea)"
+- id: praeneste
+  name: Praeneste
+  kind: city
+  location: { lon: 12.8923, lat: 41.8395, confidence: high }
+  pleiades: "423013"
+  description: "A Latin city on a spur of the Apennines east of Rome (modern Palestrina), known for its rich 7th-century BC 'princely' tombs."
+  source: "Pleiades 423013 (Praeneste)"
+- id: lake-regillus
+  name: Lake Regillus
+  kind: lake
+  location: { lon: 12.625, lat: 41.875, confidence: low }
+  pleiades: "423023"
+  description: "A small lake, since drained, in the territory of Tusculum, where Rome defeated the Latins and the exiled Tarquins around 496 BC."
+  source: "Pleiades 423023 (Lacus Regillus)"
+- id: corniculum
+  name: Corniculum
+  kind: town
+  location: { lon: 12.7428, lat: 42.0235, confidence: medium }
+  pleiades: "422910"
+  description: "A Latin town north-east of Rome, taken by Tarquinius Priscus; Servius Tullius' mother was said to be a captive from here."
+  source: "Pleiades 422910 (Corniculum)"
+- id: apiolae
+  name: Apiolae
+  kind: town
+  pleiades: "438677"
+  description: "A Latin town taken by Tarquinius Priscus, whose spoils were said to have paid for the first games in the Circus. Its site is unknown."
+  source: "Pleiades 438677 (Apiolae, unlocated)"
+- id: politorium
+  name: Politorium
+  kind: town
+  pleiades: "438811"
+  description: "A Latin town said to have been taken by Ancus Marcius; often placed near Castel di Decima, south of Rome, but unlocated."
+  source: "Pleiades 438811 (Politorium, unlocated)"
+- id: suessa-pometia
+  name: Suessa Pometia
+  kind: city
+  pleiades: "438841"
+  description: "A Volscian city south-east of Rome, rich in tradition, whose spoils were said to have paid for the Capitoline temple. It had vanished by the 1st century AD; its site is unknown."
+  source: "Pleiades 438841 (Suessa Pometia, unlocated)"
+- id: signia
+  name: Signia
+  kind: town
+  location: { lon: 13.0222, lat: 41.6915, confidence: high }
+  pleiades: "423072"
+  description: "A hill town in the Volscian borderland (modern Segni). Tradition says Tarquinius Superbus founded a colony here; Pleiades dates the Latin colony to about 494 BC."
+  source: "Pleiades 423072 (Signia)"
+- id: circeii
+  name: Circeii
+  kind: town
+  location: { lon: 13.0963, lat: 41.2356, confidence: high }
+  pleiades: "432782"
+  description: "A town on the Monte Circeo promontory on the coast south of Latium, said to have been colonized under Tarquinius Superbus and named in the first treaty with Carthage."
+  source: "Pleiades 432782 (Circeii)"
+- id: antium
+  name: Antium
+  kind: city
+  location: { lon: 12.629, lat: 41.448, confidence: high }
+  pleiades: "422837"
+  description: "A coastal city south of Rome (modern Anzio), named in the first treaty with Carthage as subject to Rome, later a Volscian stronghold."
+  source: "Pleiades 422837 (Antium)"
+- id: tarracina
+  name: Tarracina
+  altNames: [Anxur]
+  kind: city
+  location: { lon: 13.2489, lat: 41.2912, confidence: high }
+  pleiades: "433143"
+  description: "A coastal city at the southern edge of Latium (modern Terracina), the farthest place the first treaty with Carthage lists as subject to Rome."
+  source: "Pleiades 433143 (Tarracina/Anxur)"
+- id: satricum
+  name: Satricum
+  kind: town
+  location: { lon: 12.7499, lat: 41.5149, confidence: high }
+  description: "A Latin town (Borgo Le Ferriere) with a temple of Mater Matuta, where the Lapis Satricanus naming 'the companions of Poplios Valesios' was found in 1977."
+  source: "Pleiades 743823049 (area archeologica di Satricum)"
+
+# ---------- Sabines, Etruria and beyond ----------
+- id: cures
+  name: Cures
+  kind: town
+  location: { lon: 12.6854, lat: 42.1803, confidence: high }
+  pleiades: "413114"
+  description: "The chief town of the Sabines in the Tiber valley north-east of Rome, home of Titus Tatius and of King Numa."
+  source: "Pleiades 413114 (Cures)"
+- id: sabine-country
+  name: Sabine country
+  altNames: [Sabines, Sabini]
+  kind: people
+  location: { lon: 12.8, lat: 42.25, confidence: medium }
+  pleiades: "413291"
+  description: "The hill country of the Sabines, an Italic people north-east of Rome whose language and cults strongly influenced early Rome."
+  source: "Pleiades 413291 (Sabini)"
+- id: etruria
+  name: Etruria
+  kind: region
+  location: { lon: 11.5338, lat: 42.6734, confidence: medium }
+  pleiades: "413122"
+  description: "The land of the Etruscans north of the Tiber, between the Apennines and the sea: rich independent city-states such as Veii, Caere, Tarquinii, Vulci and Clusium."
+  entry: rome-etruscan-influence
+  source: "Pleiades 413122 (Etruria/Tuscia)"
+- id: veii
+  name: Veii
+  kind: city
+  location: { lon: 12.3905, lat: 42.0213, confidence: high }
+  pleiades: "423116"
+  description: "The nearest major Etruscan city, 16 km north-west of Rome across the Tiber, Rome's great rival until its capture in 396 BC."
+  marker: city-veii
+  source: "Pleiades 423116 (Veii)"
+- id: caere
+  name: Caere
+  altNames: [Cisra, Cerveteri]
+  kind: city
+  location: { lon: 12.1078, lat: 42.0025, confidence: high }
+  pleiades: "422859"
+  description: "A wealthy Etruscan city near the coast north-west of Rome, famous for its painted tombs; the Tarquins first fled here, and it was usually Rome's friend."
+  source: "Pleiades 422859 (Caere)"
+- id: tarquinii
+  name: Tarquinii
+  altNames: [Tarchna]
+  kind: city
+  location: { lon: 11.7915, lat: 42.2573, confidence: high }
+  pleiades: "413332"
+  description: "A leading Etruscan city 90 km north-west of Rome, famous for its painted tombs; the Tarquins took their name from it."
+  marker: city-tarquinii
+  source: "Pleiades 413332 (Tarchna/Tarquinii)"
+- id: vulci
+  name: Vulci
+  altNames: [Velch]
+  kind: city
+  location: { lon: 11.6317, lat: 42.4189, confidence: high }
+  pleiades: "413393"
+  description: "An Etruscan city whose François Tomb (c. 340–310 BC) shows the Vibenna brothers, Macstrna and a 'Gnaeus Tarquinius of Rome'."
+  source: "Pleiades 413393 (Vulci)"
+- id: clusium
+  name: Clusium
+  altNames: [Clevsin, Chiusi]
+  kind: city
+  location: { lon: 11.9477, lat: 43.0165, confidence: high }
+  pleiades: "413096"
+  description: "A powerful inland Etruscan city, ruled around 500 BC by Lars Porsenna, who attacked Rome."
+  marker: city-clusium
+  source: "Pleiades 413096 (Clusium)"
+- id: vetulonia
+  name: Vetulonia
+  kind: city
+  location: { lon: 10.9721, lat: 42.8595, confidence: high }
+  pleiades: "403291"
+  description: "An Etruscan city in northern Etruria; its 7th-century BC 'Tomb of the Lictor' held an iron bundle of rods with a double axe, the earliest known fasces."
+  source: "Pleiades 403291 (Vatl/Vetulonia)"
+- id: cumae
+  name: Cumae
+  altNames: [Kyme]
+  kind: city
+  location: { lon: 14.0564, lat: 40.8479, confidence: high }
+  pleiades: "432808"
+  description: "The oldest Greek colony on the Italian mainland, on the coast west of Naples. Its tyrant Aristodemus sheltered the exiled Tarquinius Superbus, who died here in 495 BC."
+  source: "Pleiades 432808 (Cumae/Kyme)"
+- id: corinth
+  name: Corinth
+  altNames: [Korinthos]
+  kind: city
+  lane: greece
+  location: { lon: 22.8786, lat: 37.9056, confidence: high }
+  pleiades: "570182"
+  description: "A wealthy Greek trading city on the Isthmus. Demaratus, father of Tarquinius Priscus, was said to have fled from here to Etruria around 657 BC."
+  source: "Pleiades 570182 (Corinthus/Korinthos)"

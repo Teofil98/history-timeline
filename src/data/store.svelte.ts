@@ -5,6 +5,7 @@ import type {
   EntryFull,
   EntryIndex,
   GlossaryTerm,
+  Place,
   Lane,
   LaneGroup,
   Manifest,
@@ -15,7 +16,7 @@ import type {
   Story,
   VocabItem,
 } from './types';
-import { toAstro, type HistDate } from '../util/years';
+import { dateToT, toAstro, type HistDate } from '../util/years';
 
 export interface ReliefIndex {
   tile: number;
@@ -31,9 +32,7 @@ export interface BasemapIndex {
 export function spanOf(item: { start?: HistDate; end?: HistDate; date?: HistDate }): [number, number] {
   const s = item.start ?? item.date;
   if (!s) return [Number.NaN, Number.NaN];
-  const a = toAstro(s.year);
-  const e = item.end ?? s;
-  return [a, toAstro(e.year) + 1];
+  return [dateToT(s, 'start'), dateToT(item.end ?? s, 'end')];
 }
 
 export function personSpan(p: Person): [number, number] | null {
@@ -84,6 +83,8 @@ class DataStore {
   roles: VocabItem[] = [];
   roleById = new Map<string, VocabItem>();
   glossary = new Map<string, GlossaryTerm>();
+  places: Place[] = [];
+  placeById = new Map<string, Place>();
   relief: ReliefIndex | null = null;
   basemaps: BasemapIndex | null = null;
   laneOfPolygon = new Map<string, string>();
@@ -93,7 +94,7 @@ class DataStore {
 
   async init(): Promise<void> {
     try {
-      const [manifest, lanes, entries, people, refs, fic, markers, stories, keyframes, offices, tags, roles, glossary] =
+      const [manifest, lanes, entries, people, refs, fic, markers, stories, keyframes, offices, tags, roles, glossary, places] =
         await Promise.all([
           loadJson<Manifest>('manifest.json'),
           loadJson<{ groups: LaneGroup[]; lanes: Lane[] }>('lanes.json'),
@@ -108,6 +109,7 @@ class DataStore {
           loadJson<VocabItem[]>('tags.json'),
           loadJson<VocabItem[]>('roles.json'),
           loadJson<GlossaryTerm[]>('glossary.json'),
+          loadJson<Place[]>('places.json').catch(() => [] as Place[]),
         ]);
       this.manifest = manifest;
       this.groups = [...lanes.groups].sort((a, b) => a.order - b.order);
@@ -147,6 +149,8 @@ class DataStore {
       this.roles = roles;
       for (const r of roles) this.roleById.set(r.id, r);
       for (const g of glossary) this.glossary.set(g.id, g);
+      this.places = places;
+      for (const p of places) this.placeById.set(p.id, p);
 
       // Map data indexes (optional: the app works without them).
       const [relief, basemaps, mapping] = await Promise.all([

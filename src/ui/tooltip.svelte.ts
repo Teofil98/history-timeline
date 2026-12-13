@@ -5,6 +5,8 @@
  *    while the cursor is on it, and anchors inside it open nested tooltips.
  *  - A tooltip stays while its anchor or (if locked) the tooltip itself or any child is hovered.
  */
+import { showPlace } from '../state/nav.svelte';
+
 export type TipContent =
   | { kind: 'person'; id: string }
   | { kind: 'entry'; id: string }
@@ -14,6 +16,7 @@ export type TipContent =
   | { kind: 'office'; lane: string; id: string }
   | { kind: 'ref'; id: string }
   | { kind: 'marker'; id: string }
+  | { kind: 'place'; id: string }
   | { kind: 'lane'; id: string }
   | { kind: 'text'; title?: string; body: string };
 
@@ -168,11 +171,12 @@ export function richLinks(
   handlers: { person: (id: string, ev: MouseEvent) => void; entry: (id: string) => void },
 ) {
   let h = handlers;
-  const target = (ev: Event) => (ev.target as Element | null)?.closest?.('[data-person],[data-entry],[data-term]') as HTMLElement | null;
+  const target = (ev: Event) => (ev.target as Element | null)?.closest?.('[data-person],[data-entry],[data-term],[data-place]') as HTMLElement | null;
   const contentOf = (el: HTMLElement): TipContent | null => {
     if (el.dataset.person) return { kind: 'person', id: el.dataset.person };
     if (el.dataset.entry) return { kind: 'entry', id: el.dataset.entry };
     if (el.dataset.term) return { kind: 'term', id: el.dataset.term };
+    if (el.dataset.place) return { kind: 'place', id: el.dataset.place };
     return null;
   };
   let current: HTMLElement | null = null;
@@ -202,6 +206,9 @@ export function richLinks(
       h.entry(el.dataset.entry);
     } else if (el.dataset.term) {
       ev.preventDefault();
+    } else if (el.dataset.place) {
+      ev.preventDefault();
+      showPlace(el.dataset.place);
     }
   };
   node.addEventListener('mouseover', over);

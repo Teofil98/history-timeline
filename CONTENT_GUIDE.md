@@ -18,6 +18,7 @@ After any change, run `npm run validate`. It fails on errors and lists warnings.
 | Non-fiction (books, documentaries, videos) | `content/references/{books,documentaries,videos}/<id>.yaml` | YAML |
 | Fiction (novels, films and TV, games) | `content/fiction/{novels,films,games}/<id>.yaml` | YAML |
 | Map markers | `content/markers/<group>.yaml` | YAML list |
+| Places (gazetteer for place links) | `content/places/<group>.yaml` | YAML list |
 | Stories | `content/stories/<id>.yaml` | YAML |
 | Territory keyframes | `geo/keyframes/<lane>/<year>.geojson` | GeoJSON |
 
@@ -86,7 +87,11 @@ Length targets are in `PLAN.md` §11.3.
 [[p:rome-p-agrippa]]                  → "Agrippa" (the person's displayName)
 [[p:rome-p-scipio-africanus|Scipio]]  → custom text
 [[e:rome-battle-actium|Actium]]       → a link to another entry
+[[l:palatine|Palatine]]               → a place: tooltip, and a click shows it on the map
+[[t:interrex]]                        → a glossary term (tooltip)
 ```
+
+- Link **places** (hills, towns, rivers, regions) on first mention in each section, like people. Each place in `content/places/` has a kind, a location (Pleiades coordinates where possible; leave `location` out if the site is unknown) and a one- or two-sentence description.
 
 - Link **every person on first mention in each section**. `npm run check:people` lists names that look unlinked.
 - When an entry names someone new, add them in the same commit: at least a Tier C card (50–250 words), or a Tier D record with a 1–3 sentence `summary` wherever anything is known about them.

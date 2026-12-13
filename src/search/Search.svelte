@@ -2,9 +2,9 @@
   import Fuse from 'fuse.js';
   import { app } from '../state/app.svelte';
   import { data, personName, personSpan } from '../data/store.svelte';
-  import { openEntry, openPerson } from '../state/nav.svelte';
+  import { openEntry, openPerson, showPlace } from '../state/nav.svelte';
   import { formatRange, personDates, typeLabel } from '../util/format';
-  import { formatDate, toAstro } from '../util/years';
+  import { formatDate } from '../util/years';
   import Icon from '../ui/Icon.svelte';
 
   type Kind = 'entry' | 'person' | 'place' | 'office' | 'tag' | 'term';
@@ -44,6 +44,9 @@
       });
     for (const m of data.markers)
       docs.push({ kind: 'place', id: m.id, lane: m.lane, title: m.title, names: [], sub: `${m.type}${m.date ? ` · ${formatDate(m.date)}` : ''}` });
+    for (const p of data.places)
+      if (p.location)
+        docs.push({ kind: 'place', id: `gaz:${p.id}`, lane: p.lane, title: p.name, names: p.altNames ?? [], sub: `${p.kind} · ${p.description.replace(/\[\[\w:[^|\]]+\|?([^\]]*)\]\]/g, '$1').slice(0, 90)}` });
     for (const [lane, offices] of data.offices)
       for (const o of offices) docs.push({ kind: 'office', id: `${lane}/${o.id}`, lane, title: o.name, names: [], sub: data.laneById.get(lane)?.name ?? '' });
     for (const t of data.tags) docs.push({ kind: 'tag', id: t.id, title: t.label, names: [t.id], sub: t.description });
@@ -87,10 +90,14 @@
         break;
       }
       case 'place': {
+        if (d.id.startsWith('gaz:')) {
+          showPlace(d.id.slice(4));
+          break;
+        }
         const m = data.markerById.get(d.id);
         if (!m) break;
         const s = m.date ?? m.start ?? m.waypoints?.find((w) => w.date)?.date;
-        if (s) app.setT(toAstro(s.year) + 0.5);
+        if (s) app.setDate(s);
         const c = m.location ? ([m.location.lon, m.location.lat] as [number, number]) : m.waypoints?.[0]?.coord;
         if (c) app.requestFlyTo(c, 10);
         if (m.entry && data.entryById.get(m.entry)?.type !== 'overview') openEntry(m.entry);

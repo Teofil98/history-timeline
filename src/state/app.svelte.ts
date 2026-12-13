@@ -2,7 +2,7 @@
  * Central app state (Svelte 5 runes). Time is kept as a continuous astronomical value `t`
  * (see util/years.ts) so playback and scrubbing are smooth; `year` is the historical year.
  */
-import { fromAstro, toAstro, type HistYear } from '../util/years';
+import { datePoint, fromAstro, toAstro, type HistDate, type HistYear } from '../util/years';
 import { clampT, T_MAX, T_MIN } from '../timeline/scale';
 
 export type Mode = 'explore' | 'story';
@@ -85,6 +85,8 @@ const saved = load();
 class AppState {
   /** Continuous astronomical time. */
   t = $state(toAstro(-753) + 0.5);
+  /** The dated event the time was last set to (shows as "21 April 753 BC"); cleared when time moves. */
+  anchor = $state<HistDate | null>(null);
   playing = $state(false);
   speed = $state(saved.speed);
 
@@ -143,17 +145,26 @@ class AppState {
 
   /** Map fly-to requests; the map watches this. */
   flyTo = $state<{ center: [number, number]; zoom: number; seq: number } | null>(null);
+  /** A place shown on the map with a pin (from a place link); cleared by clicking the map. */
+  placePin = $state<string | null>(null);
 
   get year(): HistYear {
     return fromAstro(this.t);
   }
 
   setYear(y: HistYear): void {
-    this.t = clampT(toAstro(y) + 0.5);
+    this.setT(toAstro(y) + 0.5);
   }
 
   setT(t: number): void {
     this.t = clampT(t);
+    this.anchor = null;
+  }
+
+  /** Jump to a date; a date with a month (and day) is kept as the anchor for the date readout. */
+  setDate(d: HistDate): void {
+    this.t = clampT(datePoint(d));
+    this.anchor = d.month !== undefined ? { year: d.year, month: d.month, day: d.day } : null;
   }
 
   stepYears(n: number): void {

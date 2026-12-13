@@ -8,6 +8,7 @@ import type {
   CatalogItem,
   EntryFM,
   GlossaryTerm,
+  Place,
   LanesFile,
   Marker,
   OfficesFile,
@@ -47,6 +48,8 @@ export interface Corpus {
   references: Loaded<CatalogItem>[];
   fiction: Loaded<CatalogItem>[];
   markers: Loaded<Marker>[];
+  placeFiles: Loaded<Place[]>[];
+  places: Loaded<Place>[];
   markerFiles: Loaded<Marker[]>[];
   stories: Loaded<Story>[];
   keyframes: Keyframe[];
@@ -118,6 +121,8 @@ export function loadCorpus(contentDir = CONTENT, geoDir = GEO): Corpus {
     references: [],
     fiction: [],
     markers: [],
+    placeFiles: [],
+    places: [],
     markerFiles: [],
     stories: [],
     keyframes: [],
@@ -160,6 +165,14 @@ export function loadCorpus(contentDir = CONTENT, geoDir = GEO): Corpus {
     corpus.markerFiles.push(mf);
     if (Array.isArray(mf.data))
       mf.data.forEach((m, i) => corpus.markers.push({ file: `${mf.file}#${i}`, data: m }));
+  }
+
+  for (const f of walk(path.join(contentDir, 'places'), isYaml)) {
+    const pf = readYaml<Place[]>(f, issues);
+    if (!pf) continue;
+    corpus.placeFiles.push(pf);
+    if (Array.isArray(pf.data))
+      pf.data.forEach((p, i) => corpus.places.push({ file: `${pf.file}#${i}`, data: p }));
   }
 
   for (const f of walk(path.join(contentDir, 'stories'), isYaml))

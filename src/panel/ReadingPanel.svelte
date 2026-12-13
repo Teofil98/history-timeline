@@ -458,6 +458,10 @@
     color: #2f4f7a;
     border-bottom-color: rgba(47, 79, 122, 0.45);
   }
+  .body :global(a.place-link) {
+    color: #3d5a2a;
+    border-bottom: 1px dashed rgba(61, 90, 42, 0.55);
+  }
   .body :global(a.term-link) {
     color: inherit;
     font-style: italic;

@@ -33,6 +33,15 @@
     variant = 'default',
   }: Props = $props();
 
+  let innerH = $state(typeof window === 'undefined' ? 900 : window.innerHeight);
+  /** Keep the window inside the viewport: limit its height to the space below its top edge, and
+   * lift it if that space is too small, so the end of a long window can always be scrolled to. */
+  const MIN_VISIBLE = 320;
+  $effect(() => {
+    if (innerH - y - 10 < MIN_VISIBLE && y > 60) y = Math.max(60, innerH - 10 - MIN_VISIBLE);
+  });
+  const fitHeight = $derived(`min(${maxHeight}, ${Math.max(160, innerH - y - 10)}px)`);
+
   let dragging = false;
   let ox = 0;
   let oy = 0;
@@ -55,9 +64,11 @@
   }
 </script>
 
+<svelte:window bind:innerHeight={innerH} />
+
 <div
   class="window frame {variant}"
-  style="left:{x}px; top:{y}px; width:{width}px; z-index:{z}; --max-h:{maxHeight}"
+  style="left:{x}px; top:{y}px; width:{width}px; z-index:{z}; --max-h:{fitHeight}"
   aria-label={label ?? title}
   role="dialog"
   tabindex="-1"
@@ -124,6 +135,8 @@
   .body {
     overflow: auto;
     min-height: 0;
+    /* Scrolling past the end must not scroll the panel or page underneath. */
+    overscroll-behavior: contain;
   }
   .event .titlebar {
     background: linear-gradient(180deg, rgba(160, 120, 50, 0.55), rgba(70, 50, 25, 0.35));

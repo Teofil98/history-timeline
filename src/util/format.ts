@@ -6,8 +6,9 @@ import type { Person } from '../data/types';
 export function formatRange(start?: HistDate, end?: HistDate): string {
   if (!start) return '';
   const traditional = start.dating === 'traditional' || end?.dating === 'traditional';
-  const suffix = traditional ? ' (traditional dates)' : '';
-  if (!end || (end.year === start.year && !end.month && !start.month)) {
+  const same = !!end && end.year === start.year && end.month === start.month && end.day === start.day;
+  const suffix = traditional ? (!end || same ? ' (traditional date)' : ' (traditional dates)') : '';
+  if (!end || same) {
     return `${formatDate({ ...start, dating: undefined })}${suffix}`;
   }
   if (start.display || end.display || start.month || end.month) {

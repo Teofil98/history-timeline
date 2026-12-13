@@ -2,7 +2,7 @@
 import { app } from './app.svelte';
 import { data, personSpan, spanOf } from '../data/store.svelte';
 import { tToU } from '../timeline/scale';
-import { toAstro } from '../util/years';
+import { datePoint, toAstro } from '../util/years';
 import type { Crossover } from '../data/types';
 
 /**
@@ -14,7 +14,7 @@ export function openEntry(id: string, opts: { fly?: boolean; section?: string } 
   if (!e) return;
   app.openEntry(id, { section: opts.section });
   const [a, b] = spanOf(e);
-  if (!(app.t >= a && app.t < b)) app.setT(a + 0.5);
+  if (!(app.t >= a && app.t < b)) app.setDate(e.start);
   if (opts.fly && e.mapView) app.requestFlyTo(e.mapView.center, e.mapView.zoom);
 }
 
@@ -61,6 +61,17 @@ export function showPersonOnMap(id: string): void {
   }
 }
 
+/** Default map zoom when showing a place, by kind (64 is the maximum). */
+const PLACE_ZOOM: Record<string, number> = { hill: 64, building: 64, district: 64, site: 48, island: 64, town: 36, city: 30, lake: 30, mountain: 30, road: 16, river: 12, region: 8, people: 8 };
+
+/** Fly the map to a place and pin it. */
+export function showPlace(id: string): void {
+  const p = data.placeById.get(id);
+  if (!p?.location) return;
+  app.placePin = id;
+  app.requestFlyTo([p.location.lon, p.location.lat], p.zoom ?? PLACE_ZOOM[p.kind] ?? 24);
+}
+
 // ---------- Story mode ----------
 
 export function chapterYear(storyId: string, index: number): number | null {
@@ -72,6 +83,15 @@ export function chapterYear(storyId: string, index: number): number | null {
   return e?.start.year ?? null;
 }
 
+/** The instant a chapter happens: its own year, else its entry's start date (day precision if known). */
+export function chapterT(storyId: string, index: number): number | null {
+  const ch = data.storyById.get(storyId)?.chapters[index];
+  if (!ch) return null;
+  if (ch.year !== undefined) return toAstro(ch.year) + 0.5;
+  const e = data.entryById.get(ch.entry);
+  return e ? datePoint(e.start) : null;
+}
+
 export function goToChapter(storyId: string, index: number, opts: { showEvent?: boolean } = {}): void {
   const s = data.storyById.get(storyId);
   if (!s || !s.chapters.length) return;
@@ -80,9 +100,9 @@ export function goToChapter(storyId: string, index: number, opts: { showEvent?: 
   app.mode = 'story';
   app.storyId = storyId;
   app.chapter = i;
-  const y = chapterYear(storyId, i);
-  if (y !== null) app.setT(toAstro(y) + 0.5);
   const e = data.entryById.get(ch.entry);
+  if (ch.year !== undefined) app.setYear(ch.year);
+  else if (e) app.setDate(e.start);
   if (e) {
     app.openEntry(e.id);
     if (e.mapView) app.requestFlyTo(e.mapView.center, e.mapView.zoom);
@@ -186,9 +206,10 @@ export function jumpToEvent(dir: 1 | -1): void {
   const lane = cur?.lane ?? 'rome';
   const starts = (data.entriesByLane.get(lane) ?? [])
     .filter((e) => ['battle', 'siege', 'event', 'war', 'ruler'].includes(e.type))
-    .map((e) => toAstro(e.start.year) + 0.5)
-    .sort((a, b) => a - b);
+    .map((e) => ({ t: datePoint(e.start), d: e.start }))
+    .sort((a, b) => a.t - b.t);
   const t = app.t;
-  const target = dir > 0 ? starts.find((s) => s > t + 0.5) : [...starts].reverse().find((s) => s < t - 0.5);
-  if (target !== undefined) app.setT(target);
+  const eps = 0.5 / 365;
+  const target = dir > 0 ? starts.find((s) => s.t > t + eps) : [...starts].reverse().find((s) => s.t < t - eps);
+  if (target) app.setDate(target.d);
 }

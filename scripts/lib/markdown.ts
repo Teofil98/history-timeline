@@ -7,10 +7,11 @@ import type { MarkdownIt as MarkdownItInstance, StateInline } from 'markdown-it'
  *   [[p:person-id|Scipio]]     person, custom text
  *   [[e:entry-id]] / [[e:entry-id|text]]   another entry
  *   [[t:term-id]] / [[t:term-id|text]]     a glossary term (content/glossary.yaml), shown as a tooltip
+ *   [[l:place-id]] / [[l:place-id|text]]   a place (content/places/*.yaml): tooltip, click shows it on the map
  */
-export const LINK_RE = /\[\[(p|e|t):([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]\n]+))?\]\]/g;
+export const LINK_RE = /\[\[(p|e|t|l):([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]\n]+))?\]\]/g;
 
-export type LinkKind = 'p' | 'e' | 't';
+export type LinkKind = 'p' | 'e' | 't' | 'l';
 
 export interface LinkRef {
   kind: LinkKind;
@@ -35,13 +36,13 @@ export function createRenderer(resolve: NameResolver): MarkdownItInstance {
   md.inline.ruler.before('link', 'wiki_link', (state: StateInline, silent: boolean) => {
     const src = state.src.slice(state.pos);
     if (!src.startsWith('[[')) return false;
-    const m = /^\[\[(p|e|t):([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]\n]+))?\]\]/.exec(src);
+    const m = /^\[\[(p|e|t|l):([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]\n]+))?\]\]/.exec(src);
     if (!m) return false;
     if (!silent) {
       const kind = m[1] as LinkKind;
       const id = m[2]!;
       const text = m[3] ?? resolve(kind, id) ?? id;
-      const attr = ({ p: ['person', 'person-link'], e: ['entry', 'entry-link'], t: ['term', 'term-link'] } as const)[kind];
+      const attr = ({ p: ['person', 'person-link'], e: ['entry', 'entry-link'], t: ['term', 'term-link'], l: ['place', 'place-link'] } as const)[kind];
       const open = state.push('link_open', 'a', 1);
       open.attrSet('href', `#${attr[0]}=${id}`);
       open.attrSet('class', attr[1]);

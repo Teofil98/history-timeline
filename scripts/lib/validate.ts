@@ -132,6 +132,7 @@ export function validateCorpus(
   for (const r of corpus.references) check('reference', r.file, r.data);
   for (const f of corpus.fiction) check('fiction', f.file, f.data);
   for (const mf of corpus.markerFiles) check('markers', mf.file, mf.data);
+  for (const pf of corpus.placeFiles) check('places', pf.file, pf.data);
   for (const s of corpus.stories) check('story', s.file, s.data);
   for (const k of corpus.keyframes) check('keyframe', k.file, k.data);
 
@@ -169,6 +170,7 @@ export function validateCorpus(
   const references = registry(corpus.references, 'reference');
   const fiction = registry(corpus.fiction, 'fiction');
   const markers = registry(corpus.markers, 'marker');
+  const places = registry(corpus.places, 'place');
   registry(corpus.stories, 'story');
   // References and fiction share one namespace so an id can never be ambiguous.
   for (const [id, f] of fiction)
@@ -253,6 +255,10 @@ export function validateCorpus(
         err(file, `[[p:${link.id}]] does not resolve to a person`);
       if (link.kind === 'e' && !entries.has(link.id))
         err(file, `[[e:${link.id}]] does not resolve to an entry`);
+      if (link.kind === 't' && !terms.has(link.id))
+        err(file, `[[t:${link.id}]] does not resolve to a glossary term`);
+      if (link.kind === 'l' && !places.has(link.id))
+        err(file, `[[l:${link.id}]] does not resolve to a place`);
     }
   };
 
@@ -493,10 +499,20 @@ export function validateCorpus(
     }
   }
 
+  // ---------- places ----------
+  for (const [, pl] of places) {
+    const d = pl.data;
+    if (d.lane && !lanes.has(d.lane)) err(pl.file, `Unknown lane "${d.lane}"`);
+    if (d.marker && !markers.has(d.marker)) err(pl.file, `marker "${d.marker}" not found`);
+    if (d.entry && !entries.has(d.entry)) err(pl.file, `entry "${d.entry}" not found`);
+    checkBodyText(pl.file, d.description, 'full');
+  }
+
   // ---------- glossary ----------
   for (const g of corpus.glossary?.data ?? []) {
     if (g.entry && !entries.has(g.entry)) err(corpus.glossary!.file, `"${g.id}": entry "${g.entry}" not found`);
     if (PLACEHOLDER_RE.test(g.definition ?? '')) err(corpus.glossary!.file, `"${g.id}": placeholder text`);
+    else checkBodyText(`${corpus.glossary!.file} (${g.id})`, g.definition, 'full');
   }
 
   // ---------- snapshot-border lane mapping ----------

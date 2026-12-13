@@ -124,6 +124,7 @@
     void app.filters.markerWindow;
     void app.filters.tags.length;
     void app.mode;
+    void app.placePin;
     overlayDirty = true;
   });
 
@@ -256,11 +257,18 @@
     const vb = viewBox();
     ctx.save();
     ctx.filter = RELIEF_FILTER[app.mapMode];
+    // Detail levels cover only some regions: load a coarser tile wherever the finer level has a gap.
+    const availability = new Map(relief.levels.map((lv) => [lv.level, new Set(lv.tiles)]));
+    const coveredBelow = (level: number, c: number, r: number): boolean => {
+      const finer = availability.get(level + 1);
+      if (!finer || level >= target) return false;
+      return [0, 1].every((dy) => [0, 1].every((dx) => finer.has(`${2 * c + dx}_${2 * r + dy}`)));
+    };
     for (const lv of relief.levels) {
       if (lv.level > target) break;
       const unit = WORLD_W / lv.width; // world units per tile pixel
       const span = relief.tile * unit;
-      const available = new Set(lv.tiles);
+      const available = availability.get(lv.level)!;
       const c0 = Math.max(0, Math.floor(vb.x0 / span));
       const c1 = Math.min(lv.cols - 1, Math.floor(vb.x1 / span));
       const r0 = Math.max(0, Math.floor(vb.y0 / span));
@@ -273,7 +281,7 @@
           const img = tiles.get(key);
           if (img instanceof HTMLImageElement) {
             ctx.drawImage(img, c * span, r * span, span + unit * 0.5, span + unit * 0.5);
-          } else if (!img && (lv.level === target || lv.level === 0)) {
+          } else if (!img && (lv.level === target || lv.level === 0 || !coveredBelow(lv.level, c, r))) {
             const im = new Image();
             tiles.set(key, 'loading');
             im.onload = () => {
@@ -685,6 +693,43 @@
       }
       ctx.globalAlpha = 1;
     });
+    // A place shown from a text link: pulsing pin with its name.
+    const pin = app.placePin ? data.placeById.get(app.placePin) : null;
+    if (pin?.location) {
+      const p = projection([pin.location.lon, pin.location.lat]);
+      if (p) {
+        const x = transform.x + p[0] * k;
+        const y = transform.y + p[1] * k;
+        const pulse = (now / 1200) % 1;
+        ctx.beginPath();
+        ctx.arc(x, y, 8 + pulse * 22, 0, Math.PI * 2);
+        ctx.strokeStyle = `rgba(255, 216, 119, ${0.9 * (1 - pulse)})`;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.arc(x, y - 22, 9, Math.PI * 0.72, Math.PI * 0.28);
+        ctx.closePath();
+        ctx.fillStyle = '#c0392b';
+        ctx.fill();
+        ctx.lineWidth = 1.5;
+        ctx.strokeStyle = '#2a120c';
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.arc(x, y - 22, 3.2, 0, Math.PI * 2);
+        ctx.fillStyle = '#f6ead0';
+        ctx.fill();
+        ctx.font = '600 14px "EB Garamond", serif';
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'middle';
+        ctx.lineWidth = 3.5;
+        ctx.strokeStyle = 'rgba(20,16,12,0.9)';
+        ctx.strokeText(pin.name, x + 13, y - 24);
+        ctx.fillStyle = '#ffe9b0';
+        ctx.fillText(pin.name, x + 13, y - 24);
+        animating = true;
+      }
+    }
     if (!animating) overlayDirty = false;
     return animating;
   }
@@ -747,6 +792,7 @@
   }
 
   function onClick(ev: MouseEvent) {
+    app.placePin = null;
     const r = overlayCanvas.getBoundingClientRect();
     const h = hitTest(ev.clientX - r.left, ev.clientY - r.top);
     if (h.marker) {

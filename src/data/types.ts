@@ -239,6 +239,23 @@ export interface Office {
   completenessNote?: string;
 }
 
+export interface Place {
+  id: string;
+  name: string;
+  altNames?: string[];
+  kind: string;
+  lane?: string;
+  location?: { lon: number; lat: number; confidence: string };
+  zoom?: number;
+  pleiades?: string;
+  description: string;
+  /** Description rendered to HTML by the build. */
+  html?: string;
+  marker?: string;
+  entry?: string;
+  source: string;
+}
+
 export interface GlossaryTerm {
   id: string;
   term: string;

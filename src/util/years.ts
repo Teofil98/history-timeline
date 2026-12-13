@@ -109,6 +109,57 @@ export function formatYear(y: HistYear, opts: FormatYearOptions = {}): string {
 }
 
 /** "16 January 27 BC", "c. 8 August AD 117", "753 BC (traditional date)". `display` wins if set. */
+// ---------- dates within a year ----------
+// Positions inside a year use a plain 365-day year (no leap days, no calendar reforms): precise
+// enough to place and order events on a timeline, not a calendar converter.
+
+const MONTH_DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+const MONTH_START = MONTH_DAYS.reduce<number[]>((acc, _d, i) => [...acc, i ? acc[i - 1]! + MONTH_DAYS[i - 1]! : 0], []);
+
+/** Fraction of the year at the start of the given month and day (0 for January 1 or no month). */
+export function yearFraction(month?: number, day?: number): number {
+  if (!month) return 0;
+  return (MONTH_START[month - 1]! + (day ? Math.min(day, MONTH_DAYS[month - 1]!) - 1 : 0)) / 365;
+}
+
+/**
+ * Continuous astronomical time of a date. `start` is the first instant the date covers, `end` the
+ * instant after it ends: a bare year covers the whole year, a month the whole month, a day one day.
+ */
+export function dateToT(d: HistDate, edge: 'start' | 'end' = 'start'): number {
+  const a = toAstro(d.year);
+  if (edge === 'start') return a + yearFraction(d.month, d.day);
+  if (d.month === undefined) return a + 1;
+  if (d.day === undefined) return a + (d.month === 12 ? 1 : MONTH_START[d.month]! / 365);
+  return a + yearFraction(d.month, d.day) + 1 / 365;
+}
+
+/** A representative instant for a date: the middle of its day, or the middle of the year if only the year is known. */
+export function datePoint(d: HistDate): number {
+  return d.month === undefined ? toAstro(d.year) + 0.5 : dateToT(d) + (d.day === undefined ? 14 : 0.5) / 365;
+}
+
+/** Calendar parts of a continuous time. */
+export function tToDate(t: number): { year: HistYear; month: number; day: number } {
+  const a = Math.floor(t);
+  const doy = Math.min(364, Math.max(0, Math.floor((t - a) * 365)));
+  let m = 11;
+  while (MONTH_START[m]! > doy) m--;
+  return { year: fromAstro(a), month: m + 1, day: doy - MONTH_START[m]! + 1 };
+}
+
+/** Short month name, e.g. "Apr". */
+export function monthShort(month: number): string {
+  return (MONTHS[month - 1] ?? '').slice(0, 3);
+}
+
+/** "753 BC", "April 753 BC" or "21 April 753 BC", depending on precision. */
+export function formatT(t: number, precision: 'year' | 'month' | 'day' = 'year'): string {
+  const d = tToDate(t);
+  if (precision === 'year') return formatYear(d.year);
+  return formatDate({ year: d.year, month: d.month, day: precision === 'day' ? d.day : undefined });
+}
+
 export function formatDate(d: HistDate): string {
   if (d.display) return d.display;
   let out = formatYear(d.year);

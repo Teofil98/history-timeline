@@ -57,6 +57,8 @@ This project is licensed under the **GNU General Public License v3.0**; see [`LI
 
 - **Snapshot borders:** [historical-basemaps](https://github.com/aourednik/historical-basemaps) by André Ourednik and contributors, GPL-3.0.
 - **Base map:** [Natural Earth](https://www.naturalearthdata.com/), public domain.
+- **Detailed hill shading** (zoomed-in relief over the Mediterranean): elevation from [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) (SRTM, GMTED2010, ETOPO1, EU-DEM and others). EU-DEM: "Produced using Copernicus data and information funded by the European Union - EU-DEM layers". Full list in [`geo/README.md`](geo/README.md).
+- **Place coordinates:** [Pleiades](https://pleiades.stoa.org/) gazetteer, CC BY 3.0.
 - **Place coordinates:** [Pleiades](https://pleiades.stoa.org/), CC BY.
 - **Fonts:** [Cinzel](https://fonts.google.com/specimen/Cinzel) and [EB Garamond](https://fonts.google.com/specimen/EB+Garamond), SIL Open Font License.
 - **Portraits** (from Drop 1) are public domain, CC0, CC BY or CC BY-SA, each credited individually. CC BY-SA images keep their own license.

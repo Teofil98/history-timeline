@@ -35,7 +35,7 @@ export function applyHash(hash: string): void {
       const y = Number(p.year);
       if (Number.isInteger(y) && y !== 0) app.setT(toAstro(y) + 0.5);
     } else if (p.entry && data.entryById.has(p.entry) && !p.story) {
-      app.setYear(data.entryById.get(p.entry)!.start.year);
+      app.setDate(data.entryById.get(p.entry)!.start);
     }
     if (p.person && data.personById.has(p.person)) app.openPerson(p.person);
   } finally {

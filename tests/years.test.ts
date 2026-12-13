@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import {
   addYears,
+  dateToT,
+  datePoint,
+  tToDate,
+  formatT,
   compareYears,
   formatDate,
   formatSpan,
@@ -165,5 +169,27 @@ describe('parseYear', () => {
     expect(parseYear('-44 BC').ok).toBe(false);
     expect(parseYear('12.5').ok).toBe(false);
     expect(parseYear('AD -5').ok).toBe(false);
+  });
+});
+
+describe('dates within a year', () => {
+  it('places month and day inside the astronomical year', () => {
+    expect(dateToT({ year: -753 })).toBe(-752);
+    expect(dateToT({ year: -753, month: 1, day: 1 })).toBe(-752);
+    expect(dateToT({ year: -753, month: 4, day: 21 })).toBeCloseTo(-752 + 110 / 365, 10);
+    expect(dateToT({ year: 14, month: 12 }, 'end')).toBe(15);
+    expect(dateToT({ year: -509 }, 'end')).toBe(-507);
+    expect(dateToT({ year: -44, month: 3, day: 15 }, 'end') - dateToT({ year: -44, month: 3, day: 15 })).toBeCloseTo(1 / 365, 10);
+  });
+  it('round-trips through tToDate', () => {
+    for (const d of [{ year: -753, month: 4, day: 21 }, { year: 1939, month: 9, day: 1 }, { year: -44, month: 12, day: 31 }, { year: 1, month: 1, day: 1 }]) {
+      expect(tToDate(datePoint(d))).toEqual(d);
+    }
+  });
+  it('formats by precision', () => {
+    const t = datePoint({ year: -753, month: 4, day: 21 });
+    expect(formatT(t)).toBe('753 BC');
+    expect(formatT(t, 'month')).toBe('April 753 BC');
+    expect(formatT(t, 'day')).toBe('21 April 753 BC');
   });
 });

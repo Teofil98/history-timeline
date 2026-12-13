@@ -57,15 +57,15 @@ Lucretia is the Roman noblewoman whose rape and suicide in 509 BC, according to 
 
 ## Life and career
 
-Lucretia was the daughter of [[p:rome-p-spurius-lucretius|Spurius Lucretius Tricipitinus]], a leading Roman, and the wife of [[p:rome-p-tarquinius-collatinus|Lucius Tarquinius Collatinus]], a cousin of the king who lived at Collatia, a small town about 15 km east of Rome. The sources describe her only through the events of 509 BC.
+Lucretia was the daughter of [[p:rome-p-spurius-lucretius|Spurius Lucretius Tricipitinus]], a leading Roman, and the wife of [[p:rome-p-tarquinius-collatinus|Lucius Tarquinius Collatinus]], a cousin of the king who lived at [[l:collatia|Collatia]], a small town about 15 km east of Rome. The sources describe her only through the events of 509 BC.
 
-During the siege of Ardea, the princes and Collatinus argued over whose wife was the most virtuous and rode to Rome at night to see. The king's daughters-in-law were found at a banquet; Lucretia was found late at night at home in Collatia, spinning wool among her maids. Collatinus won the contest. In [[p:rome-p-livy|Livy]]'s telling, [[p:rome-p-sextus-tarquinius|Sextus Tarquinius]] was seized by desire at that moment, "by her beauty and her proven chastity".
+During the siege of [[l:ardea|Ardea]], the princes and Collatinus argued over whose wife was the most virtuous and rode to Rome at night to see. The king's daughters-in-law were found at a banquet; Lucretia was found late at night at home in Collatia, spinning wool among her maids. Collatinus won the contest. In [[p:rome-p-livy|Livy]]'s telling, [[p:rome-p-sextus-tarquinius|Sextus Tarquinius]] was seized by desire at that moment, "by her beauty and her proven chastity".
 
 ## Role in events
 
-A few days later Sextus returned to Collatia without Collatinus and was received as a kinsman. At night he entered her room with a drawn sword. When she refused him under the threat of death, he threatened to kill her and a slave and to leave the slave's naked body next to hers, so that she would be remembered as an adulteress killed in the act. Under this threat she submitted.
+A few days later Sextus returned to [[l:collatia|Collatia]] without Collatinus and was received as a kinsman. At night he entered her room with a drawn sword. When she refused him under the threat of death, he threatened to kill her and a slave and to leave the slave's naked body next to hers, so that she would be remembered as an adulteress killed in the act. Under this threat she submitted.
 
-The next day she sent messengers to her father in Rome and her husband at Ardea, asking each to come with a trusted friend. [[p:rome-p-spurius-lucretius|Spurius Lucretius]] came with [[p:rome-p-publicola|Publius Valerius]], Collatinus with Brutus. She told them that her body had been violated but her mind was innocent, and asked them to swear to punish the guilty man. They swore and tried to console her, saying that the mind sins, not the body. She answered that although she absolved herself of guilt, she would not free herself from punishment: "No unchaste woman shall ever live by the example of Lucretia." She stabbed herself in the heart.
+The next day she sent messengers to her father in Rome and her husband at [[l:ardea|Ardea]], asking each to come with a trusted friend. [[p:rome-p-spurius-lucretius|Spurius Lucretius]] came with [[p:rome-p-publicola|Publius Valerius]], Collatinus with Brutus. She told them that her body had been violated but her mind was innocent, and asked them to swear to punish the guilty man. They swore and tried to console her, saying that the mind sins, not the body. She answered that although she absolved herself of guilt, she would not free herself from punishment: "No unchaste woman shall ever live by the example of Lucretia." She stabbed herself in the heart.
 
 Brutus drew the knife from her body and swore the oath to drive out the Tarquins. Her body was carried to the forum of Collatia and then to Rome, where the sight of it and Brutus' speech moved the people to expel the king (see [[e:rome-fall-of-the-monarchy|The fall of the monarchy]]).
 
@@ -75,7 +75,7 @@ None. Women held no public office in Rome.
 
 ## Death
 
-Lucretia died by her own hand at Collatia in 509 BC (traditional date), immediately after revealing the crime.
+Lucretia died by her own hand at [[l:collatia|Collatia]] in 509 BC (traditional date), immediately after revealing the crime.
 
 ## Legacy
 

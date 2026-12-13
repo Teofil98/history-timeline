@@ -3,7 +3,7 @@
   import { tooltips, richLinks, LOCK_MS, type Tip } from './tooltip.svelte';
   import { data, personName } from '../data/store.svelte';
   import { app } from '../state/app.svelte';
-  import { openEntry, openPerson } from '../state/nav.svelte';
+  import { openEntry, openPerson, showPlace } from '../state/nav.svelte';
   import { formatRange, personDates, typeLabel, COMPLETENESS_LABEL } from '../util/format';
   import { formatDate } from '../util/years';
   import Portrait from '../people/Portrait.svelte';
@@ -115,6 +115,20 @@
         {#if m.sides}<div class="small">{m.sides.join(' vs. ')}</div>{/if}
         {#if m.outcome}<div class="small">{m.outcome}</div>{/if}
       {/if}
+    {:else if t.content.kind === 'place'}
+      {@const pl = data.placeById.get(t.content.id)}
+      {#if pl}
+        <div class="kicker">{pl.kind}{#if pl.location?.confidence === 'low'} · location uncertain{:else if !pl.location} · location unknown{/if}</div>
+        <div class="name">{pl.name}</div>
+        {#if pl.altNames?.length}<div class="dim small">{pl.altNames.join(' · ')}</div>{/if}
+        <p class="small">
+          <!-- eslint-disable-next-line svelte/no-at-html-tags -- sanitized by safeHtml (DOMPurify) -->
+          {@html safeHtml(pl.html ?? pl.description)}
+        </p>
+        {#if pl.location}
+          {#if t.locked}<button class="maplink" onclick={() => showPlace(pl.id)}>Show on the map</button>{:else}<div class="dim small hint">Click to show on the map</div>{/if}
+        {/if}
+      {/if}
     {:else if t.content.kind === 'lane'}
       {@const lane = data.laneById.get(t.content.id)}
       {#if lane}
@@ -201,6 +215,20 @@
     border: 1px dashed var(--text-dim);
     color: var(--text-dim);
     border-radius: 2px;
+  }
+  .hint {
+    margin-top: 0.3rem;
+    font-style: italic;
+  }
+  .maplink {
+    margin-top: 0.4rem;
+    font: inherit;
+    font-size: 0.82rem;
+    background: rgba(201, 166, 90, 0.2);
+    border: 1px solid var(--frame-border);
+    color: var(--text);
+    padding: 0.1rem 0.5rem;
+    cursor: pointer;
   }
   .tooltip :global(a) {
     color: var(--link);
