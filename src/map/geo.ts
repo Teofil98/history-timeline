@@ -112,11 +112,38 @@ export function toMapFeature(f: Feature<Geometry>, key: string, props: Partial<M
 
 // ---------- base layers ----------
 
+export interface River {
+  path: Path2D;
+  /** Natural Earth scalerank: 1 = the largest rivers, 8 = small ones. */
+  rank: number;
+  name: string;
+  /** Natural Earth's suggested web-map zoom for the label. */
+  minLabel: number;
+  /** The course in world coordinates, one array per part. */
+  lines: [number, number][][];
+  box: Box;
+}
+export interface Range {
+  name: string;
+  rank: number;
+  minLabel: number;
+  label: LabelGeom;
+}
+export interface Peak {
+  name: string;
+  elevation: number;
+  rank: number;
+  minZoom: number;
+  x: number;
+  y: number;
+}
 export interface BaseLayers {
   land: Path2D;
   landDetail: Path2D | null;
   lakes: Path2D;
-  rivers: { path: Path2D; rank: number }[];
+  rivers: River[];
+  ranges: Range[];
+  peaks: Peak[];
 }
 
 let basePromise: Promise<BaseLayers> | null = null;
@@ -128,21 +155,52 @@ function topoFeatures(topo: Topology): FeatureCollection {
 
 export function loadBase(): Promise<BaseLayers> {
   basePromise ??= (async () => {
-    const [land, lakes, rivers, land10] = await Promise.all([
+    const [land, lakes, rivers, land10, ranges, peaks] = await Promise.all([
       loadJson<Topology>('geo/base/land-50m.topo.json'),
       loadJson<Topology>('geo/base/lakes-50m.topo.json'),
-      loadJson<Topology>('geo/base/rivers-50m.topo.json'),
+      loadJson<Topology>('geo/base/rivers-10m.topo.json').catch(() => loadJson<Topology>('geo/base/rivers-50m.topo.json')),
       loadJson<Topology>('geo/base/land-10m.topo.json').catch(() => null),
+      loadJson<Topology>('geo/base/ranges-10m.topo.json').catch(() => null),
+      loadJson<Topology>('geo/base/peaks-10m.topo.json').catch(() => null),
     ]);
-    const riverFeatures = topoFeatures(rivers).features;
+    type Props = { name?: string; scalerank?: number; min_label?: number; min_zoom?: number; elevation?: number } | null;
+    const riverList: River[] = [];
+    for (const f of topoFeatures(rivers).features) {
+      const pr = f.properties as Props;
+      const g = f.geometry;
+      const parts = g?.type === 'LineString' ? [g.coordinates] : g?.type === 'MultiLineString' ? g.coordinates : [];
+      const lines = parts.map(projectRing).filter((l) => l.length > 1);
+      if (!lines.length) continue;
+      riverList.push({
+        path: new Path2D(pathString(f) ?? ''),
+        rank: Number(pr?.scalerank ?? 5),
+        name: pr?.name ?? '',
+        minLabel: Number(pr?.min_label ?? 6),
+        lines,
+        box: boxOf(lines),
+      });
+    }
+    const rangeList: Range[] = [];
+    for (const [i, f] of (ranges ? topoFeatures(ranges).features : []).entries()) {
+      const pr = f.properties as Props;
+      const mf = pr?.name ? toMapFeature(f as Feature<Geometry>, `range-${i}`, { name: pr.name }) : null;
+      const label = mf ? labelFor(pr!.name!, [mf], false) : null;
+      if (label) rangeList.push({ name: pr!.name!, rank: Number(pr?.scalerank ?? 6), minLabel: Number(pr?.min_label ?? 6), label });
+    }
+    const peakList: Peak[] = [];
+    for (const f of peaks ? topoFeatures(peaks).features : []) {
+      const pr = f.properties as Props;
+      if (f.geometry?.type !== 'Point' || !pr?.name) continue;
+      const q = projection(f.geometry.coordinates as [number, number]);
+      if (q) peakList.push({ name: pr.name, elevation: Number(pr.elevation ?? 0), rank: Number(pr.scalerank ?? 7), minZoom: Number(pr.min_zoom ?? 7), x: q[0], y: q[1] });
+    }
     return {
       land: new Path2D(pathString(topoFeatures(land)) ?? ''),
       landDetail: land10 ? new Path2D(pathString(topoFeatures(land10)) ?? '') : null,
       lakes: new Path2D(pathString(topoFeatures(lakes)) ?? ''),
-      rivers: riverFeatures.map((f) => ({
-        path: new Path2D(pathString(f) ?? ''),
-        rank: Number((f.properties as { scalerank?: number } | null)?.scalerank ?? 5),
-      })),
+      rivers: riverList,
+      ranges: rangeList,
+      peaks: peakList,
     };
   })();
   return basePromise;

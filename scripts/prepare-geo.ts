@@ -1,7 +1,8 @@
 /*
  * npm run prepare-geo — download and simplify geodata (developer tool; the outputs are committed).
  *
- *   Natural Earth vectors (public domain)    → geo/base/*.topo.json
+ *   Natural Earth vectors (public domain)    → geo/base/*.topo.json (land, lakes, rivers with names,
+ *                                              mountain ranges and peaks)
  *   aourednik/historical-basemaps (GPL-3.0)  → geo/historical-basemaps/<year>.topo.json + index.json
  *   Natural Earth I shaded relief (PD)       → geo/relief/<level>/<col>_<row>.webp, pre-projected
  *                                              into the map's world space (src/map/projection.ts)
@@ -57,6 +58,45 @@ async function shape(cmd: string): Promise<void> {
 
 const q = (p: string) => JSON.stringify(p);
 
+/**
+ * English names for rivers that Natural Earth names in a local language (or with lost
+ * characters), so the map uses the names an English reader knows.
+ */
+const RIVER_NAMES: Record<string, string> = {
+  'Al Furat': 'Euphrates',
+  Firat: 'Euphrates',
+  Dicle: 'Tigris',
+  Rhein: 'Rhine',
+  Rhne: 'Rhône',
+  Tajo: 'Tagus',
+  Duero: 'Douro',
+  Dnepre: 'Dnieper',
+  Amazonas: 'Amazon',
+  Huang: 'Yellow River',
+  Yellow: 'Yellow River',
+  Ertis: 'Irtysh',
+  Bénoué: 'Benue',
+  Pnuco: 'Pánuco',
+  'Gta lv': 'Göta älv',
+  Glma: 'Glomma',
+  'Ro Grande de Santiago': 'Río Grande de Santiago',
+  'Mahäna Nadï': 'Mahanadi',
+  Godävari: 'Godavari',
+  Drau: 'Drava',
+  Abay: 'Blue Nile',
+  'R. des Outaouais': 'Ottawa',
+  Xi: 'Xi River',
+  Tevere: 'Tiber',
+};
+
+/** Rewrite the `name` property of every feature in a TopoJSON file. */
+function renameFeatures(file: string, rename: (name: string) => string): void {
+  const topo = JSON.parse(fs.readFileSync(file, 'utf8')) as { objects: Record<string, { geometries: { properties?: { name?: string } }[] }> };
+  for (const obj of Object.values(topo.objects))
+    for (const g of obj.geometries) if (g.properties?.name) g.properties.name = rename(g.properties.name);
+  fs.writeFileSync(file, JSON.stringify(topo));
+}
+
 async function naturalEarth(): Promise<void> {
   console.log('Natural Earth base layers');
   const out = path.join(GEO, 'base');
@@ -74,6 +114,22 @@ async function naturalEarth(): Promise<void> {
       'rivers-50m',
       '-filter "scalerank <= 5" -simplify 40% -filter-fields name,scalerank',
     ],
+    // Physical map: rivers with names and size rank (zoomed in), mountain ranges and peaks.
+    [
+      'ne_10m_rivers_lake_centerlines.geojson',
+      'rivers-10m',
+      `-filter "scalerank <= 8" -each "name = name_en || name || ''" -simplify 30% -filter-fields name,scalerank,min_label`,
+    ],
+    [
+      'ne_10m_geography_regions_polys.geojson',
+      'ranges-10m',
+      `-filter "FEATURECLA == 'Range/mtn'" -each "name = NAME_EN || NAME, scalerank = SCALERANK, min_label = MIN_LABEL" -simplify 8% keep-shapes -filter-fields name,scalerank,min_label`,
+    ],
+    [
+      'ne_10m_geography_regions_elevation_points.geojson',
+      'peaks-10m',
+      `-filter "featurecla == 'mountain' && !!(name_en || name)" -each "name = name_en || name" -filter-fields name,elevation,scalerank,min_zoom`,
+    ],
     ['ne_10m_land.geojson', 'land-10m', '-simplify 15% keep-shapes -filter-fields scalerank'],
   ];
   for (const [src, name, opts] of layers) {
@@ -82,6 +138,11 @@ async function naturalEarth(): Promise<void> {
       `-i ${q(raw)} ${opts} -o ${q(path.join(out, `${name}.topo.json`))} format=topojson quantization=1e5 force`,
     );
   }
+  // Tidy names: collapse doubled spaces, use English names for rivers.
+  const tidy = (n: string) => n.replace(/\s+/g, ' ').trim();
+  renameFeatures(path.join(out, 'rivers-10m.topo.json'), (n) => RIVER_NAMES[tidy(n)] ?? tidy(n));
+  renameFeatures(path.join(out, 'ranges-10m.topo.json'), (n) => tidy(n).replace(/ mountains$/, ' Mountains'));
+  renameFeatures(path.join(out, 'peaks-10m.topo.json'), tidy);
 }
 
 interface HbYear {

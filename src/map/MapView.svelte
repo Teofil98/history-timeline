@@ -164,6 +164,11 @@
     void app.mapMode;
     void focusLane;
     void app.mode;
+    // Physical names avoid the panels, so re-place them when panels open, close or resize.
+    void app.entryId;
+    void app.panelCollapsed;
+    void app.panelWidth;
+    void app.outlinerOpen;
     baseDirty = true;
   });
 
@@ -470,10 +475,18 @@
     const z = k / fitK;
     ctx.fillStyle = 'rgba(60, 86, 104, 0.85)';
     ctx.fill(base.lakes);
-    ctx.strokeStyle = 'rgba(70, 104, 128, 0.85)';
+    // Rivers keep their sizes relative to each other: every width grows with the zoom by the
+    // same factor, and smaller rivers (higher Natural Earth rank) appear as the map zooms in.
+    const vb = viewBox();
+    const maxRank = riverMaxRank(z);
+    const grow = riverGrow(z);
+    ctx.strokeStyle = 'rgba(64, 100, 126, 0.88)';
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
     for (const r of base.rivers) {
-      if (r.rank > (z > 6 ? 5 : z > 2.5 ? 3 : 1)) continue;
-      ctx.lineWidth = (r.rank <= 2 ? 1.4 : 0.9) / k;
+      if (r.rank > maxRank) continue;
+      if (r.box.x1 < vb.x0 || r.box.x0 > vb.x1 || r.box.y1 < vb.y0 || r.box.y0 > vb.y1) continue;
+      ctx.lineWidth = (RIVER_W[Math.min(r.rank, RIVER_W.length - 1)]! * grow) / k;
       ctx.stroke(r.path);
     }
     // With an Ice Age coastline drawn, today's coastline is a faint dashed guide.
@@ -482,6 +495,264 @@
     if (shelf) ctx.setLineDash([3 / k, 3 / k]);
     ctx.stroke(z > 8 && base.landDetail ? base.landDetail : base.land);
     ctx.setLineDash([]);
+  }
+
+  // ---------- rivers, mountains and peaks ----------
+
+  /** Screen width (px) of a river of each Natural Earth rank at the world view. */
+  const RIVER_W = [2, 2, 1.7, 1.45, 1.2, 1.0, 0.85, 0.7, 0.6];
+  const riverMaxRank = (z: number) => (z < 1.6 ? 2 : z < 2.5 ? 3 : z < 4 ? 4 : z < 6 ? 5 : z < 10 ? 6 : z < 18 ? 7 : 8);
+  /** Common growth factor of river widths with zoom (so proportions between rivers stay fixed). */
+  const riverGrow = (z: number) => Math.min(3.5, z ** 0.45);
+  /** Approximate web-map zoom of the current view (the world fits at about 2.5), to use Natural Earth's label zooms. */
+  const webZoom = (z: number) => 2.5 + Math.log2(z);
+
+  const overlaps = (placed: Placed, b: Placed[number]) => placed.some((p) => p.x0 < b.x1 && p.x1 > b.x0 && p.y0 < b.y1 && p.y1 > b.y0);
+
+  /** Text along a screen polyline, centred, upright; returns its box or null if it does not fit. */
+  function textAlong(ctx: CanvasRenderingContext2D, raw: [number, number][], text: string, gap: number, offset: number, placed: Placed, draw: () => void): boolean {
+    const pts = smoothLine(raw, 5, 6);
+    const cum = [0];
+    for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1]! + Math.hypot(pts[i]![0] - pts[i - 1]![0], pts[i]![1] - pts[i - 1]![1]));
+    const L = cum[cum.length - 1]!;
+    const widths = [...text].map((ch) => ctx.measureText(ch).width);
+    const total = widths.reduce((a, b) => a + b, 0) + gap * (text.length - 1);
+    if (total + 12 > L) return false;
+    const at = (d: number): [number, number] => {
+      d = Math.max(0, Math.min(L, d));
+      let j = 1;
+      while (j < cum.length - 1 && cum[j]! < d) j++;
+      const seg = cum[j]! - cum[j - 1]!;
+      const f = seg ? (d - cum[j - 1]!) / seg : 0;
+      return [pts[j - 1]![0] + (pts[j]![0] - pts[j - 1]![0]) * f, pts[j - 1]![1] + (pts[j]![1] - pts[j - 1]![1]) * f];
+    };
+    const h = parseFloat(ctx.font.match(/(\d+(?:\.\d+)?)px/)?.[1] ?? '12');
+    const span = Math.max(10, total / 6);
+    // Try the middle first, then positions further along either way.
+    let glyphs: { ch: string; x: number; y: number; a: number }[] | null = null;
+    let box: Placed[number] | null = null;
+    // Candidate starts every 40 px along the line, nearest the middle first.
+    const free = L - total;
+    const starts: number[] = [];
+    for (let o = 0; o <= free / 2; o += 40) starts.push(free / 2 - o, free / 2 + o);
+    for (const start of starts.slice(0, 24)) {
+      const g: { ch: string; x: number; y: number; a: number }[] = [];
+      let s = start;
+      // Only fairly straight stretches: the chord must be at least 80% of the text's length.
+      const [sx, sy] = at(s);
+      const [ex, ey] = at(s + total);
+      if (Math.hypot(ex - sx, ey - sy) < total * 0.8) continue;
+      // Read left to right; a nearly vertical label reads upwards.
+      let dir = Math.atan2(ey - sy, ex - sx);
+      if (dir > Math.PI / 2 + 0.2 || dir < -Math.PI / 2 - 0.2) continue;
+      if (dir > Math.PI / 2) dir = Math.PI / 2;
+      let ok = true;
+      for (let i = 0; i < text.length && ok; i++) {
+        const mid = s + widths[i]! / 2;
+        const [ax, ay] = at(mid - span);
+        const [bx, by] = at(mid + span);
+        let a = Math.atan2(by - ay, bx - ax);
+        // Each letter may turn at most 60° away from the label's overall direction.
+        let d = a - dir;
+        while (d > Math.PI) d -= 2 * Math.PI;
+        while (d < -Math.PI) d += 2 * Math.PI;
+        if (Math.abs(d) > Math.PI / 3) ok = false;
+        a = dir + d;
+        const [x, y] = at(mid);
+        g.push({ ch: text[i]!, x: x + Math.sin(a) * offset, y: y - Math.cos(a) * offset, a });
+        s += widths[i]! + gap;
+      }
+      if (!ok) continue;
+      const b = {
+        x0: Math.min(...g.map((q) => q.x)) - h / 2,
+        x1: Math.max(...g.map((q) => q.x)) + h / 2,
+        y0: Math.min(...g.map((q) => q.y)) - h / 2,
+        y1: Math.max(...g.map((q) => q.y)) + h / 2,
+      };
+      if (overlaps(placed, b)) continue;
+      glyphs = g;
+      box = b;
+      break;
+    }
+    if (!glyphs || !box) return false;
+    placed.push(box);
+    draw();
+    for (const g of glyphs) {
+      ctx.save();
+      ctx.translate(g.x, g.y);
+      ctx.rotate(g.a);
+      ctx.strokeText(g.ch, 0, 0);
+      ctx.fillText(g.ch, 0, 0);
+      ctx.restore();
+    }
+    return true;
+  }
+
+  /** Screen boxes of the interface panels over the map (all drawn as .frame), so names are not hidden under them. */
+  function panelBoxes(): Placed {
+    const host = baseCanvas.getBoundingClientRect();
+    return [...document.querySelectorAll<HTMLElement>('.frame')].map((el) => {
+      const r = el.getBoundingClientRect();
+      return { x0: r.left - host.left, x1: r.right - host.left, y0: r.top - host.top, y1: r.bottom - host.top };
+    });
+  }
+
+  /** Screen boxes of the visible markers and, for cities, their names (approximate). */
+  function markerBoxes(): Placed {
+    const out: Placed = [];
+    const z = transform.k / fitK;
+    for (const m of data.markers) {
+      if (m.type === 'route' || !markerVisible(m)) continue;
+      const pos = markerScreen(m);
+      if (!pos) continue;
+      const [x, y] = pos;
+      if (x < -20 || x > W + 20 || y < -20 || y > H + 20) continue;
+      out.push({ x0: x - 15, x1: x + 15, y0: y - 15, y1: y + 15 });
+      if ((m.type === 'city' && z >= 3) || z >= 4) out.push({ x0: x + 8, x1: x + 14 + m.title.length * 6.5, y0: y - 8, y1: y + 8 });
+    }
+    return out;
+  }
+
+  /** Mountain ranges, peaks and river names, placed after the state names and never over them. */
+  function drawPhysicalLabels(ctx: CanvasRenderingContext2D, placed: Placed) {
+    if (!base || app.mapMode === 'people') return;
+    const k = transform.k;
+    const z = k / fitK;
+    const wz = webZoom(z);
+    const terrain = app.mapMode === 'terrain';
+    ctx.save();
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    const toScreen = (x: number, y: number): [number, number] => [transform.x + x * k, transform.y + y * k];
+    const onScreen = (x: number, y: number, m = 0) => x >= -m && x <= W + m && y >= -m && y <= H + m;
+
+    // Mountain ranges: spaced capitals along the range.
+    for (const r of [...base.ranges].sort((a, b) => a.rank - b.rank)) {
+      if (wz < r.minLabel - (terrain ? 1.6 : 1.1)) continue;
+      const [mx, my] = toScreen(...bezierPoint(r.label, 0.5));
+      if (!onScreen(mx, my, 40)) continue;
+      const size = Math.max(10, Math.min(15, 16 - r.rank));
+      ctx.font = `italic 600 ${size}px Cinzel, serif`;
+      const pts: [number, number][] = [];
+      for (let i = 0; i <= 24; i++) pts.push(toScreen(...bezierPoint(r.label, i / 24)));
+      // Extend a short range's curve so its name can still be written across it.
+      const text = r.name.toUpperCase();
+      const need = [...text].reduce((a, ch) => a + ctx.measureText(ch).width, 0) + size * 0.3 * text.length + 80;
+      const len = Math.hypot(pts[24]![0] - pts[0]![0], pts[24]![1] - pts[0]![1]);
+      if (len < need) {
+        const ext = (need - len) / 2 / Math.max(1, len);
+        const [ax, ay] = pts[0]!, [bx, by] = pts[24]!;
+        pts.unshift([ax - (bx - ax) * ext, ay - (by - ay) * ext]);
+        pts.push([bx + (bx - ax) * ext, by + (by - ay) * ext]);
+      }
+      if (pts[pts.length - 1]![0] < pts[0]![0]) pts.reverse();
+      textAlong(ctx, pts, text, size * 0.3, 0, placed, () => {
+        ctx.fillStyle = 'rgba(88, 58, 28, 0.85)';
+        ctx.strokeStyle = 'rgba(240, 230, 205, 0.55)';
+        ctx.lineWidth = 2.5;
+      });
+    }
+
+    // Peaks: a small triangle with the name and height.
+    for (const p of [...base.peaks].sort((a, b) => a.rank - b.rank || b.elevation - a.elevation)) {
+      if (wz < p.minZoom - (terrain ? 1 : 0.4)) continue;
+      const [x, y] = toScreen(p.x, p.y);
+      if (!onScreen(x, y)) continue;
+      const label = p.elevation > 0 ? `${p.name} ${p.elevation.toLocaleString('en')} m` : p.name;
+      ctx.font = `italic 500 11.5px 'EB Garamond', Georgia, serif`;
+      const w = ctx.measureText(label).width;
+      const box = { x0: x - 5, x1: x + 8 + w, y0: y - 8, y1: y + 7 };
+      if (overlaps(placed, box)) continue;
+      placed.push(box);
+      ctx.beginPath();
+      ctx.moveTo(x, y - 5);
+      ctx.lineTo(x + 4.5, y + 3.5);
+      ctx.lineTo(x - 4.5, y + 3.5);
+      ctx.closePath();
+      ctx.fillStyle = 'rgba(88, 58, 28, 0.9)';
+      ctx.fill();
+      ctx.textAlign = 'left';
+      ctx.lineWidth = 2.5;
+      ctx.strokeStyle = 'rgba(240, 230, 205, 0.6)';
+      ctx.strokeText(label, x + 7, y);
+      ctx.fillStyle = 'rgba(60, 40, 20, 0.9)';
+      ctx.fillText(label, x + 7, y);
+      ctx.textAlign = 'center';
+    }
+
+    // Rivers: the name along the longest visible stretch of each river.
+    const maxRank = riverMaxRank(z);
+    // All visible stretches of each named river; the longest are tried first.
+    const runs = new Map<string, { run: [number, number][]; len: number; rank: number }[]>();
+    for (const r of base.rivers) {
+      if (!r.name || r.rank > maxRank || wz < r.minLabel - (terrain ? 1.5 : 1.0)) continue;
+      for (const line of r.lines) {
+        let run: [number, number][] = [];
+        const flush = () => {
+          if (run.length > 1) {
+            let len = 0;
+            for (let i = 1; i < run.length; i++) len += Math.hypot(run[i]![0] - run[i - 1]![0], run[i]![1] - run[i - 1]![1]);
+            const list = runs.get(r.name) ?? [];
+            list.push({ run, len, rank: r.rank });
+            runs.set(r.name, list);
+          }
+          run = [];
+        };
+        for (const [wx, wy] of line) {
+          const sp = toScreen(wx, wy);
+          if (onScreen(sp[0], sp[1], -20)) run.push(sp);
+          else flush();
+        }
+        flush();
+      }
+    }
+    const ordered = [...runs.entries()]
+      .map(([name, list]) => ({ name, list: list.sort((a, c) => c.len - a.len).slice(0, 8), rank: Math.min(...list.map((x) => x.rank)) }))
+      .sort((a, c) => a.rank - c.rank);
+    for (const { name, list, rank } of ordered) {
+      const size = rank <= 3 ? 13.5 : rank <= 6 ? 12.5 : 11.5;
+      ctx.font = `italic 600 ${size}px 'EB Garamond', Georgia, serif`;
+      const offset = (RIVER_W[Math.min(rank, RIVER_W.length - 1)]! * riverGrow(z)) / 2 + size * 0.55;
+      for (const b of list) {
+        const run = [...b.run];
+        const dx = run[run.length - 1]![0] - run[0]![0], dy = run[run.length - 1]![1] - run[0]![1];
+        if (dx < 0 || (Math.abs(dx) < Math.abs(dy) * 0.25 && dy > 0)) run.reverse();
+        const style = () => {
+          ctx.fillStyle = 'rgba(38, 74, 104, 0.95)';
+          ctx.strokeStyle = 'rgba(236, 230, 212, 0.65)';
+          ctx.lineWidth = 2.5;
+        };
+        // Above the river first, then below it.
+        if (textAlong(ctx, run, name, 0.6, offset, placed, style) || textAlong(ctx, run, name, 0.6, -offset, placed, style)) break;
+      }
+    }
+    ctx.restore();
+  }
+
+  /** Resample a polyline every `step` px and smooth it with a short moving average. */
+  function smoothLine(pts: [number, number][], step: number, w: number): [number, number][] {
+    const out: [number, number][] = [];
+    for (let i = 1; i < pts.length; i++) {
+      const [ax, ay] = pts[i - 1]!, [bx, by] = pts[i]!;
+      const n = Math.max(1, Math.ceil(Math.hypot(bx - ax, by - ay) / step));
+      for (let j = 0; j < n; j++) out.push([ax + ((bx - ax) * j) / n, ay + ((by - ay) * j) / n]);
+    }
+    out.push(pts[pts.length - 1]!);
+    return out.map((_, i) => {
+      let x = 0, y = 0, c = 0;
+      for (let j = Math.max(0, i - w); j <= Math.min(out.length - 1, i + w); j++) {
+        x += out[j]![0];
+        y += out[j]![1];
+        c++;
+      }
+      return [x / c, y / c];
+    });
+  }
+
+  function bezierPoint(l: LabelGeom, u: number): [number, number] {
+    const [x, y] = bezier(l, u);
+    return [x, y];
   }
 
   function bezier(l: LabelGeom, u: number): [number, number, number] {
@@ -493,10 +764,14 @@
     return [x, y, Math.atan2(dy, dx)];
   }
 
-  function drawLabels(ctx: CanvasRenderingContext2D) {
-    if (app.mapMode === 'terrain') return;
+  type Placed = { x0: number; y0: number; x1: number; y1: number }[];
+
+  /** Draws state names; returns the boxes of their letters (for the physical names to avoid). */
+  function drawLabels(ctx: CanvasRenderingContext2D): Placed {
+    const placed: Placed = [];
+    const glyphBoxes: Placed = [];
+    if (app.mapMode === 'terrain') return glyphBoxes;
     const k = transform.k;
-    const placed: { x0: number; y0: number; x1: number; y1: number }[] = [];
     ctx.save();
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.textAlign = 'center';
@@ -558,6 +833,7 @@
         ctx.strokeText(text[i]!, 0, 0);
         ctx.fillText(text[i]!, 0, 0);
         ctx.restore();
+        glyphBoxes.push({ x0: x - size * 0.45, x1: x + size * 0.45, y0: y - size * 0.45, y1: y + size * 0.45 });
         s += w + g;
       }
       if (l.caption) {
@@ -573,9 +849,13 @@
         ctx.fillStyle = 'rgba(24, 18, 12, 0.85)';
         ctx.fillText(l.caption, 0, 0);
         ctx.restore();
+        const cx = transform.x + mx * k - Math.sin(a) * off, cy = transform.y + my * k + Math.cos(a) * off;
+        const cw = ctx.measureText(l.caption).width / 2 + 2;
+        glyphBoxes.push({ x0: cx - cw, x1: cx + cw, y0: cy - capSize * 0.6, y1: cy + capSize * 0.6 });
       }
     }
     ctx.restore();
+    return glyphBoxes;
   }
 
   function drawBase() {
@@ -589,7 +869,8 @@
     drawWater(ctx);
     drawIce(ctx);
     drawTerritories(ctx);
-    drawLabels(ctx);
+    // Physical names avoid each other, the letters of the state names and the markers (drawn above).
+    drawPhysicalLabels(ctx, [...drawLabels(ctx), ...markerBoxes(), ...panelBoxes()]);
   }
 
   // ---------- markers ----------
