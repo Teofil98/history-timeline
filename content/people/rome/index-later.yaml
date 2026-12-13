@@ -138,3 +138,27 @@ records:
   - ruler
   summary: Last emperor in the West (475–476), a boy deposed by Odoacer in AD 476. Full entry planned for Drop 2.
   confidence: high
+- id: rome-p-gnaeus-gellius
+  lane: rome
+  tier: D
+  importance: 1
+  name: Gnaeus Gellius
+  gender: male
+  roles:
+  - historian
+  summary: Roman annalist of the later 2nd century BC who wrote a long history of Rome from its origins; it is lost and known only from quotations, several of them in Dionysius of Halicarnassus.
+  confidence: medium
+- id: rome-p-licinius-macer
+  lane: rome
+  tier: D
+  importance: 2
+  name: Gaius Licinius Macer
+  displayName: Licinius Macer
+  died:
+    year: -66
+  gender: male
+  roles:
+  - historian
+  - tribune
+  summary: Roman politician (tribune of the plebs in 73 BC) and annalist whose lost history of Rome was used by Livy and Dionysius; he died in 66 BC after being condemned for extortion.
+  confidence: medium

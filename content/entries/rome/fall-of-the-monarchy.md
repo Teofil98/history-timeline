@@ -67,7 +67,7 @@ The tradition crowds the events of the first year:
 - **The royal property.** The king's goods were given to the people to plunder; his land between the city and the [[l:tiber|Tiber]] was consecrated to Mars and became the [[l:campus-martius|Campus Martius]].
 - **War with [[l:veii|Veii]] and [[l:tarquinii|Tarquinii]].** The Etruscan cities that supported Tarquin were defeated in the Silva Arsia, where Brutus and the king's son [[p:rome-p-arruns-son-of-superbus|Arruns]] killed each other in single combat. Matrons mourned Brutus for a year.
 - **Valerius and liberty.** [[p:rome-p-publicola|Publius Valerius]], suspected of wanting to be king because he was building a house on the [[l:velia|Velia]], pulled it down and passed laws granting citizens the right of appeal and outlawing anyone who aimed at kingship, earning the name *Publicola*, "friend of the people".
-- **The [[l:capitoline|Capitoline]] temple** was dedicated by the consul [[p:rome-p-horatius-pulvillus|Marcus Horatius Pulvillus]] on [[d:-509-09-13|13 September]], and from that year the consuls hammered a nail into its wall each year to count the years.
+- **The [[l:capitoline|Capitoline]] temple** was dedicated by the consul [[p:rome-p-horatius-pulvillus|Marcus Horatius Pulvillus]] on [[d:-509-09-13|13 September]] (the day is given by [[p:rome-p-plutarch|Plutarch]]; [[p:rome-p-livy|Livy]] agrees on the year), and from that year the consuls hammered a nail into its wall each year to count the years. [[p:rome-p-dionysius-of-halicarnassus|Dionysius]] instead puts the dedication in the third year of the Republic ([[d:-507|507 BC]]).
 
 ## Porsenna
 

@@ -51,13 +51,15 @@ After [[l:alba-longa|Alba]]'s destruction Tullus enrolled leading Alban families
 
 ## Wars and foreign policy
 
-**[[l:alba-longa|Alba Longa]].** Cattle raids on both sides led to war with Alba, the old Latin capital in the [[l:alban-hills|Alban Hills]] and, in legend, Rome's mother city. The Alban king [[p:rome-p-cluilius|Cluilius]] died while camped at a ditch that kept his name (the *fossa Cluilia*); the Albans then chose a dictator, [[p:rome-p-mettius-fufetius|Mettius Fufetius]]. To spare both sides a battle that would leave them weak before the Etruscans, the leaders agreed to settle the war by a single combat: three Roman brothers, the Horatii, against three Albans, the Curiatii. Two Horatii fell; the third, unwounded, pretended to flee, split his wounded pursuers and killed them one by one. Alba submitted to Roman leadership.
+**[[l:alba-longa|Alba Longa]].** Cattle raids on both sides led to war with Alba, the old Latin capital in the [[l:alban-hills|Alban Hills]] and, in legend, Rome's mother city. The Alban king [[p:rome-p-cluilius|Cluilius]] died while camped at a ditch that kept his name (the *fossa Cluilia*); the Albans then chose a dictator, [[p:rome-p-mettius-fufetius|Mettius Fufetius]]. To spare both sides a battle that would leave them weak before the Etruscans, the leaders agreed to settle the war by a single combat: three Roman brothers, the Horatii, against three Albans, the Curiatii. Two Horatii fell; the third, unwounded, pretended to flee, split his wounded pursuers and killed them one by one. Alba submitted to Roman leadership. The war belongs to the first years of the reign: when the Albans next marched with Rome, [[p:rome-p-dionysius-of-halicarnassus|Dionysius]] says, Mettius was in the third year of his command (about [[d:-671|671 BC]] in the traditional chronology).
 
 **[[l:fidenae|Fidenae]] and [[l:veii|Veii]].** When Fidenae, backed by Veii, rebelled, Tullus called up the Alban army as his ally. In the battle Mettius held his men back, waiting to join the winner. Tullus loudly told his own troops that this was his order, won the battle, and then summoned the Albans to an assembly, surrounded them, and had Mettius torn apart by two four-horse chariots driven in opposite directions. [[p:rome-p-livy|Livy]] calls it the first and last punishment of that kind among the Romans, one that "showed too little regard for the laws of humanity".
 
 **The destruction of Alba.** Tullus then sent troops to destroy Alba Longa, sparing only its temples, and moved its population to Rome, settling them on the [[l:caelian|Caelian Hill]]. Archaeology has never clearly located a city of Alba Longa: the Alban Hills had many small Iron Age villages and cemeteries, which declined in the 7th century as nearby centres grew. Some scholars think the story reflects Rome's takeover of the leadership of the Latin cult league, whose federal festival on the Alban Mount (the *Feriae Latinae*) Rome later presided over. Others think it an aetiological legend.
 
 **The [[l:sabine-country|Sabines]].** Tullus also fought the Sabines, defeating them at a place called Silva Malitiosa.
+
+**The Latins.** [[p:rome-p-dionysius-of-halicarnassus|Dionysius]] adds a war with the Latin cities, which began fifteen years after the destruction of Alba (about [[d:-656|656 BC]]) and lasted five years, as the cities refused to accept Rome as Alba's heir at the head of the Latin league.
 
 ## Economy, finance and coinage
 
@@ -81,7 +83,7 @@ The sources record nothing reliable about his wife or children. On his death the
 
 ## Death
 
-[[p:rome-p-livy|Livy]] says Tullus and his house were burned by lightning in the 32nd year of his reign ([[d:-642|642 BC]]). [[p:rome-p-dionysius-of-halicarnassus|Dionysius]] knows the same story but adds that some said [[p:rome-p-ancus-marcius|Ancus Marcius]] had him murdered and burned his house to hide the crime: an early example of the ancient habit of explaining sudden royal deaths as conspiracies.
+[[p:rome-p-livy|Livy]] says Tullus and his house were burned by lightning after a reign of 32 years ([[d:-642|642 BC]]). [[p:rome-p-dionysius-of-halicarnassus|Dionysius]] knows the same story but adds that some said [[p:rome-p-ancus-marcius|Ancus Marcius]] had him murdered and burned his house to hide the crime: an early example of the ancient habit of explaining sudden royal deaths as conspiracies.
 
 ## Legacy and historiography
 
