@@ -44,6 +44,8 @@
   let keyframes = new Map<string, { year: number; features: MapFeature[] }>();
   let keyframeInfo = $state<{ lane: string; year: number; confidence?: string }[]>([]);
   let labels: LabelGeom[] = [];
+  /** Point markers drawn in the last overlay frame, for hit-testing. */
+  let drawnMarkers: { m: Marker; s: [number, number] }[] = [];
   let flash: { gained: Path2D | null; lost: Path2D | null; start: number } | null = null;
 
   const tiles = new Map<string, HTMLImageElement | 'loading' | 'error'>();
@@ -182,8 +184,14 @@
     return [(p.left + W - p.right) / 2, (p.top + H - p.bottom) / 2];
   }
 
+  /** A fly-to requested before the map was ready (e.g. from a deep link); applied after init. */
+  let pendingFly: { center: [number, number]; zoom: number } | null = null;
+
   function flyTo(center: [number, number], zoom: number) {
-    if (!zoomBehavior) return;
+    if (!zoomBehavior || !W) {
+      pendingFly = { center, zoom };
+      return;
+    }
     const target = projection(center);
     if (!target) return;
     const [scx, scy] = visibleCenterScreen();
@@ -191,7 +199,7 @@
     const vw = Math.max(200, W - p.left - p.right);
     const k0 = transform.k;
     const from: [number, number, number] = [(scx - transform.x) / k0, (scy - transform.y) / k0, vw / k0];
-    const k1 = Math.min(fitK * 48, fitK * zoom);
+    const k1 = Math.min(fitK * 64, fitK * zoom);
     const to: [number, number, number] = [target[0], target[1], vw / k1];
     const interp = interpolateZoom(from, to);
     const duration = Math.min(2200, Math.max(600, interp.duration * 0.7));
@@ -567,17 +575,75 @@
       }
     }
 
-    // Point markers.
-    for (const m of data.markers) {
-      if (m.type === 'route' || !markerVisible(m)) continue;
-      const s = markerScreen(m);
-      if (!s || s[0] < -20 || s[1] < -20 || s[0] > W + 20 || s[1] > H + 20) continue;
+    // Point markers. Draw in priority order and declutter: a symbol that would sit on top of one
+    // already drawn is folded into it (shown as "+n"), and a label that would overlap another is skipped.
+    // Zooming in separates them again.
+    type Placed = { m: Marker; s: [number, number]; r: number; extra: number };
+    const placed: Placed[] = [];
+    const boxes: [number, number, number, number][] = [];
+    // Capitals anchor their area; then the current entry's markers; then battles, cities, monuments.
+    const prio = (m: Marker) => (isCapital(m) ? 0 : emphasized.has(m.id) ? 1 : m.type === 'battle' || m.type === 'siege' ? 2 : m.type === 'city' ? 3 : 4);
+    const candidates = data.markers
+      .filter((m) => m.type !== 'route' && markerVisible(m))
+      .map((m) => ({ m, s: markerScreen(m) }))
+      .filter((c): c is { m: Marker; s: [number, number] } => !!c.s && c.s[0] >= -20 && c.s[1] >= -20 && c.s[0] <= W + 20 && c.s[1] <= H + 20)
+      .filter((c) => c.m.type !== 'city' || isCapital(c.m) || z >= 2.2 || emphasized.has(c.m.id))
+      .sort((a, b) => prio(a.m) - prio(b.m));
+    const folded = new Map<Placed, { m: Marker; s: [number, number] }[]>();
+    for (const { m, s } of candidates) {
+      const r = m.type === 'city' ? (isCapital(m) ? 7.5 : 4) : 12 * (emphasized.has(m.id) || markersMode ? 1.25 : 1);
+      const hit = placed.find((p) => Math.hypot(p.s[0] - s[0], p.s[1] - s[1]) < p.r + r - 4);
+      if (hit) {
+        hit.extra++;
+        folded.set(hit, [...(folded.get(hit) ?? []), { m, s }]);
+        continue;
+      }
+      placed.push({ m, s, r, extra: 0 });
+    }
+    // Zoomed in, fan the folded markers out on a ring round their anchor, with a leader line to the
+    // true position, instead of hiding them (e.g. the monuments of the city of Rome).
+    if (z >= 20) {
+      for (const [anchor, list] of folded) {
+        const ring = anchor.r + 26;
+        list.forEach(({ m, s }, i) => {
+          // Start at the top and go round anticlockwise, keeping the right side (where labels go) free.
+          const a = -Math.PI / 2 - (i * 2 * Math.PI) / Math.max(list.length + 2, 6);
+          const pos: [number, number] = [anchor.s[0] + ring * Math.cos(a), anchor.s[1] + ring * Math.sin(a)];
+          ctx.beginPath();
+          ctx.moveTo(s[0], s[1]);
+          ctx.lineTo(pos[0], pos[1]);
+          ctx.strokeStyle = 'rgba(240, 225, 190, 0.7)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+          placed.push({ m, s: pos, r: m.type === 'city' ? 4 : 10, extra: 0 });
+        });
+        anchor.extra = 0;
+      }
+    }
+    drawnMarkers = placed.map((p) => ({ m: p.m, s: p.s }));
+    const label = (text: string, x: number, y: number, size: number, own: number, force = false) => {
+      ctx.font = `600 ${size}px "EB Garamond", serif`;
+      const w = ctx.measureText(text).width;
+      const box: [number, number, number, number] = [x - 2, y - size / 2 - 2, x + w + 2, y + size / 2 + 2];
+      if (!force && boxes.some((b, i) => i !== own && b[0] < box[2] && box[0] < b[2] && b[1] < box[3] && box[1] < b[3])) return;
+      boxes.push(box);
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'middle';
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = 'rgba(20,16,12,0.85)';
+      ctx.strokeText(text, x, y);
+      ctx.fillStyle = '#f1e7d0';
+      ctx.fillText(text, x, y);
+    };
+    // Symbols reserve their space before any label is placed.
+    for (const p of placed) boxes.push([p.s[0] - p.r, p.s[1] - p.r, p.s[0] + p.r, p.s[1] + p.r]);
+    placed.forEach(({ m, s, r, extra }, own) => {
       const emph = emphasized.has(m.id);
       const dim = storyMode && !emph && m.type !== 'city';
       ctx.globalAlpha = dim ? 0.4 : 1;
+      const more = extra ? ` +${extra}` : '';
       if (m.type === 'city') {
         const cap = isCapital(m);
-        if (!cap && z < 2.2 && !emph) continue;
         ctx.beginPath();
         ctx.arc(s[0], s[1], cap ? 4.5 : 3, 0, Math.PI * 2);
         ctx.fillStyle = cap ? '#f3d98a' : '#efe6d2';
@@ -591,16 +657,8 @@
           ctx.strokeStyle = 'rgba(243, 217, 138, 0.8)';
           ctx.stroke();
         }
-        if (z >= 3 || emph) {
-          ctx.font = `600 ${cap ? 14 : 12}px "EB Garamond", serif`;
-          ctx.textAlign = 'left';
-          ctx.textBaseline = 'middle';
-          ctx.lineWidth = 3;
-          ctx.strokeStyle = 'rgba(20,16,12,0.85)';
-          ctx.strokeText(m.title, s[0] + 9, s[1]);
-          ctx.fillStyle = '#f1e7d0';
-          ctx.fillText(m.title, s[0] + 9, s[1]);
-        }
+        // Capitals are always labelled; they are drawn first, so others give way to them.
+        if (z >= 3 || emph || cap) label(m.title + more, s[0] + r + 4, s[1], cap ? 14 : 12, own, cap);
       } else {
         const scale = emph || markersMode ? 1.25 : 1;
         ctx.save();
@@ -622,19 +680,11 @@
           ctx.stroke(icon);
         }
         ctx.restore();
-        if (emph || z >= 4) {
-          ctx.font = '600 12px "EB Garamond", serif';
-          ctx.textAlign = 'left';
-          ctx.textBaseline = 'middle';
-          ctx.lineWidth = 3;
-          ctx.strokeStyle = 'rgba(20,16,12,0.85)';
-          ctx.strokeText(m.title, s[0] + 16, s[1]);
-          ctx.fillStyle = '#f1e7d0';
-          ctx.fillText(m.title, s[0] + 16, s[1]);
-        }
+        if (emph || z >= 4) label(m.title + more, s[0] + r + 4, s[1], 12, own);
+        else if (extra) label(`+${extra}`, s[0] + r + 2, s[1] - 10, 11, own);
       }
       ctx.globalAlpha = 1;
-    }
+    });
     if (!animating) overlayDirty = false;
     return animating;
   }
@@ -646,22 +696,19 @@
     let best: Marker | undefined;
     let bestD = 14;
     for (const m of data.markers) {
-      if (!markerVisible(m)) continue;
-      if (m.type === 'route' && m.waypoints) {
-        for (const w of m.waypoints) {
-          const p = projection(w.coord);
-          if (!p) continue;
-          const d = Math.hypot(transform.x + p[0] * transform.k - sx, transform.y + p[1] * transform.k - sy);
-          if (d < bestD) {
-            bestD = d;
-            best = m;
-          }
+      if (m.type !== 'route' || !m.waypoints || !markerVisible(m)) continue;
+      for (const w of m.waypoints) {
+        const p = projection(w.coord);
+        if (!p) continue;
+        const d = Math.hypot(transform.x + p[0] * transform.k - sx, transform.y + p[1] * transform.k - sy);
+        if (d < bestD) {
+          bestD = d;
+          best = m;
         }
-        continue;
       }
-      const s = markerScreen(m);
-      if (!s) continue;
-      if (m.type === 'city' && !isCapital(m) && transform.k / fitK < 2.2) continue;
+    }
+    // Point markers: only those actually drawn (decluttering folds some into their neighbours).
+    for (const { m, s } of drawnMarkers) {
       const d = Math.hypot(s[0] - sx, s[1] - sy);
       if (d < bestD) {
         bestD = d;
@@ -758,6 +805,11 @@
     const k = fitK * 4.2;
     const [scx, scy] = visibleCenterScreen();
     zoomBehavior.transform(sel, zoomIdentity.translate(scx - c[0] * k, scy - c[1] * k).scale(k));
+    if (pendingFly) {
+      const f = pendingFly;
+      pendingFly = null;
+      flyTo(f.center, f.zoom);
+    }
 
     loadBase().then((b) => {
       base = b;

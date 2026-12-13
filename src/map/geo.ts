@@ -73,10 +73,34 @@ function projectRing(ring: Position[]): [number, number][] {
   return out;
 }
 
+/**
+ * d3-geo treats polygons on the sphere: an exterior ring must run clockwise (holes anticlockwise),
+ * or the polygon is read as "the whole globe except this area". GeoJSON files written to RFC 7946,
+ * and polygon-clipping output, use the opposite order. Rewind (planar test; fine for areas smaller than
+ * a hemisphere, which all territories are).
+ */
+function signedArea(ring: Position[]): number {
+  let s = 0;
+  // Sum over edges j → i of (x_i − x_j)(y_i + y_j): positive for a clockwise ring (x east, y north).
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) s += (ring[i]![0]! - ring[j]![0]!) * (ring[i]![1]! + ring[j]![1]!);
+  return s / 2;
+}
+function rewindPolygon(poly: Position[][]): Position[][] {
+  return poly.map((ring, i) => {
+    const cw = signedArea(ring) > 0;
+    return (i === 0) !== cw ? [...ring].reverse() : ring;
+  });
+}
+export function rewindForD3<G extends Geometry>(g: G): G {
+  if (g.type === 'Polygon') return { ...g, coordinates: rewindPolygon(g.coordinates) };
+  if (g.type === 'MultiPolygon') return { ...g, coordinates: g.coordinates.map(rewindPolygon) };
+  return g;
+}
+
 export function toMapFeature(f: Feature<Geometry>, key: string, props: Partial<MapFeature>): MapFeature | null {
-  const g = f.geometry;
-  if (!g || (g.type !== 'Polygon' && g.type !== 'MultiPolygon')) return null;
-  const d = pathString(f);
+  if (!f.geometry || (f.geometry.type !== 'Polygon' && f.geometry.type !== 'MultiPolygon')) return null;
+  const g = rewindForD3(f.geometry);
+  const d = pathString({ ...f, geometry: g });
   if (!d) return null;
   const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
   const rings = polys.map((p) => projectRing(p[0] ?? [])).filter((r) => r.length > 2);
@@ -210,7 +234,7 @@ export function diffTerritory(before: MapFeature[], after: MapFeature[]): { gain
     const b = solid(after);
     const toPath = (mp: PCMulti): Path2D | null => {
       if (!mp.length) return null;
-      const d = pathString({ type: 'MultiPolygon', coordinates: mp as Position[][][] });
+      const d = pathString(rewindForD3({ type: 'MultiPolygon', coordinates: mp as Position[][][] }));
       return d ? new Path2D(d) : null;
     };
     const unionA = a.length ? polygonClipping.union(a[0]!, ...a.slice(1)) : [];
