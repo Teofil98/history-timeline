@@ -1,0 +1,14 @@
+id: cauvin-birth-of-the-gods
+kind: book
+category: scholarly
+title: "The Birth of the Gods and the Origins of Agriculture"
+authors: ["Jacques Cauvin"]
+year: 2000
+edition: "Cambridge University Press, 2000"
+isbn: "9780521651356"
+link: "https://openlibrary.org/works/OL6644578W"
+note: "Classic argument that a 'revolution of symbols', new religious ideas, preceded and caused the adoption of farming in the Levant. Translated by Trevor Watkins from the 1994 French original; dated in places but influential."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Cambridge University Press, 2000, English translation of 'Naissance des divinités, naissance de l'agriculture', 1994)" }
+language: en
+tags: [archaeology, agriculture, religion]
+periodCovered: { start: -12500, end: -6000 }

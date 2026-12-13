@@ -1,0 +1,15 @@
+id: thomas-animal-wife
+kind: novel
+title: "The Animal Wife"
+year: 1990
+authors: ["Elizabeth Marshall Thomas"]
+publisher: "Houghton Mifflin"
+accuracy: mixed
+accuracyNote: "As in Reindeer Moon, the hunting life is drawn from the author's fieldwork among Kalahari foragers; characters, beliefs and events are invented."
+content: { pornographic: false, checkedWith: "Publisher description; general-market novel" }
+link: "https://openlibrary.org/works/OL3295005W"
+note: "Companion to Reindeer Moon: the young hunter Kori, in the same Ice Age world, captures a woman from another people."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Houghton Mifflin, 1990; description)" }
+language: en
+tags: [women]
+periodCovered: { start: -18000, end: -18000 }

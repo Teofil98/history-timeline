@@ -1,0 +1,15 @@
+id: higham-2007-varna-cemetery
+kind: article
+category: research
+title: "New perspectives on the Varna cemetery (Bulgaria) – AMS dates and social implications"
+authors: ["Tom Higham", "John Chapman", "Vladimir Slavchev", "Bisserka Gaydarska", "et al."]
+journal: "Antiquity"
+year: 2007
+doi: "10.1017/S0003598X00095636"
+openAccess: false
+link: "https://doi.org/10.1017/S0003598X00095636"
+note: "Radiocarbon dates for the Copper Age cemetery at Varna, whose graves held more gold than any other site of that age, with most of it in a few rich burials; dates it to about 4560–4450 BC and discusses early social inequality."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, economy, trade]
+periodCovered: { start: -4600, end: -4400 }

@@ -1,0 +1,15 @@
+id: nova-great-human-odyssey
+kind: documentary
+format: film
+docudrama: false
+title: "Great Human Odyssey"
+year: 2016
+broadcaster: "PBS (NOVA)"
+presenter: "Niobe Thompson"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.pbs.org/wgbh/nova/video/great-human-odyssey/"
+note: "Anthropologist Niobe Thompson follows the spread of modern humans out of Africa and across the world, ending with the crossing of Beringia into the Americas at the end of the Ice Age."
+verified: { date: "2026-12-13", method: "PBS NOVA video page (title, description, premiered 5 Oct 2016)" }
+language: en
+tags: [human-evolution, migration, climate-environment]
+periodCovered: { start: -70000, end: -12000 }

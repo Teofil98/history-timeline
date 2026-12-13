@@ -1,0 +1,15 @@
+id: gupta-2017-dover-strait
+kind: article
+category: research
+title: "Two-stage opening of the Dover Strait and the origin of island Britain"
+authors: ["Sanjeev Gupta", "Jenny S. Collier", "David Garcia-Moreno", "Francesca Oggioni", "et al."]
+journal: "Nature Communications"
+year: 2017
+doi: "10.1038/ncomms15101"
+openAccess: true
+link: "https://doi.org/10.1038/ncomms15101"
+note: "Sea-floor evidence that the land bridge between Britain and France was breached by two catastrophic lake overflows in the Ice Ages, long before Doggerland finally drowned. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -450000, end: -160000 }

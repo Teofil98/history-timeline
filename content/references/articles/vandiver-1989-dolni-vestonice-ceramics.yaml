@@ -1,0 +1,15 @@
+id: vandiver-1989-dolni-vestonice-ceramics
+kind: article
+category: research
+title: "The Origins of Ceramic Technology at Dolni Věstonice, Czechoslovakia"
+authors: ["Pamela B. Vandiver", "Olga Soffer", "Bohuslav Klima", "Jiří Svoboda"]
+journal: "Science"
+year: 1989
+doi: "10.1126/science.246.4933.1002"
+openAccess: false
+link: "https://doi.org/10.1126/science.246.4933.1002"
+note: "Shows that the Gravettian figurines of Dolní Věstonice (Moravia), including the famous 'Venus', were modelled in clay and fired in kilns, roughly 15,000 years before pottery vessels appeared in the region. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature, science-technology]
+periodCovered: { start: -29000, end: -25000 }

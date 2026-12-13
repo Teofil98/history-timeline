@@ -1,0 +1,15 @@
+id: zhang-1999-jiahu-flutes
+kind: article
+category: research
+title: "Oldest playable musical instruments found at Jiahu early Neolithic site in China"
+authors: ["Juzhong Zhang", "Garman Harbottle", "Changsui Wang", "Zhaochen Kong"]
+journal: "Nature"
+year: 1999
+doi: "10.1038/43865"
+openAccess: false
+link: "https://doi.org/10.1038/43865"
+note: "Bone flutes from Jiahu (Henan), about 9,000 years old and still playable; the village also has early rice cultivation and burials with marked tortoise shells. Short and readable."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -7000, end: -5700 }

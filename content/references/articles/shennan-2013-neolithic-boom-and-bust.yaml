@@ -1,0 +1,15 @@
+id: shennan-2013-neolithic-boom-and-bust
+kind: article
+category: research
+title: "Regional population collapse followed initial agriculture booms in mid-Holocene Europe"
+authors: ["Stephen Shennan", "Sean S. Downey", "Adrian Timpson", "Kevan Edinborough", "et al."]
+journal: "Nature Communications"
+year: 2013
+doi: "10.1038/ncomms3486"
+openAccess: true
+link: "https://doi.org/10.1038/ncomms3486"
+note: "Radiocarbon dates used as a proxy for population show that in many regions of Europe the arrival of farming brought a population boom followed by a collapse, not steady growth. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, economy]
+periodCovered: { start: -6500, end: -2000 }

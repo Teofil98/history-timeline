@@ -1,0 +1,14 @@
+id: bahn-images-of-the-ice-age
+kind: book
+category: scholarly
+title: "Images of the Ice Age"
+authors: ["Paul G. Bahn"]
+year: 2016
+edition: "Oxford University Press, 2016"
+isbn: "9780199686001"
+link: "https://openlibrary.org/works/OL20804972W"
+note: "Comprehensive survey of Palaeolithic art worldwide, cave paintings, engravings and portable carvings, how they are dated and what they might mean; by a leading English-language specialist. Third, fully revised edition."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Oxford University Press, 2016; earlier editions 1988)" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -45000, end: -10000 }

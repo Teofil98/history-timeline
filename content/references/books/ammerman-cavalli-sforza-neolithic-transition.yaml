@@ -1,0 +1,14 @@
+id: ammerman-cavalli-sforza-neolithic-transition
+kind: book
+category: scholarly
+title: "The Neolithic Transition and the Genetics of Populations in Europe"
+authors: ["Albert J. Ammerman", "L. L. Cavalli-Sforza"]
+year: 1984
+edition: "Princeton University Press, 1984"
+isbn: "9780691083575"
+link: "https://openlibrary.org/works/OL5370378W"
+note: "Proposed the 'wave of advance' model: farming spread across Europe at about 1 km a year through population growth and migration of farmers. Classic; ancient DNA has since largely confirmed the migration."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Princeton University Press, 1984)" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -7000, end: -4000 }

@@ -1,0 +1,15 @@
+id: wang-2023-otzi-genome
+kind: article
+category: research
+title: "High-coverage genome of the Tyrolean Iceman reveals unusually high Anatolian farmer ancestry"
+authors: ["Ke Wang", "Kay Prüfer", "Ben Krause-Kyora", "Ainash Childebayeva", "et al."]
+journal: "Cell Genomics"
+year: 2023
+doi: "10.1016/j.xgen.2023.100377"
+openAccess: true
+link: "https://doi.org/10.1016/j.xgen.2023.100377"
+note: "A new, high-quality genome for Ötzi: he had dark skin and brown eyes, was probably balding, and descended almost entirely from early Anatolian farmers with little hunter-gatherer ancestry. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, human-evolution]
+periodCovered: { start: -3350, end: -3100 }

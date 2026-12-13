@@ -1,0 +1,14 @@
+id: nova-ice-age-footprints
+kind: documentary
+format: episode
+docudrama: false
+title: "Ice Age Footprints"
+year: 2022
+broadcaster: "PBS (NOVA)"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.pbs.org/wgbh/nova/video/ice-age-footprints/"
+note: "NOVA on the fossil footprints of White Sands, New Mexico, where people walked beside mammoths and giant ground sloths about 23,000–21,000 years ago, and what they mean for the peopling of the Americas."
+verified: { date: "2026-12-13", method: "PBS NOVA video page (title, description, premiere May 2022)" }
+language: en
+tags: [archaeology, migration, climate-environment]
+periodCovered: { start: -21000, end: -19000 }

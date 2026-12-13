@@ -1,0 +1,15 @@
+id: vartanyan-1993-wrangel-mammoths
+kind: article
+category: research
+title: "Holocene dwarf mammoths from Wrangel Island in the Siberian Arctic"
+authors: ["S. L. Vartanyan", "V. E. Garutt", "A. V. Sher"]
+journal: "Nature"
+year: 1993
+doi: "10.1038/362337a0"
+openAccess: false
+link: "https://doi.org/10.1038/362337a0"
+note: "Radiocarbon dates showing woolly mammoths survived on Wrangel Island until about 4,000 years ago, long after they vanished from the mainland. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -7000, end: -2000 }

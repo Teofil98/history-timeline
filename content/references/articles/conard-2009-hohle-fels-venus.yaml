@@ -1,0 +1,15 @@
+id: conard-2009-hohle-fels-venus
+kind: article
+category: research
+title: "A female figurine from the basal Aurignacian of Hohle Fels Cave in southwestern Germany"
+authors: ["Nicholas J. Conard"]
+journal: "Nature"
+year: 2009
+doi: "10.1038/nature07995"
+openAccess: false
+link: "https://doi.org/10.1038/nature07995"
+note: "Publication of the 'Venus of Hohle Fels', a mammoth-ivory female figure at least 35,000 years old, the oldest known depiction of a human body. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature, women]
+periodCovered: { start: -38000, end: -33000 }

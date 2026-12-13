@@ -1,0 +1,15 @@
+id: lipson-2017-early-european-farmers
+kind: article
+category: research
+title: "Parallel palaeogenomic transects reveal complex genetic history of early European farmers"
+authors: ["Mark Lipson", "Anna Szécsényi-Nagy", "Swapan Mallick", "Annamária Pósa", "et al."]
+journal: "Nature"
+year: 2017
+doi: "10.1038/nature24476"
+openAccess: true
+link: "https://doi.org/10.1038/nature24476"
+note: "Genomes from Hungary, Germany and Spain over 4,000 years show farmers spreading across Europe and gradually mixing with local hunter-gatherers in different ways in each region. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -6000, end: -2200 }

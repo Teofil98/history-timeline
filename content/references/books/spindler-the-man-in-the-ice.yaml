@@ -1,0 +1,14 @@
+id: spindler-the-man-in-the-ice
+kind: book
+category: popular
+title: "The Man in the Ice"
+authors: ["Konrad Spindler"]
+year: 1994
+edition: "Weidenfeld & Nicolson, 1994"
+isbn: "9780297814108"
+link: "https://openlibrary.org/works/OL3504554W"
+note: "The first full account of Ötzi, by the Innsbruck prehistorian who led the early research: the discovery, his clothing and equipment, and the first theories of his death. Translated by Ewald Osers; dated (it predates the discovery of the arrowhead in his shoulder in 2001)."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Weidenfeld & Nicolson, 1994; translated from the German by Ewald Osers)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -3350, end: -3100 }

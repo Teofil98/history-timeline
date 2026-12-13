@@ -1,0 +1,15 @@
+id: smith-2006-eastern-north-america
+kind: article
+category: review
+title: "Eastern North America as an independent center of plant domestication"
+authors: ["Bruce D. Smith"]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2006
+doi: "10.1073/pnas.0604335103"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.0604335103"
+note: "Shows that squash, sunflower, marsh elder and chenopod were domesticated in eastern North America between about 5,000 and 3,800 years ago, independently of Mexico. Open access."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -3000, end: -1800 }

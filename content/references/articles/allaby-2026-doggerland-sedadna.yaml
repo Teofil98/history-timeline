@@ -1,0 +1,15 @@
+id: allaby-2026-doggerland-sedadna
+kind: article
+category: research
+title: "Early colonization before inundation consistent with northern glacial refugia in Southern Doggerland revealed by sedimentary ancient DNA"
+authors: ["Robin G. Allaby", "Rosie Ware", "Rebecca Cribdon", "Teri A. Hansford", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2026
+doi: "10.1073/pnas.2508402123"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.2508402123"
+note: "Plant and animal DNA preserved in sediment cores from the drowned river valleys of southern Doggerland shows early colonisation by trees and other species, consistent with nearby glacial refugia, before the land was flooded. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, climate-environment]
+periodCovered: { start: -16000, end: -6000 }

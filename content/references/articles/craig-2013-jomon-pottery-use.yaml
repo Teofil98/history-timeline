@@ -1,0 +1,15 @@
+id: craig-2013-jomon-pottery-use
+kind: article
+category: research
+title: "Earliest evidence for the use of pottery"
+authors: ["O. E. Craig", "H. Saul", "A. Lucquin", "Y. Nishida", "et al."]
+journal: "Nature"
+year: 2013
+doi: "10.1038/nature12109"
+openAccess: true
+link: "https://doi.org/10.1038/nature12109"
+note: "Food residues in Japanese Jōmon pots up to about 15,000 years old show they were used to cook fish and shellfish: pottery was invented by hunter-gatherers, long before farming. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology]
+periodCovered: { start: -13700, end: -9700 }

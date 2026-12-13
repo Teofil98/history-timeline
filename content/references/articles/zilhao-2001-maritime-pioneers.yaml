@@ -1,0 +1,15 @@
+id: zilhao-2001-maritime-pioneers
+kind: article
+category: research
+title: "Radiocarbon evidence for maritime pioneer colonization at the origins of farming in west Mediterranean Europe"
+authors: ["João Zilhão"]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2001
+doi: "10.1073/pnas.241522898"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.241522898"
+note: "Radiocarbon dates show farming arrived in the western Mediterranean (Italy to Portugal) very fast, about 5600–5400 BC, which points to small groups of farmers travelling by sea. Open access."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -5800, end: -5000 }

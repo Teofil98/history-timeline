@@ -1,0 +1,15 @@
+id: fuller-2011-multiple-origins-near-east
+kind: article
+category: review
+title: "Cultivation and domestication had multiple origins: arguments against the core area hypothesis for the origins of agriculture in the Near East"
+authors: ["Dorian Q. Fuller", "George Willcox", "Robin G. Allaby"]
+journal: "World Archaeology"
+year: 2011
+doi: "10.1080/00438243.2011.624747"
+openAccess: false
+link: "https://doi.org/10.1080/00438243.2011.624747"
+note: "Argues that cereals and pulses were cultivated in several parts of the Fertile Crescent over a protracted period, against the idea of a single rapid domestication in south-east Turkey. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -11000, end: -7000 }

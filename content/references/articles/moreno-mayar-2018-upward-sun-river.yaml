@@ -1,0 +1,15 @@
+id: moreno-mayar-2018-upward-sun-river
+kind: article
+category: research
+title: "Terminal Pleistocene Alaskan genome reveals first founding population of Native Americans"
+authors: ["J. Víctor Moreno-Mayar", "Ben A. Potter", "Lasse Vinner", "Matthias Steinrücken", "et al."]
+journal: "Nature"
+year: 2018
+doi: "10.1038/nature25173"
+openAccess: true
+link: "https://doi.org/10.1038/nature25173"
+note: "Genome of an infant buried at Upward Sun River, Alaska, about 11,500 years ago, from a previously unknown 'Ancient Beringian' population; models a single founding population that split from East Asians around 25,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, human-evolution, migration]
+periodCovered: { start: -23000, end: -9500 }

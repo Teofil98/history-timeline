@@ -1,0 +1,15 @@
+id: coppa-2006-mehrgarh-dentistry
+kind: article
+category: research
+title: "Early Neolithic tradition of dentistry"
+authors: ["A. Coppa", "L. Bondioli", "A. Cucina", "D. W. Frayer", "et al."]
+journal: "Nature"
+year: 2006
+doi: "10.1038/440755a"
+openAccess: false
+link: "https://doi.org/10.1038/440755a"
+note: "Drilled molars from the farming village of Mehrgarh (Pakistan), 9,000–7,500 years old, the earliest evidence of drilling living human teeth. Short."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology]
+periodCovered: { start: -7000, end: -5500 }

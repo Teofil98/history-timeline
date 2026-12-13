@@ -1,0 +1,15 @@
+id: darvill-2012-stonehenge-remodelled
+kind: article
+category: research
+title: "Stonehenge remodelled"
+authors: ["Timothy Darvill", "Peter Marshall", "Mike Parker Pearson", "Geoff Wainwright"]
+journal: "Antiquity"
+year: 2012
+doi: "10.1017/S0003598X00048225"
+openAccess: true
+link: "https://doi.org/10.1017/S0003598X00048225"
+note: "The standard revised sequence of Stonehenge's construction in five stages, from the first ditch and bluestones about 3000 BC to the last rearrangements about 1500 BC."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, building-architecture]
+periodCovered: { start: -3000, end: -1500 }

@@ -1,0 +1,15 @@
+id: lombardo-2020-llanos-de-moxos
+kind: article
+category: research
+title: "Early Holocene crop cultivation and landscape modification in Amazonia"
+authors: ["Umberto Lombardo", "José Iriarte", "Lautaro Hilbert", "Javier Ruiz-Pérez", "et al."]
+journal: "Nature"
+year: 2020
+doi: "10.1038/s41586-020-2162-7"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-020-2162-7"
+note: "Thousands of forest islands in the Llanos de Moxos (Bolivia) were built by people who grew squash about 10,000 years ago and manioc about 10,350 years ago: south-west Amazonia was an early centre of plant domestication. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, climate-environment]
+periodCovered: { start: -8500, end: -2000 }

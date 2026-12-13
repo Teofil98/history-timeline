@@ -1,0 +1,14 @@
+id: houston-the-first-writing
+kind: book
+category: scholarly
+title: "The First Writing: Script Invention as History and Process"
+authors: ["Stephen D. Houston"]
+year: 2004
+edition: "Cambridge University Press, 2004"
+isbn: "9780521838610"
+link: "https://openlibrary.org/works/OL4278712W"
+note: "Edited volume by leading specialists on the independent inventions of writing in Mesopotamia, Egypt, China and Mesoamerica and on how scripts are invented, spread and abandoned. Technical in places."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Cambridge University Press, 2004)" }
+language: en
+tags: [archaeology, art-literature, administration]
+periodCovered: { start: -3400, end: -500 }

@@ -1,0 +1,15 @@
+id: mcgovern-2004-jiahu-fermented-beverages
+kind: article
+category: research
+title: "Fermented beverages of pre- and proto-historic China"
+authors: ["Patrick E. McGovern", "Juzhong Zhang", "Jigen Tang", "Zhiqing Zhang", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2004
+doi: "10.1073/pnas.0407921102"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.0407921102"
+note: "Residues in pottery from Jiahu, about 9,000 years old, show a fermented drink of rice, honey and fruit, the earliest chemically attested alcoholic beverage. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -7000, end: -5700 }

@@ -1,0 +1,15 @@
+id: bollongino-2013-blatterhohle
+kind: article
+category: research
+title: "2000 Years of Parallel Societies in Stone Age Central Europe"
+authors: ["Ruth Bollongino", "Olaf Nehlich", "Michael P. Richards", "Jörg Orschiedt", "et al."]
+journal: "Science"
+year: 2013
+doi: "10.1126/science.1245049"
+openAccess: true
+link: "https://doi.org/10.1126/science.1245049"
+note: "DNA and diet isotopes from the Blätterhöhle cave in Germany show hunter-gatherers living alongside farmers for some 2,000 years after farming arrived, until about 3000 BC. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -4000, end: -2900 }

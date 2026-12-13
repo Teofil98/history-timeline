@@ -1,0 +1,14 @@
+id: nissen-damerow-englund-archaic-bookkeeping
+kind: book
+category: scholarly
+title: "Archaic Bookkeeping: Early Writing and Techniques of Economic Administration in the Ancient Near East"
+authors: ["Hans J. Nissen", "Peter Damerow", "Robert K. Englund"]
+year: 1993
+edition: "University of Chicago Press, 1993"
+isbn: "9780226586595"
+link: "https://openlibrary.org/works/OL784382W"
+note: "The standard introduction to the proto-cuneiform tablets of Uruk: how writing grew out of accounting, with clear explanations of the number systems and many illustrations."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (University of Chicago Press, 1993; translated by Paul Larsen)" }
+language: en
+tags: [archaeology, administration, economy, art-literature]
+periodCovered: { start: -3500, end: -2900 }

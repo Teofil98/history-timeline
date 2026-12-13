@@ -1,0 +1,15 @@
+id: parker-pearson-2019-bluestone-quarries
+kind: article
+category: research
+title: "Megalith quarries for Stonehenge's bluestones"
+authors: ["Mike Parker Pearson", "Josh Pollard", "Colin Richards", "Kate Welham", "et al."]
+journal: "Antiquity"
+year: 2019
+doi: "10.15184/aqy.2018.111"
+openAccess: true
+link: "https://doi.org/10.15184/aqy.2018.111"
+note: "Excavations at Carn Goedog and Craig Rhos-y-felin in the Preseli Hills of Wales show bluestone pillars were quarried there around 3400–3000 BC, before they reached Stonehenge. Open access."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, building-architecture]
+periodCovered: { start: -3400, end: -2900 }

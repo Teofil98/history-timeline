@@ -1,0 +1,15 @@
+id: davis-2019-coopers-ferry
+kind: article
+category: research
+title: "Late Upper Paleolithic occupation at Cooper's Ferry, Idaho, USA, ~16,000 years ago"
+authors: ["Loren G. Davis", "David B. Madsen", "Lorena Becerra-Valdivia", "Thomas Higham", "et al."]
+journal: "Science"
+year: 2019
+doi: "10.1126/science.aax9830"
+openAccess: false
+link: "https://doi.org/10.1126/science.aax9830"
+note: "Stone tools, a hearth and animal bones at Cooper's Ferry in Idaho dated to about 16,000 years ago, supporting an early Pacific-coast route into the Americas. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -14500, end: -13000 }

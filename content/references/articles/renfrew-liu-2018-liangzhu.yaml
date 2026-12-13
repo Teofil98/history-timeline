@@ -1,0 +1,15 @@
+id: renfrew-liu-2018-liangzhu
+kind: article
+category: research
+title: "The emergence of complex society in China: the case of Liangzhu"
+authors: ["Colin Renfrew", "Bin Liu"]
+journal: "Antiquity"
+year: 2018
+doi: "10.15184/aqy.2018.60"
+openAccess: false
+link: "https://doi.org/10.15184/aqy.2018.60"
+note: "Introduces Liangzhu in the lower Yangtze (about 3300–2300 BC), a walled city with huge water-management dams, jade-rich elite tombs and rice farming, arguing it was an early state."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, urbanization, agriculture]
+periodCovered: { start: -3300, end: -2300 }

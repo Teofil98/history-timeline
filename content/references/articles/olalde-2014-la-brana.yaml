@@ -1,0 +1,15 @@
+id: olalde-2014-la-brana
+kind: article
+category: research
+title: "Derived immune and ancestral pigmentation alleles in a 7,000-year-old Mesolithic European"
+authors: ["Iñigo Olalde", "Morten E. Allentoft", "Federico Sánchez-Quinto", "Gabriel Santpere", "et al."]
+journal: "Nature"
+year: 2014
+doi: "10.1038/nature12960"
+openAccess: true
+link: "https://doi.org/10.1038/nature12960"
+note: "Genome of a hunter-gatherer from La Braña, Spain, about 7,000 years old: he probably had dark skin and blue eyes and, like other hunter-gatherers, could not digest milk as an adult. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, human-evolution]
+periodCovered: { start: -5300, end: -5100 }

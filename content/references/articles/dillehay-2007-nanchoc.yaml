@@ -1,0 +1,15 @@
+id: dillehay-2007-nanchoc
+kind: article
+category: research
+title: "Preceramic Adoption of Peanut, Squash, and Cotton in Northern Peru"
+authors: ["Tom D. Dillehay", "Jack Rossen", "Thomas C. Andres", "David E. Williams"]
+journal: "Science"
+year: 2007
+doi: "10.1126/science.1141395"
+openAccess: false
+link: "https://doi.org/10.1126/science.1141395"
+note: "Domesticated squash about 9,000 years old, peanut about 7,600 years old and cotton about 5,500 years old from sites in the Ñanchoc Valley, Peru: early plant domestication in South America. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -7200, end: -3500 }

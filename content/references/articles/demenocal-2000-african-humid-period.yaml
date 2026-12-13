@@ -1,0 +1,15 @@
+id: demenocal-2000-african-humid-period
+kind: article
+category: research
+title: "Abrupt onset and termination of the African Humid Period: rapid climate responses to gradual insolation forcing"
+authors: ["Peter deMenocal", "Joseph Ortiz", "Tom Guilderson", "Jess Adkins", "et al."]
+journal: "Quaternary Science Reviews"
+year: 2000
+doi: "10.1016/S0277-3791(99)00081-5"
+openAccess: false
+link: "https://doi.org/10.1016/S0277-3791(99)00081-5"
+note: "Ocean-core record of the 'Green Sahara': a wet period from about 14,800 to 5,500 years ago, when the Sahara had lakes, grasslands, hunters and herders, which began and ended abruptly. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -12800, end: -3500 }

@@ -1,0 +1,15 @@
+id: waters-2020-clovis-age
+kind: article
+category: research
+title: "The age of Clovis—13,050 to 12,750 cal yr B.P."
+authors: ["Michael R. Waters", "Thomas W. Stafford", "David L. Carlson"]
+journal: "Science Advances"
+year: 2020
+doi: "10.1126/sciadv.aaz0455"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.aaz0455"
+note: "Updated radiocarbon chronology placing Clovis between about 13,050 and 12,750 years ago, a span of only some 300 years. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -11100, end: -10800 }

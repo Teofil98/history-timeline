@@ -1,0 +1,15 @@
+id: cassidy-2020-newgrange-elite
+kind: article
+category: research
+title: "A dynastic elite in monumental Neolithic society"
+authors: ["Lara M. Cassidy", "Ros Ó Maoldúin", "Thomas Kador", "Ann Lynch", "et al."]
+journal: "Nature"
+year: 2020
+doi: "10.1038/s41586-020-2378-6"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-020-2378-6"
+note: "Genomes from Irish Neolithic tombs; a man buried in Newgrange (built about 3200 BC) was the child of a first-degree incest union, suggesting a ruling elite like those of later god-kings. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, building-architecture, politics]
+periodCovered: { start: -3800, end: -2900 }

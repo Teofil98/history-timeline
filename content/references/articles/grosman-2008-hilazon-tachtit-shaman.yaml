@@ -1,0 +1,15 @@
+id: grosman-2008-hilazon-tachtit-shaman
+kind: article
+category: research
+title: "A 12,000-year-old Shaman burial from the southern Levant (Israel)"
+authors: ["Leore Grosman", "Natalie D. Munro", "Anna Belfer-Cohen"]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2008
+doi: "10.1073/pnas.0806030105"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.0806030105"
+note: "A Natufian woman buried at Hilazon Tachtit cave with tortoise shells, a human foot and parts of eagle, boar and other animals, interpreted as a shaman; one of the oldest such burials known. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, religion, women]
+periodCovered: { start: -10300, end: -9900 }

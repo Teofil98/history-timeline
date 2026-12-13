@@ -1,0 +1,15 @@
+id: boric-2018-lepenski-vir
+kind: article
+category: research
+title: "High-Resolution AMS Dating of Architecture, Boulder Artworks and the Transition to Farming at Lepenski Vir"
+authors: ["Dušan Borić", "Thomas Higham", "Emanuela Cristiani", "Vesna Dimitrijević", "et al."]
+journal: "Scientific Reports"
+year: 2018
+doi: "10.1038/s41598-018-31884-7"
+openAccess: true
+link: "https://doi.org/10.1038/s41598-018-31884-7"
+note: "New radiocarbon dates for Lepenski Vir in the Danube Gorges (Serbia): its trapezoidal houses and fish-faced boulder sculptures date to about 6200–5900 BC, when local foragers were in contact with incoming farmers. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature, agriculture]
+periodCovered: { start: -6300, end: -5900 }

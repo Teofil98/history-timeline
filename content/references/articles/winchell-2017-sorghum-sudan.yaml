@@ -1,0 +1,15 @@
+id: winchell-2017-sorghum-sudan
+kind: article
+category: research
+title: "Evidence for Sorghum Domestication in Fourth Millennium BC Eastern Sudan: Spikelet Morphology from Ceramic Impressions of the Butana Group"
+authors: ["Frank Winchell", "Chris J. Stevens", "Charlene Murphy", "Louis Champion", "Dorian Q. Fuller"]
+journal: "Current Anthropology"
+year: 2017
+doi: "10.1086/693898"
+openAccess: true
+link: "https://doi.org/10.1086/693898"
+note: "Impressions of sorghum chaff in pottery from eastern Sudan show the crop was being domesticated by about 3500 BC, the earliest evidence for this key African cereal. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -3700, end: -3000 }

@@ -1,0 +1,14 @@
+id: parker-pearson-stonehenge
+kind: book
+category: popular
+title: "Stonehenge: Exploring the Greatest Stone Age Mystery"
+authors: ["Mike Parker Pearson"]
+year: 2012
+edition: "Simon & Schuster, 2012"
+isbn: "9780857207302"
+link: "https://openlibrary.org/works/OL20399608W"
+note: "The leader of the Stonehenge Riverside Project tells how Stonehenge was built from about 3000 BC as a monument to the dead, linked with the great settlement at Durrington Walls."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Simon & Schuster, 2012)" }
+language: en
+tags: [archaeology, building-architecture, religion]
+periodCovered: { start: -3000, end: -1500 }

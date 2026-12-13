@@ -1,0 +1,15 @@
+id: smith-1997-guila-naquitz-squash
+kind: article
+category: research
+title: "The Initial Domestication of Cucurbita pepo in the Americas 10,000 Years Ago"
+authors: ["Bruce D. Smith"]
+journal: "Science"
+year: 1997
+doi: "10.1126/science.276.5314.932"
+openAccess: false
+link: "https://doi.org/10.1126/science.276.5314.932"
+note: "Direct radiocarbon dates on squash seeds and rinds from Guilá Naquitz cave in Oaxaca, Mexico, show domesticated squash about 10,000 years ago, thousands of years before maize was widespread. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -8000, end: -6000 }

@@ -1,0 +1,15 @@
+id: boulestin-2009-herxheim
+kind: article
+category: research
+title: "Mass cannibalism in the Linear Pottery Culture at Herxheim (Palatinate, Germany)"
+authors: ["Bruno Boulestin", "Andrea Zeeb-Lanz", "Christian Jeunesse", "Fabian Haack", "et al."]
+journal: "Antiquity"
+year: 2009
+doi: "10.1017/S0003598X00099282"
+openAccess: false
+link: "https://doi.org/10.1017/S0003598X00099282"
+note: "Argues that the remains of hundreds of people deposited in the ditches of the Linear Pottery (LBK) enclosure at Herxheim, about 5000 BC, show systematic butchery and cannibalism. Disturbing and debated."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, warfare, religion]
+periodCovered: { start: -5100, end: -4950 }

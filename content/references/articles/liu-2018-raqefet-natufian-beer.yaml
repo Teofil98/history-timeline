@@ -1,0 +1,15 @@
+id: liu-2018-raqefet-natufian-beer
+kind: article
+category: research
+title: "Fermented beverage and food storage in 13,000 y-old stone mortars at Raqefet Cave, Israel: Investigating Natufian ritual feasting"
+authors: ["Li Liu", "Jiajing Wang", "Danny Rosenberg", "Hao Zhao", "et al."]
+journal: "Journal of Archaeological Science: Reports"
+year: 2018
+doi: "10.1016/j.jasrep.2018.08.008"
+openAccess: false
+link: "https://doi.org/10.1016/j.jasrep.2018.08.008"
+note: "Residues in stone mortars from a Natufian burial cave suggest cereal-based beer was brewed for feasts about 13,000 years ago, before farming. A debated claim; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, religion]
+periodCovered: { start: -11700, end: -10700 }

@@ -1,0 +1,15 @@
+id: milner-2018-star-carr
+kind: book
+category: scholarly
+title: "Star Carr, Volume 1: A Persistent Place in a Changing World; Volume 2: Studies in Technology, Subsistence and Environment"
+authors: ["Nicky Milner", "Chantal Conneller", "Barry Taylor"]
+year: 2018
+edition: "White Rose University Press, 2018"
+isbn: "9781912482047"
+freeOnline: "https://doi.org/10.22599/book1"
+link: "https://doi.org/10.22599/book1"
+note: "Open-access final report on Star Carr (North Yorkshire), the best-known Mesolithic site in Britain, about 11,000 years old, with its antler headdresses, timber platforms and early houses. Edited volumes."
+verified: { date: "2026-12-13", method: "Crossref book records (DOIs 10.22599/book1 and book2, White Rose University Press, 2018, edited by Milner, Conneller and Taylor); Antiquity review 2019" }
+language: en
+tags: [archaeology, climate-environment]
+periodCovered: { start: -9300, end: -8500 }

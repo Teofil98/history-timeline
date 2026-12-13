@@ -1,0 +1,14 @@
+id: gaffney-mapping-doggerland
+kind: book
+category: scholarly
+title: "Mapping Doggerland: The Mesolithic Landscapes of the Southern North Sea"
+authors: ["Vincent Gaffney", "Kenneth Thomson", "Simon Fitch"]
+year: 2007
+edition: "Archaeopress, 2007"
+isbn: "9781905739141"
+link: "https://openlibrary.org/works/OL18676704W"
+note: "Reconstructs the drowned rivers, lakes and hills of Doggerland from oil-industry seismic survey data of the North Sea floor. Edited research volume; technical."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Archaeopress, 2007; edited by Gaffney, Thomson and Fitch)" }
+language: en
+tags: [archaeology, climate-environment]
+periodCovered: { start: -10000, end: -6000 }

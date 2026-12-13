@@ -1,0 +1,15 @@
+id: wierer-2018-otzi-lithic-toolkit
+kind: article
+category: research
+title: "The Iceman's lithic toolkit: Raw material, technology, typology and use"
+authors: ["Ursula Wierer", "Simona Arrighi", "Stefano Bertola", "Günther Kaufmann", "et al."]
+journal: "PLOS ONE"
+year: 2018
+doi: "10.1371/journal.pone.0198292"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0198292"
+note: "Study of Ötzi's flint dagger, arrowheads and other stone tools: the flint came from several sources south of the Alps, and use-wear shows how he had recently used and resharpened them. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology]
+periodCovered: { start: -3350, end: -3100 }

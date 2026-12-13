@@ -1,0 +1,15 @@
+id: sandom-2014-megafauna-extinctions
+kind: article
+category: research
+title: "Global late Quaternary megafauna extinctions linked to humans, not climate change"
+authors: ["Christopher Sandom", "Søren Faurby", "Brody Sandel", "Jens-Christian Svenning"]
+journal: "Proceedings of the Royal Society B: Biological Sciences"
+year: 2014
+doi: "10.1098/rspb.2013.3254"
+openAccess: true
+link: "https://doi.org/10.1098/rspb.2013.3254"
+note: "Global statistical analysis of 177 extinct large-mammal species, finding extinction severity tracks human arrival much more closely than climate change. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, climate-environment, migration]
+periodCovered: { start: -130000, end: -8000 }

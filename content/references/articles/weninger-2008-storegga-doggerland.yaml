@@ -1,0 +1,15 @@
+id: weninger-2008-storegga-doggerland
+kind: article
+category: research
+title: "The catastrophic final flooding of Doggerland by the Storegga Slide tsunami"
+authors: ["Bernhard Weninger", "Rick Schulting", "Marcel Bradtmöller", "Lee Clare", "et al."]
+journal: "Documenta Praehistorica"
+year: 2008
+doi: "10.4312/dp.35.1"
+openAccess: true
+link: "https://doi.org/10.4312/dp.35.1"
+note: "Argues that the tsunami from the Storegga submarine landslide off Norway, about 8,150 years ago, struck the last low islands of Doggerland and the Mesolithic coasts around the North Sea. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, climate-environment]
+periodCovered: { start: -6300, end: -6000 }

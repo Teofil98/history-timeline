@@ -1,0 +1,14 @@
+id: von-petzinger-the-first-signs
+kind: book
+category: popular
+title: "The First Signs: Unlocking the Mysteries of the World's Oldest Symbols"
+authors: ["Genevieve von Petzinger"]
+year: 2016
+edition: "Atria Books, 2016"
+isbn: "9781476785493"
+link: "https://openlibrary.org/works/OL20027270W"
+note: "A palaeoanthropologist's account of cataloguing the 32 recurring geometric signs found in European Ice Age caves and what they might tell us about early symbolic communication. Readable."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Atria, 2016)" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -40000, end: -10000 }

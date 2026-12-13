@@ -1,0 +1,15 @@
+id: koch-barnosky-2006-late-quaternary-extinctions
+kind: article
+category: review
+title: "Late Quaternary Extinctions: State of the Debate"
+authors: ["Paul L. Koch", "Anthony D. Barnosky"]
+journal: "Annual Review of Ecology, Evolution, and Systematics"
+year: 2006
+doi: "10.1146/annurev.ecolsys.34.011802.132415"
+openAccess: false
+link: "https://doi.org/10.1146/annurev.ecolsys.34.011802.132415"
+note: "Continent-by-continent review of the megafaunal extinctions and the 'overkill' versus climate debate. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, climate-environment]
+periodCovered: { start: -48000, end: -8000 }

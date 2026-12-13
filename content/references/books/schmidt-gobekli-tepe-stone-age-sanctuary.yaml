@@ -1,0 +1,14 @@
+id: schmidt-gobekli-tepe-stone-age-sanctuary
+kind: book
+category: popular
+title: "Göbekli Tepe: A Stone Age Sanctuary in South-Eastern Anatolia"
+authors: ["Klaus Schmidt"]
+year: 2012
+edition: "ex oriente, 2012"
+isbn: "9783944178004"
+link: "https://openlibrary.org/works/OL32838441W"
+note: "English edition of the excavator's book on Göbekli Tepe for general readers: the carved pillars, the animals and his view of the site as a hunter-gatherer sanctuary. Later work has found houses and water systems there, so some interpretations have been revised."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (ex oriente, Berlin, 2012)" }
+language: en
+tags: [archaeology, religion, building-architecture]
+periodCovered: { start: -9600, end: -8200 }

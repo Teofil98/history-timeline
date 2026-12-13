@@ -1,0 +1,15 @@
+id: englund-2012-proto-cuneiform-accounting
+kind: article
+category: review
+title: "Accounting in Proto-Cuneiform"
+authors: ["Robert K. Englund"]
+journal: "The Oxford Handbook of Cuneiform Culture (Oxford Handbooks Online)"
+year: 2012
+doi: "10.1093/oxfordhb/9780199557301.013.0002"
+openAccess: false
+link: "https://doi.org/10.1093/oxfordhb/9780199557301.013.0002"
+note: "By the leading specialist in proto-cuneiform: how the earliest tablets from Uruk, about 3300–3000 BC, recorded grain, beer, livestock and labour with their many number systems."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, administration, economy, art-literature]
+periodCovered: { start: -3400, end: -3000 }

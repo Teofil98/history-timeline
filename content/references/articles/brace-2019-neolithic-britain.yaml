@@ -1,0 +1,15 @@
+id: brace-2019-neolithic-britain
+kind: article
+category: research
+title: "Ancient genomes indicate population replacement in Early Neolithic Britain"
+authors: ["Selina Brace", "Yoan Diekmann", "Thomas J. Booth", "Lucy van Dorp", "et al."]
+journal: "Nature Ecology & Evolution"
+year: 2019
+doi: "10.1038/s41559-019-0871-9"
+openAccess: true
+link: "https://doi.org/10.1038/s41559-019-0871-9"
+note: "Genomes show that farming reached Britain about 4000 BC with migrants descended from Aegean farmers, who largely replaced the island's Mesolithic hunter-gatherers (including people like 'Cheddar Man'). Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -8000, end: -2500 }

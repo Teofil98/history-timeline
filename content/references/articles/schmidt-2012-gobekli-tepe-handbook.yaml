@@ -1,0 +1,15 @@
+id: schmidt-2012-gobekli-tepe-handbook
+kind: article
+category: review
+title: "Göbekli Tepe: A Neolithic Site in Southeastern Anatolia"
+authors: ["Klaus Schmidt"]
+journal: "The Oxford Handbook of Ancient Anatolia (Oxford Handbooks Online)"
+year: 2012
+doi: "10.1093/oxfordhb/9780195376142.013.0042"
+openAccess: false
+link: "https://doi.org/10.1093/oxfordhb/9780195376142.013.0042"
+note: "The excavator's own summary of Göbekli Tepe: the T-shaped carved pillars, the enclosures and his interpretation of the site as a ritual centre built by hunter-gatherers about 11,000 years ago."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, religion, building-architecture]
+periodCovered: { start: -9600, end: -8200 }

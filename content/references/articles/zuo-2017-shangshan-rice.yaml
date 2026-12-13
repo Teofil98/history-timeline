@@ -1,0 +1,15 @@
+id: zuo-2017-shangshan-rice
+kind: article
+category: research
+title: "Dating rice remains through phytolith carbon-14 study reveals domestication at the beginning of the Holocene"
+authors: ["Xinxin Zuo", "Houyuan Lu", "Leping Jiang", "Jianping Zhang", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2017
+doi: "10.1073/pnas.1704304114"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1704304114"
+note: "Radiocarbon dates on rice phytoliths from Shangshan and other sites in the lower Yangtze show rice domestication had begun about 9,400 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -8000, end: -6000 }

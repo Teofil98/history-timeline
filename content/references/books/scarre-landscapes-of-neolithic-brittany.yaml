@@ -1,0 +1,14 @@
+id: scarre-landscapes-of-neolithic-brittany
+kind: book
+category: scholarly
+title: "Landscapes of Neolithic Brittany"
+authors: ["Chris Scarre"]
+year: 2011
+edition: "Oxford University Press, 2011"
+isbn: "9780199281626"
+link: "https://doi.org/10.1093/acprof:osobl/9780199281626.001.0001"
+note: "Study of the Neolithic monuments of Brittany, including the stone rows and great menhirs of Carnac and the passage graves, in their landscape setting; Brittany is where European megaliths probably began. Technical."
+verified: { date: "2026-12-13", method: "Crossref book record (DOI 10.1093/acprof:osobl/9780199281626.001.0001: Chris Scarre, Oxford University Press, 2011; chapter 'The Carnac Landscape')" }
+language: en
+tags: [archaeology, building-architecture, religion]
+periodCovered: { start: -5000, end: -2500 }

@@ -1,0 +1,15 @@
+id: raghavan-2014-malta-genome
+kind: article
+category: research
+title: "Upper Palaeolithic Siberian genome reveals dual ancestry of Native Americans"
+authors: ["Maanasa Raghavan", "Pontus Skoglund", "Kelly E. Graf", "Mait Metspalu", "et al."]
+journal: "Nature"
+year: 2014
+doi: "10.1038/nature12736"
+openAccess: true
+link: "https://doi.org/10.1038/nature12736"
+note: "Genome of the Mal'ta boy (MA-1), buried near Lake Baikal about 24,000 years ago: his population, the 'Ancient North Eurasians', contributed about a third of Native American ancestry and also ancestry to later Europeans. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, human-evolution, migration]
+periodCovered: { start: -22500, end: -22000 }

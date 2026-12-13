@@ -1,0 +1,15 @@
+id: zeder-2008-mediterranean-agriculture
+kind: article
+category: review
+title: "Domestication and early agriculture in the Mediterranean Basin: Origins, diffusion, and impact"
+authors: ["Melinda A. Zeder"]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2008
+doi: "10.1073/pnas.0801317105"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.0801317105"
+note: "Review of how domestic plants and animals emerged in the Near East and spread across the Mediterranean to Iberia, partly by seafaring pioneer farmers, between about 10,000 and 7,000 years ago. Open access."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -9000, end: -5000 }

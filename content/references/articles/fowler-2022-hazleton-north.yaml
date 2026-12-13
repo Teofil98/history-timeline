@@ -1,0 +1,15 @@
+id: fowler-2022-hazleton-north
+kind: article
+category: research
+title: "A high-resolution picture of kinship practices in an Early Neolithic tomb"
+authors: ["Chris Fowler", "Iñigo Olalde", "Vicki Cummings", "Ian Armit", "et al."]
+journal: "Nature"
+year: 2022
+doi: "10.1038/s41586-021-04241-4"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-021-04241-4"
+note: "Genomes from the Hazleton North long cairn (Gloucestershire), about 3700 BC, reveal five generations of one family traced through the male line, with the two chambers used by the descendants of two women. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, women, religion]
+periodCovered: { start: -3700, end: -3600 }

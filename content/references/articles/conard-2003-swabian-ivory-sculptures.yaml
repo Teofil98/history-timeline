@@ -1,0 +1,15 @@
+id: conard-2003-swabian-ivory-sculptures
+kind: article
+category: research
+title: "Palaeolithic ivory sculptures from southwestern Germany and the origins of figurative art"
+authors: ["Nicholas J. Conard"]
+journal: "Nature"
+year: 2003
+doi: "10.1038/nature02186"
+openAccess: false
+link: "https://doi.org/10.1038/nature02186"
+note: "Mammoth-ivory figurines from Hohle Fels and Vogelherd caves in the Swabian Jura, more than 30,000 years old, among the oldest figurative art known; context for the Löwenmensch (Lion Man). Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -38000, end: -33000 }

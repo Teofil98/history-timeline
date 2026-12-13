@@ -1,0 +1,13 @@
+id: watkins-becoming-neolithic
+kind: book
+category: scholarly
+title: "Becoming Neolithic: The Pivot of Human History"
+authors: ["Trevor Watkins"]
+year: 2023
+edition: "Routledge, 2023"
+link: "https://doi.org/10.4324/9781351069281"
+note: "A specialist's synthesis of the Neolithic of south-west Asia, arguing that new ways of living together in permanent communities, with symbolic architecture like Göbekli Tepe's, came before and drove farming."
+verified: { date: "2026-12-13", method: "Crossref book record (DOI 10.4324/9781351069281: Trevor Watkins, Routledge, 2023, title and subtitle)" }
+language: en
+tags: [archaeology, agriculture, religion]
+periodCovered: { start: -12500, end: -6000 }

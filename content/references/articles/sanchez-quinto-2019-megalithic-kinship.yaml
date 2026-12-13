@@ -1,0 +1,15 @@
+id: sanchez-quinto-2019-megalithic-kinship
+kind: article
+category: research
+title: "Megalithic tombs in western and northern Neolithic Europe were linked to a kindred society"
+authors: ["Federico Sánchez-Quinto", "Helena Malmström", "Magdalena Fraser", "Linus Girdland-Flink", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2019
+doi: "10.1073/pnas.1818037116"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1818037116"
+note: "Genomes from megalithic tombs in Ireland, Scotland and Sweden show they held related people, often traced through the male line, suggesting family-based, partly patrilineal societies. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, religion]
+periodCovered: { start: -3800, end: -2600 }

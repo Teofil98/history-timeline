@@ -1,0 +1,15 @@
+id: rasmussen-2006-greenland-ice-core-chronology
+kind: article
+category: research
+title: "A new Greenland ice core chronology for the last glacial termination"
+authors: ["S. O. Rasmussen", "K. K. Andersen", "A. M. Svensson", "J. P. Steffensen", "et al."]
+journal: "Journal of Geophysical Research: Atmospheres"
+year: 2006
+doi: "10.1029/2005JD006079"
+openAccess: true
+link: "https://doi.org/10.1029/2005JD006079"
+note: "The GICC05 layer-counted ice-core timescale for the end of the Ice Age, dating the warm Bølling onset, the Younger Dryas cold spell and its abrupt end about 11,700 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, science-technology]
+periodCovered: { start: -12900, end: -5800 }

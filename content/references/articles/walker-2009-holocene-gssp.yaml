@@ -1,0 +1,15 @@
+id: walker-2009-holocene-gssp
+kind: article
+category: research
+title: "Formal definition and dating of the GSSP (Global Stratotype Section and Point) for the base of the Holocene using the Greenland NGRIP ice core, and selected auxiliary records"
+authors: ["Mike Walker", "Sigfus Johnsen", "Sune Olander Rasmussen", "Trevor Popp", "et al."]
+journal: "Journal of Quaternary Science"
+year: 2009
+doi: "10.1002/jqs.1227"
+openAccess: true
+link: "https://doi.org/10.1002/jqs.1227"
+note: "The official definition of the start of the Holocene, our current interglacial, at 11,700 years before AD 2000 in a Greenland ice core, marked by the abrupt end of the Younger Dryas. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment, science-technology]
+periodCovered: { start: -9750, end: -9650 }

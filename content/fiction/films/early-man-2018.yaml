@@ -1,0 +1,14 @@
+id: early-man-2018
+kind: film
+title: "Early Man"
+year: 2018
+director: "Nick Park"
+accuracy: fantastical
+accuracyNote: "A comedy: Stone Age valley people play football against a Bronze Age city. Dinosaurs, a giant duck and football are invented; only the Stone Age–Bronze Age contrast is real."
+content: { rating: "BBFC PG (UK)", pornographic: false, checkedWith: "BBFC release page (feature classified PG for mild bad language and threat)" }
+link: "https://www.themoviedb.org/movie/387592"
+note: "Aardman stop-motion family comedy set at the end of the Stone Age; light entertainment, not history."
+verified: { date: "2026-12-13", method: "BBFC release page (director Nick Park, 2018, PG, distributor StudioCanal); TMDB movie 387592; Wikipedia (Aardman Animations)" }
+language: en
+tags: [science-technology]
+periodCovered: { start: -3000, end: -2000 }

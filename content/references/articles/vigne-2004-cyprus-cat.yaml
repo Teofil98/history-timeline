@@ -1,0 +1,15 @@
+id: vigne-2004-cyprus-cat
+kind: article
+category: research
+title: "Early Taming of the Cat in Cyprus"
+authors: ["J.-D. Vigne", "J. Guilaine", "K. Debue", "L. Haye", "P. Gérard"]
+journal: "Science"
+year: 2004
+doi: "10.1126/science.1095335"
+openAccess: false
+link: "https://doi.org/10.1126/science.1095335"
+note: "A cat buried with a person at Shillourokambos, Cyprus, about 9,500 years ago: cats, which are not native to the island, were brought by early farmers. Short."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -7600, end: -7400 }

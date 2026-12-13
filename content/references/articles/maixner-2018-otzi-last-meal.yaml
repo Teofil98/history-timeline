@@ -1,0 +1,15 @@
+id: maixner-2018-otzi-last-meal
+kind: article
+category: research
+title: "The Iceman's Last Meal Consisted of Fat, Wild Meat, and Cereals"
+authors: ["Frank Maixner", "Dmitrij Turaev", "Amaury Cazenave-Gassiot", "Marek Janko", "et al."]
+journal: "Current Biology"
+year: 2018
+doi: "10.1016/j.cub.2018.05.067"
+openAccess: true
+link: "https://doi.org/10.1016/j.cub.2018.05.067"
+note: "Analysis of Ötzi's stomach contents: ibex fat and meat, red deer, einkorn wheat and traces of toxic bracken, eaten shortly before his death about 5,300 years ago. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -3350, end: -3100 }

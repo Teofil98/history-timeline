@@ -1,0 +1,15 @@
+id: posth-2023-european-hunter-gatherers
+kind: article
+category: research
+title: "Palaeogenomics of Upper Palaeolithic to Neolithic European hunter-gatherers"
+authors: ["Cosimo Posth", "He Yu", "Ayshin Ghalichi", "Hélène Rougier", "et al."]
+journal: "Nature"
+year: 2023
+doi: "10.1038/s41586-023-05726-0"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-023-05726-0"
+note: "Genomes of 356 hunter-gatherers from 35,000 to 5,000 years ago show which Ice Age populations survived the Last Glacial Maximum in refugia (south-west Europe) and which (Gravettian Italy) were replaced. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, human-evolution, migration, climate-environment]
+periodCovered: { start: -33000, end: -3000 }

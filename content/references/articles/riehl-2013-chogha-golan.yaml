@@ -1,0 +1,15 @@
+id: riehl-2013-chogha-golan
+kind: article
+category: research
+title: "Emergence of Agriculture in the Foothills of the Zagros Mountains of Iran"
+authors: ["Simone Riehl", "Mohsen Zeidi", "Nicholas J. Conard"]
+journal: "Science"
+year: 2013
+doi: "10.1126/science.1236743"
+openAccess: false
+link: "https://doi.org/10.1126/science.1236743"
+note: "Plant remains from Chogha Golan in western Iran show wild barley and other cereals being cultivated from about 11,700 years ago, with domestic emmer by 9,800 years ago: the eastern Fertile Crescent was also a centre of farming origins. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -9800, end: -7800 }

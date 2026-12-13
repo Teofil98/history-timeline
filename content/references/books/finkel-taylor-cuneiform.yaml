@@ -1,0 +1,14 @@
+id: finkel-taylor-cuneiform
+kind: book
+category: popular
+title: "Cuneiform"
+authors: ["Irving Finkel", "Jonathan Taylor"]
+year: 2015
+edition: "J. Paul Getty Museum, 2015 (also British Museum Press)"
+isbn: "9781606064474"
+link: "https://openlibrary.org/works/OL20012463W"
+note: "Short, well-illustrated British Museum introduction to cuneiform, from its origins in Uruk's accounts about 3300 BC to its last use, by two of the museum's curators."
+verified: { date: "2026-12-13", method: "Open Library edition records (British Museum Press; J. Paul Getty Museum edition 2015, 'by Irving Finkel and Jonathan Taylor')" }
+language: en
+tags: [art-literature, archaeology]
+periodCovered: { start: -3400, end: 75 }

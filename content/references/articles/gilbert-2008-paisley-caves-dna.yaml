@@ -1,0 +1,15 @@
+id: gilbert-2008-paisley-caves-dna
+kind: article
+category: research
+title: "DNA from Pre-Clovis Human Coprolites in Oregon, North America"
+authors: ["M. Thomas P. Gilbert", "Dennis L. Jenkins", "Anders Götherstrom", "et al."]
+journal: "Science"
+year: 2008
+doi: "10.1126/science.1154116"
+openAccess: true
+link: "https://doi.org/10.1126/science.1154116"
+note: "Human DNA from dried faeces in the Paisley Caves, Oregon, radiocarbon dated to about 14,300 years ago, more than a thousand years before Clovis. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -12500, end: -12000 }

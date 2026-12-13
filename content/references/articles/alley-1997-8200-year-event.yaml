@@ -1,0 +1,15 @@
+id: alley-1997-8200-year-event
+kind: article
+category: research
+title: "Holocene climatic instability: A prominent, widespread event 8200 yr ago"
+authors: ["R. B. Alley", "P. A. Mayewski", "T. Sowers", "M. Stuiver", "et al."]
+journal: "Geology"
+year: 1997
+doi: "10.1130/0091-7613(1997)025<0483:HCIAPW>2.3.CO;2"
+openAccess: false
+link: "https://doi.org/10.1130/0091-7613(1997)025%3C0483:HCIAPW%3E2.3.CO;2"
+note: "Identifies in the Greenland ice cores a sharp cold, dry episode about 8,200 years ago that lasted some 150 years, the largest climate shock of the Holocene. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -6300, end: -6100 }

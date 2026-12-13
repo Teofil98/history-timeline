@@ -1,0 +1,15 @@
+id: evershed-2008-earliest-milk-use
+kind: article
+category: research
+title: "Earliest date for milk use in the Near East and southeastern Europe linked to cattle herding"
+authors: ["Richard P. Evershed", "Sebastian Payne", "Andrew G. Sherratt", "Mark S. Copley", "et al."]
+journal: "Nature"
+year: 2008
+doi: "10.1038/nature07180"
+openAccess: true
+link: "https://doi.org/10.1038/nature07180"
+note: "Milk fats in pottery show dairying in north-west Anatolia by the seventh millennium BC, soon after cattle were domesticated. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -7000, end: -5000 }

@@ -1,0 +1,15 @@
+id: fu-2016-ice-age-europe
+kind: article
+category: research
+title: "The genetic history of Ice Age Europe"
+authors: ["Qiaomei Fu", "Cosimo Posth", "Mateja Hajdinjak", "Martin Petr", "et al."]
+journal: "Nature"
+year: 2016
+doi: "10.1038/nature17993"
+openAccess: true
+link: "https://doi.org/10.1038/nature17993"
+note: "Genomes of 51 Europeans from 45,000 to 7,000 years ago trace population turnovers through the Ice Age, including the spread of a new population after the Last Glacial Maximum about 14,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, human-evolution, migration]
+periodCovered: { start: -43000, end: -5000 }

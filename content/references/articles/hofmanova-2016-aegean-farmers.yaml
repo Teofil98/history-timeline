@@ -1,0 +1,15 @@
+id: hofmanova-2016-aegean-farmers
+kind: article
+category: research
+title: "Early farmers from across Europe directly descended from Neolithic Aegeans"
+authors: ["Zuzana Hofmanová", "Susanne Kreutzer", "Garrett Hellenthal", "Christian Sell", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2016
+doi: "10.1073/pnas.1523951113"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1523951113"
+note: "Genomes of early farmers from Greece and western Turkey, about 8,000 years old, show they were the ancestors of the first farmers across central Europe and Iberia. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -6500, end: -5500 }

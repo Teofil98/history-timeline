@@ -1,0 +1,15 @@
+id: jenkins-2012-paisley-caves
+kind: article
+category: research
+title: "Clovis Age Western Stemmed Projectile Points and Human Coprolites at the Paisley Caves"
+authors: ["Dennis L. Jenkins", "Loren G. Davis", "Thomas W. Stafford", "Paula F. Campos", "et al."]
+journal: "Science"
+year: 2012
+doi: "10.1126/science.1218443"
+openAccess: false
+link: "https://doi.org/10.1126/science.1218443"
+note: "Further excavation and dating at Paisley Caves: human coprolites about 14,500 years old and Western Stemmed points as old as Clovis, so two technological traditions coexisted. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -12500, end: -10800 }

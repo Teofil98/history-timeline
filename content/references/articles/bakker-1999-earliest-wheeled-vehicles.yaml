@@ -1,0 +1,15 @@
+id: bakker-1999-earliest-wheeled-vehicles
+kind: article
+category: research
+title: "The earliest evidence of wheeled vehicles in Europe and the Near East"
+authors: ["Jan Albert Bakker", "Janusz Kruk", "Albert E. Lanting", "Sarunas Milisauskas"]
+journal: "Antiquity"
+year: 1999
+doi: "10.1017/S0003598X00065522"
+openAccess: false
+link: "https://doi.org/10.1017/S0003598X00065522"
+note: "Reviews the oldest evidence for wheels and wagons, including the wagon drawn on the Bronocice pot in Poland (about 3500 BC), and argues they appeared almost simultaneously across a wide area."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology]
+periodCovered: { start: -3600, end: -3000 }

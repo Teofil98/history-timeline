@@ -1,0 +1,15 @@
+id: fuller-hildebrand-2013-domesticating-plants-africa
+kind: article
+category: review
+title: "Domesticating Plants in Africa"
+authors: ["Dorian Fuller", "Elisabeth Hildebrand"]
+journal: "The Oxford Handbook of African Archaeology (Oxford Handbooks Online)"
+year: 2013
+doi: "10.1093/oxfordhb/9780199569885.013.0035"
+openAccess: false
+link: "https://doi.org/10.1093/oxfordhb/9780199569885.013.0035"
+note: "Handbook chapter on where and when sorghum, pearl millet, African rice, yams, teff and other African crops were domesticated, mostly after 3000 BC."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -6000, end: -1000 }

@@ -1,0 +1,15 @@
+id: walker-2020-storegga-doggerland
+kind: article
+category: research
+title: "A great wave: the Storegga tsunami and the end of Doggerland?"
+authors: ["James Walker", "Vincent Gaffney", "Simon Fitch", "Merle Muru", "et al."]
+journal: "Antiquity"
+year: 2020
+doi: "10.15184/aqy.2020.49"
+openAccess: true
+link: "https://doi.org/10.15184/aqy.2020.49"
+note: "Uses sediment cores and modelling to test whether the Storegga tsunami ended Doggerland; finds it hit hard but that parts of the land may have survived for a while afterwards. Open access."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, climate-environment]
+periodCovered: { start: -6300, end: -5800 }

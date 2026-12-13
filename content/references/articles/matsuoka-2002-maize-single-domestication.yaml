@@ -1,0 +1,15 @@
+id: matsuoka-2002-maize-single-domestication
+kind: article
+category: research
+title: "A single domestication for maize shown by multilocus microsatellite genotyping"
+authors: ["Yoshihiro Matsuoka", "Yves Vigouroux", "Major M. Goodman", "Jesus Sanchez G.", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2002
+doi: "10.1073/pnas.052125199"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.052125199"
+note: "Genetic study of maize and its wild ancestor teosinte showing a single domestication in southern Mexico about 9,000 years ago, from Balsas teosinte. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [agriculture, science-technology]
+periodCovered: { start: -7000, end: -5000 }

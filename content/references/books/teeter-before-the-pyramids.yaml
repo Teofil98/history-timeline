@@ -1,0 +1,15 @@
+id: teeter-before-the-pyramids
+kind: book
+category: scholarly
+title: "Before the Pyramids: The Origins of Egyptian Civilization"
+authors: ["Emily Teeter"]
+year: 2011
+edition: "Oriental Institute Museum Publications 33, 2011"
+isbn: "9781885923820"
+freeOnline: "https://isac.uchicago.edu/research/publications/oimp/oimp-33-pyramids-origins-egyptian-civilization"
+link: "https://isac.uchicago.edu/research/publications/oimp/oimp-33-pyramids-origins-egyptian-civilization"
+note: "Exhibition catalogue with essays by leading specialists on Predynastic and Early Dynastic Egypt, including Günter Dreyer on tomb U-j at Abydos, whose bone and ivory labels (about 3200 BC) carry the earliest Egyptian writing, and David O'Connor on the Narmer Palette. Free PDF from the publisher."
+verified: { date: "2026-12-13", method: "Official ISAC (University of Chicago) publication page (editor, OIMP 33, contents list with Dreyer's 'Tomb U-j' chapter, free PDF); Open Library edition record (2011)" }
+language: en
+tags: [archaeology, art-literature, politics]
+periodCovered: { start: -4000, end: -2700 }

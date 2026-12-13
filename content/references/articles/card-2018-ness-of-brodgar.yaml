@@ -1,0 +1,15 @@
+id: card-2018-ness-of-brodgar
+kind: article
+category: research
+title: "To Cut a Long Story Short: Formal Chronological Modelling for the Late Neolithic Site of Ness of Brodgar, Orkney"
+authors: ["Nick Card", "Ingrid Mainland", "Scott Timpany", "Roy Towers", "et al."]
+journal: "European Journal of Archaeology"
+year: 2018
+doi: "10.1017/eaa.2016.29"
+openAccess: true
+link: "https://doi.org/10.1017/eaa.2016.29"
+note: "Radiocarbon chronology for the monumental stone buildings at the Ness of Brodgar, Orkney, built from about 3100 BC and closed with a great feast around 2400 BC. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, building-architecture, religion]
+periodCovered: { start: -3300, end: -2400 }

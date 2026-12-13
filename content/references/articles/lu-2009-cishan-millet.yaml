@@ -1,0 +1,15 @@
+id: lu-2009-cishan-millet
+kind: article
+category: research
+title: "Earliest domestication of common millet (Panicum miliaceum) in East Asia extended to 10,000 years ago"
+authors: ["Houyuan Lu", "Jianping Zhang", "Kam-biu Liu", "Naiqin Wu", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2009
+doi: "10.1073/pnas.0900158106"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.0900158106"
+note: "Millet remains in storage pits at Cishan, northern China, about 10,300–8,700 years old, the earliest evidence of broomcorn millet farming. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -8300, end: -6700 }

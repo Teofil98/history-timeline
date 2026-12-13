@@ -1,0 +1,15 @@
+id: crevecoeur-2021-jebel-sahaba
+kind: article
+category: research
+title: "New insights on interpersonal violence in the Late Pleistocene based on the Nile valley cemetery of Jebel Sahaba"
+authors: ["Isabelle Crevecoeur", "Marie-Hélène Dias-Meirinho", "Antoine Zazzo", "Daniel Antoine", "et al."]
+journal: "Scientific Reports"
+year: 2021
+doi: "10.1038/s41598-021-89386-y"
+openAccess: true
+link: "https://doi.org/10.1038/s41598-021-89386-y"
+note: "Re-study of the Jebel Sahaba cemetery in Sudan, over 13,000 years old: many healed and unhealed projectile wounds point to repeated small-scale violence, perhaps linked to climate stress. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, warfare, climate-environment]
+periodCovered: { start: -11500, end: -11000 }

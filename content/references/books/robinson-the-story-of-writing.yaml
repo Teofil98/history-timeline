@@ -1,0 +1,14 @@
+id: robinson-the-story-of-writing
+kind: book
+category: popular
+title: "The Story of Writing"
+authors: ["Andrew Robinson"]
+year: 1995
+edition: "Thames & Hudson, 1995"
+isbn: "9780500016657"
+link: "https://openlibrary.org/works/OL2990496W"
+note: "Richly illustrated popular history of writing systems from the first Mesopotamian tablets to modern scripts, including decipherment stories."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Thames & Hudson, 1995; 2nd edition 2007)" }
+language: en
+tags: [art-literature, archaeology]
+periodCovered: { start: -3400, end: 2000 }

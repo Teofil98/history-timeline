@@ -1,0 +1,15 @@
+id: clarke-2024-altar-stone
+kind: article
+category: research
+title: "A Scottish provenance for the Altar Stone of Stonehenge"
+authors: ["Anthony J. I. Clarke", "Christopher L. Kirkland", "Richard E. Bevins", "Nick J. G. Pearce", "et al."]
+journal: "Nature"
+year: 2024
+doi: "10.1038/s41586-024-07652-1"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-024-07652-1"
+note: "Mineral dating shows Stonehenge's six-tonne Altar Stone came from north-east Scotland, over 700 km away, not from Wales as long thought. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, building-architecture]
+periodCovered: { start: -2600, end: -2400 }

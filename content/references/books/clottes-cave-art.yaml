@@ -1,0 +1,14 @@
+id: clottes-cave-art
+kind: book
+category: popular
+title: "Cave Art"
+authors: ["Jean Clottes"]
+year: 2008
+edition: "Phaidon, 2008"
+isbn: "9780714845920"
+link: "https://openlibrary.org/works/OL1809173W"
+note: "Large-format illustrated tour of Ice Age art site by site, from Chauvet to Altamira, by the French prehistorian who led the study of Chauvet Cave. English edition."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Phaidon, 2008)" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -40000, end: -10000 }

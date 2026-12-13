@@ -1,0 +1,16 @@
+id: baxter-stone-spring
+kind: novel
+title: "Stone Spring"
+year: 2010
+authors: ["Stephen Baxter"]
+series: "Northland"
+publisher: "Gollancz"
+accuracy: fantastical
+accuracyNote: "Alternate history: the real drowning of Doggerland by the rising North Sea is the backdrop, but here its people build a great sea wall and change history. Societies and names are invented."
+content: { pornographic: false, checkedWith: "Publisher description; general-market science fiction with violence" }
+link: "https://openlibrary.org/works/OL16442160W"
+note: "First of the Northland trilogy: Mesolithic people of Doggerland ('Northland'), about 7000 BC, fight the rising sea."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Gollancz, 2010); Wikipedia (published 3 Jun 2010 by Gollancz; Doggerland setting; alternate history)" }
+language: en
+tags: [climate-environment, building-architecture]
+periodCovered: { start: -7000, end: -7000 }

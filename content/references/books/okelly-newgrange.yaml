@@ -1,0 +1,14 @@
+id: okelly-newgrange
+kind: book
+category: scholarly
+title: "Newgrange: Archaeology, Art and Legend"
+authors: ["Michael J. O'Kelly"]
+year: 1982
+edition: "Thames & Hudson, 1982"
+isbn: "9780500390153"
+link: "https://openlibrary.org/works/OL4965734W"
+note: "The excavator's account of the Newgrange passage tomb in Ireland, built about 3200 BC, including his discovery of the winter-solstice sunbeam through the roof-box. Classic; dated in places."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Thames & Hudson, 1982; later printings)" }
+language: en
+tags: [archaeology, building-architecture, religion]
+periodCovered: { start: -3300, end: -2900 }

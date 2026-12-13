@@ -1,0 +1,15 @@
+id: mirazon-lahr-2016-nataruk
+kind: article
+category: research
+title: "Inter-group violence among early Holocene hunter-gatherers of West Turkana, Kenya"
+authors: ["M. Mirazón Lahr", "F. Rivera", "R. K. Power", "A. Mounier", "et al."]
+journal: "Nature"
+year: 2016
+doi: "10.1038/nature16477"
+openAccess: true
+link: "https://doi.org/10.1038/nature16477"
+note: "At Nataruk, by a former lagoon of Lake Turkana, at least 27 people including women and children were killed by arrows and clubs about 10,000 years ago: a rare case of warfare among hunter-gatherers. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, warfare]
+periodCovered: { start: -8500, end: -7500 }

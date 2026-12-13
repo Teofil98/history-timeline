@@ -1,0 +1,14 @@
+id: clottes-lewis-williams-shamans-of-prehistory
+kind: book
+category: scholarly
+title: "The Shamans of Prehistory: Trance and Magic in the Painted Caves"
+authors: ["Jean Clottes", "David Lewis-Williams"]
+year: 1998
+edition: "Harry N. Abrams, 1998"
+isbn: "9780810941823"
+link: "https://openlibrary.org/works/OL1809170W"
+note: "Short, influential and controversial argument that much Ice Age cave art came from shamanistic trance experiences. Translated from the French by Sophie Hawkes."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Harry N. Abrams, 1998; translated by Sophie Hawkes)" }
+language: en
+tags: [archaeology, art-literature, religion]
+periodCovered: { start: -35000, end: -10000 }

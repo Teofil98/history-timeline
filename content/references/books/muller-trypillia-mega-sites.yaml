@@ -1,0 +1,14 @@
+id: muller-trypillia-mega-sites
+kind: book
+category: scholarly
+title: "Trypillia Mega-Sites and European Prehistory, 4100–3400 BCE"
+authors: ["Johannes Müller", "Knut Rassmann", "Mykhailo Videiko"]
+year: 2016
+edition: "Routledge, 2016"
+isbn: "9781910526026"
+link: "https://openlibrary.org/works/OL20250201W"
+note: "Edited research volume on the Cucuteni–Trypillia giant settlements of Ukraine, home to perhaps 10,000 people or more each around 4000–3600 BC, from new geophysical surveys and excavations. Technical."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Routledge, 2016)" }
+language: en
+tags: [archaeology, urbanization, agriculture]
+periodCovered: { start: -4100, end: -3400 }

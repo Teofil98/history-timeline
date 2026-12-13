@@ -1,0 +1,15 @@
+id: barber-1999-8200-event-lake-drainage
+kind: article
+category: research
+title: "Forcing of the cold event of 8,200 years ago by catastrophic drainage of Laurentide lakes"
+authors: ["D. C. Barber", "A. Dyke", "C. Hillaire-Marcel", "A. E. Jennings", "et al."]
+journal: "Nature"
+year: 1999
+doi: "10.1038/22504"
+openAccess: false
+link: "https://doi.org/10.1038/22504"
+note: "Links the 8.2-thousand-year cold event to the sudden draining of glacial lakes Agassiz and Ojibway into the North Atlantic through Hudson Bay. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -6500, end: -6200 }

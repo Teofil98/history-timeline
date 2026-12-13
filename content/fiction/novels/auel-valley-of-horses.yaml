@@ -1,0 +1,16 @@
+id: auel-valley-of-horses
+kind: novel
+title: "The Valley of Horses"
+year: 1982
+authors: ["Jean M. Auel"]
+series: "Earth's Children"
+publisher: "Crown"
+accuracy: mixed
+accuracyNote: "Detailed, researched Ice Age crafts and landscapes (the loess steppes of Ukraine), but Ayla single-handedly invents horse riding, taming and the flint-and-pyrite fire-starter, which is pure invention."
+content: { pornographic: false, checkedWith: "Publisher and review descriptions; mainstream bestseller with explicit sex scenes, not erotica" }
+link: "https://openlibrary.org/works/OL2746368W"
+note: "Second Earth's Children novel: Ayla survives alone in a steppe valley, tames a horse and a cave lion, and meets Jondalar, who is crossing Europe with his brother."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Crown, 1982); Wikipedia (published 13 Apr 1982 by Crown; setting)" }
+language: en
+tags: [migration, women]
+periodCovered: { start: -28000, end: -25000 }

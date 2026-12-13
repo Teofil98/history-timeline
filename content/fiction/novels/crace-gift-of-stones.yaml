@@ -1,0 +1,15 @@
+id: crace-gift-of-stones
+kind: novel
+title: "The Gift of Stones"
+year: 1988
+authors: ["Jim Crace"]
+publisher: "Secker & Warburg"
+accuracy: loose
+accuracyNote: "A fable-like story without named places or dates; the flint-knapping village and the coming of bronze evoke the end of the Stone Age in general, not any real site."
+content: { pornographic: false, checkedWith: "Publisher description; literary fiction" }
+link: "https://openlibrary.org/works/OL486739W"
+note: "A one-armed storyteller in a village of flint workers at the end of the Stone Age, as the arrival of metal threatens their way of life. Short literary novel."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (1988; Scribner in the US); Wikipedia (Secker & Warburg, 1988; end-of-Neolithic setting)" }
+language: en
+tags: [science-technology, trade]
+periodCovered: { start: -3000, end: -2000 }

@@ -1,0 +1,14 @@
+id: gaffney-europes-lost-world
+kind: book
+category: popular
+title: "Europe's Lost World: The Rediscovery of Doggerland"
+authors: ["Vincent Gaffney", "Simon Fitch", "David Smith"]
+year: 2009
+edition: "Council for British Archaeology, 2009"
+isbn: "9781902771779"
+link: "https://openlibrary.org/works/OL2163104W"
+note: "Accessible account of Doggerland, the land between Britain and the continent that was drowned by the rising North Sea after the Ice Age, and of how it was mapped."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Council for British Archaeology, 2009)" }
+language: en
+tags: [archaeology, climate-environment]
+periodCovered: { start: -10000, end: -6000 }

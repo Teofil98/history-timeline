@@ -1,0 +1,15 @@
+id: meyer-2015-schoneck-kilianstadten
+kind: article
+category: research
+title: "The massacre mass grave of Schöneck-Kilianstädten reveals new insights into collective violence in Early Neolithic Central Europe"
+authors: ["Christian Meyer", "Christian Lohr", "Detlef Gronenborn", "Kurt W. Alt"]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2015
+doi: "10.1073/pnas.1504365112"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.1504365112"
+note: "A mass grave of at least 26 people killed and mutilated about 5000 BC at the end of the Linear Pottery (LBK) culture in Germany, alongside the similar massacres at Talheim and Asparn. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, warfare]
+periodCovered: { start: -5100, end: -4900 }

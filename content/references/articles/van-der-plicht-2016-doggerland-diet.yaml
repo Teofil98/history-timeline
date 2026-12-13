@@ -1,0 +1,15 @@
+id: van-der-plicht-2016-doggerland-diet
+kind: article
+category: research
+title: "Surf'n Turf in Doggerland: Dating, stable isotopes and diet of Mesolithic human remains from the southern North Sea"
+authors: ["J. van der Plicht", "L. W. S. W. Amkreutz", "M. J. L. Th. Niekus", "J. H. M. Peeters", "et al."]
+journal: "Journal of Archaeological Science: Reports"
+year: 2016
+doi: "10.1016/j.jasrep.2016.09.008"
+openAccess: true
+link: "https://doi.org/10.1016/j.jasrep.2016.09.008"
+note: "Radiocarbon dates and isotopes for human bones dredged from the North Sea floor and washed up on Dutch beaches: Doggerland's people, about 9,000 years ago, ate a lot of fish and other aquatic food. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, climate-environment]
+periodCovered: { start: -8500, end: -6500 }

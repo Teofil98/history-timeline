@@ -1,0 +1,15 @@
+id: rasmussen-2015-kennewick
+kind: article
+category: research
+title: "The ancestry and affiliations of Kennewick Man"
+authors: ["Morten Rasmussen", "Martin Sikora", "Anders Albrechtsen", "Thorfinn Sand Korneliussen", "et al."]
+journal: "Nature"
+year: 2015
+doi: "10.1038/nature14625"
+openAccess: true
+link: "https://doi.org/10.1038/nature14625"
+note: "Genome of the Kennewick Man ('the Ancient One'), about 8,500 years old, found in Washington State: he is most closely related to living Native Americans, which led to his reburial by Columbia Plateau tribes. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -6600, end: -6400 }

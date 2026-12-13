@@ -1,0 +1,14 @@
+id: nova-iceman-murder-mystery
+kind: documentary
+format: episode
+docudrama: false
+title: "Iceman Murder Mystery"
+year: 2011
+broadcaster: "PBS (NOVA)"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.pbs.org/wgbh/nova/video/iceman-murder-mystery/"
+note: "NOVA follows a forensic re-investigation of Ötzi, the 5,300-year-old mummy from the Alps, reconstructing his last days and how he was killed by an arrow."
+verified: { date: "2026-12-13", method: "PBS NOVA video page (title, description, premiered 24 Oct 2011)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -3350, end: -3100 }

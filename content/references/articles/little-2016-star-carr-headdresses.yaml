@@ -1,0 +1,15 @@
+id: little-2016-star-carr-headdresses
+kind: article
+category: research
+title: "Technological Analysis of the World's Earliest Shamanic Costume: A Multi-Scalar, Experimental Study of a Red Deer Headdress from the Early Holocene Site of Star Carr, North Yorkshire, UK"
+authors: ["Aimée Little", "Benjamin Elliott", "Chantal Conneller", "Diederik Pomstra", "et al."]
+journal: "PLOS ONE"
+year: 2016
+doi: "10.1371/journal.pone.0152136"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0152136"
+note: "How the 33 red-deer skull 'headdresses' from Star Carr, about 11,000 years old, were made, with experiments, and what they may have been used for. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, religion]
+periodCovered: { start: -9000, end: -8500 }

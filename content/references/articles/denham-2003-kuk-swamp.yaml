@@ -1,0 +1,15 @@
+id: denham-2003-kuk-swamp
+kind: article
+category: research
+title: "Origins of Agriculture at Kuk Swamp in the Highlands of New Guinea"
+authors: ["T. P. Denham", "S. G. Haberle", "C. Lentfer", "R. Fullagar", "et al."]
+journal: "Science"
+year: 2003
+doi: "10.1126/science.1085255"
+openAccess: false
+link: "https://doi.org/10.1126/science.1085255"
+note: "Evidence of planting mounds by about 7,000 years ago and drainage ditches later, with banana and taro cultivation, showing New Guinea was an independent centre of early agriculture. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -8000, end: -4000 }

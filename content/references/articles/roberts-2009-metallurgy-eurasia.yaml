@@ -1,0 +1,15 @@
+id: roberts-2009-metallurgy-eurasia
+kind: article
+category: review
+title: "Development of metallurgy in Eurasia"
+authors: ["Benjamin W. Roberts", "Christopher P. Thornton", "Vincent C. Pigott"]
+journal: "Antiquity"
+year: 2009
+doi: "10.1017/S0003598X00099312"
+openAccess: false
+link: "https://doi.org/10.1017/S0003598X00099312"
+note: "Review of the beginnings of copper working and smelting across Eurasia, from hammered native copper in the ninth millennium BC to smelting in the fifth, debating single versus multiple inventions."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, science-technology]
+periodCovered: { start: -8500, end: -2000 }

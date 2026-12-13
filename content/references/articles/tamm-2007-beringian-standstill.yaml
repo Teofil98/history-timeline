@@ -1,0 +1,15 @@
+id: tamm-2007-beringian-standstill
+kind: article
+category: research
+title: "Beringian Standstill and Spread of Native American Founders"
+authors: ["Erika Tamm", "Toomas Kivisild", "Maere Reidla", "Mait Metspalu", "et al."]
+journal: "PLoS ONE"
+year: 2007
+doi: "10.1371/journal.pone.0000829"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0000829"
+note: "Mitochondrial DNA study proposing that the ancestors of Native Americans were isolated in Beringia for thousands of years during the Last Glacial Maximum before spreading south: the 'Beringian standstill' model. Open access; technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, human-evolution, migration]
+periodCovered: { start: -28000, end: -13000 }

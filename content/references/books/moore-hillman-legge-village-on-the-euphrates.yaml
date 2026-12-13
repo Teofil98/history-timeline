@@ -1,0 +1,14 @@
+id: moore-hillman-legge-village-on-the-euphrates
+kind: book
+category: scholarly
+title: "Village on the Euphrates: From Foraging to Farming at Abu Hureyra"
+authors: ["A. M. T. Moore", "G. C. Hillman", "A. J. Legge"]
+year: 2000
+edition: "Oxford University Press, 2000"
+isbn: "9780195108064"
+link: "https://openlibrary.org/works/OL1802726W"
+note: "Final report on Abu Hureyra in Syria, a village occupied from Natufian foragers to Neolithic farmers (about 11,500–7,000 BC) and now under Lake Assad; a key record of the shift to farming and of the Younger Dryas. Technical."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Oxford University Press, 2000)" }
+language: en
+tags: [archaeology, agriculture, climate-environment]
+periodCovered: { start: -11500, end: -6000 }

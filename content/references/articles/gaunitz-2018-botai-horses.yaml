@@ -1,0 +1,15 @@
+id: gaunitz-2018-botai-horses
+kind: article
+category: research
+title: "Ancient genomes revisit the ancestry of domestic and Przewalski's horses"
+authors: ["Charleen Gaunitz", "Antoine Fages", "Kristian Hanghøj", "Anders Albrechtsen", "et al."]
+journal: "Science"
+year: 2018
+doi: "10.1126/science.aao3297"
+openAccess: true
+link: "https://doi.org/10.1126/science.aao3297"
+note: "Genomes of horses from Botai in Kazakhstan, about 5,500 years old, show they were the ancestors of Przewalski's horses, not of modern domestic horses. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -3500, end: -3000 }

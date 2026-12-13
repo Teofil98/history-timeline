@@ -1,0 +1,13 @@
+id: kenyon-digging-up-jericho
+kind: book
+category: popular
+title: "Digging Up Jericho"
+authors: ["Kathleen M. Kenyon"]
+year: 1957
+edition: "Ernest Benn, 1957"
+link: "https://openlibrary.org/works/OL4544909W"
+note: "The excavator's own account of her 1952–58 dig at Jericho, including the Pre-Pottery Neolithic stone wall and tower and the plastered skulls. Classic; dated in places (her dating and interpretation of the 'town wall' have been revised)."
+verified: { date: "2026-12-13", method: "Open Library work records (Ernest Benn, London, 1957; Praeger, New York)" }
+language: en
+tags: [archaeology, building-architecture, urbanization]
+periodCovered: { start: -9600, end: -1500 }

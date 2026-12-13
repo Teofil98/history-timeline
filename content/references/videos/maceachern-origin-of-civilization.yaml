@@ -1,0 +1,14 @@
+id: maceachern-origin-of-civilization
+kind: video
+format: lecture-course
+creator: "Scott MacEachern (The Great Courses)"
+title: "The Origin of Civilization"
+year: 2010
+length: "48 lectures"
+url: "https://www.thegreatcourses.com/courses/the-origin-of-civilization"
+academic: true
+note: "Survey course by a Bowdoin College archaeologist on how early states arose, from Çatalhöyük, the Halaf and Ubaid and the Uruk world to Egypt, China, Africa and the Americas. Paid course."
+verified: { date: "2026-12-13", method: "Official The Great Courses course page (professor, 48 lecture titles); Open Library record (The Teaching Company, 2010)" }
+language: en
+tags: [archaeology, urbanization, agriculture, politics]
+periodCovered: { start: -7500, end: 1500 }

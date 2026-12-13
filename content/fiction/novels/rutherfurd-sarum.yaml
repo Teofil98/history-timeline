@@ -1,0 +1,15 @@
+id: rutherfurd-sarum
+kind: novel
+title: "Sarum"
+year: 1987
+authors: ["Edward Rutherfurd"]
+publisher: "Century Hutchinson"
+accuracy: mixed
+accuracyNote: "Follows invented families through real phases of the Salisbury area's past; the prehistoric chapters (hunters, first farmers and barrows, the building of Stonehenge) are well researched but speculative, and Stonehenge's dating is now earlier than in the novel."
+content: { pornographic: false, checkedWith: "Publisher description; general-market historical novel" }
+link: "https://openlibrary.org/works/OL2647297W"
+note: "Saga of the Salisbury Plain from prehistoric hunter-gatherers (opening about 7500 BC) and the builders of Stonehenge to the 20th century; the first chapters cover this period."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (1987; Crown in the US); Wikipedia (Century Hutchinson, 7 May 1987; chapter list with settings)" }
+language: en
+tags: [archaeology, building-architecture, agriculture]
+periodCovered: { start: -7500, end: 1985 }

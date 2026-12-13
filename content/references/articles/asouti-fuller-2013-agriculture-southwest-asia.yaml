@@ -1,0 +1,15 @@
+id: asouti-fuller-2013-agriculture-southwest-asia
+kind: article
+category: review
+title: "A Contextual Approach to the Emergence of Agriculture in Southwest Asia"
+authors: ["Eleni Asouti", "Dorian Q. Fuller"]
+journal: "Current Anthropology"
+year: 2013
+doi: "10.1086/670679"
+openAccess: false
+link: "https://doi.org/10.1086/670679"
+note: "Synthesis of plant remains from Epipalaeolithic and Pre-Pottery Neolithic sites, arguing that cultivation arose in many regions in different social contexts rather than in one core area. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -12000, end: -7000 }

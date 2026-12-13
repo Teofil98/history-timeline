@@ -1,0 +1,15 @@
+id: chatters-2014-hoyo-negro-naia
+kind: article
+category: research
+title: "Late Pleistocene Human Skeleton and mtDNA Link Paleoamericans and Modern Native Americans"
+authors: ["James C. Chatters", "Douglas J. Kennett", "Yemane Asmerom", "Brian M. Kemp", "et al."]
+journal: "Science"
+year: 2014
+doi: "10.1126/science.1252619"
+openAccess: false
+link: "https://doi.org/10.1126/science.1252619"
+note: "The skeleton of 'Naia', a teenage girl who fell into the flooded cave pit of Hoyo Negro (Yucatán) 12,000–13,000 years ago; her DNA shows early 'Paleoamericans' and living Native Americans share ancestry. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration, women]
+periodCovered: { start: -11000, end: -10000 }

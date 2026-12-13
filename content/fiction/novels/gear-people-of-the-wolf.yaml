@@ -1,0 +1,16 @@
+id: gear-people-of-the-wolf
+kind: novel
+title: "People of the Wolf"
+year: 1990
+authors: ["W. Michael Gear", "Kathleen O'Neal Gear"]
+series: "North America's Forgotten Past"
+publisher: "Tor"
+accuracy: mixed
+accuracyNote: "Written by two archaeologists, it follows the then-standard picture of a walk across the Bering land bridge at the end of the Ice Age; the shamanic visions and characters are invented, and the coastal-route evidence has since changed the picture."
+content: { pornographic: false, checkedWith: "Publisher description; general-market historical fiction with violence" }
+link: "https://openlibrary.org/works/OL2634647W"
+note: "First of the 'North America's Forgotten Past' series: a band led by a young shaman crosses Beringia into Alaska at the end of the Ice Age (the authors set it about 13,000 BC)."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Tor, 1990; description); Wikipedia series article (setting and date)" }
+language: en
+tags: [migration, religion]
+periodCovered: { start: -13000, end: -13000 }

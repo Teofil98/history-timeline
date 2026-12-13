@@ -1,0 +1,16 @@
+id: harrison-mother-earth-father-sky
+kind: novel
+title: "Mother Earth Father Sky"
+year: 1990
+authors: ["Sue Harrison"]
+series: "Ivory Carver Trilogy"
+publisher: "Doubleday"
+accuracy: mixed
+accuracyNote: "Researched with attention to Aleut traditions and island life, but the story and characters are invented and the dating is the author's."
+content: { pornographic: false, checkedWith: "Publisher description; general-market novel with violence" }
+link: "https://openlibrary.org/works/OL1833825W"
+note: "First of the Ivory Carver trilogy: a young woman of the ancestral Aleut peoples of the Aleutian Islands fights for survival and revenge at the end of the Ice Age."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Doubleday, 1990; description); Wikipedia (Ivory Carver Trilogy article)" }
+language: en
+tags: [women, migration]
+periodCovered: { start: -9000, end: -7000 }

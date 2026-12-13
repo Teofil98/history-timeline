@@ -1,0 +1,14 @@
+id: aujoulat-lascaux
+kind: book
+category: scholarly
+title: "Lascaux: Movement, Space and Time"
+authors: ["Norbert Aujoulat"]
+year: 2005
+edition: "Harry N. Abrams, 2005"
+isbn: "9780810959002"
+link: "https://openlibrary.org/works/OL4817879W"
+note: "Lavishly illustrated study of the Lascaux paintings by the archaeologist who led their recording for the French Ministry of Culture; argues the animals were painted in a seasonal order. English translation of the 2004 French edition."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Harry N. Abrams, 2005, English translation of the 2004 Seuil edition)" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -19000, end: -17000 }

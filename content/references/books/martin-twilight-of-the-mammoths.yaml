@@ -1,0 +1,14 @@
+id: martin-twilight-of-the-mammoths
+kind: book
+category: popular
+title: "Twilight of the Mammoths: Ice Age Extinctions and the Rewilding of America"
+authors: ["Paul S. Martin"]
+year: 2005
+edition: "University of California Press, 2005"
+isbn: "9780520231412"
+link: "https://openlibrary.org/works/OL8303822W"
+note: "The originator of the 'overkill' hypothesis makes his case that the first Americans hunted mammoths, ground sloths and other megafauna to extinction. One side of a live debate."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (University of California Press, 2005)" }
+language: en
+tags: [archaeology, climate-environment, migration]
+periodCovered: { start: -13000, end: -8000 }

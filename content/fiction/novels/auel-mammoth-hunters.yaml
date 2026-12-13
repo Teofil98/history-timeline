@@ -1,0 +1,16 @@
+id: auel-mammoth-hunters
+kind: novel
+title: "The Mammoth Hunters"
+year: 1985
+authors: ["Jean M. Auel"]
+series: "Earth's Children"
+publisher: "Crown"
+accuracy: mixed
+accuracyNote: "The Mamutoi's mammoth-bone houses and ivory crafts are modelled on real Upper Palaeolithic sites of Ukraine and Russia such as Mezhyrich; the half-Neanderthal child, shared 'memories' and plot are invented."
+content: { pornographic: false, checkedWith: "Publisher and review descriptions; mainstream bestseller with explicit sex scenes, not erotica" }
+link: "https://openlibrary.org/works/OL2746372W"
+note: "Third Earth's Children novel: Ayla and Jondalar winter with the Lion Camp of the Mamutoi mammoth hunters on the Ice Age steppe."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (Crown); Wikipedia (published 21 Dec 1985 by Crown; plot and setting)" }
+language: en
+tags: [migration, women, religion]
+periodCovered: { start: -28000, end: -25000 }

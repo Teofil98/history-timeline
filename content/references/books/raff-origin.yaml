@@ -1,0 +1,14 @@
+id: raff-origin
+kind: book
+category: popular
+title: "Origin: A Genetic History of the Americas"
+authors: ["Jennifer Raff"]
+year: 2022
+edition: "Twelve, 2022"
+isbn: "9781538749708"
+link: "https://www.hachettebookgroup.com/titles/jennifer-raff/origin/9781538749708/"
+note: "A geneticist explains what ancient DNA and archaeology say about when and how people first reached the Americas, including the Beringian standstill and the pre-Clovis evidence, and the ethics of studying Indigenous ancestors. Readable and current."
+verified: { date: "2026-12-13", method: "Publisher page (Twelve / Hachette Book Group, published 8 Feb 2022); Open Library work record" }
+language: en
+tags: [archaeology, human-evolution, migration]
+periodCovered: { start: -30000, end: -9000 }

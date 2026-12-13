@@ -1,0 +1,14 @@
+id: simmons-neolithic-revolution-near-east
+kind: book
+category: scholarly
+title: "The Neolithic Revolution in the Near East: Transforming the Human Landscape"
+authors: ["Alan H. Simmons"]
+year: 2007
+edition: "University of Arizona Press, 2007"
+isbn: "9780816524426"
+link: "https://openlibrary.org/works/OL8530641W"
+note: "Textbook-style overview of the Near Eastern Neolithic from the Natufian to the Pottery Neolithic, region by region, with the debates on why farming began."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (University of Arizona Press, 2007)" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -12500, end: -5500 }

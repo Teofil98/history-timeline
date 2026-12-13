@@ -1,0 +1,15 @@
+id: dunne-2012-saharan-dairying
+kind: article
+category: research
+title: "First dairying in green Saharan Africa in the fifth millennium BC"
+authors: ["Julie Dunne", "Richard P. Evershed", "Mélanie Salque", "Lucy Cramp", "et al."]
+journal: "Nature"
+year: 2012
+doi: "10.1038/nature11186"
+openAccess: false
+link: "https://doi.org/10.1038/nature11186"
+note: "Milk fats in pottery from Takarkori rock shelter in the Libyan Sahara show cattle herders were dairying about 5000 BC, when the Sahara was green. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, agriculture, climate-environment]
+periodCovered: { start: -5200, end: -3800 }

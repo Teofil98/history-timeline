@@ -1,0 +1,15 @@
+id: waters-stafford-2007-clovis-age
+kind: article
+category: research
+title: "Redefining the Age of Clovis: Implications for the Peopling of the Americas"
+authors: ["Michael R. Waters", "Thomas W. Stafford"]
+journal: "Science"
+year: 2007
+doi: "10.1126/science.1137166"
+openAccess: false
+link: "https://doi.org/10.1126/science.1137166"
+note: "Re-dates Clovis sites and argues the Clovis culture lasted only about 200–450 years around 13,000 years ago, too short and too late to represent the first Americans. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -11200, end: -10850 }

@@ -1,0 +1,14 @@
+id: nova-first-horse-warriors
+kind: documentary
+format: episode
+docudrama: false
+title: "First Horse Warriors"
+year: 2019
+broadcaster: "PBS (NOVA)"
+whereToWatch: "Availability varies by country; see the official page."
+link: "https://www.pbs.org/wgbh/nova/video/first-horse-warriors/"
+note: "NOVA on the domestication of the horse and the rise of steppe horsemen, from Botai in Kazakhstan to the Yamnaya, using archaeology and ancient DNA. Some genetic conclusions have since been updated (domestic horses now trace to the lower Volga–Don about 2200 BC)."
+verified: { date: "2026-12-13", method: "PBS NOVA video page (title, description, premiered 15 May 2019)" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -3500, end: -1500 }

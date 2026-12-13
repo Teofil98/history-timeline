@@ -1,0 +1,15 @@
+id: gaydarska-early-urbanism-in-europe
+kind: book
+category: scholarly
+title: "Early Urbanism in Europe: The Trypillia Megasites of the Ukrainian Forest-Steppe"
+authors: ["Bisserka Gaydarska"]
+year: 2020
+edition: "De Gruyter Open, 2020"
+isbn: "9783110664959"
+freeOnline: "https://doi.org/10.1515/9783110664959"
+link: "https://doi.org/10.1515/9783110664959"
+note: "Open-access edited volume from the Nebelivka project arguing that the Trypillia megasites were Europe's earliest cities, possibly occupied by fewer people at any one time than once thought. Technical."
+verified: { date: "2026-12-13", method: "Crossref book record (DOI 10.1515/9783110664959, De Gruyter, 2020, ed. Bisserka Gaydarska, CC BY 4.0); Open Library edition record" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -4100, end: -3400 }

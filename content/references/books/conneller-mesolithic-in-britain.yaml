@@ -1,0 +1,13 @@
+id: conneller-mesolithic-in-britain
+kind: book
+category: scholarly
+title: "The Mesolithic in Britain: Landscape and Society in Times of Change"
+authors: ["Chantal Conneller"]
+year: 2021
+edition: "Routledge, 2021"
+link: "https://doi.org/10.4324/9781003228103"
+note: "Current synthesis of Britain's hunter-gatherers from the end of the Ice Age to the arrival of farming about 4000 BC, including Star Carr, Doggerland and the island's separation from the continent."
+verified: { date: "2026-12-13", method: "Crossref book record (DOI 10.4324/9781003228103: Chantal Conneller, Routledge, 2021, title and subtitle)" }
+language: en
+tags: [archaeology, climate-environment]
+periodCovered: { start: -9700, end: -4000 }

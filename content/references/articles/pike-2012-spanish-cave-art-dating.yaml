@@ -1,0 +1,15 @@
+id: pike-2012-spanish-cave-art-dating
+kind: article
+category: research
+title: "U-Series Dating of Paleolithic Art in 11 Caves in Spain"
+authors: ["A. W. G. Pike", "D. L. Hoffmann", "M. García-Diez", "P. B. Pettitt", "et al."]
+journal: "Science"
+year: 2012
+doi: "10.1126/science.1219957"
+openAccess: false
+link: "https://doi.org/10.1126/science.1219957"
+note: "Uranium-series dates on calcite crusts over paintings in El Castillo, Altamira and nine other caves: a red disk at El Castillo is at least 40,800 years old and Altamira's art began at least 35,600 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -38900, end: -12000 }

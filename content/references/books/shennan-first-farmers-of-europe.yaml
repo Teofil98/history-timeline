@@ -1,0 +1,14 @@
+id: shennan-first-farmers-of-europe
+kind: book
+category: scholarly
+title: "The First Farmers of Europe: An Evolutionary Perspective"
+authors: ["Stephen Shennan"]
+year: 2018
+edition: "Cambridge University Press, 2018"
+isbn: "9781108422925"
+link: "https://openlibrary.org/works/OL22542384W"
+note: "Combines ancient DNA, radiocarbon-based population estimates and archaeology to tell how farming spread across Europe, with its booms and busts. Current and authoritative."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Cambridge University Press, 2018)" }
+language: en
+tags: [archaeology, agriculture, migration]
+periodCovered: { start: -7000, end: -2500 }

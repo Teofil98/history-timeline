@@ -1,0 +1,14 @@
+id: whittle-europe-in-the-neolithic
+kind: book
+category: scholarly
+title: "Europe in the Neolithic: The Creation of New Worlds"
+authors: ["Alasdair Whittle"]
+year: 1996
+edition: "Cambridge University Press, 1996"
+isbn: "9780521449205"
+link: "https://openlibrary.org/works/OL2906540W"
+note: "Standard survey of the European Neolithic from the first Greek and Balkan farmers to the megalith builders of the Atlantic, focused on how people lived. Written before the ancient-DNA revolution."
+verified: { date: "2026-12-13", method: "Open Library work and ISBN edition record (Cambridge University Press, 1996)" }
+language: en
+tags: [archaeology, agriculture]
+periodCovered: { start: -7000, end: -2500 }
