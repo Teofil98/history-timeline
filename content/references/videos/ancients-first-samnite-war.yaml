@@ -1,0 +1,14 @@
+id: ancients-first-samnite-war
+kind: video
+format: podcast
+creator: "Tristan Hughes with Kathryn Lomas (History Hit, The Ancients)"
+title: "Rise of Rome: The First Samnite War"
+year: 2022
+length: "28 min"
+url: "https://shows.acast.com/the-ancients/episodes/the-rise-of-rome-the-first-samnite-war"
+academic: false
+note: "Interview with Dr Kathryn Lomas (Durham) on who the Samnites were and the first war of 343–341 BC. Part 1 of 2; continues in ancients-fall-of-the-samnites."
+verified: { date: "2026-12-13", method: "Official Acast episode page (HTTP 200) and the show's RSS feed (title, guest, 7 July 2022, 28:24)" }
+language: en
+tags: [warfare]
+periodCovered: { start: -343, end: -341 }

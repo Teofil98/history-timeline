@@ -1,0 +1,14 @@
+id: flower-cambridge-companion-roman-republic
+kind: book
+category: scholarly
+title: "The Cambridge Companion to the Roman Republic"
+authors: ["Harriet I. Flower (ed.)"]
+year: 2004
+edition: "Cambridge University Press, 2004; 2nd ed. 2014"
+isbn: "0521003903"
+link: "https://openlibrary.org/works/OL17943462W"
+note: "Thematic chapters by specialists on the Republic's politics, army, economy, religion, family and sources; a good entry point to current scholarship."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (editor, title, 2004 and 2014 editions, Cambridge University Press, ISBN)" }
+language: en
+tags: [politics, warfare, religion, economy]
+periodCovered: { start: -509, end: -27 }

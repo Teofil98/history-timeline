@@ -1,0 +1,14 @@
+id: ancients-fall-of-the-samnites
+kind: video
+format: podcast
+creator: "Tristan Hughes with Kathryn Lomas (History Hit, The Ancients)"
+title: "Rise of Rome: The Fall of the Samnites"
+year: 2022
+length: "35 min"
+url: "https://shows.acast.com/the-ancients/episodes/the-rise-of-rome-the-fall-of-the-samnites"
+academic: false
+note: "Part 2 of the Samnite wars interview with Dr Kathryn Lomas (Durham): the Second and Third Samnite Wars and what Rome's victory did to Italy."
+verified: { date: "2026-12-13", method: "Official Acast episode page (HTTP 200) and the show's RSS feed (title, guest, 10 July 2022, 34:31)" }
+language: en
+tags: [warfare]
+periodCovered: { start: -327, end: -290 }

@@ -1,0 +1,15 @@
+id: diodorus-library-of-history
+kind: book
+category: ancient
+title: "The Library of History (Bibliotheca historica)"
+authors: ["Diodorus Siculus"]
+year: -60
+edition: "Loeb Classical Library, 12 vols (from 1933); books 11–20 trans. C. H. Oldfather, C. L. Sherman, C. B. Welles and R. M. Geer"
+translator: "C. H. Oldfather and others (Loeb)"
+freeOnline: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html"
+link: "https://openlibrary.org/works/OL824819W"
+note: "A Sicilian Greek's universal history, written c. 60–30 BC. Books 11–20 (480–302 BC) survive whole and carry year-by-year Roman notices: the decemvirate (12.23–26), the Gallic sack (14.113–117), Appius Claudius' censorship (20.36). Thin on Rome, but independent of Livy."
+verified: { date: "2026-12-13", method: "LacusCurtius edition pages (Loeb text; translators per volume; books 12, 14, 16, 19, 20 online); Open Library record for the Loeb edition (1933)" }
+language: en
+tags: [politics, warfare]
+periodCovered: { start: -480, end: -60 }

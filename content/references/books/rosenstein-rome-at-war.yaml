@@ -1,0 +1,14 @@
+id: rosenstein-rome-at-war
+kind: book
+category: scholarly
+title: "Rome at War: Farms, Families, and Death in the Middle Republic"
+authors: ["Nathan Rosenstein"]
+year: 2004
+edition: "University of North Carolina Press, 2004"
+isbn: "0807828394"
+link: "https://openlibrary.org/works/OL4786101W"
+note: "How the small-farmer citizen army worked: who served, how families coped, and what war cost the Italian countryside."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, title, 2004, University of North Carolina Press, ISBN)" }
+language: en
+tags: [warfare, agriculture, economy]
+periodCovered: { start: -340, end: -133 }

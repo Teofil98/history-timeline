@@ -1,0 +1,14 @@
+id: matyszak-chronicle-roman-republic
+kind: book
+category: popular
+title: "Chronicle of the Roman Republic: The Rulers of Ancient Rome from Romulus to Augustus"
+authors: ["Philip Matyszak"]
+year: 2003
+edition: "Thames & Hudson, 2003"
+isbn: "0500051216"
+link: "https://openlibrary.org/works/OL5966513W"
+note: "Illustrated reference organised as short portraits of the leading Romans of each period, from the kings to Augustus; handy for quick biographies."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, title, subtitle, 2003, Thames & Hudson, ISBN)" }
+language: en
+tags: [politics, warfare]
+periodCovered: { start: -753, end: -27 }

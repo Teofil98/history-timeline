@@ -1,0 +1,14 @@
+id: rosenstein-rome-and-the-mediterranean
+kind: book
+category: scholarly
+title: "Rome and the Mediterranean 290 to 146 BC: The Imperial Republic"
+authors: ["Nathan Rosenstein"]
+year: 2012
+edition: "Edinburgh University Press (The Edinburgh History of Ancient Rome), 2012"
+isbn: "9780748623228"
+link: "https://edinburghuniversitypress.com/book-rome-and-the-mediterranean-290-to-146-bc.html"
+note: "Narrative and analysis of the Middle Republic from the end of the Samnite wars, through Pyrrhus and the Punic and eastern wars."
+verified: { date: "2026-12-13", method: "Edinburgh University Press product page (author, title, series, published March 2012, ISBNs); Open Library work record" }
+language: en
+tags: [warfare, politics, administration]
+periodCovered: { start: -290, end: -146 }

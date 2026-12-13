@@ -1,0 +1,13 @@
+id: oakley-commentary-livy-6-10
+kind: book
+category: scholarly
+title: "A Commentary on Livy, Books VI–X"
+authors: ["S. P. Oakley"]
+year: 1997
+edition: "Clarendon Press (Oxford), 4 vols, 1997–2005"
+link: "https://openlibrary.org/works/OL3266142W"
+note: "Specialist, line-by-line commentary on Livy's account of 389–293 BC; the place to check how reliable a given episode (Camillus, the Latin War, Caudine Forks, Sentinum) is."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, title, Clarendon Press, vol. 1 1997, vol. 4 2005)" }
+language: en
+tags: [warfare, politics]
+periodCovered: { start: -389, end: -293 }

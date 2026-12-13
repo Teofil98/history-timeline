@@ -1,0 +1,15 @@
+id: twelve-tables
+kind: book
+category: ancient
+title: "The Twelve Tables (Lex Duodecim Tabularum)"
+authors: ["The decemvirs (traditional attribution)"]
+year: -450
+edition: "Remains of Old Latin, vol. III: Lucilius, The Twelve Tables, ed. and trans. E. H. Warmington (Loeb Classical Library 329, 1938)"
+translator: "E. H. Warmington (Loeb)"
+freeOnline: "https://avalon.law.yale.edu/ancient/twelve_tables.asp"
+link: "https://openlibrary.org/works/OL2320201W"
+note: "Rome's first written law code, traditionally drawn up in 451–450 BC. No text survives; it is pieced together from quotations by later writers, so the order and wording of the clauses are modern reconstructions. Cite by table and clause."
+verified: { date: "2026-12-13", method: "Open Library work record for Warmington's Remains of Old Latin (Loeb); Classical Review notice of vol. III (Lucilius, Laws of the XII Tables, Heinemann 1938); Avalon Project (Yale Law School) text page" }
+language: en
+tags: [law, politics]
+periodCovered: { start: -451, end: -449 }

@@ -1,0 +1,14 @@
+id: kent-history-pyrrhic-war
+kind: book
+category: scholarly
+title: "A History of the Pyrrhic War"
+authors: ["Patrick Alan Kent"]
+year: 2020
+edition: "Routledge, 2020"
+isbn: "9781138543829"
+link: "https://www.routledge.com/A-History-of-the-Pyrrhic-War-1st-Edition/Kent/p/book/9781138543829"
+note: "A short academic study of the war of 280–275 BC as a many-sided conflict between Rome, Pyrrhus, Tarentum, Carthage and the Italian and Sicilian peoples."
+verified: { date: "2026-12-13", method: "Routledge product page (author, title, 1st ed., copyright 2020, 152 pp., ISBN); Open Library work record" }
+language: en
+tags: [warfare, diplomacy]
+periodCovered: { start: -282, end: -272 }

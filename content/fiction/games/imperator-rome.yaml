@@ -1,0 +1,16 @@
+id: imperator-rome
+kind: game
+title: "Imperator: Rome"
+year: 2019
+developer: "Paradox Development Studio"
+publisher: "Paradox Interactive"
+platforms: ["Windows", "macOS", "Linux"]
+accuracy: loose
+accuracyNote: "Grand strategy starting in 304 BC (450 AUC), just after the Second Samnite War, with the real map of states and rulers; events after that are the player's."
+content: { rating: "PEGI 12", pornographic: false, checkedWith: "Steam store listing (PEGI 12 for violence, USK 12)" }
+link: "https://store.steampowered.com/app/859580/"
+note: "Did you know? You can start as the Roman Republic, the Samnites, Tarentum or Epirus in 304 BC and replay the conquest of Italy and the Pyrrhic War."
+verified: { date: "2026-12-13", method: "Steam store app 859580 (title, developer, publisher, release 25 Apr 2019, platforms); Wikipedia article (start date 450 AUC / 304 BCE)" }
+language: en
+tags: [warfare, politics, diplomacy]
+periodCovered: { start: -304, end: -27 }

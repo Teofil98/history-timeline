@@ -8,8 +8,8 @@ edition: "Books 1–5: The Early History of Rome, trans. Aubrey de Sélincourt (
 translator: "Aubrey de Sélincourt (Penguin, books 1–5); D. Spillan (public-domain translation, books 1–8)"
 freeOnline: "https://www.gutenberg.org/ebooks/19725"
 link: "https://openlibrary.org/works/OL16280566W"
-note: "The main ancient narrative of Rome from its founding; composed from c. 27 BC. Books 1–10 and 21–45 survive."
-verified: { date: "2026-12-12", method: "Open Library record for the Penguin translation; Project Gutenberg page for Spillan's translation" }
+note: "The main ancient narrative of Rome from its founding; composed from c. 27 BC. Books 1–10 and 21–45 survive. Books 6–10 (389–293 BC) are in Penguin as Rome and Italy, trans. Betty Radice (1982)."
+verified: { date: "2026-12-12", method: "Open Library record for the Penguin translation; Project Gutenberg page for Spillan's translation; Open Library record for Rome and Italy (Penguin, 1982), checked 2026-12-13" }
 language: en
 tags: [politics, warfare]
 periodCovered: { start: -753, end: -167 }

@@ -1,0 +1,14 @@
+id: mouritsen-politics-roman-republic
+kind: book
+category: scholarly
+title: "Politics in the Roman Republic"
+authors: ["Henrik Mouritsen"]
+year: 2017
+edition: "Cambridge University Press (Key Themes in Ancient History), 2017"
+isbn: "9781107031883"
+link: "https://openlibrary.org/works/OL21148231W"
+note: "A short, clear survey of how politics actually worked: elites, voters, Senate and assemblies, and the modern debate over how 'democratic' the Republic was."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, title, 2017, Cambridge University Press, ISBN)" }
+language: en
+tags: [politics, administration]
+periodCovered: { start: -509, end: -27 }

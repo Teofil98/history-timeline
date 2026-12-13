@@ -1,0 +1,15 @@
+id: polybius-histories
+kind: book
+category: ancient
+title: "The Histories"
+authors: ["Polybius"]
+year: -150
+edition: "Loeb Classical Library, 6 vols, trans. W. R. Paton (1922–1927); a selection, including book 6, in Penguin Classics as 'The Rise of the Roman Empire', trans. Ian Scott-Kilvert (1979)"
+translator: "W. R. Paton (Loeb); Ian Scott-Kilvert (Penguin selection)"
+freeOnline: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/home.html"
+link: "https://openlibrary.org/works/OL5014800W"
+note: "A Greek statesman's history of Rome's rise, written from c. 150 BC. The main narrative runs 264–146 BC, but book 6 analyses the Republic's constitution and army, 1.6 and 2.18–22 cover the Gauls from the sack of Rome, and 3.22–26 quote the early Rome–Carthage treaties."
+verified: { date: "2026-12-13", method: "LacusCurtius edition page (Loeb text, trans. Paton, 1922–1927); Open Library records for the Loeb edition (1922) and the Penguin selection (1979)" }
+language: en
+tags: [politics, warfare, administration, diplomacy]
+periodCovered: { start: -509, end: -146 }

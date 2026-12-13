@@ -1,0 +1,14 @@
+id: brennus-enemy-of-rome
+kind: film
+title: "Brennus, Enemy of Rome (Brenno il nemico di Roma)"
+year: 1963
+director: "Giacomo Gentilomo"
+accuracy: loose
+accuracyNote: "Italian sword-and-sandal film on the Gallic sack of Rome; Brennus and Camillus are real, but the love story and Brennus' death in battle at the hands of a Roman hero are invented."
+content: { pornographic: false, checkedWith: "BBFC register: classified 25 Aug 1964 for UK cinema release (with cuts), distributor Regal Films International; mainstream 1960s peplum" }
+link: "https://www.themoviedb.org/movie/318570"
+note: "Gordon Mitchell as Brennus; released in UK cinemas in 1964 as Brennus, Enemy of Rome. One of very few films about the sack of Rome."
+verified: { date: "2026-12-13", method: "Wikidata Q764621 (director, 1963, IMDb tt0056888, TMDB 318570); BBFC register entry 'Brennus, Enemy of Rome (scope)' (1964)" }
+language: en
+tags: [warfare]
+periodCovered: { start: -390, end: -390 }

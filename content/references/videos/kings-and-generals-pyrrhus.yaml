@@ -1,0 +1,15 @@
+id: kings-and-generals-pyrrhus
+kind: video
+format: youtube-video
+creator: "Kings and Generals"
+title: "Pyrrhus and Pyrrhic War"
+year: 2019
+length: "52 min"
+url: "https://www.youtube.com/watch?v=2QBA6ZPmj3Q"
+embed: true
+academic: false
+note: "Animated documentary on Pyrrhus' career, including his Italian war: Heraclea, Asculum, Sicily and Beneventum. Good maps; simplified."
+verified: { date: "2026-12-13", method: "YouTube oEmbed for the official Kings and Generals channel (title, channel); video page (published 25 Jul 2019, 3113 s)" }
+language: en
+tags: [warfare]
+periodCovered: { start: -319, end: -272 }

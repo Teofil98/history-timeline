@@ -1,0 +1,14 @@
+id: armstrong-war-and-society-early-rome
+kind: book
+category: scholarly
+title: "War and Society in Early Rome: From Warlords to Generals"
+authors: ["Jeremy Armstrong"]
+year: 2016
+edition: "Cambridge University Press, 2016"
+isbn: "9781107093577"
+link: "https://openlibrary.org/works/OL20819519W"
+note: "Argues that early Roman warfare grew out of clan-led raiding bands and only slowly became a state army under elected commanders; useful on Veii and the early Republic's wars."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, title, subtitle, 2016, Cambridge University Press, ISBN)" }
+language: en
+tags: [warfare, military-reform, politics]
+periodCovered: { start: -800, end: -300 }

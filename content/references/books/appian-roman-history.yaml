@@ -1,0 +1,15 @@
+id: appian-roman-history
+kind: book
+category: ancient
+title: "Roman History"
+authors: ["Appian of Alexandria"]
+year: 150
+edition: "Loeb Classical Library, 4 vols, trans. Horace White (1912–1913)"
+translator: "Horace White (Loeb)"
+freeOnline: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/home.html"
+link: "https://openlibrary.org/works/OL136807W"
+note: "A Greek history of Rome arranged by region and war, written c. AD 150–165. For the early Republic only fragments survive: book 3, the Samnite History (incl. the Caudine Forks and Pyrrhus), and book 4, the Gallic History. LacusCurtius links the foreign-war books to Livius.org."
+verified: { date: "2026-12-13", method: "LacusCurtius Appian page (White's Loeb translation; book list incl. 3 'The Samnite History (fragments)'); Livius.org Samnite History page; Open Library record for the Loeb edition (1912)" }
+language: en
+tags: [warfare, politics]
+periodCovered: { start: -753, end: -35 }

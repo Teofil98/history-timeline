@@ -1,0 +1,15 @@
+id: kings-and-generals-allia
+kind: video
+format: youtube-video
+creator: "Kings and Generals"
+title: "Battle of Allia and Sack of Rome – Rise of the Republic"
+year: 2018
+length: "13 min"
+url: "https://www.youtube.com/watch?v=2tRg2WwmJZ8"
+embed: true
+academic: false
+note: "Animated account of the Senones' victory at the Allia and the sack of Rome. Good maps; a simplified popular retelling."
+verified: { date: "2026-12-13", method: "YouTube oEmbed for the official Kings and Generals channel (title, channel); video page (published 5 Aug 2018, 794 s)" }
+language: en
+tags: [warfare]
+periodCovered: { start: -391, end: -390 }

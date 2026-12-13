@@ -1,0 +1,14 @@
+id: cah-vii-2-rise-of-rome
+kind: book
+category: scholarly
+title: "The Cambridge Ancient History, Vol. VII, Part 2: The Rise of Rome to 220 BC"
+authors: ["F. W. Walbank (ed.)", "A. E. Astin (ed.)", "M. W. Frederiksen (ed.)", "R. M. Ogilvie (ed.)"]
+year: 1990
+edition: "Cambridge University Press, 2nd ed., 1990"
+isbn: "0521234468"
+link: "https://www.cambridge.org/core/books/cambridge-ancient-history/ECBD1B213970B22B68FAD3BF24AF7E6B"
+note: "Reference chapters: Cornell on Rome and Latium to 390, the recovery of Rome and the conquest of Italy (chs 6–8); Staveley on Rome and Italy in the early third century (ch. 9); Franke on Pyrrhus (ch. 10); Drummond on the fifth-century citizen community (ch. 5)."
+verified: { date: "2026-12-13", method: "Cambridge Core book page (editors, 2nd ed., hardback 29 March 1990, ISBN, chapter list and authors)" }
+language: en
+tags: [politics, warfare, religion]
+periodCovered: { start: -1000, end: -220 }

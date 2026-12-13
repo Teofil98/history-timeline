@@ -1,0 +1,14 @@
+id: champion-pyrrhus-of-epirus
+kind: book
+category: popular
+title: "Pyrrhus of Epirus"
+authors: ["Jeff Champion"]
+year: 2009
+edition: "Pen & Sword Military, 2009"
+isbn: "9781844159390"
+link: "https://openlibrary.org/works/OL21822147W"
+note: "Accessible military biography of Pyrrhus, covering his wars in Greece and his campaigns in Italy and Sicily (Heraclea, Asculum, Beneventum)."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, title, 2009, Pen & Sword, ISBN)" }
+language: en
+tags: [warfare]
+periodCovered: { start: -319, end: -272 }

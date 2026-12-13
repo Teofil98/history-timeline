@@ -1,0 +1,14 @@
+id: terrenato-early-roman-expansion
+kind: book
+category: scholarly
+title: "The Early Roman Expansion into Italy: Elite Negotiation and Family Agendas"
+authors: ["Nicola Terrenato"]
+year: 2019
+edition: "Cambridge University Press, 2019"
+isbn: "9781108422673"
+link: "https://openlibrary.org/works/OL21201947W"
+note: "Revisionist case that Rome's conquest of Italy owed as much to deals between Roman and local elites as to war. A minority view, but much discussed."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, 2019, Cambridge University Press, ISBN); full title confirmed by the Classical Review and JRS review headings on Cambridge Core" }
+language: en
+tags: [politics, diplomacy, warfare]
+periodCovered: { start: -400, end: -200 }

@@ -1,0 +1,14 @@
+id: roberts-third-samnite-war
+kind: book
+category: popular
+title: "Rome's Third Samnite War, 298–290 BC: The Last Stand of the Linen Legion"
+authors: ["Mike Roberts"]
+year: 2020
+edition: "Pen & Sword Military, 2020"
+isbn: "9781526744081"
+link: "https://openlibrary.org/works/OL25400819W"
+note: "Narrative military history of the war that decided central Italy, including Sentinum (295) and Aquilonia (293)."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, title, subtitle, June 2020, Pen and Sword Military, ISBN)" }
+language: en
+tags: [warfare]
+periodCovered: { start: -298, end: -290 }

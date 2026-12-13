@@ -1,0 +1,14 @@
+id: aldrete-rise-of-rome
+kind: video
+format: lecture-course
+creator: "Gregory S. Aldrete (The Great Courses)"
+title: "The Rise of Rome"
+year: 2018
+length: "24 lectures, c. 30 min each"
+url: "https://shop.thegreatcourses.com/rise-of-rome"
+academic: true
+note: "Survey of the Republic by a University of Wisconsin–Green Bay historian. Lectures 4–6 cover the early Republic, its constitution and the unification of Italy. Introductory level; paid course."
+verified: { date: "2026-12-13", method: "Official The Great Courses course page (teacher, 24 lecture titles, course no. 3350); TheTVDB episode list (first aired June–July 2018)" }
+language: en
+tags: [politics, warfare]
+periodCovered: { start: -753, end: -27 }

@@ -1,0 +1,13 @@
+id: salmon-samnium-and-the-samnites
+kind: book
+category: scholarly
+title: "Samnium and the Samnites"
+authors: ["E. T. Salmon"]
+year: 1967
+edition: "Cambridge University Press, 1967 (paperback reissue 2010)"
+link: "https://openlibrary.org/works/OL6096250W"
+note: "The classic study of the Samnites and their three wars with Rome; older, but still the fullest narrative from the Samnite side."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, title, 1967, Cambridge University Press; 2010 reissue)" }
+language: en
+tags: [warfare, politics]
+periodCovered: { start: -600, end: -82 }

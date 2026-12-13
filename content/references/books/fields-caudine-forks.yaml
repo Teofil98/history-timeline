@@ -1,0 +1,14 @@
+id: fields-caudine-forks
+kind: book
+category: popular
+title: "Caudine Forks 321 BC: Rome's Humiliation in the Second Samnite War"
+authors: ["Nic Fields"]
+year: 2021
+edition: "Osprey Publishing (Campaign 322), 2021; illustrated by Seán Ó'Brógáin"
+isbn: "9781472824905"
+link: "https://www.ospreypublishing.com/ca/caudine-forks-321-bc-9781472824905"
+note: "Short illustrated campaign study with maps; discusses how far Livy's account of the trap and the yoke can be trusted."
+verified: { date: "2026-12-13", method: "Osprey Publishing product page (author, title, series Campaign 322, published 23 March 2021, ISBN); Open Library work record" }
+language: en
+tags: [warfare]
+periodCovered: { start: -327, end: -304 }

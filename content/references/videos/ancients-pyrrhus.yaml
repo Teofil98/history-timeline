@@ -1,0 +1,14 @@
+id: ancients-pyrrhus
+kind: video
+format: podcast
+creator: "Tristan Hughes with Louis Rawlings (History Hit, The Ancients)"
+title: "Pyrrhus: Warlord of Ancient Greece"
+year: 2024
+length: "68 min"
+url: "https://shows.acast.com/the-ancients/episodes/pyrrhus-warlord-of-ancient-greece"
+academic: false
+note: "Interview with Dr Louis Rawlings on Pyrrhus' career after Alexander and his wars against Rome, Carthage and the Greeks, including Asculum."
+verified: { date: "2026-12-13", method: "Official Acast episode page (HTTP 200) and the show's RSS feed (title, guest, 27 Oct 2024, 1:07:51)" }
+language: en
+tags: [warfare]
+periodCovered: { start: -319, end: -272 }

@@ -1,0 +1,14 @@
+id: raaflaub-social-struggles-archaic-rome
+kind: book
+category: scholarly
+title: "Social Struggles in Archaic Rome: New Perspectives on the Conflict of the Orders"
+authors: ["Kurt A. Raaflaub (ed.)"]
+year: 1986
+edition: "University of California Press, 1986; 2nd, expanded and updated ed., Blackwell, 2005"
+isbn: "1405100613"
+link: "https://openlibrary.org/works/OL16943949W"
+note: "Essays by leading scholars (Cornell, Raaflaub, Momigliano and others) on the patrician–plebeian struggle: the secessions, the tribunate, debt, the Twelve Tables and the Licinian-Sextian laws."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (1986 University of California Press; 2005 2nd ed. Blackwell, ISBN)" }
+language: en
+tags: [politics, law, land-reform]
+periodCovered: { start: -509, end: -287 }

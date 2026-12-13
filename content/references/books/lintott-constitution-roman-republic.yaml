@@ -1,0 +1,14 @@
+id: lintott-constitution-roman-republic
+kind: book
+category: scholarly
+title: "The Constitution of the Roman Republic"
+authors: ["Andrew Lintott"]
+year: 1999
+edition: "Clarendon Press (Oxford), 1999; paperback 2003"
+isbn: "0198150687"
+link: "https://openlibrary.org/works/OL1927823W"
+note: "The standard account of how the Republic's institutions worked: assemblies, magistrates, Senate, tribunes and courts, starting from Polybius' book 6."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, title, 1999, Clarendon Press, ISBN)" }
+language: en
+tags: [politics, administration, law]
+periodCovered: { start: -509, end: -27 }

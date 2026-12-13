@@ -1,0 +1,14 @@
+id: hyden-camillus
+kind: book
+category: popular
+title: "Marcus Furius Camillus: The Life of Rome's Second Founder"
+authors: ["Marc Hyden"]
+year: 2023
+edition: "Pen & Sword Military, 2023"
+isbn: "9781399055789"
+link: "https://pen-and-sword.co.uk/Marcus-Furius-Camillus/p/23643"
+note: "Readable biography that retells Camillus' life as the Roman sources tell it (Veii, exile, the Gallic sack, the recovery), while flagging how much is legend."
+verified: { date: "2026-12-13", method: "Pen & Sword product page (author, title, subtitle, published 4 August 2023, ISBN); Open Library work record" }
+language: en
+tags: [warfare, politics]
+periodCovered: { start: -446, end: -365 }

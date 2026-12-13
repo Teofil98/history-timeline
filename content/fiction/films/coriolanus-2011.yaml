@@ -1,0 +1,14 @@
+id: coriolanus-2011
+kind: film
+title: "Coriolanus"
+year: 2011
+director: "Ralph Fiennes"
+accuracy: loose
+accuracyNote: "Shakespeare's play transposed to a modern war with guns and TV news; the story of Coriolanus (c. 490s BC) is itself a legend of doubtful historicity."
+content: { rating: "BBFC 15 (UK); MPAA R (US)", pornographic: false, checkedWith: "TMDB release dates page (UK 15, US R); BBFC page 'Contains strong bloody violence'" }
+link: "https://www.themoviedb.org/movie/101173"
+note: "Fiennes directs and stars, with Gerard Butler as Aufidius and Vanessa Redgrave as Volumnia; Shakespeare's text in modern dress."
+verified: { date: "2026-12-13", method: "Wikidata Q1132978 (director, 2011, IMDb tt1372686, TMDB 101173); BBFC release page (director, cast, 2011, Lions Gate UK); TMDB release dates" }
+language: en
+tags: [warfare, politics]
+periodCovered: { start: -493, end: -488 }

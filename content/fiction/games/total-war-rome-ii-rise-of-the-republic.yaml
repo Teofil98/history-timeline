@@ -1,0 +1,16 @@
+id: total-war-rome-ii-rise-of-the-republic
+kind: game
+title: "Total War: Rome II – Rise of the Republic"
+year: 2018
+developer: "Creative Assembly"
+publisher: "Sega"
+platforms: ["Windows", "macOS"]
+accuracy: loose
+accuracyNote: "Campaign starts in 399 BC with real factions and figures (Rome, Veii, the Senones under Brennus, Camillus, Syracuse, Taras); after that the history is up to the player."
+content: { rating: "PEGI 16; ESRB T", pornographic: false, checkedWith: "Steam store listing (PEGI 16, ESRB T, USK 12)" }
+link: "https://store.steampowered.com/app/850010/"
+note: "Did you know? You can play Rome's struggle with Veii and the Gauls in this campaign pack (DLC) for Total War: Rome II; it needs the base game."
+verified: { date: "2026-12-13", method: "Steam store app 850010 (title, developer Creative Assembly, publisher Sega, release 9 Aug 2018, Windows/macOS, 399 BC start in description); Wikidata Q141482714" }
+language: en
+tags: [warfare]
+periodCovered: { start: -399, end: -390 }

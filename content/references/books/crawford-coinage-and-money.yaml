@@ -1,0 +1,14 @@
+id: crawford-coinage-and-money
+kind: book
+category: scholarly
+title: "Coinage and Money under the Roman Republic: Italy and the Mediterranean Economy"
+authors: ["Michael H. Crawford"]
+year: 1985
+edition: "Methuen (London) / University of California Press, 1985"
+isbn: "0520055063"
+link: "https://openlibrary.org/works/OL2367330W"
+note: "How Rome moved from weighed bronze (aes rude, aes signatum) to cast bronze and its first silver coins around 300 BC, and on to the denarius; by the leading numismatist of the Republic."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, title, 1985, Methuen and University of California Press, ISBN)" }
+language: en
+tags: [money, economy, trade]
+periodCovered: { start: -400, end: -27 }

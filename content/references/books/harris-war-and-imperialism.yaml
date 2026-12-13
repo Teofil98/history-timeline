@@ -1,0 +1,14 @@
+id: harris-war-and-imperialism
+kind: book
+category: scholarly
+title: "War and Imperialism in Republican Rome, 327–70 BC"
+authors: ["William V. Harris"]
+year: 1979
+edition: "Clarendon Press (Oxford), 1979; paperback with new preface 1985"
+isbn: "0198148275"
+link: "https://openlibrary.org/works/OL4776995W"
+note: "Influential argument that Rome's aristocracy and citizens wanted war, for glory and gain; the starting point for the debate on why Rome expanded. Begins with the Second Samnite War."
+verified: { date: "2026-12-13", method: "Open Library work and edition records (author, title, 1979, Clarendon Press, ISBN)" }
+language: en
+tags: [warfare, politics, economy]
+periodCovered: { start: -327, end: -70 }

@@ -1,0 +1,14 @@
+id: bradley-early-rome-to-290
+kind: book
+category: scholarly
+title: "Early Rome to 290 BC: The Beginnings of the City and the Rise of the Republic"
+authors: ["Guy Bradley"]
+year: 2020
+edition: "Edinburgh University Press (The Edinburgh History of Ancient Rome), 2020"
+isbn: "9780748621101"
+link: "https://edinburghuniversitypress.com/book-early-rome-to-290-bc.html"
+note: "Recent textbook-level synthesis stressing mobility and connections across Italy and the Mediterranean; good on the early Republic, the Conflict of the Orders and the conquest of Italy."
+verified: { date: "2026-12-13", method: "Edinburgh University Press product page (author, title, series, published October 2020, ISBNs); Open Library work record" }
+language: en
+tags: [politics, warfare, urbanization]
+periodCovered: { start: -1000, end: -290 }

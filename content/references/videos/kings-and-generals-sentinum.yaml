@@ -1,0 +1,15 @@
+id: kings-and-generals-sentinum
+kind: video
+format: youtube-video
+creator: "Kings and Generals"
+title: "Sentinum 295 BC – Roman-Samnite Wars"
+year: 2019
+length: "22 min"
+url: "https://www.youtube.com/watch?v=jRDQpazjI9U"
+embed: true
+academic: false
+note: "Animated overview of the Samnite wars leading up to the battle of Sentinum, where Rome beat Samnites and Gauls together. Good maps; simplified."
+verified: { date: "2026-12-13", method: "YouTube oEmbed for the official Kings and Generals channel (title, channel); video page (published 8 Dec 2019, 1342 s)" }
+language: en
+tags: [warfare]
+periodCovered: { start: -343, end: -290 }

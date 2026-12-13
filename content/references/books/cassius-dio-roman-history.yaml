@@ -1,0 +1,15 @@
+id: cassius-dio-roman-history
+kind: book
+category: ancient
+title: "Roman History"
+authors: ["Cassius Dio"]
+year: 229
+edition: "Loeb Classical Library, 9 vols, trans. Earnest Cary (1914–1927); vol. 1 holds the fragments of books 1–11 with Zonaras' epitome"
+translator: "Earnest Cary (Loeb)"
+freeOnline: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html"
+link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html"
+note: "A senator's history of Rome from the beginning to AD 229. For the early and middle Republic only fragments and the Byzantine summary by Zonaras survive, but they give a continuous line where Livy is lost, e.g. for the Pyrrhic War (fragments of books 9–10 with Zonaras)."
+verified: { date: "2026-12-13", method: "LacusCurtius edition page (Loeb text, trans. Cary, 1914–1927; Zonaras excerpts included)" }
+language: en
+tags: [politics, warfare]
+periodCovered: { start: -753, end: 229 }
