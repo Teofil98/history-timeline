@@ -1,0 +1,15 @@
+id: haile-selassie-2001-ardipithecus-kadabba
+kind: article
+category: research
+title: "Late Miocene hominids from the Middle Awash, Ethiopia"
+authors: ["Yohannes Haile-Selassie"]
+journal: "Nature"
+year: 2001
+doi: "10.1038/35084063"
+openAccess: false
+link: "https://doi.org/10.1038/35084063"
+note: "Describes hominin fossils 5.8–5.2 million years old from the Middle Awash, later named Ardipithecus kadabba. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -5800000, end: -5200000 }

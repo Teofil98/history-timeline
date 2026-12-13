@@ -1,0 +1,110 @@
+description: Tier D records for prehistory writer group e (the dispersal of modern humans out of Africa and the peopling of Sahul).
+records:
+- id: prehistory-p-misliya-1
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Misliya 1
+  gender: unknown
+  roles:
+  - known-from-remains
+  died: { year: -185000, approx: true }
+  silhouette:
+    culture: prehistoric
+  summary: An adult known from the left half of an upper jaw with its teeth, found in 2002 in Misliya Cave on Mount Carmel, Israel, and dated to about 194,000–177,000 years ago; identified as Homo sapiens, the oldest member of our species known outside Africa.
+  confidence: medium
+- id: prehistory-p-skhul-v
+  image:
+    file: assets/portraits/prehistory-p-skhul-v.webp
+    kind: photograph
+    caption: "The Skhul V skull"
+    source: https://commons.wikimedia.org/wiki/File:Skhul.JPG
+    author: "Wapondaponda (Wikimedia Commons user)"
+    license: CC BY-SA 3.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Skhul V
+  gender: male
+  roles:
+  - known-from-remains
+  died: { year: -110000, approx: true }
+  silhouette:
+    culture: prehistoric
+  summary: An adult man buried in the Skhul cave on Mount Carmel, Israel, about 120,000–90,000 years ago, with the jaw of a wild boar; one of the best-preserved early Homo sapiens skeletons outside Africa.
+  confidence: medium
+- id: prehistory-p-qafzeh-9
+  image:
+    file: assets/portraits/prehistory-p-qafzeh-9.webp
+    kind: photograph
+    caption: "The Qafzeh 9 skull as displayed in the Smithsonian's Hall of Human Origins"
+    source: https://commons.wikimedia.org/wiki/File:Qafzeh_9-Homo_sapiens.jpg
+    author: "Ryan Somma"
+    license: CC BY-SA 2.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Qafzeh 9
+  gender: unknown
+  roles:
+  - known-from-remains
+  died: { year: -92000, approx: true }
+  silhouette:
+    culture: prehistoric
+  summary: A young adult buried about 100,000–90,000 years ago in Qafzeh Cave near Nazareth, Israel, with a young child (Qafzeh 10) at its feet; an early Homo sapiens with a high, rounded skull. The sex is debated.
+  confidence: medium
+- id: prehistory-p-ust-ishim-man
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Ust'-Ishim man
+  gender: male
+  roles:
+  - known-from-remains
+  died: { year: -43000, approx: true }
+  silhouette:
+    culture: prehistoric
+  summary: A man known from a thigh bone found in 2008 on the bank of the Irtysh River near Ust'-Ishim in western Siberia, radiocarbon-dated to about 45,000 years ago; his high-quality genome (2014) shows a population that split from the ancestors of Europeans and East Asians at about the time they separated.
+  confidence: high
+- id: prehistory-p-oase-1
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Oase 1
+  gender: male
+  roles:
+  - known-from-remains
+  died: { year: -40000, approx: true }
+  silhouette:
+    culture: prehistoric
+  summary: A man known from a lower jaw found in 2002 in Peștera cu Oase, Romania, dated to about 42,000–37,000 years ago; his genome (2015) shows a Neanderthal ancestor only four to six generations back.
+  confidence: high
+- id: prehistory-p-zlaty-kun-woman
+  image:
+    file: assets/portraits/prehistory-p-zlaty-kun-woman.webp
+    kind: photograph
+    caption: "The Zlatý kůň skull (figure from Prüfer et al. 2021, Nature Ecology & Evolution)"
+    source: https://commons.wikimedia.org/wiki/File:Skeletal_remains_from_Zlat%C3%BD_k%C5%AF%C5%88.jpg
+    author: "Kay Prüfer, Cosimo Posth et al."
+    license: CC BY-SA 4.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Zlatý kůň woman
+  gender: female
+  roles:
+  - known-from-remains
+  died: { year: -45000, approx: true }
+  silhouette:
+    culture: prehistoric
+  summary: A woman known from a skull found in 1950 in the Koněprusy caves at Zlatý kůň, Czechia, who lived about 45,000 years ago; her genome (2021, 2024) shows that she was a distant relative of people buried at Ranis in Germany, part of a small early population that left no known descendants.
+  confidence: high

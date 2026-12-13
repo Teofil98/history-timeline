@@ -1,0 +1,15 @@
+id: jacobs-2019-denisova-cave-chronology
+kind: article
+category: research
+title: "Timing of archaic hominin occupation of Denisova Cave in southern Siberia"
+authors: ["Zenobia Jacobs", "Bo Li", "Michael V. Shunkov", "et al."]
+journal: "Nature"
+year: 2019
+doi: "10.1038/s41586-018-0843-2"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-018-0843-2"
+note: "Optical dating of the cave sediments: Denisovans present from about 200,000 years ago or earlier, Neanderthals between about 200,000 and 100,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, climate-environment]
+periodCovered: { start: -300000, end: -20000 }

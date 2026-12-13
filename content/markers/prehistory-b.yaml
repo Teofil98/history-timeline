@@ -1,0 +1,302 @@
+# Markers for prehistory writer group b: the Lower Palaeolithic, Homo erectus, the Acheulean and
+# the control of fire. Site markers are dated by the age of the finds ("years ago" from the literature
+# used as BC without adjustment at these depths). The two route markers are schematic: they connect
+# the earliest dated evidence in each region to show the general direction of the first dispersals
+# of Homo from Africa, not tracks anyone followed; waypoint dates are the ages of the earliest finds
+# there, so they do not always increase along the line.
+
+# ---------- routes (schematic) ----------
+- id: route-homo-erectus-out-of-africa
+  type: route
+  title: "First dispersal of Homo out of Africa: to the Caucasus and China (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [36.19, 3.95], date: { year: -2000000, approx: true }, label: "East Africa: early Homo erectus, c. 2 million BC (the first emigrants may be older)" }
+    - { coord: [33.8, 30.3], label: "Sinai and the Levant: the land corridor out of Africa (no sites this early are known)" }
+    - { coord: [44.3426, 41.3364], date: { year: -1850000, approx: true }, label: "Dmanisi, Georgia: the oldest human fossils outside Africa, 1.85–1.77 million BC" }
+    - { coord: [65.0, 39.0], label: "Central Asia (route unknown)" }
+    - { coord: [109.4856, 34.2186], date: { year: -2120000, approx: true }, label: "Shangchen, Loess Plateau: stone tools c. 2.12 million BC, older than Dmanisi; Homo erectus at nearby Gongwangling c. 1.63 million BC" }
+    - { coord: [115.9461, 39.6797], date: { year: -770000, approx: true }, label: "Zhoukoudian: 'Peking Man', c. 770,000 BC and later" }
+  entry: prehistory-homo-erectus
+  source: "Schematic. Dates of the earliest evidence: Herries et al. 2020 and Smithsonian Human Origins (East Africa); Ferring et al. 2011 (Dmanisi); Zhu et al. 2018 (Shangchen); Zhu et al. 2015 (Gongwangling); Shen et al. 2009 (Zhoukoudian). The actual routes and number of dispersals are unknown."
+  tags: [migration, human-evolution]
+- id: route-homo-erectus-to-south-asia-and-java
+  type: route
+  title: "First dispersal of Homo out of Africa: to India and Java (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [36.0, 4.0], date: { year: -1760000, approx: true }, label: "East Africa: the first Acheulean hand axes, c. 1.76 million BC" }
+    - { coord: [35.5619, 32.6886], date: { year: -1400000, approx: true }, label: "'Ubeidiya, Jordan Valley: Acheulean tools, c. 1.4 million BC" }
+    - { coord: [79.8889, 13.2306], date: { year: -1510000, approx: true }, label: "Attirampakkam, South India: Acheulean c. 1.5 million BC" }
+    - { coord: [100.5, 2.0], label: "The Sunda shelf, dry land at times of low sea level" }
+    - { coord: [110.8333, -7.45], date: { year: -1300000, approx: true }, label: "Sangiran, Java: Homo erectus from c. 1.3 million BC (no earlier than 1.5 million)" }
+  entry: prehistory-homo-erectus
+  source: "Schematic. Dates of the earliest evidence: Lepre et al. 2011 (Kokiselei); Belmaker and others ('Ubeidiya, range c. 1.6–1.2 million years); Pappu et al. 2011 (Attirampakkam); Matsu'ura et al. 2020 (Sangiran), who suggest an arrival in Java by a southern route through South Asia."
+  tags: [migration, human-evolution]
+
+# ---------- Africa ----------
+- id: site-drimolen-dnh-134
+  type: site
+  title: "Drimolen: the oldest Homo erectus braincase (DNH 134)"
+  lane: prehistory
+  start: { year: -2040000, approx: true }
+  end: { year: -1950000, approx: true }
+  location: { lon: 27.7558, lat: -25.9689, confidence: high, note: "Drimolen Main Quarry, Cradle of Humankind, South Africa" }
+  entry: prehistory-homo-erectus
+  source: "Herries et al. 2020, Science 368, eaaw7293 (palaeomagnetism, U-Pb and ESR dating); coordinates Wikidata Q1259042"
+  tags: [human-evolution, archaeology]
+- id: site-nariokotome-turkana-boy
+  type: site
+  title: "Nariokotome: the Turkana Boy (KNM-WT 15000)"
+  lane: prehistory
+  start: { year: -1600000, approx: true }
+  end: { year: -1500000, approx: true }
+  location: { lon: 35.9333, lat: 4.1333, confidence: medium, note: "On the Nariokotome river near the west shore of Lake Turkana, Kenya; the point is the river's Wikidata coordinate" }
+  entry: prehistory-homo-erectus
+  source: "Smithsonian Human Origins Program (KNM-WT 15000, c. 1.6 million years); Brown et al. 1985, Nature 316; coordinates Wikidata Q55627210"
+  tags: [human-evolution, archaeology]
+- id: site-kokiselei
+  type: site
+  title: "Kokiselei 4: the oldest hand axes"
+  lane: prehistory
+  date: { year: -1760000, approx: true }
+  location: { lon: 35.8663, lat: 3.9803, confidence: medium, note: "Kokiselei site complex, West Turkana, Kenya; the point is the Kokiselei river's Wikidata coordinate" }
+  entry: prehistory-acheulean
+  source: "Lepre et al. 2011, Nature 477: 82–85 (magnetostratigraphy); coordinates Wikidata Q55500799"
+  tags: [archaeology, science-technology]
+- id: site-konso
+  type: site
+  title: "Konso: early Acheulean and a bone hand axe"
+  lane: prehistory
+  start: { year: -1750000, approx: true }
+  end: { year: -850000, approx: true }
+  location: { lon: 37.442, lat: 5.34, confidence: low, note: "Approximate: Konso district, southern Ethiopia" }
+  entry: prehistory-acheulean
+  source: "Beyene et al. 2013, PNAS 110: 1584–1591 (Ar-Ar dating of tephra); Sano et al. 2020, PNAS (bone hand axe c. 1.4 million years)"
+  tags: [archaeology, science-technology]
+- id: site-olorgesailie-acheulean
+  type: site
+  title: "Olorgesailie: Acheulean hand-axe surfaces"
+  lane: prehistory
+  start: { year: -1200000, approx: true }
+  end: { year: -499000, approx: true }
+  location: { lon: 36.4462, lat: -1.5779, confidence: high, note: "Olorgesailie basin, southern Kenya (English Wikipedia coordinates)" }
+  entry: prehistory-acheulean
+  source: "Potts and colleagues (Smithsonian Human Origins Program); Brooks et al. 2018 and Potts et al. 2018, Science (last hand axe c. 499,000 years; Middle Stone Age by c. 320,000)"
+  tags: [archaeology, science-technology]
+- id: site-olduvai-bone-tools
+  type: site
+  title: "Olduvai Gorge: flaked bone tools (T69)"
+  lane: prehistory
+  date: { year: -1500000, approx: true }
+  location: { lon: 35.3512, lat: -2.9936, confidence: medium, note: "Olduvai Gorge, Tanzania; the point is the gorge's representative coordinate, not the T69 locality" }
+  entry: prehistory-lower-palaeolithic
+  source: "de la Torre et al. 2025, Nature (27 bone tools, c. 1.5 million years)"
+  tags: [archaeology, science-technology]
+- id: site-koobi-fora-fxjj20
+  type: site
+  title: "Koobi Fora FxJj 20: possible early fire"
+  lane: prehistory
+  date: { year: -1500000, approx: true }
+  location: { lon: 36.1872, lat: 3.9478, confidence: low, note: "Koobi Fora area, east of Lake Turkana, Kenya; the point is representative of the fossil field" }
+  entry: prehistory-control-of-fire
+  source: "Bellomo 1994, Journal of Human Evolution; Hlubik et al. 2017, Current Anthropology 58 (S16) and 2019, Journal of Human Evolution 133"
+  tags: [archaeology, science-technology]
+- id: site-chesowanja
+  type: site
+  title: "Chesowanja: burned clay with Oldowan tools"
+  lane: prehistory
+  date: { year: -1420000, approx: true }
+  location: { lon: 36.2, lat: 0.65, confidence: medium, note: "East of Lake Baringo, Kenya" }
+  entry: prehistory-control-of-fire
+  source: "Gowlett et al. 1981, Nature 294; coordinates Wikidata Q115590741"
+  tags: [archaeology, science-technology]
+- id: site-swartkrans-burnt-bone
+  type: site
+  title: "Swartkrans Member 3: burned bones"
+  lane: prehistory
+  start: { year: -1500000, approx: true }
+  end: { year: -1000000, approx: true }
+  location: { lon: 27.7223, lat: -26.0189, confidence: medium, note: "Swartkrans cave, about 1.3 km west of Sterkfontein, Cradle of Humankind, South Africa" }
+  entry: prehistory-control-of-fire
+  source: "Brain and Sillen 1988, Nature 336; the age of Member 3 is uncertain (roughly 1.5–1.0 million years)"
+  tags: [archaeology, science-technology]
+- id: site-wonderwerk-cave
+  type: site
+  title: "Wonderwerk Cave: fire in an Acheulean layer"
+  lane: prehistory
+  date: { year: -1000000, approx: true }
+  location: { lon: 23.5539, lat: -27.845, confidence: high, note: "Wonderwerk Cave, Northern Cape, South Africa" }
+  entry: prehistory-control-of-fire
+  source: "Berna et al. 2012, PNAS 109 (20): E1215–E1220 (micromorphology and FTIR); English Wikipedia coordinates"
+  tags: [archaeology, science-technology]
+- id: site-kalambo-falls-wood
+  type: site
+  title: "Kalambo Falls: the oldest wooden structure"
+  lane: prehistory
+  date: { year: -476000, approx: true }
+  location: { lon: 31.2396, lat: -8.5974, confidence: high, note: "Kalambo Falls on the Zambia–Tanzania border (English Wikipedia coordinates)" }
+  entry: prehistory-lower-palaeolithic
+  source: "Barham et al. 2023, Nature 622 (luminescence dating, at least 476,000 years)"
+  tags: [archaeology, science-technology]
+
+# ---------- Near East, Caucasus and South Asia ----------
+- id: site-dmanisi
+  type: site
+  title: "Dmanisi: the first humans outside Africa"
+  lane: prehistory
+  start: { year: -1850000, approx: true }
+  end: { year: -1770000, approx: true }
+  location: { lon: 44.3426, lat: 41.3364, confidence: high, note: "Dmanisi historic site, southern Georgia" }
+  entry: prehistory-homo-erectus
+  source: "Ferring et al. 2011, PNAS 108 (Ar-Ar and palaeomagnetism, 1.85–1.78 million years); Lordkipanidze et al. 2013, Science 342 (Skull 5)"
+  tags: [human-evolution, archaeology, migration]
+- id: site-ubeidiya
+  type: site
+  title: "'Ubeidiya: the oldest Acheulean outside Africa"
+  lane: prehistory
+  start: { year: -1600000, approx: true }
+  end: { year: -1200000, approx: true }
+  location: { lon: 35.5619, lat: 32.6886, confidence: high, note: "Jordan Valley south of the Sea of Galilee, Israel" }
+  entry: prehistory-acheulean
+  source: "Bar-Yosef and Goren-Inbar 1993 (excavation report); age estimates by biostratigraphy and palaeomagnetism range from c. 1.6 to 1.2 million years; English Wikipedia coordinates"
+  tags: [archaeology, migration]
+- id: site-attirampakkam
+  type: site
+  title: "Attirampakkam: Acheulean in South India"
+  lane: prehistory
+  start: { year: -1510000, approx: true }
+  end: { year: -385000, approx: true }
+  location: { lon: 79.8889, lat: 13.2306, confidence: high, note: "Near Chennai, Tamil Nadu, India" }
+  entry: prehistory-acheulean
+  source: "Pappu et al. 2011, Science 331: 1596–1599 (26Al/10Be burial dating, 1.51 ± 0.07 million years); Akhilesh et al. 2018, Nature 554 (Middle Palaeolithic from 385,000 ± 64,000 years)"
+  tags: [archaeology, migration]
+- id: site-gesher-benot-yaaqov
+  type: site
+  title: "Gesher Benot Ya'aqov: Acheulean lake shore, plants and early fire"
+  lane: prehistory
+  start: { year: -800000, approx: true }
+  end: { year: -750000, approx: true }
+  location: { lon: 35.6283, lat: 33.0103, confidence: high, note: "On the Jordan River north of the Sea of Galilee, Israel" }
+  entry: prehistory-control-of-fire
+  source: "Goren-Inbar et al. 2004, Science 304: 725–727; Melamed et al. 2016, PNAS 113; dated by the Matuyama–Brunhes palaeomagnetic boundary (c. 780,000 years)"
+  tags: [archaeology, science-technology]
+- id: site-evron-quarry
+  type: site
+  title: "Evron Quarry: hidden traces of fire"
+  lane: prehistory
+  start: { year: -1000000, approx: true }
+  end: { year: -800000, approx: true }
+  location: { lon: 35.1003, lat: 32.9914, confidence: medium, note: "Near Kibbutz Evron, western Galilee, Israel; the point is the kibbutz" }
+  entry: prehistory-control-of-fire
+  source: "Stepka et al. 2022, PNAS 119 (spectroscopy and machine learning); coordinates Wikidata Q2889411 (Evron)"
+  tags: [archaeology, science-technology]
+- id: site-qesem-cave
+  type: site
+  title: "Qesem Cave: a central hearth"
+  lane: prehistory
+  start: { year: -420000, approx: true }
+  end: { year: -200000, approx: true }
+  location: { lon: 34.98, lat: 32.11, confidence: medium, note: "East of Tel Aviv, Israel" }
+  entry: prehistory-control-of-fire
+  source: "Shahack-Gross et al. 2014, Journal of Archaeological Science 44 (central hearth c. 300,000 years); English Wikipedia coordinates"
+  tags: [archaeology, science-technology]
+
+# ---------- East and South-east Asia ----------
+- id: site-shangchen
+  type: site
+  title: "Shangchen: stone tools 2.1 million years old"
+  lane: prehistory
+  start: { year: -2120000, approx: true }
+  end: { year: -1260000, approx: true }
+  location: { lon: 109.4856, lat: 34.2186, confidence: high, note: "Loess Plateau, Lantian county, Shaanxi, China" }
+  entry: prehistory-lower-palaeolithic
+  source: "Zhu et al. 2018, Nature 559: 608–612 (palaeomagnetism of loess–palaeosol layers); English Wikipedia coordinates"
+  tags: [archaeology, migration]
+- id: site-gongwangling
+  type: site
+  title: "Gongwangling: Lantian Homo erectus"
+  lane: prehistory
+  date: { year: -1630000, approx: true }
+  location: { lon: 109.47, lat: 34.19, confidence: low, note: "Approximate: Gongwangling, Lantian county, Shaanxi, China, near the Shangchen section" }
+  entry: prehistory-homo-erectus
+  source: "Zhu et al. 2015, Journal of Human Evolution 78: 144–157 (palaeomagnetism, c. 1.63 million years)"
+  tags: [human-evolution, archaeology]
+- id: site-zhoukoudian-locality-1
+  type: site
+  title: "Zhoukoudian Locality 1: 'Peking Man'"
+  lane: prehistory
+  start: { year: -770000, approx: true }
+  end: { year: -400000, approx: true }
+  location: { lon: 115.9461, lat: 39.6797, confidence: high, note: "Zhoukoudian, south-west of Beijing, China" }
+  entry: prehistory-homo-erectus
+  source: "Shen et al. 2009, Nature 458: 198–200 (26Al/10Be burial dating of the lower layers, c. 770,000 years); the upper layers are younger (several hundred thousand years); coordinates Wikidata Q13659137"
+  tags: [human-evolution, archaeology]
+- id: site-bose-basin
+  type: site
+  title: "Bose Basin: bifaces east of the Movius Line"
+  lane: prehistory
+  date: { year: -803000, approx: true }
+  location: { lon: 106.619, lat: 23.903, confidence: medium, note: "Bose (Baise) basin, Guangxi, China; the point is the city at its centre" }
+  entry: prehistory-acheulean
+  source: "Hou et al. 2000, Science 287: 1622–1626 (Ar-Ar dating of tektites, 803,000 ± 3,000 years)"
+  tags: [archaeology, science-technology]
+- id: site-sangiran
+  type: site
+  title: "Sangiran: Homo erectus on Java"
+  lane: prehistory
+  start: { year: -1300000, approx: true }
+  end: { year: -700000, approx: true }
+  location: { lon: 110.8333, lat: -7.45, confidence: high, note: "Sangiran dome, north of Surakarta, Central Java, Indonesia" }
+  entry: prehistory-homo-erectus
+  source: "Matsu'ura et al. 2020, Science 367: 210–214 (fission-track and U-Pb dating of zircons; first appearance c. 1.3 million years, no earlier than 1.5 million); the youngest fossil-bearing layers are less securely dated, roughly 0.8–0.6 million years; English Wikipedia coordinates"
+  tags: [human-evolution, archaeology, migration]
+- id: site-trinil
+  type: site
+  title: "Trinil: 'Java Man' and the engraved shell"
+  lane: prehistory
+  start: { year: -540000, approx: true }
+  end: { year: -430000, approx: true }
+  location: { lon: 111.3578, lat: -7.3743, confidence: high, note: "On the Solo River, East Java, Indonesia" }
+  entry: prehistory-homo-erectus
+  source: "Joordens et al. 2015, Nature 518: 228–231 (Ar-Ar and luminescence, 540,000 ± 100,000 to 430,000 ± 50,000 years); English Wikipedia coordinates"
+  tags: [human-evolution, archaeology]
+- id: site-ngandong
+  type: site
+  title: "Ngandong: the last Homo erectus"
+  lane: prehistory
+  start: { year: -117000, approx: true }
+  end: { year: -108000, approx: true }
+  location: { lon: 111.44, lat: -7.28, confidence: low, note: "Approximate: Solo River terrace between Menden and Sembungan, Blora, Central Java, Indonesia" }
+  entry: prehistory-homo-erectus
+  source: "Rizal et al. 2020, Nature 577: 381–385 (Bayesian model of 52 radiometric ages)"
+  tags: [human-evolution, archaeology]
+
+# ---------- Europe ----------
+- id: site-boxgrove
+  type: site
+  title: "Boxgrove: Acheulean horse butchery"
+  lane: prehistory
+  date: { year: -480000, approx: true }
+  location: { lon: -0.6874, lat: 50.8703, confidence: high, note: "Eartham Pit, Boxgrove, West Sussex, England" }
+  entry: prehistory-acheulean
+  source: "Roberts et al. 1994, Nature 369 (tibia); Roberts and Parfitt 1999 (excavation monograph); Pope et al. 2020 (horse butchery site), end of MIS 13; coordinates Wikidata Q2600371"
+  tags: [archaeology, science-technology]
+- id: site-schoningen-spears
+  type: site
+  title: "Schöningen: wooden hunting spears"
+  lane: prehistory
+  date: { year: -200000, approx: true }
+  location: { lon: 10.9883, lat: 52.1372, confidence: high, note: "Schöningen lignite mine, Lower Saxony, Germany" }
+  entry: prehistory-lower-palaeolithic
+  source: "Thieme 1997, Nature 385 (the spears, then dated c. 400,000 years); Hutson et al. 2025, Science Advances 11 (19), eadv0752 (amino-acid dating, c. 200,000 years); English Wikipedia coordinates"
+  tags: [archaeology, science-technology]
+- id: site-barnham
+  type: site
+  title: "Barnham: the earliest evidence of fire-making?"
+  lane: prehistory
+  date: { year: -400000, approx: true }
+  location: { lon: 0.747, lat: 52.38, confidence: medium, note: "Old clay pit near Barnham, Suffolk, England; the point is the village" }
+  entry: prehistory-control-of-fire
+  source: "Davis et al. 2025, Nature (heated sediments, fire-cracked hand axes and pyrite, c. 400,000 years); English Wikipedia coordinates for Barnham"
+  tags: [archaeology, science-technology]

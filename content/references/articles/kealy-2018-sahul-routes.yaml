@@ -1,0 +1,15 @@
+id: kealy-2018-sahul-routes
+kind: article
+category: research
+title: "Least-cost pathway models indicate northern human dispersal from Sunda to Sahul"
+authors: ["Shimona Kealy", "Julien Louys", "Sue O'Connor"]
+journal: "Journal of Human Evolution"
+year: 2018
+doi: "10.1016/j.jhevol.2018.10.003"
+openAccess: true
+link: "https://doi.org/10.1016/j.jhevol.2018.10.003"
+note: "Models island-hopping routes across Wallacea and finds a northern route via Sulawesi to New Guinea the easiest way into Sahul. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, migration, exploration]
+periodCovered: { start: -70000, end: -45000 }

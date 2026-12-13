@@ -1,0 +1,15 @@
+id: stahlschmidt-2015-schoningen-fire
+kind: article
+category: research
+title: "On the evidence for human use and control of fire at Schöningen"
+authors: ["Mareike C. Stahlschmidt", "Christopher E. Miller", "Bertrand Ligouis", "et al."]
+journal: "Journal of Human Evolution"
+year: 2015
+doi: "10.1016/j.jhevol.2015.04.004"
+openAccess: true
+link: "https://doi.org/10.1016/j.jhevol.2015.04.004"
+note: "Micromorphology finds no secure evidence of fire at the Schöningen spear site; supposed hearths were not burnt in place. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -300000, end: -300000 }

@@ -1,0 +1,15 @@
+id: lebatard-2008-toumai-dating
+kind: article
+category: research
+title: "Cosmogenic nuclide dating of Sahelanthropus tchadensis and Australopithecus bahrelghazali: Mio-Pliocene hominids from Chad"
+authors: ["Anne-Elisabeth Lebatard", "Didier L. Bourlès", "Philippe Duringer", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2008
+doi: "10.1073/pnas.0708015105"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.0708015105"
+note: "Beryllium-10 dating of the Toros-Ménalla sediments puts Sahelanthropus at about 7 million years old. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -7200000, end: -6800000 }

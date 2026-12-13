@@ -1,0 +1,15 @@
+id: galik-2004-orrorin-femur
+kind: article
+category: research
+title: "External and Internal Morphology of the BAR 1002'00 Orrorin tugenensis Femur"
+authors: ["K. Galik", "B. Senut", "M. Pickford", "et al."]
+journal: "Science"
+year: 2004
+doi: "10.1126/science.1098807"
+openAccess: false
+link: "https://doi.org/10.1126/science.1098807"
+note: "CT scans of an Orrorin femur show a cortical bone distribution consistent with upright walking about 6 million years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -6000000, end: -5800000 }

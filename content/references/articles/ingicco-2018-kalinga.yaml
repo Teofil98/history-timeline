@@ -1,0 +1,15 @@
+id: ingicco-2018-kalinga
+kind: article
+category: research
+title: "Earliest known hominin activity in the Philippines by 709 thousand years ago"
+authors: ["T. Ingicco", "G. D. van den Bergh", "C. Jago-on", "et al."]
+journal: "Nature"
+year: 2018
+doi: "10.1038/s41586-018-0072-8"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-018-0072-8"
+note: "A butchered rhinoceros and stone tools at Kalinga, Luzon, about 709,000 years old, show hominins reached the Philippines by sea crossing long before modern humans. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -709000, end: -709000 }

@@ -1,0 +1,608 @@
+# Site markers for the earliest hominins, the australopithecines, early Homo and the first
+# stone tools (prehistory writer group a). Each marker is shown for the span of the find's age.
+
+- id: site-toros-menalla
+  type: site
+  title: 'Toros-Menalla: Toumaï (Sahelanthropus)'
+  lane: prehistory
+  start:
+    year: -7200000
+    approx: true
+  end:
+    year: -6800000
+    approx: true
+  location:
+    lon: 17.5
+    lat: 16.2
+    confidence: low
+    note: Locality TM 266 in the Djurab Desert, Chad; point rounded from the Paleobiology Database.
+  entry: prehistory-earliest-hominins
+  source: 'Brunet et al., Nature 418 (2002); Lebatard et al., PNAS 105 (2008): 7.04 ± 0.18 Ma by 10Be/9Be.'
+  tags:
+  - human-evolution
+  - archaeology
+- id: site-lukeino-orrorin
+  type: site
+  title: 'Tugen Hills: Orrorin tugenensis'
+  lane: prehistory
+  start:
+    year: -6100000
+    approx: true
+  end:
+    year: -5700000
+    approx: true
+  location:
+    lon: 35.875
+    lat: 0.753
+    confidence: medium
+    note: Lukeino Formation localities (Kapsomin, Cheboit and others) on the eastern flank of the Tugen Hills, Kenya.
+  entry: prehistory-earliest-hominins
+  source: Senut et al., Comptes Rendus de l'Académie des Sciences 332 (2001); Smithsonian Human Origins (6.2–5.8 Ma).
+  tags:
+  - human-evolution
+- id: site-middle-awash-kadabba
+  type: site
+  title: 'Middle Awash: Ardipithecus kadabba'
+  lane: prehistory
+  start:
+    year: -5800000
+    approx: true
+  end:
+    year: -5200000
+    approx: true
+  location:
+    lon: 40.35
+    lat: 10.35
+    confidence: low
+    note: Localities on the western margin of the Middle Awash, Ethiopia (Alayla, Asa Koma and others); approximate.
+  entry: prehistory-earliest-hominins
+  source: Haile-Selassie, Nature 412 (2001); Haile-Selassie, Suwa and White, Science 303 (2004).
+  tags:
+  - human-evolution
+- id: site-aramis-ardi
+  type: site
+  title: 'Aramis: Ardi (Ardipithecus ramidus)'
+  lane: prehistory
+  start:
+    year: -4450000
+    approx: true
+  end:
+    year: -4350000
+    approx: true
+  location:
+    lon: 40.45
+    lat: 10.5
+    confidence: low
+    note: Aramis, Middle Awash, Ethiopia; approximate position.
+  entry: prehistory-earliest-hominins
+  source: White et al., Science 326 (2009) and companion papers; 4.4 Ma between the Gaala and Daam Aatu tuffs.
+  tags:
+  - human-evolution
+- id: site-kanapoi
+  type: site
+  title: 'Kanapoi: Australopithecus anamensis'
+  lane: prehistory
+  start:
+    year: -4200000
+    approx: true
+  end:
+    year: -4100000
+    approx: true
+  location:
+    lon: 36.067
+    lat: 2.317
+    confidence: medium
+    note: Kanapoi, south-west of Lake Turkana, Kenya.
+  entry: prehistory-australopithecines
+  source: Leakey et al., Nature 376 (1995).
+  tags:
+  - human-evolution
+- id: site-woranso-mille-mrd
+  type: site
+  title: 'Woranso-Mille: the MRD cranium (A. anamensis)'
+  lane: prehistory
+  start:
+    year: -3850000
+    approx: true
+  end:
+    year: -3750000
+    approx: true
+  location:
+    lon: 40.55
+    lat: 11.6
+    confidence: low
+    note: Miro Dora locality, Woranso-Mille, Afar, Ethiopia; approximate.
+  entry: prehistory-australopithecines
+  source: 'Haile-Selassie et al. and Saylor et al., Nature 573 (2019): 3.8 Ma.'
+  tags:
+  - human-evolution
+- id: site-laetoli-footprints
+  type: site
+  title: Laetoli footprints
+  lane: prehistory
+  start:
+    year: -3670000
+    approx: true
+  end:
+    year: -3650000
+    approx: true
+  location:
+    lon: 35.19
+    lat: -3.22
+    confidence: medium
+    note: Site G, Laetoli, northern Tanzania.
+  entry: prehistory-australopithecines
+  source: 'Leakey and Hay, Nature 278 (1979); Masao et al., eLife 5 (2016): 3.66 Ma.'
+  tags:
+  - human-evolution
+  - archaeology
+- id: site-lomekwi-kenyanthropus
+  type: site
+  title: 'Lomekwi: Kenyanthropus platyops'
+  lane: prehistory
+  start:
+    year: -3550000
+    approx: true
+  end:
+    year: -3450000
+    approx: true
+  location:
+    lon: 35.84
+    lat: 3.92
+    confidence: medium
+    note: Lomekwi, west of Lake Turkana, Kenya; offset slightly from the Lomekwi 3 tool site.
+  entry: prehistory-australopithecines
+  source: 'Leakey et al., Nature 410 (2001): KNM-WT 40000, c. 3.5 Ma.'
+  tags:
+  - human-evolution
+- id: site-burtele-foot
+  type: site
+  title: 'Burtele: the foot of A. deyiremeda'
+  lane: prehistory
+  start:
+    year: -3470000
+    approx: true
+  end:
+    year: -3330000
+    approx: true
+  location:
+    lon: 40.53
+    lat: 11.62
+    confidence: low
+    note: Burtele, Woranso-Mille, Afar, Ethiopia; approximate.
+  entry: prehistory-australopithecines
+  source: Haile-Selassie et al., Nature 483 (2012), Nature 521 (2015) and Nature 648 (2025).
+  tags:
+  - human-evolution
+- id: site-dikika
+  type: site
+  title: 'Dikika: Selam and the disputed cut marks'
+  lane: prehistory
+  start:
+    year: -3400000
+    approx: true
+  end:
+    year: -3300000
+    approx: true
+  location:
+    lon: 40.583
+    lat: 11.083
+    confidence: medium
+    note: Dikika, south bank of the Awash opposite Hadar, Ethiopia.
+  entry: prehistory-australopithecines
+  source: Alemseged et al., Nature 443 (2006) (Selam, c. 3.3 Ma); McPherron et al., Nature 466 (2010) (marked bones, 3.39 Ma).
+  tags:
+  - human-evolution
+  - archaeology
+- id: site-hadar-lucy
+  type: site
+  title: 'Hadar: Lucy and the First Family'
+  lane: prehistory
+  start:
+    year: -3220000
+    approx: true
+  end:
+    year: -3170000
+    approx: true
+  location:
+    lon: 40.6
+    lat: 11.193
+    confidence: medium
+    note: 'Hadar, Afar, Ethiopia: localities AL 288 (Lucy) and AL 333.'
+  entry: prehistory-australopithecines
+  source: Johanson, White and Coppens, Kirtlandia 28 (1978); Campisano and Feibel (2008) on the Hadar chronology.
+  tags:
+  - human-evolution
+- id: site-sterkfontein
+  type: site
+  title: 'Sterkfontein: Mrs. Ples and Little Foot'
+  lane: prehistory
+  start:
+    year: -3670000
+    approx: true
+  end:
+    year: -2000000
+    approx: true
+  location:
+    lon: 27.7346
+    lat: -26.0157
+    confidence: high
+    note: Sterkfontein Caves, Cradle of Humankind, South Africa. The time span covers the disputed ages of Little Foot and Member 4.
+  entry: prehistory-australopithecines
+  source: Granger et al., Nature 522 (2015); Granger et al., PNAS 119 (2022); Pickering and Kramers, Journal of Human Evolution 59 (2010).
+  tags:
+  - human-evolution
+  - archaeology
+- id: site-taung
+  type: site
+  title: 'Taung: the Taung Child'
+  lane: prehistory
+  start:
+    year: -3030000
+    approx: true
+  end:
+    year: -2960000
+    approx: true
+  location:
+    lon: 24.748
+    lat: -27.5625
+    confidence: low
+    note: Buxton limeworks near Taung, South Africa; point at the town.
+  entry: prehistory-australopithecines
+  source: 'Dart, Nature 115 (1925); Macho et al., npj Palaeoecosystems (2026): minimum 207Pb/235U age of 2.962 ± 0.059 Ma on an overlying flowstone, 2.96–3.03 Ma with palaeomagnetism. An earlier tooth-proportion estimate (Thackeray and Dykes, 2024) gave 2.58 Ma.'
+  tags:
+  - human-evolution
+- id: site-mille-logya-paranthropus
+  type: site
+  title: 'Mille-Logya: the first Afar Paranthropus'
+  lane: prehistory
+  start:
+    year: -2900000
+    approx: true
+  end:
+    year: -2500000
+    approx: true
+  location:
+    lon: 40.8
+    lat: 11.5
+    confidence: low
+    note: Mille-Logya research area, Afar, Ethiopia; approximate.
+  entry: prehistory-australopithecines
+  source: 'Alemseged et al., Nature (2026), doi:10.1038/s41586-025-09826-x: MLP-3000, dated to 2.9–2.5 Ma (c. 2.6 Ma in the press release).'
+  tags:
+  - human-evolution
+- id: site-west-turkana-black-skull
+  type: site
+  title: 'West Turkana: the Black Skull'
+  lane: prehistory
+  start:
+    year: -2550000
+    approx: true
+  end:
+    year: -2450000
+    approx: true
+  location:
+    lon: 35.9
+    lat: 3.75
+    confidence: low
+    note: Lomekwi area, west of Lake Turkana, Kenya; approximate.
+  entry: prehistory-australopithecines
+  source: 'Walker et al., Nature 322 (1986): KNM-WT 17000, c. 2.5 Ma.'
+  tags:
+  - human-evolution
+- id: site-swartkrans
+  type: site
+  title: 'Swartkrans: Paranthropus robustus'
+  lane: prehistory
+  start:
+    year: -2000000
+    approx: true
+  end:
+    year: -1000000
+    approx: true
+  location:
+    lon: 27.7223
+    lat: -26.0189
+    confidence: medium
+    note: Swartkrans Cave, about 1.3 km west of Sterkfontein across the Blaauwbank valley, Cradle of Humankind, South Africa.
+  entry: prehistory-australopithecines
+  source: Broom and Robinson (1949 onward); Brain, The Hunters or the Hunted? (1981); Madupe et al., Science (2025).
+  tags:
+  - human-evolution
+  - archaeology
+- id: site-malapa
+  type: site
+  title: 'Malapa: Australopithecus sediba'
+  lane: prehistory
+  start:
+    year: -1980000
+    approx: true
+  end:
+    year: -1975000
+    approx: true
+  location:
+    lon: 27.8013
+    lat: -25.8951
+    confidence: high
+    note: Malapa, Cradle of Humankind, South Africa.
+  entry: prehistory-australopithecines
+  source: 'Berger et al., Science 328 (2010); Pickering et al., Science 333 (2011): 1.977 ± 0.002 Ma.'
+  tags:
+  - human-evolution
+- id: site-ledi-geraru-ld350
+  type: site
+  title: 'Ledi-Geraru: LD 350-1, the oldest Homo'
+  lane: prehistory
+  start:
+    year: -2800000
+    approx: true
+  end:
+    year: -2750000
+    approx: true
+  location:
+    lon: 40.867
+    lat: 11.35
+    confidence: medium
+    note: Ledi-Geraru research area, Afar, Ethiopia.
+  entry: prehistory-early-homo
+  source: Villmoare et al. and DiMaggio et al., Science 347 (2015); Villmoare et al., Nature (2025).
+  tags:
+  - human-evolution
+- id: site-hadar-al666
+  type: site
+  title: 'Hadar: AL 666-1, early Homo with Oldowan tools'
+  lane: prehistory
+  start:
+    year: -2350000
+    approx: true
+  end:
+    year: -2320000
+    approx: true
+  location:
+    lon: 40.61
+    lat: 11.18
+    confidence: medium
+    note: Hadar, Afar, Ethiopia; offset slightly from the Lucy marker.
+  entry: prehistory-early-homo
+  source: 'Kimbel et al., Journal of Human Evolution 31 (1996): 2.33 Ma.'
+  tags:
+  - human-evolution
+  - archaeology
+- id: site-uraha
+  type: site
+  title: 'Uraha: UR 501'
+  lane: prehistory
+  start:
+    year: -2500000
+    approx: true
+  end:
+    year: -2300000
+    approx: true
+  location:
+    lon: 33.95
+    lat: -10.1
+    confidence: low
+    note: Uraha, near Karonga, Malawi; approximate.
+  entry: prehistory-early-homo
+  source: Schrenk et al., Nature 365 (1993).
+  tags:
+  - human-evolution
+- id: site-ileret-er64061
+  type: site
+  title: 'Ileret: KNM-ER 64061, a Homo habilis skeleton'
+  lane: prehistory
+  start:
+    year: -2060000
+    approx: true
+  end:
+    year: -2020000
+    approx: true
+  location:
+    lon: 36.227
+    lat: 4.312
+    confidence: medium
+    note: Ileret, north-east of Lake Turkana, Kenya.
+  entry: prehistory-early-homo
+  source: Grine et al., The Anatomical Record (2026).
+  tags:
+  - human-evolution
+- id: site-koobi-fora-er1470
+  type: site
+  title: 'Koobi Fora: KNM-ER 1470 and 1813'
+  lane: prehistory
+  start:
+    year: -1950000
+    approx: true
+  end:
+    year: -1850000
+    approx: true
+  location:
+    lon: 36.187
+    lat: 3.948
+    confidence: medium
+    note: Koobi Fora, east of Lake Turkana, Kenya.
+  entry: prehistory-early-homo
+  source: Leakey, Nature 242 (1973); Leakey et al., Nature 488 (2012).
+  tags:
+  - human-evolution
+- id: site-olduvai-oh7
+  type: site
+  title: 'Olduvai: OH 7, type of Homo habilis'
+  lane: prehistory
+  start:
+    year: -1850000
+    approx: true
+  end:
+    year: -1750000
+    approx: true
+  location:
+    lon: 35.34
+    lat: -2.99
+    confidence: medium
+    note: Site FLK NN, Olduvai Gorge, Tanzania; offset slightly from FLK Zinj.
+  entry: prehistory-early-homo
+  source: Leakey, Tobias and Napier, Nature 202 (1964); Spoor et al., Nature 519 (2015).
+  tags:
+  - human-evolution
+- id: site-lomekwi-3
+  type: site
+  title: 'Lomekwi 3: the oldest stone tools'
+  lane: prehistory
+  start:
+    year: -3330000
+    approx: true
+  end:
+    year: -3270000
+    approx: true
+  location:
+    lon: 35.85
+    lat: 3.911
+    confidence: medium
+    note: Lomekwi 3, west of Lake Turkana, Kenya.
+  entry: prehistory-first-stone-tools
+  source: Harmand et al., Nature 521 (2015).
+  tags:
+  - archaeology
+  - science-technology
+- id: site-nyayanga
+  type: site
+  title: 'Nyayanga: Oldowan tools and Paranthropus'
+  lane: prehistory
+  start:
+    year: -3030000
+    approx: true
+  end:
+    year: -2580000
+    approx: true
+  location:
+    lon: 34.452
+    lat: -0.399
+    confidence: medium
+    note: Nyayanga, Homa Peninsula, Kenya.
+  entry: prehistory-first-stone-tools
+  source: 'Plummer et al., Science 379 (2023): 3.032–2.581 Ma.'
+  tags:
+  - archaeology
+  - science-technology
+  - human-evolution
+- id: site-namorotukunan
+  type: site
+  title: 'Namorotukunan: 300,000 years of Oldowan'
+  lane: prehistory
+  start:
+    year: -2750000
+    approx: true
+  end:
+    year: -2440000
+    approx: true
+  location:
+    lon: 36.25
+    lat: 4.25
+    confidence: low
+    note: Koobi Fora Formation (collection area 40), north-east Turkana Basin, Kenya; approximate.
+  entry: prehistory-first-stone-tools
+  source: Braun et al., Nature Communications 16, 9401 (2025).
+  tags:
+  - archaeology
+  - science-technology
+- id: site-gona-oldowan
+  type: site
+  title: 'Gona: early Oldowan tools'
+  lane: prehistory
+  start:
+    year: -2600000
+    approx: true
+  end:
+    year: -2500000
+    approx: true
+  location:
+    lon: 40.35
+    lat: 11.1
+    confidence: low
+    note: Gona, Afar, Ethiopia; approximate.
+  entry: prehistory-first-stone-tools
+  source: Semaw et al., Nature 385 (1997).
+  tags:
+  - archaeology
+  - science-technology
+- id: site-ledi-geraru-bokol-dora
+  type: site
+  title: 'Bokol Dora 1: Oldowan tools at Ledi-Geraru'
+  lane: prehistory
+  start:
+    year: -2610000
+    approx: true
+  end:
+    year: -2580000
+    approx: true
+  location:
+    lon: 40.87
+    lat: 11.36
+    confidence: medium
+    note: Bokol Dora 1, Ledi-Geraru, Afar, Ethiopia; offset slightly from the LD 350-1 marker.
+  entry: prehistory-first-stone-tools
+  source: 'Braun et al., PNAS 116 (2019): 2.58–2.61 Ma.'
+  tags:
+  - archaeology
+  - science-technology
+- id: site-lokalalei
+  type: site
+  title: 'Lokalalei: skilled early knapping'
+  lane: prehistory
+  start:
+    year: -2360000
+    approx: true
+  end:
+    year: -2320000
+    approx: true
+  location:
+    lon: 35.88
+    lat: 4.07
+    confidence: low
+    note: Lokalalei 2C, West Turkana, Kenya; approximate.
+  entry: prehistory-first-stone-tools
+  source: Roche et al., Nature 399 (1999); Delagnes and Roche, Journal of Human Evolution 48 (2005).
+  tags:
+  - archaeology
+  - science-technology
+- id: site-kanjera-south
+  type: site
+  title: 'Kanjera South: butchery and stone transport'
+  lane: prehistory
+  start:
+    year: -2050000
+    approx: true
+  end:
+    year: -1950000
+    approx: true
+  location:
+    lon: 34.55
+    lat: -0.34
+    confidence: low
+    note: Kanjera South, Homa Peninsula, Kenya; approximate.
+  entry: prehistory-first-stone-tools
+  source: Braun et al., Journal of Archaeological Science 35 (2008); Ferraro et al., PLOS ONE 8 (2013).
+  tags:
+  - archaeology
+  - science-technology
+- id: site-olduvai-flk-zinj
+  type: site
+  title: 'Olduvai, FLK Zinj: OH 5 and the Oldowan'
+  lane: prehistory
+  start:
+    year: -1850000
+    approx: true
+  end:
+    year: -1830000
+    approx: true
+  location:
+    lon: 35.35
+    lat: -2.983
+    confidence: medium
+    note: FLK Zinjanthropus, Olduvai Gorge, Tanzania.
+  entry: prehistory-first-stone-tools
+  source: M. D. Leakey, Olduvai Gorge vol. 3 (1971); Deino, Journal of Human Evolution 63 (2012) on the 1.84 Ma age.
+  tags:
+  - archaeology
+  - science-technology
+  - human-evolution

@@ -1,0 +1,15 @@
+id: fu-2013-tianyuan
+kind: article
+category: research
+title: "DNA analysis of an early modern human from Tianyuan Cave, China"
+authors: ["Qiaomei Fu", "Matthias Meyer", "Xing Gao", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2013
+doi: "10.1073/pnas.1221359110"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.1221359110"
+note: "DNA from the Tianyuan man, about 40,000 years old, shows he was related to the ancestors of present-day Asians and Native Americans. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -40000, end: -40000 }

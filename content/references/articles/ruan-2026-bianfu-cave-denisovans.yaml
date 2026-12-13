@@ -1,0 +1,15 @@
+id: ruan-2026-bianfu-cave-denisovans
+kind: article
+category: research
+title: "Denisovans from southwestern China and their subsistence strategies"
+authors: ["Qijun Ruan", "Hao Li", "Song Xing", "et al."]
+journal: "Nature"
+year: 2026
+doi: "10.1038/s41586-026-10997-4"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-026-10997-4"
+note: "Companion paper on the Bianfu Cave site: dating, stone artefacts and animal bones showing how Denisovans in Yunnan lived and hunted. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -167000, end: -134000 }

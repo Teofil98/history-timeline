@@ -1,0 +1,111 @@
+description: "Tier D records for individuals of Homo erectus and other Lower Palaeolithic humans known from remains (prehistory writer group b)."
+records:
+- id: prehistory-p-trinil-2
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "Trinil 2"
+  altNames: ["Java Man", "Pithecanthropus I"]
+  died: { year: -540000, approx: true, display: "c. 540,000–430,000 BC" }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "The skullcap found by Eugène Dubois's workers at Trinil, Java, in 1891, the type specimen of Pithecanthropus erectus (now Homo erectus) and the first early human fossil recognized outside Europe. The layer is now dated to about 540,000–430,000 years ago."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-sangiran-17
+  image:
+    file: assets/portraits/prehistory-p-sangiran-17.webp
+    kind: photograph
+    caption: "Replica of Sangiran 17, Musée de Tautavel"
+    source: https://commons.wikimedia.org/wiki/File:Sangiran_17-01.JPG
+    author: "Gerbil (Wikimedia Commons user)"
+    license: CC BY-SA 3.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "Sangiran 17"
+  altNames: ["Pithecanthropus VIII"]
+  died: { year: -1000000, approx: true, display: "c. 1.3–0.8 million BC" }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "The most complete Homo erectus skull from Java, with its face, found at Sangiran in 1969; its brain measured about 1,000 cubic centimetres. Its age is uncertain, within the time Homo erectus lived at Sangiran (about 1.3 to 0.8 million years ago)."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-mojokerto-child
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "Mojokerto child"
+  altNames: ["Perning 1", "Modjokerto child"]
+  died: { year: -1400000, approx: true, display: "under 1.5 million BC" }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  ids: { wikidata: Q18390905 }
+  summary: "The braincase of a Homo erectus infant of about one year, found near Mojokerto in East Java in 1936. Once thought to be 1.8 million years old, it is now dated to less than 1.5 million years."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-knm-er-3733
+  image:
+    file: assets/portraits/prehistory-p-knm-er-3733.webp
+    kind: photograph
+    caption: "The KNM-ER 3733 cranium (figure from Hawks et al. 2017, eLife)"
+    source: https://commons.wikimedia.org/wiki/File:KNM_ER_3733_(H._ergaster).png
+    author: "John Hawks, Marina Elliott, Peter Schmid et al."
+    license: CC BY 4.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "KNM-ER 3733"
+  died: { year: -1630000, approx: true, display: "c. 1.6–1.8 million BC" }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "A well-preserved early Homo erectus (or H. ergaster) cranium found at Koobi Fora, Kenya, in 1975, with a brain of about 850 cubic centimetres; usually dated to about 1.6–1.8 million years ago and often described as female."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-knm-er-1808
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "KNM-ER 1808"
+  died: { year: -1700000, approx: true, display: "c. 1.7 million BC" }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "A partial skeleton of early Homo erectus from Koobi Fora, Kenya, about 1.7 million years old, whose limb bones are covered with abnormal bone growth. Alan Walker and colleagues suggested poisoning by excess vitamin A, perhaps from eating carnivore liver; other causes have been proposed."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-dmanisi-d3444
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "Dmanisi Skull 4 (D3444)"
+  altNames: ["D3444", "D3900", "the toothless old man of Dmanisi"]
+  died: { year: -1770000, approx: true, display: "c. 1.8 million BC" }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "An elderly individual from Dmanisi, Georgia, about 1.8 million years old, who had lost all but one tooth years before death; the bone had grown over the empty sockets. Published in 2005, it was read by its describers as possible evidence that others helped this individual survive."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-dnh-134
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "DNH 134"
+  died: { year: -2000000, approx: true, display: "c. 2.04–1.95 million BC" }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "The braincase of a child of about two or three from Drimolen cave, South Africa, dated to about 2.04–1.95 million years ago; published in 2020 as the oldest fossil with clear Homo erectus features."
+  completeness: full
+  confidence: medium

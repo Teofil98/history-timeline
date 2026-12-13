@@ -1,0 +1,78 @@
+description: Tier D records for individuals known from remains in the Middle Palaeolithic / Middle Stone Age group (writer d) — early Homo sapiens fossils from Morocco and South Africa.
+records:
+- id: prehistory-p-irhoud-1
+  image:
+    file: assets/portraits/prehistory-p-irhoud-1.webp
+    kind: photograph
+    caption: "Cast of Jebel Irhoud 1, Smithsonian National Museum of Natural History"
+    source: https://commons.wikimedia.org/wiki/File:Jebel_Irhoud-1_NMNH.jpg
+    author: "Jonathan Chen"
+    license: CC BY-SA 4.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Irhoud 1
+  altNames: [Jebel Irhoud 1]
+  died: { year: -315000, approx: true }
+  gender: unknown
+  roles: [known-from-remains]
+  summary: "Adult cranium dug out of the cave filling at Jebel Irhoud, Morocco, by barite miners in 1961. First described as an African Neanderthal, it is now counted among the oldest fossils of the Homo sapiens lineage (about 315,000 years old), though its exact layer is unknown."
+  silhouette: { culture: prehistoric }
+  tags: [human-evolution]
+  completeness: full
+  confidence: medium
+- id: prehistory-p-irhoud-3
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Irhoud 3
+  altNames: [Jebel Irhoud 3]
+  died: { year: -286000, approx: true }
+  gender: unknown
+  roles: [known-from-remains]
+  summary: "Lower jaw of a child of about eight, found at Jebel Irhoud in 1968. Its teeth grew at the pace of a modern child's, and a tooth was dated by uranium-series and electron spin resonance to 286,000 ± 32,000 years ago, confirming the age of the site."
+  silhouette: { culture: prehistoric }
+  tags: [human-evolution]
+  completeness: full
+  confidence: medium
+- id: prehistory-p-irhoud-10
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Irhoud 10
+  altNames: [Jebel Irhoud 10]
+  died: { year: -315000, approx: true }
+  gender: unknown
+  roles: [known-from-remains]
+  summary: "Partial adult skull found in 2007 in layer 7 of Jebel Irhoud, with the dated burnt flints. With the other new finds it showed the mosaic of a modern face and an archaic, elongated braincase about 315,000 years ago."
+  silhouette: { culture: prehistoric }
+  tags: [human-evolution]
+  completeness: full
+  confidence: medium
+- id: prehistory-p-florisbad-1
+  image:
+    file: assets/portraits/prehistory-p-florisbad-1.webp
+    kind: photograph
+    caption: "Cast of the Florisbad skull, Smithsonian National Museum of Natural History"
+    source: https://commons.wikimedia.org/wiki/File:Florisbad_NMNH.jpg
+    author: "Jonathan Chen"
+    license: CC BY-SA 4.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Florisbad 1
+  altNames: [Florisbad skull, Florisbad cranium]
+  died: { year: -259000, approx: true }
+  gender: unknown
+  roles: [known-from-remains]
+  summary: "Partial skull (face and forehead) found by Thomas Dreyer in 1932 in spring deposits at Florisbad, near Bloemfontein, South Africa. Dated by electron spin resonance on a tooth to about 259,000 ± 35,000 years ago, it combines a broad, modern-looking face with a heavy brow and is often placed on the early Homo sapiens lineage (it is the type of the name 'Homo helmei')."
+  silhouette: { culture: prehistoric }
+  tags: [human-evolution]
+  completeness: full
+  confidence: medium

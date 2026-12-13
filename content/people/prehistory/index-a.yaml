@@ -1,0 +1,199 @@
+description: "Tier D records for individual early hominins known from remains: the earliest hominins, the australopithecines and early Homo (prehistory writer group a)."
+records:
+- id: prehistory-p-mrs-ples
+  image:
+    file: assets/portraits/prehistory-p-mrs-ples.webp
+    kind: photograph
+    caption: "The Mrs. Ples cranium (Sts 5), original specimen"
+    source: https://commons.wikimedia.org/wiki/File:Mrs_Ples.jpg
+    author: "José Braga; Didier Descouens"
+    license: CC BY-SA 4.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "Mrs. Ples"
+  altNames: ["Sts 5"]
+  died: { year: -2500000, approx: true, display: "c. 3.5–2.1 million BC (disputed)" }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "The most complete adult cranium of Australopithecus africanus, blasted from the rock at Sterkfontein, South Africa, by Robert Broom and John Robinson on 18 April 1947; named after Broom's 'Plesianthropus transvaalensis'. Whether it was a female or a small male is debated, and the age of its cave layer (Member 4) has been put at about 2.6–2.0 million years by flowstone dating and 3.4–3.7 million by cosmogenic nuclides (2022)."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-black-skull
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "Black Skull"
+  altNames: ["KNM-WT 17000"]
+  died: { year: -2500000, approx: true }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Cranium of Paranthropus aethiopicus, about 2.5 million years old, found by Alan Walker in 1985 west of Lake Turkana, Kenya, and stained black by manganese. Its huge sagittal crest, projecting face and small brain (about 410 cubic centimetres) make it the earliest well-preserved robust australopithecine."
+  completeness: full
+  confidence: high
+- id: prehistory-p-oh-5
+  lane: prehistory
+  tier: D
+  importance: 3
+  name: "OH 5"
+  altNames: ["Nutcracker Man", "Zinj", "Zinjanthropus"]
+  died: { year: -1800000, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Nearly complete cranium of a young adult male Paranthropus boisei, found by Mary Leakey at Olduvai Gorge on 17 July 1959 and first named Zinjanthropus boisei. Dated to about 1.75 million years by potassium–argon (now about 1.8 million), it gave early hominins a far greater antiquity than expected. Its nickname 'Nutcracker Man' is misleading: isotopes and tooth wear suggest a diet of grasses and sedges rather than nuts."
+  completeness: full
+  confidence: high
+- id: prehistory-p-oh-7
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "OH 7"
+  altNames: ["Johnny's Child"]
+  died: { year: -1800000, approx: true }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Lower jaw, skull bones and hand bones of a juvenile found by Jonathan Leakey at Olduvai Gorge in 1960; the type specimen of Homo habilis (1964). A 2015 virtual reconstruction gave it a brain of about 730–820 cubic centimetres but a primitive, australopithecine-like jaw."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-oh-62
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "OH 62"
+  died: { year: -1800000, approx: true }
+  gender: female
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Fragmentary partial skeleton of a small adult, probably female, Homo habilis, found at Olduvai Gorge in 1986 by Tim White's team. Its long arms relative to its legs suggested that H. habilis kept a body like an australopithecine's."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-knm-er-1470
+  image:
+    file: assets/portraits/prehistory-p-knm-er-1470.webp
+    kind: photograph
+    caption: "Replica of the KNM-ER 1470 cranium"
+    source: https://commons.wikimedia.org/wiki/File:Homo_rudolfensis-KNM_ER_1470.jpg
+    author: "José-Manuel Benito Álvarez"
+    license: Public domain
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "KNM-ER 1470"
+  died: { year: -1900000, approx: true }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Cranium found in fragments by Bernard Ngeneo at Koobi Fora, east of Lake Turkana, in 1972, with a brain of about 750 cubic centimetres and a long, flat face. First thought to be nearly 3 million years old, it is now dated to about 1.9 million; it is the type specimen of Homo rudolfensis."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-knm-er-1813
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "KNM-ER 1813"
+  died: { year: -1900000, approx: true }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Small cranium from Koobi Fora, Kenya (about 1.9 million years old), with a brain of about 510 cubic centimetres and small teeth, usually attributed to Homo habilis. Its contrast with KNM-ER 1470 is the main argument for two species of early Homo."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-ld-350-1
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "LD 350-1"
+  altNames: ["Ledi-Geraru jaw"]
+  died: { year: -2775000, approx: true, display: "c. 2.80–2.75 million BC" }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Left half of a lower jaw with teeth, found by Chalachew Seyoum at Ledi-Geraru, Ethiopia, in January 2013 and dated by argon–argon to 2.80–2.75 million years. Its teeth resemble later Homo, its chin Australopithecus afarensis; it is the oldest fossil attributed to the genus Homo."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-karabo
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "Karabo"
+  altNames: ["MH1", "Malapa Hominin 1"]
+  died: { year: -1977000, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Partial skeleton of a juvenile male Australopithecus sediba, 1.98 million years old, found at Malapa, South Africa, after nine-year-old Matthew Berger spotted his collarbone on 15 August 2008. The type specimen of the species; his name, Setswana for 'answer', was chosen in a schools competition."
+  completeness: full
+  confidence: high
+- id: prehistory-p-malapa-hominin-2
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "MH2"
+  altNames: ["Malapa Hominin 2"]
+  died: { year: -1977000, approx: true }
+  gender: female
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Partial skeleton of an adult female Australopithecus sediba found beside Karabo at Malapa, South Africa (1.98 million years old). Her hand, pelvis and foot show the species' mix of humanlike and ape-like traits."
+  completeness: full
+  confidence: high
+- id: prehistory-p-mrd
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "MRD"
+  altNames: ["MRD-VP-1/1"]
+  died: { year: -3800000, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Nearly complete cranium of Australopithecus anamensis, 3.8 million years old, found by Ali Bereino at Miro Dora, Woranso-Mille, Ethiopia, in February 2016 and published in 2019. The first good skull of the species, probably male; its age showed that A. anamensis and A. afarensis overlapped in time."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-kadanuumuu
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "Kadanuumuu"
+  altNames: ["KSD-VP-1/1", "Big Man"]
+  died: { year: -3580000, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Partial skeleton of a large male Australopithecus afarensis, about 3.58 million years old, from Woranso-Mille, Ethiopia, published in 2010. Its long legs and humanlike shoulder and rib cage showed that Lucy's small size was not typical of her species."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-knm-er-101000
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "KNM-ER 101000"
+  died: { year: -1520000, approx: true }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Partial skeleton of Paranthropus boisei from Koobi Fora, Kenya, excavated 2019–2021 and published in 2025, slightly over 1.52 million years old. The first hand and foot bones securely tied to the species; the hand combines a humanlike thumb with a powerful, gorilla-like grip."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-knm-er-64061
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "KNM-ER 64061"
+  died: { year: -2040000, approx: true, display: "c. 2.06–2.02 million BC" }
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "Partial skeleton of Homo habilis from Ileret near Koobi Fora, Kenya, 2.02–2.06 million years old, associated with the lower teeth KNM-ER 64060 and published in 2026. The most complete skeleton of the species, it has long, strong forearms but no leg bones."
+  completeness: full
+  confidence: medium

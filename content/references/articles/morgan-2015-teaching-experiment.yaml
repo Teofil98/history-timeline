@@ -1,0 +1,15 @@
+id: morgan-2015-teaching-experiment
+kind: article
+category: research
+title: "Experimental evidence for the co-evolution of hominin tool-making teaching and language"
+authors: ["T. J. H. Morgan", "N. T. Uomini", "L. E. Rendell", "et al."]
+journal: "Nature Communications"
+year: 2015
+doi: "10.1038/ncomms7029"
+openAccess: true
+link: "https://doi.org/10.1038/ncomms7029"
+note: "Experiments with modern learners show Oldowan knapping spreads far better with gestural or verbal teaching, suggesting teaching and language co-evolved with tools. Free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, science-technology]
+periodCovered: { start: -2600000, end: -1000000 }

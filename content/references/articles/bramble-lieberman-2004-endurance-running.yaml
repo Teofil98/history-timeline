@@ -1,0 +1,15 @@
+id: bramble-lieberman-2004-endurance-running
+kind: article
+category: research
+title: "Endurance running and the evolution of Homo"
+authors: ["Dennis M. Bramble", "Daniel E. Lieberman"]
+journal: "Nature"
+year: 2004
+doi: "10.1038/nature03052"
+openAccess: false
+link: "https://doi.org/10.1038/nature03052"
+note: "Argues that many features of Homo, from the Achilles tendon to the nuchal ligament, are adaptations for long-distance running. Influential hypothesis paper."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -2000000, end: -1000000 }

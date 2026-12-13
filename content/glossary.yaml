@@ -458,3 +458,179 @@
   term: savanna
   language: english
   definition: "Tropical grassland with scattered trees. Its spread in eastern and southern Africa during the Pliocene and Pleistocene is often linked to the evolution of walking and running hominins, though the early hominins lived in more wooded settings."
+- id: cleaver
+  term: cleaver
+  language: english
+  definition: "An Acheulean large cutting tool with a broad, straight cutting edge across one end instead of a point."
+- id: mid-pleistocene-transition
+  term: Mid-Pleistocene Transition
+  language: english
+  definition: "The change, between about 1.25 million and 700,000 years ago, from ice-age cycles of about 41,000 years to longer (about 100,000-year) and more extreme ones."
+- id: movius-line
+  term: Movius Line
+  language: english
+  definition: "A line drawn by Hallam Movius in 1948 between the hand-axe industries of Africa, western Eurasia and India and the core-and-flake industries of East Asia. It is now seen as a difference in how often hand axes were made, not whether they were."
+- id: soft-hammer
+  term: soft hammer
+  language: english
+  definition: "A knapping hammer of antler, bone or wood. It detaches thin, flat flakes and allows fine finishing of bifaces."
+- id: sagittal-keel
+  term: sagittal keel and occipital torus
+  language: english
+  definition: "A low ridge along the top of the skull and a thick bony bar across the back of it. Both are typical of Homo erectus."
+- id: sagittal-crest
+  term: sagittal crest
+  language: english
+  definition: "A bony ridge along the top of the skull that anchors very large chewing muscles, as in the robust australopithecines (Paranthropus) and male gorillas."
+- id: micromorphology
+  term: micromorphology
+  language: english
+  definition: "The study of thin slices of undisturbed sediment under the microscope, used to recognise ash, burning, trampling and how layers formed."
+- id: early-stone-age
+  term: Early Stone Age
+  language: english
+  definition: "The African term for the Lower Palaeolithic: the Oldowan and Acheulean industries."
+- id: later-stone-age
+  term: Later Stone Age
+  language: english
+  definition: "The African stage after the Middle Stone Age, from roughly 50,000–40,000 years ago: small stone tools, bone points and ostrich-eggshell beads. It corresponds broadly to the Upper Palaeolithic of Eurasia."
+- id: initial-upper-palaeolithic
+  term: Initial Upper Palaeolithic
+  language: english
+  definition: "The earliest blade-based industries of the first modern humans in western Asia and Europe, roughly 48,000–43,000 years ago."
+- id: cosmogenic-nuclide-dating
+  term: cosmogenic nuclide dating
+  language: english
+  definition: "Dating the burial of quartz-bearing sediment from isotopes such as beryllium-10 and aluminium-26, which form near the surface under cosmic rays and decay at known rates once buried. It is used for cave deposits and the Chad fossil beds."
+- id: electron-spin-resonance
+  term: electron spin resonance (ESR) dating
+  language: english
+  definition: "Dating tooth enamel or quartz by measuring electrons trapped in the crystal by natural radiation since it formed or was buried; often combined with uranium-series dating."
+- id: amino-acid-racemization
+  term: amino acid racemization
+  language: english
+  definition: "Dating from the slow conversion of amino acids in shell, eggshell or bone from one mirror-image form (L) to the other (D) after death."
+- id: palaeoproteomics
+  term: palaeoproteomics
+  language: english
+  definition: "Recovering and reading ancient proteins, for example from tooth enamel or bone collagen. Proteins survive much longer than DNA and can place fossils on the family tree."
+- id: zooms
+  term: ZooMS
+  language: english
+  definition: "Zooarchaeology by mass spectrometry: identifying small bone fragments to the animal (or human) group from the fingerprint of their collagen."
+- id: sexual-dimorphism
+  term: sexual dimorphism
+  language: english
+  definition: "A difference in size or shape between the males and females of a species."
+- id: c4-plants
+  term: C4 plants
+  language: english
+  definition: "Tropical grasses and sedges that fix carbon in a way that leaves a distinct carbon-isotope signal in the teeth of the animals that eat them. Trees, shrubs and most herbs are C3 plants."
+- id: honing-canine-complex
+  term: honing canine complex
+  language: english
+  definition: "The ape arrangement in which a large upper canine is sharpened against the lower front premolar. Its loss, with smaller canines, is one of the marks of early hominins."
+- id: foramen-magnum
+  term: foramen magnum
+  language: english
+  definition: "The opening at the base of the skull through which the spinal cord passes. It lies further forward and faces more downward in upright walkers."
+- id: femoral-tubercle
+  term: femoral tubercle
+  language: english
+  definition: "A small bump near the top of the thigh bone. In the Sahelanthropus debate it is read as the attachment of the ligament that steadies the hip in upright standing."
+- id: molecular-clock
+  term: molecular clock
+  language: english
+  definition: "Dating the split between lineages from the number of DNA differences between them, given an estimate of the mutation rate."
+- id: incomplete-lineage-sorting
+  term: incomplete lineage sorting
+  language: english
+  definition: "When parts of the genome have a family tree that differs from the species tree, because the ancestral population carried varied versions of those stretches of DNA."
+- id: expensive-tissue-hypothesis
+  term: expensive tissue hypothesis
+  language: english
+  definition: "The idea (Aiello and Wheeler, 1995) that a richer, more digestible diet allowed a smaller gut, freeing energy for a larger brain."
+- id: lomekwian
+  term: Lomekwian
+  language: english
+  definition: "The stone industry of Lomekwi 3 in Kenya, about 3.3 million years old: large cores and flakes, often made by striking stones against an anvil."
+- id: refitting
+  term: refitting
+  language: english
+  definition: "Fitting flakes back onto the cores they were struck from, like a three-dimensional jigsaw, to reconstruct how stone was knapped."
+- id: conchoidal-fracture
+  term: conchoidal fracture
+  language: english
+  definition: "The smooth, shell-like break of fine-grained stone such as flint, obsidian or quartzite, which produces sharp, predictable flakes."
+- id: bipolar-technique
+  term: passive hammer and bipolar techniques
+  language: english
+  definition: "Two simple ways of breaking stone: striking a core against a fixed anvil (passive hammer), or resting the core on an anvil and hitting it from above (bipolar)."
+- id: silcrete
+  term: silcrete
+  language: english
+  definition: "A hard, silica-cemented rock of southern Africa. Middle Stone Age knappers often heated it before flaking to make it break more cleanly."
+- id: still-bay
+  term: Still Bay
+  language: english
+  definition: "A short-lived southern African Middle Stone Age industry, about 75,000–70,000 years ago, known for finely made bifacial leaf-shaped points."
+- id: howiesons-poort
+  term: Howiesons Poort
+  language: english
+  definition: "A southern African Middle Stone Age industry, about 65,000–60,000 years ago, of small blades blunted on one edge, probably set into hafts as parts of composite weapons."
+- id: aterian
+  term: Aterian
+  language: english
+  definition: "A Middle Stone Age industry of North Africa and the Sahara, known for tanged points made for hafting."
+- id: lupemban
+  term: Lupemban
+  language: english
+  definition: "A Middle Stone Age industry of Central Africa with long lanceolate points and heavy core-axes."
+- id: pressure-flaking
+  term: pressure flaking
+  language: english
+  definition: "Retouching a stone tool by pressing small flakes off its edge with a pointed bone, antler or wood tool, rather than striking them."
+- id: ghost-population
+  term: ghost population
+  language: english
+  definition: "An ancient population known only from the trace it left in the genomes of later people, not from fossils or its own DNA."
+- id: globularity
+  term: globularity
+  language: english
+  definition: "The rounded, high shape of the braincase of living humans. Early Homo sapiens had modern faces but longer, lower braincases; globularity developed later."
+- id: recent-african-origin
+  term: recent African origin
+  language: english
+  definition: "The model, now the consensus, in which Homo sapiens evolved in Africa and later spread across the world, largely replacing other humans while mixing with them to a small degree."
+- id: multiregional-model
+  term: multiregional model
+  language: english
+  definition: "The older model in which modern humans evolved from Homo erectus in several regions at once, kept as one species by gene flow. Ancient DNA has refuted its strong form."
+- id: bottleneck
+  term: bottleneck
+  language: english
+  definition: "A sharp drop in population size, or the founding of a population by a small group, which leaves descendants with reduced genetic diversity."
+- id: genetic-drift
+  term: genetic drift
+  language: english
+  definition: "Random change in how common gene variants are from one generation to the next, strongest in small populations."
+- id: cryptotephra
+  term: cryptotephra
+  language: english
+  definition: "Microscopic shards of volcanic glass, invisible to the eye, that can tie layers at distant sites to the same eruption."
+- id: wallace-line
+  term: Wallace Line
+  language: english
+  definition: "The boundary between Asian and Australian animals, running through the deep straits between Bali and Lombok and between Borneo and Sulawesi. No Ice Age land bridge crossed it, so reaching Sulawesi, Flores or Australia always meant a sea crossing."
+- id: waisted-tool
+  term: waisted tool
+  language: english
+  definition: "A large stone axe-like tool with notches on both sides, probably for hafting, typical of early New Guinea and Australia."
+- id: microcephaly
+  term: microcephaly
+  language: english
+  definition: "A developmental disorder that produces an abnormally small brain and skull."
+- id: insular-dwarfism
+  term: insular dwarfism
+  language: english
+  definition: "The evolution of smaller body size in large animals isolated on islands, as in the dwarf elephants (Stegodon) of Flores."

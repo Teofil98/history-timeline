@@ -1,0 +1,15 @@
+id: peyregne-2025-denisova-25-genome
+kind: article
+category: research
+title: "A high-coverage genome from a 200,000-year-old Denisovan"
+authors: ["Stéphane Peyrégne", "Diyendo Massilani", "Yaniv Swiel", "et al."]
+journal: "bioRxiv (preprint, not peer-reviewed)"
+year: 2025
+doi: "10.1101/2025.10.20.683404"
+openAccess: true
+link: "https://doi.org/10.1101/2025.10.20.683404"
+note: "PREPRINT, not yet peer-reviewed: a second high-quality Denisovan genome, from a molar of a man who lived about 200,000 years ago at Denisova Cave, revealing at least three Denisovan groups and mixing with Neanderthals. Free to read; conclusions may change."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -200000, end: -200000 }

@@ -1,0 +1,15 @@
+id: berger-2025-naledi-engravings
+kind: article
+category: research
+title: "An initial report of circa 241,000- to 335,000-year-old rock engravings and their relation to Homo naledi in the Rising Star cave system, South Africa"
+authors: ["Lee R. Berger", "John Hawks", "Agustín Fuentes", "et al."]
+journal: "eLife"
+year: 2025
+doi: "10.7554/eLife.89102"
+openAccess: true
+link: "https://doi.org/10.7554/eLife.89102"
+note: "The Rising Star team describes cross-hatched markings on a cave pillar and attributes them to Homo naledi. Free to read; the attribution and dating are disputed (see Martinón-Torres et al. 2024)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, art-literature]
+periodCovered: { start: -335000, end: -241000 }

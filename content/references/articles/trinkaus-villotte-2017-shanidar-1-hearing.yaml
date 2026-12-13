@@ -1,0 +1,15 @@
+id: trinkaus-villotte-2017-shanidar-1-hearing
+kind: article
+category: research
+title: "External auditory exostoses and hearing loss in the Shanidar 1 Neandertal"
+authors: ["Erik Trinkaus", "Sébastien Villotte"]
+journal: "PLOS ONE"
+year: 2017
+doi: "10.1371/journal.pone.0186684"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0186684"
+note: "Bony growths in the ear canals show the much-injured Shanidar 1 man was also deaf or nearly so, implying he depended on others to survive. Free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -60000, end: -45000 }

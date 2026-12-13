@@ -1,0 +1,15 @@
+id: henshilwood-2009-blombos-engraved-ochres
+kind: article
+category: research
+title: "Engraved ochres from the Middle Stone Age levels at Blombos Cave, South Africa"
+authors: ["Christopher S. Henshilwood", "Francesco d'Errico", "Ian Watts"]
+journal: "Journal of Human Evolution"
+year: 2009
+doi: "10.1016/j.jhevol.2009.01.005"
+openAccess: false
+link: "https://doi.org/10.1016/j.jhevol.2009.01.005"
+note: "Describes engraved ochre pieces from Blombos, about 100,000–75,000 years old, suggesting a long tradition of marking. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, art-literature]
+periodCovered: { start: -100000, end: -75000 }

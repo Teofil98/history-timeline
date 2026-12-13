@@ -1,0 +1,15 @@
+id: douka-2019-denisova-cave-ages
+kind: article
+category: research
+title: "Age estimates for hominin fossils and the onset of the Upper Palaeolithic at Denisova Cave"
+authors: ["Katerina Douka", "Viviane Slon", "Zenobia Jacobs", "et al."]
+journal: "Nature"
+year: 2019
+doi: "10.1038/s41586-018-0870-z"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-018-0870-z"
+note: "Radiocarbon, genetic and Bayesian modelling dates the Denisovan and Neanderthal fossils of Denisova Cave, the oldest Denisovan about 195,000 years old. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -200000, end: -40000 }

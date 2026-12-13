@@ -1,0 +1,15 @@
+id: smith-2007-irhoud-life-history
+kind: article
+category: research
+title: "Earliest evidence of modern human life history in North African early Homo sapiens"
+authors: ["Tanya M. Smith", "Paul Tafforeau", "Donald J. Reid", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2007
+doi: "10.1073/pnas.0700747104"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.0700747104"
+note: "Growth lines in the teeth of the Jebel Irhoud 3 child show a slow, modern-human pattern of development. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -320000, end: -280000 }

@@ -1,0 +1,15 @@
+id: gunz-2020-afarensis-brain
+kind: article
+category: research
+title: "Australopithecus afarensis endocasts suggest ape-like brain organization and prolonged brain growth"
+authors: ["Philipp Gunz", "Simon Neubauer", "Dean Falk", "et al."]
+journal: "Science Advances"
+year: 2020
+doi: "10.1126/sciadv.aaz4729"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.aaz4729"
+note: "CT-based endocasts, including the Dikika child, show an ape-like brain organisation but slow, human-like brain growth in A. afarensis. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -3300000, end: -3000000 }

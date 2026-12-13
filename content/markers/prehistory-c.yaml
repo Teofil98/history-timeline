@@ -1,0 +1,353 @@
+# Markers for prehistory writer group c: find spots of Middle Pleistocene humans, Neanderthals, Denisovans,
+# Homo floresiensis and Homo luzonensis, and Homo naledi. Dates are the ages of the finds, converted to BC
+# (years ago, rounded). Coordinates repeat those of content/places/prehistory-c.yaml or prehistory-a.yaml.
+
+- id: site-gran-dolina
+  type: site
+  title: "Gran Dolina: Homo antecessor"
+  lane: prehistory
+  start: { year: -900000, approx: true }
+  end: { year: -800000, approx: true }
+  location: { lon: -3.5183, lat: 42.3525, confidence: high }
+  entry: prehistory-middle-pleistocene-humans
+  source: "Carbonell et al. 1995 (Science); Bermúdez de Castro et al. 1997 (Science), naming Homo antecessor; Welker et al. 2020 (Nature), dental proteome. Level TD6 lies below the Brunhes–Matuyama reversal (773,000 years), c. 850,000 years by combined ESR, U-series and palaeomagnetism. Coordinates: Wikidata Q5884310 (Gran Dolina)."
+  tags: [human-evolution, archaeology]
+- id: site-happisburgh
+  type: site
+  title: "Happisburgh: the oldest footprints outside Africa"
+  lane: prehistory
+  start: { year: -1000000, approx: true }
+  end: { year: -780000, approx: true }
+  location: { lon: 1.535, lat: 52.8253, confidence: high, note: "The footprint surface lay on the foreshore and was destroyed by the sea within two weeks of its exposure in May 2013." }
+  entry: prehistory-middle-pleistocene-humans
+  source: "Ashton et al. 2014 (PLOS ONE 9: e88329): 152 hollows, about 50 analysed as footprints of perhaps five individuals, in Early Pleistocene estuarine silts between c. 1 million and 780,000 years old (perhaps MIS 21 or 25). Coordinates: Wikidata Q15720503 (Happisburgh footprints)."
+  tags: [human-evolution, archaeology]
+- id: site-mauer
+  type: site
+  title: "Mauer: type jaw of Homo heidelbergensis"
+  lane: prehistory
+  date: { year: -609000, approx: true }
+  location: { lon: 8.7986, lat: 49.3389, confidence: medium, note: "Placed at the village; the Grafenrain sand pit lies on its edge." }
+  entry: prehistory-middle-pleistocene-humans
+  source: "Schoetensack 1908; Wagner et al. 2010 (PNAS 107): 609,000 ± 40,000 years by luminescence and combined ESR/U-series dating of the sands. Coordinates: Wikidata Q81937 (Mauer, municipality); the Grafenrain sand pit lies on the edge of the village."
+  tags: [human-evolution, archaeology]
+- id: site-bodo
+  type: site
+  title: "Bodo cranium"
+  lane: prehistory
+  date: { year: -600000, approx: true }
+  location: { lon: 40.45, lat: 10.4, confidence: low, note: "Placed at the centre of the Middle Awash study area; the Bodo locality lies in the area but its exact coordinates are not published here." }
+  entry: prehistory-middle-pleistocene-humans
+  source: "Conroy et al. 1978 (Nature); Clark et al. 1994 (Science), dating c. 600,000 years by argon-argon; White 1986 (cut marks); Roksandic et al. 2021 (Evolutionary Anthropology), Homo bodoensis. Coordinates: Approximate centre of the Middle Awash research area from published maps (Wikidata Q499030 gives only a rounded 10° N, 40° E)."
+  tags: [human-evolution, archaeology]
+- id: site-sima-de-los-huesos
+  type: site
+  title: "Sima de los Huesos: early Neanderthals"
+  lane: prehistory
+  date: { year: -430000, approx: true }
+  location: { lon: -3.509, lat: 42.351, confidence: low }
+  entry: prehistory-middle-pleistocene-humans
+  source: "Arsuaga et al. 2014 (Science 344), c. 430,000 years by U-series and luminescence; Meyer et al. 2014 and 2016 (Nature), mitochondrial and nuclear DNA; Sala et al. 2015 (PLOS ONE), Cranium 17. Coordinates: Approximate: the Cueva Mayor entrance area in the Sierra de Atapuerca, about 1 km east of Gran Dolina (Wikidata Q28952348 gives only a rounded point, -3.5, 42.35); the pit lies about 500 m inside the cave."
+  tags: [human-evolution, archaeology]
+- id: site-kabwe
+  type: site
+  title: "Kabwe (Broken Hill) skull"
+  lane: prehistory
+  date: { year: -299000, approx: true }
+  location: { lon: 28.45, lat: -14.4333, confidence: medium, note: "The cave was destroyed by mining; placed at the town." }
+  entry: prehistory-middle-pleistocene-humans
+  source: "Woodward 1921 (Nature); Grün et al. 2020 (Nature 580): 299,000 ± 25,000 years by direct U-series dating. Coordinates: Wikidata Q216902 (Kabwe); the former mine lies on the edge of the town."
+  tags: [human-evolution, archaeology]
+- id: site-petralona
+  type: site
+  title: "Petralona skull"
+  lane: prehistory
+  date: { year: -286000, approx: true }
+  location: { lon: 23.1592, lat: 40.3697, confidence: high }
+  entry: prehistory-middle-pleistocene-humans
+  source: "Falguères et al. 2025 (Journal of Human Evolution): U-series dating of calcite on the cranium, 286,000 ± 9,000 years, a minimum age of about 277,000. Coordinates: Wikidata Q2302464 (Petralona cave)."
+  tags: [human-evolution, archaeology]
+- id: site-yunxian
+  type: site
+  title: "Yunxian skulls"
+  lane: prehistory
+  date: { year: -1000000, approx: true }
+  location: { lon: 110.58, lat: 32.83, confidence: low }
+  entry: prehistory-middle-pleistocene-humans
+  source: "Feng et al. 2025 (Science 389: 1320–1324), reconstruction and phylogenetic position of Yunxian 2; age c. 1 million years from earlier dating of the terrace. Coordinates: Approximate, from published maps of the site on the Han River in Yunyang District."
+  tags: [human-evolution, archaeology]
+- id: site-dali
+  type: site
+  title: "Dali skull"
+  lane: prehistory
+  date: { year: -260000, approx: true }
+  location: { lon: 109.7333, lat: 34.8667, confidence: medium }
+  entry: prehistory-middle-pleistocene-humans
+  source: "Wu Xinzhi 1981; age about 260,000 years from U-series and luminescence studies; the date is still debated. Coordinates: Wikidata Q834098 (Dali Man)."
+  tags: [human-evolution, archaeology]
+- id: site-jinniushan
+  type: site
+  title: "Jinniushan skeleton"
+  lane: prehistory
+  date: { year: -260000, approx: true }
+  location: { lon: 122.45, lat: 40.58, confidence: low }
+  entry: prehistory-middle-pleistocene-humans
+  source: "Rosenberg, Lu and Ruff 2006 (PNAS 103): the partial skeleton and its body mass; age about 260,000 years by ESR and U-series. Coordinates: Approximate, from the location of the site near Dashiqiao, Yingkou (Wikidata Q1171889, Dashiqiao: 122.50, 40.63)."
+  tags: [human-evolution, archaeology]
+- id: site-harbin
+  type: site
+  title: "Harbin skull (Homo longi, a Denisovan)"
+  lane: prehistory
+  date: { year: -146000, approx: true }
+  location: { lon: 126.62, lat: 45.78, confidence: medium, note: "The find spot near the Dongjiang railway bridge over the Songhua River was reconstructed from the finder's family's account." }
+  entry: prehistory-denisovans
+  source: "Ji et al. 2021 and Shao et al. 2021 (The Innovation): description and U-series minimum age of 146,000 years; Fu et al. 2025 (Science and Cell): Denisovan proteins and mitochondrial DNA. Coordinates: Approximate point on the Songhua River by the city centre (Wikidata Q42956, Harbin: 126.63, 45.75); the 1933 find spot near the Dongjiang railway bridge is known only from the finder's family."
+  tags: [human-evolution, archaeology]
+- id: site-feldhofer-cave
+  type: site
+  title: "Feldhofer Cave: the Neanderthal type site"
+  lane: prehistory
+  start: { year: -45000, approx: true }
+  end: { year: -40000, approx: true }
+  location: { lon: 6.9456, lat: 51.2275, confidence: high, note: "The cave itself was quarried away in the 19th century." }
+  entry: prehistory-neanderthals
+  source: "Schaaffhausen 1858; King 1864; Krings et al. 1997 (Cell), first Neanderthal mtDNA; Schmitz et al. 2002 (PNAS), rediscovery of the cave's spoil and direct radiocarbon dates of a late Neanderthal age. Coordinates: Wikidata Q6420219 (Kleine Feldhofer Grotte)."
+  tags: [human-evolution, archaeology]
+- id: site-engis
+  type: site
+  title: "Engis: the first Neanderthal fossil"
+  lane: prehistory
+  start: { year: -60000, approx: true }
+  end: { year: -40000, approx: true }
+  location: { lon: 5.4037, lat: 50.5824, confidence: medium, note: "Placed at the town; the caves lie close by." }
+  entry: prehistory-neanderthals
+  source: "Schmerling 1833–34; Fraipont 1936 (recognition as Neanderthal). The child's skull is not directly dated; the window shown is the general late Neanderthal period. Coordinates: Wikidata Q21768761 (Engis); the caves lie near the town."
+  tags: [human-evolution, archaeology]
+- id: site-forbes-quarry
+  type: site
+  title: "Forbes' Quarry: Gibraltar 1"
+  lane: prehistory
+  start: { year: -60000, approx: true }
+  end: { year: -40000, approx: true }
+  location: { lon: -5.3466, lat: 36.1467, confidence: high }
+  entry: prehistory-neanderthals
+  source: "Busk 1864; Stringer and others on Gibraltar 1. The skull is undated; the window shown is the general late Neanderthal period. Coordinates: Wikidata Q5467217 (Forbes' Quarry)."
+  tags: [human-evolution, archaeology]
+- id: site-krapina
+  type: site
+  title: "Krapina rock shelter"
+  lane: prehistory
+  date: { year: -130000, approx: true }
+  location: { lon: 15.8632, lat: 46.1654, confidence: high }
+  entry: prehistory-neanderthals
+  source: "Gorjanović-Kramberger 1906; Rink et al. 1995 (ESR, c. 130,000 years); Radovčić et al. 2015 (PLOS ONE 10: e0119802), eagle talons. Coordinates: Wikidata Q12632775 (Krapina archaeological site)."
+  tags: [human-evolution, archaeology]
+- id: site-la-chapelle-aux-saints
+  type: site
+  title: "La Chapelle-aux-Saints: the Old Man"
+  lane: prehistory
+  start: { year: -56000, approx: true }
+  end: { year: -47000, approx: true }
+  location: { lon: 1.7133, lat: 44.9819, confidence: medium, note: "Placed at the village; the Bouffia Bonneval cave lies close by." }
+  entry: prehistory-neanderthals
+  source: "Bouyssonie, Bouyssonie and Bardon 1908; Boule 1911–13; Grün and Stringer 1991 (ESR, c. 56,000–47,000 years); Rendu et al. 2014 (PNAS 111), the burial pit. Coordinates: Wikidata Q63073 (La Chapelle-aux-Saints, commune); the cave lies close to the village."
+  tags: [human-evolution, archaeology]
+- id: site-le-moustier
+  type: site
+  title: "Le Moustier: type site of the Mousterian"
+  lane: prehistory
+  start: { year: -55000, approx: true }
+  end: { year: -40000, approx: true }
+  location: { lon: 1.06, lat: 44.9939, confidence: high }
+  entry: prehistory-neanderthals
+  source: "De Mortillet 1872 (the term Mousterian); Valladas et al. 1986 (thermoluminescence dates on the sequence). Coordinates: Wikidata Q602572 (Le Moustier)."
+  tags: [human-evolution, archaeology]
+- id: site-shanidar-cave
+  type: site
+  title: "Shanidar Cave"
+  lane: prehistory
+  start: { year: -75000, approx: true }
+  end: { year: -45000, approx: true }
+  location: { lon: 44.2191, lat: 36.8348, confidence: high }
+  entry: prehistory-neanderthals
+  source: "Solecki 1971; Trinkaus and Villotte 2017 (PLOS ONE 12: e0186684), Shanidar 1; Pomeroy et al. 2020 (Antiquity 94), Shanidar Z, more than 70,000 years. Coordinates: OpenStreetMap cave node (Wikidata Q909799 is about 4 km off)."
+  tags: [human-evolution, archaeology]
+- id: site-kebara-cave
+  type: site
+  title: "Kebara Cave: Kebara 2"
+  lane: prehistory
+  date: { year: -58000, approx: true }
+  location: { lon: 34.9367, lat: 32.5577, confidence: high }
+  entry: prehistory-neanderthals
+  source: "Bar-Yosef et al. 1992 (Current Anthropology); Arensburg et al. 1989 (Nature 338), the hyoid; thermoluminescence dates of about 60,000 years. Coordinates: Wikidata Q1737670 (Kebara Cave)."
+  tags: [human-evolution, archaeology]
+- id: site-bruniquel-cave
+  type: site
+  title: "Bruniquel Cave: stalagmite structures"
+  lane: prehistory
+  date: { year: -176500, approx: true }
+  location: { lon: 1.6762, lat: 44.062, confidence: high }
+  entry: prehistory-neanderthals
+  source: "Jaubert et al. 2016 (Nature 534): 176,500 ± 2,100 years by U-series on calcite regrowths. Coordinates: Wikidata Q3117121 (Bruniquel Cave)."
+  tags: [human-evolution, archaeology]
+- id: site-cueva-de-los-aviones
+  type: site
+  title: "Cueva de los Aviones: painted shells"
+  lane: prehistory
+  date: { year: -115000, approx: true }
+  location: { lon: -0.99, lat: 37.586, confidence: low }
+  entry: prehistory-neanderthals
+  source: "Zilhão et al. 2010 (PNAS 107); Hoffmann et al. 2018 (Science Advances 4: eaar5255), U-series age of c. 115,000–120,000 years. Coordinates: Approximate, from the position of the cave at the harbour entrance of Cartagena described in Zilhão et al. 2010 (PNAS)."
+  tags: [human-evolution, archaeology]
+- id: site-la-pasiega
+  type: site
+  title: "La Pasiega: the disputed Neanderthal sign"
+  lane: prehistory
+  date: { year: -64800, approx: true }
+  location: { lon: -3.9658, lat: 43.2889, confidence: high, note: "A minimum age; the dates are disputed." }
+  entry: prehistory-neanderthals
+  source: "Hoffmann et al. 2018 (Science 359: 912–915), minimum U-series ages over 64,800 years for paintings at La Pasiega, Maltravieso and Ardales; criticised by White et al. 2020 (Journal of Human Evolution) and others. Coordinates: Wikidata Q3776436 (Cueva de La Pasiega)."
+  tags: [human-evolution, archaeology]
+- id: site-vindija-cave
+  type: site
+  title: "Vindija Cave: the first Neanderthal genome"
+  lane: prehistory
+  date: { year: -46000, approx: true }
+  location: { lon: 16.0706, lat: 46.2994, confidence: high }
+  entry: prehistory-neanderthals
+  source: "Green et al. 2010 (Science 328); Prüfer et al. 2017 (Science 358); Devièse et al. 2017 (PNAS), direct dates older than about 45,000 years. Coordinates: Wikidata Q1571803 (Vindija Cave)."
+  tags: [human-evolution, archaeology]
+- id: site-neumark-nord
+  type: site
+  title: "Neumark-Nord: elephant butchery"
+  lane: prehistory
+  date: { year: -123000, approx: true }
+  location: { lon: 11.88, lat: 51.33, confidence: low }
+  entry: prehistory-neanderthals
+  source: "Gaudzinski-Windheuser et al. 2023 (Science Advances 9), butchery of straight-tusked elephants in the last interglacial, c. 125,000 years; Kindler et al. 2025 (Science Advances), bone-grease rendering. Coordinates: Approximate, from published maps of the Geiseltal lignite district between Halle and Merseburg."
+  tags: [human-evolution, archaeology]
+- id: site-figueira-brava
+  type: site
+  title: "Figueira Brava: Neanderthal seafood"
+  lane: prehistory
+  start: { year: -104000, approx: true }
+  end: { year: -84000, approx: true }
+  location: { lon: -8.98, lat: 38.47, confidence: low }
+  entry: prehistory-neanderthals
+  source: "Zilhão et al. 2020 (Science 367: eaba3404): marine foods in Neanderthal layers of c. 106,000–86,000 years by U-series. Coordinates: Approximate, from the location given in Zilhão et al. 2020 (Science) on the Arrábida coast south of Setúbal."
+  tags: [human-evolution, archaeology]
+- id: site-chagyrskaya-cave
+  type: site
+  title: "Chagyrskaya Cave: a Neanderthal family"
+  lane: prehistory
+  date: { year: -52000, approx: true }
+  location: { lon: 83.155, lat: 51.4429, confidence: high }
+  entry: prehistory-neanderthals
+  source: "Mafessoni et al. 2020 (PNAS), Chagyrskaya 8 genome; Skov et al. 2022 (Nature 610), genomes of related individuals, c. 54,000 years. Coordinates: Wikidata Q30889550 (Chagyrskaya Cave)."
+  tags: [human-evolution, archaeology]
+- id: site-denisova-cave
+  type: site
+  title: "Denisova Cave"
+  lane: prehistory
+  start: { year: -250000, approx: true }
+  end: { year: -45000, approx: true }
+  location: { lon: 84.6762, lat: 51.3976, confidence: high }
+  entry: prehistory-denisovans
+  source: "Krause et al. 2010 and Reich et al. 2010 (Nature); Slon et al. 2018 (Nature 561), Denny; Douka et al. 2019 and Jacobs et al. 2019 (Nature 565), chronology; Zavala et al. 2021 (Nature), sediment DNA. The window shown is the archaic (Denisovan and Neanderthal) occupation. Coordinates: Wikidata Q1029322 (Denisova Cave)."
+  tags: [human-evolution, archaeology]
+- id: site-baishiya-karst-cave
+  type: site
+  title: "Baishiya Karst Cave: Denisovans on the Tibetan Plateau"
+  lane: prehistory
+  start: { year: -160000, approx: true }
+  end: { year: -32000, approx: true }
+  location: { lon: 102.5714, lat: 35.4481, confidence: high }
+  entry: prehistory-denisovans
+  source: "Chen et al. 2019 (Nature 569), the Xiahe mandible, minimum 160,000 years; Zhang et al. 2020 (Science 370), sediment DNA; Xia et al. 2024 (Nature 632), the rib and fauna, 48,000–32,000 years. Coordinates: Wikidata Q63435825 (Baishiya Karst Cave)."
+  tags: [human-evolution, archaeology]
+- id: site-tam-ngu-hao-2
+  type: site
+  title: "Tam Ngu Hao 2 (Cobra Cave): a probable Denisovan tooth"
+  lane: prehistory
+  start: { year: -164000, approx: true }
+  end: { year: -131000, approx: true }
+  location: { lon: 103.41, lat: 20.21, confidence: low }
+  entry: prehistory-denisovans
+  source: "Demeter et al. 2022 (Nature Communications 13: 2557): TNH2-1, 164,000–131,000 years by U-series, luminescence and ESR. Coordinates: Approximate: in the same limestone massif (Pa Hang mountain) as Tam Pà Ling, per Demeter et al. 2022 (Nature Communications)."
+  tags: [human-evolution, archaeology]
+- id: site-penghu-channel
+  type: site
+  title: "Penghu 1: a Denisovan jaw from the sea floor"
+  lane: prehistory
+  start: { year: -190000, approx: true }
+  end: { year: -10000, approx: true }
+  location: { lon: 119.85, lat: 23.5, confidence: low, note: "Dredged from the seabed; the exact find spot is unknown." }
+  entry: prehistory-denisovans
+  source: "Chang et al. 2015 (Nature Communications 6: 6037); Tsutaya et al. 2025 (Science 388), Denisovan proteins. Age uncertain: perhaps 190,000–130,000 or 70,000–10,000 years. Coordinates: Representative point between the Penghu Islands (Wikidata Q918799: 119.58, 23.57) and the Taiwan coast."
+  tags: [human-evolution, archaeology]
+- id: site-liang-bua
+  type: site
+  title: "Liang Bua: Homo floresiensis"
+  lane: prehistory
+  start: { year: -190000, approx: true }
+  end: { year: -50000, approx: true }
+  location: { lon: 120.4603, lat: -8.5342, confidence: high }
+  entry: prehistory-homo-floresiensis
+  source: "Brown et al. 2004 and Morwood et al. 2004 (Nature 431); Sutikna et al. 2016 (Nature 532): skeletal remains c. 100,000–60,000 years, stone tools c. 190,000–50,000 years. Coordinates: Wikidata Q1822737 (Liang Bua)."
+  tags: [human-evolution, archaeology]
+- id: site-mata-menge
+  type: site
+  title: "Mata Menge: the earliest Flores hominins"
+  lane: prehistory
+  date: { year: -700000, approx: true }
+  location: { lon: 121.106, lat: -8.704, confidence: medium }
+  entry: prehistory-homo-floresiensis
+  source: "Van den Bergh et al. 2016 and Brumm et al. 2016 (Nature 534), c. 700,000 years; Kaifu et al. 2024 (Nature Communications 15), the humerus. Coordinates: Wikidata Q24457353 (Mata Menge)."
+  tags: [human-evolution, archaeology]
+- id: site-wolo-sege
+  type: site
+  title: "Wolo Sege: the oldest tools on Flores"
+  lane: prehistory
+  date: { year: -1020000, approx: true }
+  location: { lon: 121.09, lat: -8.68, confidence: low }
+  entry: prehistory-homo-floresiensis
+  source: "Brumm et al. 2010 (Nature 464): stone artefacts 1.02 ± 0.02 million years old by argon-argon dating. Coordinates: Approximate: a few kilometres from Mata Menge in the So'a Basin, per Brumm et al. 2010 (Nature)."
+  tags: [human-evolution, archaeology]
+- id: site-callao-cave
+  type: site
+  title: "Callao Cave: Homo luzonensis"
+  lane: prehistory
+  start: { year: -67000, approx: true }
+  end: { year: -50000, approx: true }
+  location: { lon: 121.8238, lat: 17.7033, confidence: high }
+  entry: prehistory-homo-floresiensis
+  source: "Mijares et al. 2010 (Journal of Human Evolution 59), CCH1, c. 67,000 years by U-series; Détroit et al. 2019 (Nature 568), Homo luzonensis. Coordinates: Wikidata Q5021779 (Callao Cave)."
+  tags: [human-evolution, archaeology]
+- id: site-kalinga-rizal
+  type: site
+  title: "Kalinga: butchered rhinoceros on Luzon"
+  lane: prehistory
+  date: { year: -709000, approx: true }
+  location: { lon: 121.585, lat: 17.523, confidence: low }
+  entry: prehistory-homo-floresiensis
+  source: "Ingicco et al. 2018 (Nature 557): rhinoceros skeleton with cut marks and 57 stone tools, 709,000 ± 68,000 years by ESR. Coordinates: approximate, the municipality of Rizal, Kalinga (OpenStreetMap)."
+  tags: [human-evolution, archaeology]
+- id: site-calio
+  type: site
+  title: "Calio: the oldest tools on Sulawesi"
+  lane: prehistory
+  date: { year: -1040000, approx: true }
+  location: { lon: 119.98, lat: -4.37, confidence: low, note: "A minimum age." }
+  entry: prehistory-homo-floresiensis
+  source: "Hakim et al. 2025 (Nature): stone flakes at least 1.04 million years old by palaeomagnetism and direct dating of a pig fossil. Coordinates: Approximate, from the location of the Walanae Basin near Soppeng given in Hakim et al. 2025 (Nature)."
+  tags: [human-evolution, archaeology]
+- id: site-rising-star-cave
+  type: site
+  title: "Rising Star cave: Homo naledi"
+  lane: prehistory
+  start: { year: -335000, approx: true }
+  end: { year: -236000, approx: true }
+  location: { lon: 27.7092, lat: -26.0204, confidence: high }
+  entry: prehistory-homo-naledi
+  source: "Berger et al. 2015 (eLife 4: e09560); Dirks et al. 2017 and Hawks et al. 2017 (eLife 6), dating and the Lesedi Chamber; Berger et al. 2025 (eLife 12: RP89106), the burial claims. Coordinates: Wikidata Q16899337 (Rising Star Cave)."
+  tags: [human-evolution, archaeology]

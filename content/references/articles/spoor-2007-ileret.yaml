@@ -1,0 +1,15 @@
+id: spoor-2007-ileret
+kind: article
+category: research
+title: "Implications of new early Homo fossils from Ileret, east of Lake Turkana, Kenya"
+authors: ["F. Spoor", "M. G. Leakey", "P. N. Gathogo", "et al."]
+journal: "Nature"
+year: 2007
+doi: "10.1038/nature05986"
+openAccess: false
+link: "https://doi.org/10.1038/nature05986"
+note: "A late Homo habilis jaw (KNM-ER 42703, about 1.44 million years) and a small H. erectus skull show the two species overlapped for half a million years. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -1550000, end: -1440000 }

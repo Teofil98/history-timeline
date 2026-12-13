@@ -1,0 +1,15 @@
+id: xing-2026-xujiayao-proteome
+kind: article
+category: research
+title: "The proteome of Middle Pleistocene Xujiayao and common Denisovan morphology"
+authors: ["Song Xing", "Zhongyou Wu", "Qingfeng Shao", "et al."]
+journal: "Nature"
+year: 2026
+doi: "10.1038/s41586-026-11132-z"
+openAccess: true
+link: "https://doi.org/10.1038/s41586-026-11132-z"
+note: "Ancient proteins from the Xujiayao fossils, northern China, carry a Denisovan-specific variant; the authors argue Xujiayao, Harbin and the Denisovan jaws share one Denisovan anatomy. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -200000, end: -140000 }

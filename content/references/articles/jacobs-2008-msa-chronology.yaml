@@ -1,0 +1,15 @@
+id: jacobs-2008-msa-chronology
+kind: article
+category: research
+title: "Ages for the Middle Stone Age of Southern Africa: Implications for Human Behavior and Dispersal"
+authors: ["Zenobia Jacobs", "Richard G. Roberts", "Rex F. Galbraith", "et al."]
+journal: "Science"
+year: 2008
+doi: "10.1126/science.1162219"
+openAccess: true
+link: "https://doi.org/10.1126/science.1162219"
+note: "Optical dating of nine sites places the Still Bay about 72,000–71,000 and the Howiesons Poort about 65,000–60,000 years ago. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -72000, end: -58000 }

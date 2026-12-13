@@ -1,0 +1,15 @@
+id: huguet-2025-sima-del-elefante-face
+kind: article
+category: research
+title: "The earliest human face of Western Europe"
+authors: ["Rosa Huguet", "Xosé Pedro Rodríguez-Álvarez", "María Martinón-Torres", "et al."]
+journal: "Nature"
+year: 2025
+doi: "10.1038/s41586-025-08681-0"
+openAccess: false
+link: "https://doi.org/10.1038/s41586-025-08681-0"
+note: "Describes ATE7-1 ('Pink'), a partial midface from Sima del Elefante, Atapuerca, 1.4–1.1 million years old, provisionally assigned to Homo aff. erectus. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, migration]
+periodCovered: { start: -1400000, end: -1100000 }

@@ -1,0 +1,379 @@
+# Places for prehistory writer group c: Middle Pleistocene humans, the Neanderthals, the Denisovans,
+# Homo floresiensis and Homo luzonensis, Homo naledi. Coordinates are from Wikidata (item given in the
+# source line) unless the source says otherwise; none of these sites is in Pleiades.
+
+# ---------- Middle Pleistocene humans ----------
+- id: gran-dolina
+  name: Gran Dolina
+  altNames: [Trinchera Dolina, TD]
+  kind: site
+  lane: prehistory
+  location: { lon: -3.5183, lat: 42.3525, confidence: high }
+  description: "A cave filling exposed by a railway cutting in the Sierra de Atapuerca near Burgos, Spain; its level TD6, about 850,000 years old, yielded the fossils of Homo antecessor, with the oldest evidence of cannibalism."
+  source: "Wikidata Q5884310 (Gran Dolina)"
+- id: sima-de-los-huesos
+  name: Sima de los Huesos
+  altNames: [Pit of the Bones, SH]
+  kind: site
+  lane: prehistory
+  location: { lon: -3.509, lat: 42.351, confidence: low }
+  description: "A 13-metre shaft deep inside the Cueva Mayor in the Sierra de Atapuerca, Spain, holding more than 6,500 fossils of at least 28 early Neanderthals of about 430,000 years ago, the oldest humans from whom nuclear DNA has been recovered."
+  source: "Approximate: the Cueva Mayor entrance area in the Sierra de Atapuerca, about 1 km east of Gran Dolina (Wikidata Q28952348 gives only a rounded point, -3.5, 42.35); the pit lies about 500 m inside the cave"
+- id: happisburgh
+  name: Happisburgh
+  kind: site
+  lane: prehistory
+  location: { lon: 1.535, lat: 52.8253, confidence: high }
+  description: "A village on the eroding Norfolk coast of England, where Early Pleistocene river deposits have yielded flint tools and, in May 2013, the oldest human footprints outside Africa, between about a million and 780,000 years old."
+  source: "Wikidata Q15720503 (Happisburgh footprints)"
+- id: mauer
+  name: Mauer
+  kind: town
+  lane: prehistory
+  location: { lon: 8.7986, lat: 49.3389, confidence: medium }
+  description: "A village south-east of Heidelberg, Germany, where a jaw found in a sand pit in 1907 became the type specimen of Homo heidelbergensis."
+  source: "Wikidata Q81937 (Mauer, municipality); the Grafenrain sand pit lies on the edge of the village"
+- id: kabwe
+  name: Kabwe
+  altNames: [Broken Hill]
+  kind: town
+  lane: prehistory
+  location: { lon: 28.45, lat: -14.4333, confidence: medium }
+  description: "A mining town in central Zambia, formerly Broken Hill, where lead and zinc miners found the Kabwe skull in a bone-filled cave in 1921; the cave was mined away."
+  source: "Wikidata Q216902 (Kabwe); the former mine lies on the edge of the town"
+- id: petralona-cave
+  name: Petralona Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 23.1592, lat: 40.3697, confidence: high }
+  description: "A limestone cave in Chalkidiki, northern Greece, where a Middle Pleistocene human skull was found cemented to the wall in 1960; calcite on it dates to about 286,000 years ago."
+  source: "Wikidata Q2302464 (Petralona cave)"
+- id: dali-shaanxi
+  name: Dali
+  altNames: [Dali County, Tianshuigou]
+  kind: site
+  lane: prehistory
+  location: { lon: 109.7333, lat: 34.8667, confidence: medium }
+  description: "Find spot in Dali County, Shaanxi, China, of an almost complete skull of about 260,000 years ago discovered in 1978, one of the key Middle Pleistocene fossils of East Asia."
+  source: "Wikidata Q834098 (Dali Man)"
+- id: jinniushan
+  name: Jinniushan
+  kind: site
+  lane: prehistory
+  location: { lon: 122.45, lat: 40.58, confidence: low }
+  description: "A limestone hill near Yingkou in Liaoning, north-east China, whose cave yielded in 1984 a partial skeleton of a large-brained, heavily built woman of about 260,000 years ago."
+  source: "Approximate, from the location of the site near Dashiqiao, Yingkou (Wikidata Q1171889, Dashiqiao: 122.50, 40.63)"
+- id: harbin
+  name: Harbin
+  kind: city
+  lane: prehistory
+  location: { lon: 126.62, lat: 45.78, confidence: medium }
+  description: "City on the Songhua River in Heilongjiang, north-east China, where a labourer building a railway bridge found the Harbin skull in 1933; named Homo longi in 2021, it was shown to be a Denisovan in 2025."
+  source: "Approximate point on the Songhua River by the city centre (Wikidata Q42956, Harbin: 126.63, 45.75); the 1933 find spot near the Dongjiang railway bridge is known only from the finder's family"
+- id: yunxian
+  name: Yunxian
+  altNames: [Xuetangliangzi, Quyuanhekou]
+  kind: site
+  lane: prehistory
+  location: { lon: 110.58, lat: 32.83, confidence: low }
+  description: "Site on the Han River terraces in Yunyang District, Shiyan, Hubei, China, where two crushed skulls about a million years old were found in 1989–90 and a third in 2022."
+  source: "Approximate, from published maps of the site on the Han River in Yunyang District"
+
+# ---------- Neanderthals ----------
+- id: engis
+  name: Engis
+  altNames: [Schmerling Caves]
+  kind: site
+  lane: prehistory
+  location: { lon: 5.4037, lat: 50.5824, confidence: medium }
+  description: "A town on the Meuse near Liège, Belgium, whose caves were excavated by Philippe-Charles Schmerling in 1829–30; they yielded the skull of a Neanderthal child, the first Neanderthal fossil ever found."
+  source: "Wikidata Q21768761 (Engis); the caves lie near the town"
+- id: forbes-quarry
+  name: Forbes' Quarry
+  kind: site
+  lane: prehistory
+  location: { lon: -5.3466, lat: 36.1467, confidence: high }
+  description: "A quarry on the north face of the Rock of Gibraltar where the skull of a Neanderthal woman was found in 1848, eight years before the Neander Valley discovery."
+  source: "Wikidata Q5467217 (Forbes' Quarry)"
+- id: neander-valley
+  name: Neander Valley
+  altNames: [Neandertal, Neanderthal, Kleine Feldhofer Grotte]
+  kind: site
+  lane: prehistory
+  location: { lon: 6.9456, lat: 51.2275, confidence: high }
+  description: "Limestone gorge of the Düssel near Düsseldorf, Germany, named after the hymn-writer Joachim Neander; quarrymen found the bones of Feldhofer 1 in its small Feldhofer cave in 1856, giving the Neanderthals their name."
+  source: "Wikidata Q6420219 (Kleine Feldhofer Grotte)"
+- id: krapina
+  name: Krapina
+  altNames: [Hušnjakovo]
+  kind: site
+  lane: prehistory
+  location: { lon: 15.8632, lat: 46.1654, confidence: high }
+  description: "A rock shelter on Hušnjakovo hill at Krapina, northern Croatia, excavated in 1899–1905, with some 900 Neanderthal bones of about 130,000 years ago and eagle talons that may have been worn as ornaments."
+  source: "Wikidata Q12632775 (Krapina archaeological site)"
+- id: la-chapelle-aux-saints
+  name: La Chapelle-aux-Saints
+  altNames: [Bouffia Bonneval]
+  kind: site
+  lane: prehistory
+  location: { lon: 1.7133, lat: 44.9819, confidence: medium }
+  description: "A village in Corrèze, France, where the Old Man of La Chapelle, a Neanderthal buried in a dug pit in the small cave of Bouffia Bonneval, was found in 1908."
+  source: "Wikidata Q63073 (La Chapelle-aux-Saints, commune); the cave lies close to the village"
+- id: le-moustier
+  name: Le Moustier
+  kind: site
+  lane: prehistory
+  location: { lon: 1.06, lat: 44.9939, confidence: high }
+  description: "Rock shelters in the Vézère valley, Dordogne, France, which gave their name to the Mousterian, the stone-tool tradition of the Neanderthals."
+  source: "Wikidata Q602572 (Le Moustier)"
+- id: shanidar-cave
+  name: Shanidar Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 44.2191, lat: 36.8348, confidence: high }
+  description: "A large cave in the Zagros Mountains of Iraqi Kurdistan where Ralph Solecki excavated ten Neanderthals in 1951–60 and a Cambridge-led team found Shanidar Z from 2016; the dead seem to have been laid there repeatedly."
+  source: "OpenStreetMap cave node, matching the English Wikipedia coordinates (36°50′N 44°13′E); Wikidata Q909799 gives a point about 4 km to the south-east"
+- id: kebara-cave
+  name: Kebara Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 34.9367, lat: 32.5577, confidence: high }
+  description: "A cave on Mount Carmel, Israel, with Neanderthal occupation and the burial of Kebara 2, about 60,000 years old, which preserves the first known Neanderthal hyoid bone."
+  source: "Wikidata Q1737670 (Kebara Cave)"
+- id: bruniquel-cave
+  name: Bruniquel Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 1.6762, lat: 44.062, confidence: high }
+  description: "A cave in the Aveyron valley, southern France, where rings of broken stalagmites built 336 m from the entrance were dated to about 176,500 years ago, the oldest known structures made by Neanderthals."
+  source: "Wikidata Q3117121 (Bruniquel Cave)"
+- id: cueva-de-los-aviones
+  name: Cueva de los Aviones
+  kind: site
+  lane: prehistory
+  location: { lon: -0.99, lat: 37.586, confidence: low }
+  description: "A sea cave at the mouth of Cartagena harbour, south-east Spain, where perforated and pigment-stained shells about 115,000 years old were left by Neanderthals."
+  source: "Approximate, from the position of the cave at the harbour entrance of Cartagena described in Zilhão et al. 2010 (PNAS)"
+- id: la-pasiega
+  name: La Pasiega
+  altNames: [Cueva de La Pasiega]
+  kind: site
+  lane: prehistory
+  location: { lon: -3.9658, lat: 43.2889, confidence: high }
+  description: "A painted cave in Monte Castillo, Cantabria, Spain, best known for its Upper Palaeolithic animals; a red ladder-like sign in it has a uranium-series minimum age of about 65,000 years, which would make it Neanderthal work."
+  source: "Wikidata Q3776436 (Cueva de La Pasiega)"
+- id: maltravieso
+  name: Maltravieso
+  altNames: [Cueva de Maltravieso]
+  kind: site
+  lane: prehistory
+  location: { lon: -6.3825, lat: 39.4627, confidence: low }
+  description: "A cave within the town of Cáceres, Extremadura, Spain, with red hand stencils, one of which was dated in 2018 to a minimum of about 66,700 years ago."
+  source: "Approximate, from the location of the cave in the Maltravieso district of Cáceres"
+- id: ardales
+  name: Ardales
+  altNames: [Cueva de Ardales, Cueva de Doña Trinidad Grund]
+  kind: site
+  lane: prehistory
+  location: { lon: -4.8288, lat: 36.8728, confidence: high }
+  description: "A cave in Málaga province, Spain, whose red-painted calcite curtains were dated in 2018 to a minimum of about 65,000 years ago; analysis in 2021 confirmed that the pigment was applied deliberately."
+  source: "Wikidata Q5401214 (Cueva de Ardales)"
+- id: vindija-cave
+  name: Vindija Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 16.0706, lat: 46.2994, confidence: high }
+  description: "A cave in northern Croatia whose late Neanderthal bones supplied most of the DNA for the first Neanderthal genome (2010) and a high-quality genome in 2017."
+  source: "Wikidata Q1571803 (Vindija Cave)"
+- id: neumark-nord
+  name: Neumark-Nord
+  kind: site
+  lane: prehistory
+  location: { lon: 11.88, lat: 51.33, confidence: low }
+  description: "A former lake basin in the Geiseltal lignite district near Halle, Germany, where Neanderthals butchered more than 70 straight-tusked elephants and boiled bone for grease about 125,000 years ago."
+  source: "Approximate, from published maps of the Geiseltal lignite district between Halle and Merseburg"
+- id: figueira-brava
+  name: Figueira Brava
+  altNames: [Gruta da Figueira Brava]
+  kind: site
+  lane: prehistory
+  location: { lon: -8.98, lat: 38.47, confidence: low }
+  description: "A cave on the Arrábida coast near Setúbal, Portugal, where Neanderthals of about 106,000–86,000 years ago ate shellfish, crabs, fish, seabirds and marine mammals."
+  source: "Approximate, from the location given in Zilhão et al. 2020 (Science) on the Arrábida coast south of Setúbal"
+- id: chagyrskaya-cave
+  name: Chagyrskaya Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 83.155, lat: 51.4429, confidence: high }
+  description: "A cave in the Altai, Russia, occupied by Neanderthals about 54,000 years ago, whose remains included a father and his teenage daughter."
+  source: "Wikidata Q30889550 (Chagyrskaya Cave)"
+- id: gorhams-cave
+  name: Gorham's Cave
+  kind: site
+  lane: prehistory
+  location: { lon: -5.3424, lat: 36.1208, confidence: high }
+  description: "A sea cave on the east side of the Rock of Gibraltar with long Neanderthal occupation, evidence of seal and dolphin eating, and an engraved cross-hatched pattern; claims of very late Neanderthal survival there are disputed."
+  source: "Wikidata Q1355749 (Gorham's Cave)"
+- id: mezmaiskaya-cave
+  name: Mezmaiskaya Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 40.0, lat: 44.1667, confidence: low }
+  description: "A cave in the north-west Caucasus, Russia, with Neanderthal remains, among them an infant whose mitochondrial DNA was sequenced in 2000."
+  source: "Wikidata Q34003 (Mezmaiskaya cave), a rounded point"
+- id: spy-cave
+  name: Spy
+  altNames: [Grotte de Spy, Betche-aux-Rotches]
+  kind: site
+  lane: prehistory
+  location: { lon: 4.6745, lat: 50.4802, confidence: high }
+  description: "A cave in Namur province, Belgium, where two Neanderthal skeletons found in 1886 convinced many scholars that the Neanderthals were a distinct ancient population."
+  source: "Wikidata Q2672127 (Grotte de Spy)"
+- id: el-sidron
+  name: El Sidrón
+  kind: site
+  lane: prehistory
+  location: { lon: -5.33, lat: 43.39, confidence: low }
+  description: "A cave in Asturias, northern Spain, with the remains of at least 13 Neanderthals of about 49,000 years ago, among them a family group; their teeth and tartar have yielded DNA and traces of diet and medicinal plants."
+  source: "Approximate, from the location of the cave in Piloña, Asturias"
+- id: lehringen
+  name: Lehringen
+  kind: site
+  lane: prehistory
+  location: { lon: 9.4059, lat: 52.8826, confidence: medium }
+  description: "A village near Verden in Lower Saxony, Germany, where a yew-wood spear was found in 1948 among the bones of a straight-tusked elephant of the last interglacial."
+  source: "Wikidata Q31780682 (Lehringen)"
+- id: teshik-tash
+  name: Teshik-Tash
+  kind: site
+  lane: prehistory
+  location: { lon: 67.1565, lat: 37.966, confidence: high }
+  description: "A cave in the mountains of southern Uzbekistan where Aleksei Okladnikov found the skeleton of a Neanderthal child in 1938, near the eastern limit of the Neanderthal range."
+  source: "Wikidata Q1679526 (Teshik-Tash)"
+- id: la-roche-cotard
+  name: La Roche-Cotard
+  kind: site
+  lane: prehistory
+  location: { lon: 0.44, lat: 47.35, confidence: low }
+  description: "A cave on the Loire near Langeais, France, sealed by sediment more than 57,000 years ago, with finger-traced lines on its walls that are attributed to Neanderthals."
+  source: "Approximate, from the location of the cave near Langeais, Indre-et-Loire"
+
+# ---------- Denisovans ----------
+- id: denisova-cave
+  name: Denisova Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 84.6762, lat: 51.3976, confidence: high }
+  description: "A cave above the Anuy River in the Altai, Siberia, occupied over some 300,000 years by Denisovans, Neanderthals and modern humans; its bones and sediments gave the first Denisovan genome and Denny, the child of a Neanderthal and a Denisovan."
+  source: "Wikidata Q1029322 (Denisova Cave)"
+- id: altai-mountains
+  name: Altai Mountains
+  altNames: [Altai]
+  kind: region
+  lane: prehistory
+  location: { lon: 85.0, lat: 50.5, confidence: medium }
+  zoom: 8
+  description: "Mountain range where Russia, Kazakhstan, China and Mongolia meet; its caves (Denisova, Chagyrskaya, Okladnikov) mark the eastern edge of the Neanderthal range and the only Denisovan sites in Siberia."
+  source: "Representative point in the Russian Altai near the cave sites (Wikidata Q5955 gives the centre of the whole range, 89.0, 49.0)"
+- id: baishiya-karst-cave
+  name: Baishiya Karst Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 102.5714, lat: 35.4481, confidence: high }
+  description: "A Buddhist sanctuary cave at 3,280 m on the north-eastern Tibetan Plateau in Xiahe County, Gansu, China, where the Denisovan Xiahe jaw was found in 1980 and Denisovan DNA and bones of about 160,000 to 40,000 years ago have since been recovered."
+  source: "Wikidata Q63435825 (Baishiya Karst Cave)"
+- id: tam-ngu-hao-2
+  name: Tam Ngu Hao 2
+  altNames: [Cobra Cave]
+  kind: site
+  lane: prehistory
+  location: { lon: 103.41, lat: 20.21, confidence: low }
+  description: "A cave in the Annamite Mountains of Huà Phan province, northern Laos, near Tam Pà Ling, where a child's molar of about 164,000–131,000 years ago, probably Denisovan, was found in 2018."
+  source: "Approximate: in the same limestone massif (Pa Hang mountain) as Tam Pà Ling, per Demeter et al. 2022 (Nature Communications)"
+- id: penghu-channel
+  name: Penghu Channel
+  kind: region
+  lane: prehistory
+  location: { lon: 119.85, lat: 23.5, confidence: low }
+  zoom: 10
+  description: "The strait between the Penghu Islands and Taiwan, dry land in glacial periods, from whose seabed fishermen have dredged Pleistocene animal bones and the Denisovan jaw Penghu 1."
+  source: "Representative point between the Penghu Islands (Wikidata Q918799: 119.58, 23.57) and the Taiwan coast"
+- id: luzon
+  name: Luzon
+  kind: island
+  lane: prehistory
+  location: { lon: 121.0, lat: 16.0, confidence: medium }
+  zoom: 6
+  description: "The largest island of the Philippines, never joined to the Asian mainland, yet reached by hominins by about 700,000 years ago; home of Homo luzonensis."
+  source: "Wikidata Q125384 (Luzon)"
+
+# ---------- Homo floresiensis and Homo luzonensis ----------
+- id: flores
+  name: Flores
+  kind: island
+  lane: prehistory
+  location: { lon: 121.0, lat: -8.65, confidence: medium }
+  zoom: 6
+  description: "An island of Wallacea in eastern Indonesia, east of the Wallace Line and never joined to the mainland; hominins reached it about a million years ago and evolved into the small Homo floresiensis."
+  source: "Representative point in the centre of the island (Wikidata Q148440 gives 121.50, -8.72)"
+- id: liang-bua
+  name: Liang Bua
+  kind: site
+  lane: prehistory
+  location: { lon: 120.4603, lat: -8.5342, confidence: high }
+  description: "A large limestone cave in the Manggarai highlands of western Flores, Indonesia, where the skeleton of Homo floresiensis (LB1) was found in 2003."
+  source: "Wikidata Q1822737 (Liang Bua)"
+- id: mata-menge
+  name: Mata Menge
+  kind: site
+  lane: prehistory
+  location: { lon: 121.106, lat: -8.704, confidence: medium }
+  description: "A fossil site in the So'a Basin of central Flores where teeth, a jaw fragment and an arm bone of small hominins about 700,000 years old, the likely ancestors of Homo floresiensis, were found from 2014."
+  source: "Wikidata Q24457353 (Mata Menge)"
+- id: wolo-sege
+  name: Wolo Sege
+  kind: site
+  lane: prehistory
+  location: { lon: 121.09, lat: -8.68, confidence: low }
+  description: "A site in the So'a Basin of central Flores with stone tools about a million years old, the oldest evidence of hominins on the island."
+  source: "Approximate: a few kilometres from Mata Menge in the So'a Basin, per Brumm et al. 2010 (Nature)"
+- id: callao-cave
+  name: Callao Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 121.8238, lat: 17.7033, confidence: high }
+  description: "A limestone cave in Peñablanca, Cagayan, northern Luzon, the Philippines, where the bones and teeth of Homo luzonensis, at least 50,000 years old, were found in 2007–15."
+  source: "Wikidata Q5021779 (Callao Cave)"
+- id: kalinga-site
+  name: Kalinga
+  altNames: [Rizal, Kalinga]
+  kind: site
+  lane: prehistory
+  location: { lon: 121.585, lat: 17.523, confidence: low }
+  description: "A site in Rizal, Kalinga province, northern Luzon, where a butchered rhinoceros skeleton with stone tools about 709,000 years old shows that hominins reached the island long before modern humans."
+  source: "Approximate: the municipality of Rizal, Kalinga (OpenStreetMap), in which Ingicco et al. 2018 (Nature) place the site; Wikidata Q106086738 gives only a rounded point (121.25, 17.75) some 40 km away"
+- id: calio
+  name: Calio
+  kind: site
+  lane: prehistory
+  location: { lon: 119.98, lat: -4.37, confidence: low }
+  description: "A site in the Walanae Basin of southern Sulawesi, Indonesia, where stone flakes at least 1.04 million years old were excavated, the oldest evidence of hominins on the island."
+  source: "Approximate, from the location of the Walanae Basin near Soppeng given in Hakim et al. 2025 (Nature)"
+
+# ---------- Homo naledi ----------
+- id: rising-star-cave
+  name: Rising Star cave system
+  altNames: [Rising Star, Dinaledi Chamber, Lesedi Chamber, Westminster Cave]
+  kind: site
+  lane: prehistory
+  location: { lon: 27.7092, lat: -26.0204, confidence: high }
+  description: "A dolomite cave system in the Cradle of Humankind, South Africa, whose Dinaledi and Lesedi chambers, reached only through very narrow passages, have yielded nearly 2,000 fossils of Homo naledi."
+  source: "Wikidata Q16899337 (Rising Star Cave)"
+- id: cradle-of-humankind
+  name: Cradle of Humankind
+  kind: region
+  lane: prehistory
+  location: { lon: 27.6624, lat: -25.9672, confidence: medium }
+  zoom: 12
+  description: "A World Heritage area of dolomite caves north-west of Johannesburg, South Africa, including Sterkfontein, Swartkrans, Malapa and Rising Star, which has produced more hominin fossils than anywhere else in Africa."
+  source: "Wikidata Q1130112 (Cradle of Humankind)"

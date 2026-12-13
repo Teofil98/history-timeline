@@ -1,0 +1,15 @@
+id: macchiarelli-2020-sahelanthropus
+kind: article
+category: research
+title: "Nature and relationships of Sahelanthropus tchadensis"
+authors: ["Roberto Macchiarelli", "Aude Bergeret-Medina", "Damiano Marchi", "Bernard Wood"]
+journal: "Journal of Human Evolution"
+year: 2020
+doi: "10.1016/j.jhevol.2020.102898"
+openAccess: true
+link: "https://doi.org/10.1016/j.jhevol.2020.102898"
+note: "Argues that the femur found with the Toumaï skull shows no sign of habitual bipedalism, questioning Sahelanthropus's hominin status. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -7000000, end: -7000000 }

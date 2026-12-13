@@ -1,0 +1,299 @@
+# Markers for prehistory writer group e: the dispersal of modern humans out of Africa and the
+# peopling of Sahul. Site markers are dated by the age of the finds (ages "ago" from the literature
+# are used as BC without adjustment at these depths). The route markers are schematic: they show the
+# general direction and order of the dispersal, not tracks that anyone followed, and their dates are
+# rounded to the genetic and archaeological estimates discussed in the entries.
+
+# ---------- routes: the main dispersal out of Africa (schematic) ----------
+- id: route-out-of-africa-main
+  type: route
+  title: "Out of Africa: the main dispersal of modern humans, southern exit (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [38.5, 8.0], date: { year: -60000, approx: true }, label: "East Africa: the ancestral population, c. 60,000–50,000 years ago" }
+    - { coord: [43.3, 12.6], date: { year: -55000, approx: true }, label: "Bab-el-Mandeb, crossed at low sea level" }
+    - { coord: [49.0, 16.5], date: { year: -52000, approx: true }, label: "Southern Arabia" }
+    - { coord: [56.5, 24.5], date: { year: -50000, approx: true }, label: "Strait of Hormuz and the dry Gulf basin" }
+    - { coord: [54.0, 30.5], date: { year: -48000, approx: true }, label: "Iranian Plateau: a population hub; interbreeding with Neanderthals c. 47,000 years ago" }
+  entry: prehistory-out-of-africa
+  source: "Schematic. Genetic timing after Sümer et al. 2024 (Nature) and Iasi et al. 2024 (Science); the Persian Plateau hub after Vallini et al. 2024 (Nature Communications); the southern exit is one of two possible routes."
+  tags: [migration, human-evolution]
+- id: route-out-of-africa-levant
+  type: route
+  title: "Out of Africa: the northern exit through Sinai and the Levant (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [32.6, 25.7], date: { year: -60000, approx: true }, label: "Nile valley" }
+    - { coord: [33.8, 30.3], date: { year: -56000, approx: true }, label: "Sinai" }
+    - { coord: [35.2, 32.7], date: { year: -54000, approx: true }, label: "Levant, where earlier Homo sapiens had lived c. 120,000–90,000 years ago" }
+    - { coord: [44.0, 35.0], date: { year: -51000, approx: true }, label: "Northern Mesopotamia and the Zagros" }
+    - { coord: [54.0, 30.5], date: { year: -48000, approx: true }, label: "Iranian Plateau" }
+  entry: prehistory-out-of-africa
+  source: "Schematic alternative route; dates rounded to the genetic estimates of the main dispersal (Sümer et al. 2024; Iasi et al. 2024)."
+  tags: [migration, human-evolution]
+- id: route-out-of-africa-to-europe
+  type: route
+  title: "Modern humans spread into Europe (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [54.0, 30.5], date: { year: -47000, approx: true }, label: "Iranian Plateau" }
+    - { coord: [38.0, 38.5], date: { year: -46500, approx: true }, label: "Anatolia" }
+    - { coord: [25.43, 42.95], date: { year: -46000, approx: true }, label: "Bacho Kiro, Bulgaria, c. 46,000–44,000 years ago" }
+    - { coord: [14.07, 49.92], date: { year: -45500, approx: true }, label: "Zlatý kůň, Czechia, c. 45,000 years ago" }
+    - { coord: [11.56, 50.66], date: { year: -45500, approx: true }, label: "Ranis, Germany, c. 47,000–45,000 years ago" }
+  entry: prehistory-out-of-africa
+  source: "Schematic. Site dates after Hublin et al. 2020 (Bacho Kiro), Mylopotamitaki et al. 2024 and Sümer et al. 2024 (Ranis, Zlatý kůň). Several groups entered Europe; the line does not show one migration."
+  tags: [migration, human-evolution]
+- id: route-out-of-africa-to-north-asia
+  type: route
+  title: "Modern humans spread into Central Asia and Siberia (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [54.0, 30.5], date: { year: -47000, approx: true }, label: "Iranian Plateau" }
+    - { coord: [64.0, 39.5], date: { year: -46000, approx: true }, label: "Central Asia" }
+    - { coord: [71.17, 57.69], date: { year: -43000, approx: true }, label: "Ust'-Ishim, western Siberia, c. 45,000 years ago" }
+  entry: prehistory-out-of-africa
+  source: "Schematic. Ust'-Ishim after Fu et al. 2014 (Nature)."
+  tags: [migration, human-evolution]
+- id: route-out-of-africa-to-south-asia-and-sunda
+  type: route
+  title: "Modern humans spread along southern Asia to Sunda (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [54.0, 30.5], date: { year: -48000, approx: true }, label: "Iranian Plateau" }
+    - { coord: [67.5, 25.0], date: { year: -47500, approx: true }, label: "Indus" }
+    - { coord: [80.0, 21.0], date: { year: -47000, approx: true }, label: "Central India" }
+    - { coord: [90.0, 22.5], date: { year: -46500, approx: true }, label: "Bengal" }
+    - { coord: [100.5, 8.0], date: { year: -46000, approx: true }, label: "Malay Peninsula (Sunda)" }
+    - { coord: [110.0, 1.0], date: { year: -45500, approx: true }, label: "Borneo, then joined to Asia" }
+  entry: prehistory-out-of-africa
+  source: "Schematic, following the coastal or near-coastal 'southern dispersal' model; dates follow the genetic chronology. Earlier dates proposed for Sumatra (Lida Ajer), Laos (Tam Pa Ling) and Australia (Madjedbebe) would place the arrival much earlier."
+  tags: [migration, human-evolution]
+- id: route-out-of-africa-to-east-asia
+  type: route
+  title: "Modern humans spread into East Asia (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [100.5, 8.0], date: { year: -46000, approx: true }, label: "Malay Peninsula" }
+    - { coord: [105.5, 18.0], date: { year: -45000, approx: true }, label: "Mainland Southeast Asia" }
+    - { coord: [111.5, 25.6], date: { year: -43000, approx: true }, label: "Southern China" }
+    - { coord: [115.9, 39.7], date: { year: -40000, approx: true }, label: "Tianyuan Cave near Beijing, c. 40,000 years ago" }
+  entry: prehistory-out-of-africa
+  source: "Schematic. The Tianyuan individual (about 40,000 years old) after Fu et al. 2013 (PNAS); Sun et al. 2021 (PNAS) on the late arrival of modern humans in southern China."
+  tags: [migration, human-evolution]
+
+# ---------- routes: the crossing into Sahul (schematic) ----------
+- id: route-sahul-northern
+  type: route
+  title: "Into Sahul: the northern route through Sulawesi (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [116.5, 1.0], date: { year: -50000, approx: true }, label: "East coast of Borneo (Sunda)" }
+    - { coord: [119.6, -2.0], label: "Sulawesi" }
+    - { coord: [124.5, -1.8], label: "Sula Islands" }
+    - { coord: [127.8, -1.5], label: "Obi and the Moluccas" }
+    - { coord: [130.0, -1.9], label: "Misool" }
+    - { coord: [132.5, -1.5], date: { year: -48000, approx: true }, label: "Bird's Head of New Guinea (Sahul)" }
+  entry: prehistory-peopling-of-sahul
+  source: "Schematic, after Kealy et al. 2018 (Journal of Human Evolution) and Bird et al. 2019 (Scientific Reports). The arrival date follows the shorter chronology (c. 50,000–47,000 years ago); Madjedbebe would put it near 65,000 years ago. Bird et al. judge this northern route, with a landfall in New Guinea, the more likely."
+  tags: [migration, exploration]
+- id: route-sahul-southern
+  type: route
+  title: "Into Sahul: the southern route through Timor (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [110.5, -7.5], date: { year: -50000, approx: true }, label: "Java (Sunda)" }
+    - { coord: [115.2, -8.4], label: "Bali, the last island of Sunda" }
+    - { coord: [116.3, -8.6], label: "Lombok, across the Wallace Line" }
+    - { coord: [118.0, -8.7], label: "Sumbawa" }
+    - { coord: [121.0, -8.6], label: "Flores" }
+    - { coord: [124.6, -8.3], label: "Alor" }
+    - { coord: [125.5, -9.0], label: "Timor" }
+    - { coord: [127.5, -11.0], label: "The Sahul shelf, now under the Timor Sea" }
+    - { coord: [132.88, -12.5], date: { year: -48000, approx: true }, label: "Madjedbebe (c. 65,000 years ago on the long chronology)" }
+  entry: prehistory-peopling-of-sahul
+  source: "Schematic, after Bird et al. 2019 (Scientific Reports) and Norman et al. 2018 (Quaternary Science Reviews). The arrival date follows the shorter chronology (c. 50,000–47,000 years ago); Clarkson et al. 2017 date the first occupation at Madjedbebe to about 65,000 years ago. These archaeological dates are slightly older than the genetic date of the shared Neanderthal admixture (c. 47,000 years ago) used for the route across southern Asia; the two chronologies have not been reconciled."
+  tags: [migration, exploration]
+
+# ---------- sites: the early exits ----------
+- id: site-misliya-cave
+  type: site
+  title: Misliya Cave
+  lane: prehistory
+  start: { year: -194000, approx: true }
+  end: { year: -177000, approx: true }
+  location: { lon: 34.9724, lat: 32.7413, confidence: high, note: "Mount Carmel, Israel." }
+  entry: prehistory-out-of-africa
+  source: "Hershkovitz et al. 2018 (Science): Misliya 1 dated by U-series, ESR and TL to 194,000–177,000 years ago. Coordinates Wikidata Q12409386."
+  tags: [archaeology, human-evolution]
+- id: site-skhul
+  type: site
+  title: Skhul Cave
+  lane: prehistory
+  start: { year: -120000, approx: true }
+  end: { year: -90000, approx: true }
+  location: { lon: 34.9661, lat: 32.6707, confidence: high, note: "Nahal Me'arot, Mount Carmel, Israel." }
+  entry: prehistory-out-of-africa
+  source: "Burials of early Homo sapiens dated by TL and ESR to about 120,000–90,000 years ago (Mercier et al. 1993; Grün et al. 2005). Coordinates English Wikipedia."
+  tags: [archaeology, human-evolution]
+- id: site-qafzeh
+  type: site
+  title: Qafzeh Cave
+  lane: prehistory
+  start: { year: -100000, approx: true }
+  end: { year: -90000, approx: true }
+  location: { lon: 35.318, lat: 32.6885, confidence: high, note: "South of Nazareth, Israel." }
+  entry: prehistory-out-of-africa
+  source: "Burials dated by TL on burnt flint to about 92,000 years ago (Valladas et al. 1988) and by ESR to about 100,000–90,000. Coordinates Wikidata Q2121357."
+  tags: [archaeology, human-evolution]
+- id: site-al-wusta
+  type: site
+  title: Al Wusta
+  lane: prehistory
+  start: { year: -95000, approx: true }
+  end: { year: -86000, approx: true }
+  location: { lon: 39.0, lat: 27.9, confidence: low, note: "Western Nefud desert, Saudi Arabia; approximate." }
+  entry: prehistory-out-of-africa
+  source: "Groucutt et al. 2018 (Nature Ecology & Evolution): finger bone AW-1 directly dated by U-series to about 88,000 years; site chronology about 95,000–86,000 years."
+  tags: [archaeology, human-evolution]
+- id: site-fuyan-cave
+  type: site
+  title: Fuyan Cave (disputed early date)
+  lane: prehistory
+  start: { year: -120000, approx: true }
+  end: { year: -80000, approx: true }
+  location: { lon: 111.4803, lat: 25.6508, confidence: high, note: "Daoxian, Hunan, China." }
+  entry: prehistory-out-of-africa
+  source: "Liu et al. 2015 (Nature) dated the teeth to 120,000–80,000 years ago from flowstone; Sun et al. 2021 (PNAS) obtained Holocene ages for teeth from the cave. The early date is disputed. Coordinates Wikidata Q24083360."
+  tags: [archaeology, human-evolution]
+
+# ---------- sites: the first modern humans in Europe and Siberia ----------
+- id: site-grotte-mandrin
+  type: site
+  title: Grotte Mandrin
+  lane: prehistory
+  start: { year: -56800, approx: true }
+  end: { year: -51700, approx: true }
+  location: { lon: 4.7714, lat: 44.4696, confidence: high, note: "Rhône valley, Drôme, France." }
+  entry: prehistory-out-of-africa
+  source: "Slimak et al. 2022 (Science Advances): layer E with a child's tooth attributed to Homo sapiens and Neronian points, 56,800–51,700 years ago; the attribution is debated. Coordinates Wikidata Q3117102."
+  tags: [archaeology, human-evolution]
+- id: site-bacho-kiro
+  type: site
+  title: Bacho Kiro Cave
+  lane: prehistory
+  start: { year: -46000, approx: true }
+  end: { year: -43000, approx: true }
+  location: { lon: 25.4303, lat: 42.9467, confidence: high, note: "Near Dryanovo, Bulgaria." }
+  entry: prehistory-out-of-africa
+  source: "Hublin et al. 2020 and Fewlass et al. 2020: Homo sapiens remains of the Initial Upper Palaeolithic, directly dated by radiocarbon to about 46,000–44,000 cal BP; genomes in Hajdinjak et al. 2021 (Nature). Coordinates Wikidata Q4838907."
+  tags: [archaeology, human-evolution]
+- id: site-ranis
+  type: site
+  title: Ranis (Ilsenhöhle)
+  lane: prehistory
+  start: { year: -47000, approx: true }
+  end: { year: -45000, approx: true }
+  location: { lon: 11.5649, lat: 50.6626, confidence: high, note: "Thuringia, Germany." }
+  entry: prehistory-out-of-africa
+  source: "Mylopotamitaki et al. 2024 (Nature): Homo sapiens with the LRJ leaf-point industry about 47,000–45,000 years ago; genomes in Sümer et al. 2024 (Nature). Coordinates German Wikipedia."
+  tags: [archaeology, human-evolution]
+- id: site-zlaty-kun
+  type: site
+  title: Zlatý kůň
+  lane: prehistory
+  start: { year: -46000, approx: true }
+  end: { year: -44000, approx: true }
+  location: { lon: 14.0673, lat: 49.9151, confidence: high, note: "Koněprusy caves, Bohemian Karst, Czechia." }
+  entry: prehistory-out-of-africa
+  source: "Prüfer et al. 2021 (Nature Ecology & Evolution) and Sümer et al. 2024 (Nature): a woman who lived about 45,000 years ago, related to the Ranis group. Coordinates Wikidata Q3890135."
+  tags: [archaeology, human-evolution]
+- id: site-pestera-cu-oase
+  type: site
+  title: Peștera cu Oase
+  lane: prehistory
+  start: { year: -42000, approx: true }
+  end: { year: -37000, approx: true }
+  location: { lon: 21.8333, lat: 45.0167, confidence: high, note: "Banat, south-western Romania." }
+  entry: prehistory-out-of-africa
+  source: "Trinkaus et al. 2003 (PNAS) and Fu et al. 2015 (Nature): Oase 1, about 42,000–37,000 years old, with a Neanderthal ancestor four to six generations back. Coordinates Wikidata Q946978."
+  tags: [archaeology, human-evolution]
+- id: site-ust-ishim
+  type: site
+  title: Ust'-Ishim
+  lane: prehistory
+  date: { year: -43000, approx: true }
+  location: { lon: 71.17, lat: 57.69, confidence: low, note: "Found eroding from the bank of the Irtysh River near the village of Ust'-Ishim, Omsk Oblast, Russia; the point is the village." }
+  entry: prehistory-out-of-africa
+  source: "Fu et al. 2014 (Nature): femur directly dated by radiocarbon to about 45,000 cal BP, with a high-coverage genome."
+  tags: [archaeology, human-evolution]
+
+# ---------- sites: Wallacea and Sahul ----------
+- id: site-leang-karampuang
+  type: site
+  title: Leang Karampuang
+  lane: prehistory
+  date: { year: -51200, approx: true }
+  location: { lon: 119.68, lat: -4.98, confidence: low, note: "Maros-Pangkep karst, South Sulawesi; approximate." }
+  entry: prehistory-peopling-of-sahul
+  source: "Oktaviana et al. 2024 (Nature): painted pig and human figures at least 51,200 years old by laser-ablation U-series on overlying calcite."
+  tags: [archaeology, art-literature]
+- id: site-jerimalai
+  type: site
+  title: Jerimalai
+  lane: prehistory
+  start: { year: -42000, approx: true }
+  end: { year: -38000, approx: true }
+  location: { lon: 127.2683, lat: -8.3939, confidence: high, note: "Near Tutuala, eastern Timor-Leste." }
+  entry: prehistory-peopling-of-sahul
+  source: "O'Connor et al. 2011 (Science): pelagic fishing, including tuna, from about 42,000 years ago. Coordinates English Wikipedia."
+  tags: [archaeology, exploration]
+- id: site-madjedbebe
+  type: site
+  title: Madjedbebe
+  lane: prehistory
+  start: { year: -65000, approx: true }
+  end: { year: -45000, approx: true }
+  location: { lon: 132.883, lat: -12.5, confidence: medium, note: "Arnhem Land escarpment, Mirarr country near Kakadu, Northern Territory." }
+  entry: prehistory-peopling-of-sahul
+  source: "Clarkson et al. 2017 (Nature): first occupation modelled at about 65,000 years ago by single-grain OSL; disputed by O'Connell et al. 2018 (PNAS), who doubt ages above 50,000 years. Coordinates Wikidata Q8563176."
+  tags: [archaeology, migration]
+- id: site-ivane-valley
+  type: site
+  title: Ivane Valley
+  lane: prehistory
+  start: { year: -49000, approx: true }
+  end: { year: -44000, approx: true }
+  location: { lon: 147.2, lat: -8.45, confidence: low, note: "Highlands of Papua New Guinea near Kosipe; approximate." }
+  entry: prehistory-peopling-of-sahul
+  source: "Summerhayes et al. 2010 (Science): waisted tools, pandanus and yam remains 49,000–44,000 years ago."
+  tags: [archaeology, migration]
+- id: site-warratyi
+  type: site
+  title: Warratyi
+  lane: prehistory
+  start: { year: -49000, approx: true }
+  end: { year: -46000, approx: true }
+  location: { lon: 138.9592, lat: -30.5921, confidence: high, note: "Northern Flinders Ranges, South Australia." }
+  entry: prehistory-peopling-of-sahul
+  source: "Hamm et al. 2016 (Nature): occupation from about 49,000–46,000 years ago by radiocarbon and OSL. Coordinates Wikidata Q27886463."
+  tags: [archaeology, migration]
+- id: site-devils-lair
+  type: site
+  title: Devil's Lair
+  lane: prehistory
+  date: { year: -48000, approx: true }
+  location: { lon: 115.1065, lat: -34.0676, confidence: high, note: "Near Cape Leeuwin, Western Australia." }
+  entry: prehistory-peopling-of-sahul
+  source: "Turney et al. 2001 (Quaternary Research): radiocarbon (ABOX-SC) chronology suggesting people were in the area by about 48,000 cal BP. Coordinates Wikidata Q5267180."
+  tags: [archaeology, migration]
+- id: site-lake-mungo
+  type: site
+  title: Lake Mungo
+  lane: prehistory
+  start: { year: -50000, approx: true }
+  end: { year: -40000, approx: true }
+  location: { lon: 143.0833, lat: -33.75, confidence: high, note: "Willandra Lakes Region World Heritage Area, New South Wales." }
+  entry: prehistory-peopling-of-sahul
+  source: "Bowler et al. 2003 (Nature): occupation from about 50,000–46,000 years ago; the burials of Mungo Lady and Mungo Man about 40,000 ± 2,000 years ago. Coordinates Wikidata Q452812."
+  tags: [archaeology, religion]

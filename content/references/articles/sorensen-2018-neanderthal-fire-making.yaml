@@ -1,0 +1,15 @@
+id: sorensen-2018-neanderthal-fire-making
+kind: article
+category: research
+title: "Neandertal fire-making technology inferred from microwear analysis"
+authors: ["A. C. Sorensen", "E. Claud", "M. Soressi"]
+journal: "Scientific Reports"
+year: 2018
+doi: "10.1038/s41598-018-28342-9"
+openAccess: true
+link: "https://doi.org/10.1038/s41598-018-28342-9"
+note: "Microwear on late Mousterian bifaces from France suggests Neanderthals struck them with pyrite to make sparks, about 50,000 years ago. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -50000, end: -40000 }

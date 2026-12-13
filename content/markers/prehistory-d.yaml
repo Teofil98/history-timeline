@@ -1,0 +1,146 @@
+# Site markers for the Middle Palaeolithic / Middle Stone Age group (writer d).
+# Dates are the ages of the finds as published (ka converted to BC; at these ages the 2,000-year offset is lost in the error).
+# Coordinates as in content/places/prehistory-d.yaml.
+- id: site-jebel-irhoud
+  type: site
+  title: Jebel Irhoud
+  lane: prehistory
+  start: { year: -350000, approx: true }
+  end: { year: -280000, approx: true }
+  location: { lon: -8.8725, lat: 31.855, confidence: high, note: "Collapsed cave in a limestone hill about 50 km south-east of Safi, Morocco." }
+  entry: prehistory-jebel-irhoud
+  source: "Richter et al. 2017 (Nature): TL on burnt flints, 315,000 ± 34,000 years; US-ESR on the Irhoud 3 tooth, 286,000 ± 32,000. The window spans the errors. Coordinates Wikipedia."
+  tags: [archaeology, human-evolution]
+- id: site-florisbad
+  type: site
+  title: Florisbad
+  lane: prehistory
+  date: { year: -259000, approx: true }
+  location: { lon: 26.0667, lat: -28.7667, confidence: high, note: "Spring mound north-west of Bloemfontein, South Africa." }
+  entry: prehistory-homo-sapiens-origins
+  source: "Grün et al. 1996 (Nature): ESR on a tooth of the Florisbad hominin, 259,000 ± 35,000 years. Coordinates Wikidata Q5461901."
+  tags: [archaeology, human-evolution]
+- id: site-omo-kibish
+  type: site
+  title: "Omo Kibish (Omo I)"
+  lane: prehistory
+  date: { year: -233000, approx: true }
+  location: { lon: 35.92, lat: 5.40, confidence: low, note: "Kibish Formation, lower Omo valley, southern Ethiopia; approximate." }
+  entry: prehistory-homo-sapiens-origins
+  source: "Vidal et al. 2022 (Nature): the KHS Tuff above Omo I correlated with the Shala eruption, 233,000 ± 22,000 years (minimum age). Coordinates approximate (see place omo-kibish)."
+  tags: [archaeology, human-evolution]
+- id: site-herto
+  type: site
+  title: "Herto (Homo sapiens idaltu)"
+  lane: prehistory
+  start: { year: -160000, approx: true }
+  end: { year: -154000, approx: true }
+  location: { lon: 40.53, lat: 10.287, confidence: low, note: "Bouri peninsula, Middle Awash, Ethiopia; exact locality point not published." }
+  entry: prehistory-homo-sapiens-origins
+  source: "White et al. 2003 and Clark et al. 2003 (Nature): Ar-Ar dates of 160,000–154,000 years. Coordinates Wikidata Q3643194 (Bouri Formation)."
+  tags: [archaeology, human-evolution]
+- id: site-blombos-cave
+  type: site
+  title: Blombos Cave
+  lane: prehistory
+  start: { year: -100000, approx: true }
+  end: { year: -70000, approx: true }
+  location: { lon: 21.2225, lat: -34.4144, confidence: high, note: "Southern Cape coast, about 300 km east of Cape Town." }
+  entry: prehistory-blombos-cave
+  source: "Henshilwood et al. 2002, 2004, 2009, 2011, 2018; Jacobs et al. 2006, 2013 and Tribolo et al. 2006 (OSL and TL chronology). Coordinates Wikidata Q884971."
+  tags: [archaeology, art-literature]
+- id: site-pinnacle-point
+  type: site
+  title: Pinnacle Point caves
+  lane: prehistory
+  start: { year: -164000, approx: true }
+  end: { year: -50000, approx: true }
+  location: { lon: 22.0895, lat: -34.2079, confidence: high, note: "Headland near Mossel Bay, South Africa (PP13B and PP5-6)." }
+  entry: prehistory-middle-stone-age
+  source: "Marean et al. 2007 (Nature), shellfish and ochre at PP13B from 164,000 ± 12,000 years; Brown et al. 2009 (Science) and 2012 (Nature); Smith et al. 2018 (Nature), Toba cryptotephra at PP5-6. Coordinates Wikidata Q1814354."
+  tags: [archaeology, science-technology]
+- id: site-olorgesailie-msa
+  type: site
+  title: "Olorgesailie: the earliest Middle Stone Age"
+  lane: prehistory
+  start: { year: -320000, approx: true }
+  end: { year: -295000, approx: true }
+  location: { lon: 36.4462, lat: -1.5779, confidence: high, note: "Olorgesailie basin, southern Kenya." }
+  entry: prehistory-middle-stone-age
+  source: "Brooks et al. 2018, Deino et al. 2018 and Potts et al. 2018 (Science): MSA sites dated by Ar-Ar and U-series to about 320,000–295,000 years, with obsidian from 25–95 km and pigments. Coordinates English Wikipedia."
+  tags: [archaeology, trade]
+- id: site-sibudu
+  type: site
+  title: Sibudu Cave
+  lane: prehistory
+  start: { year: -77000, approx: true }
+  end: { year: -38000, approx: true }
+  location: { lon: 31.0859, lat: -29.5226, confidence: high, note: "Rock shelter above the Tongati River, KwaZulu-Natal." }
+  entry: prehistory-middle-stone-age
+  source: "Wadley et al. 2009 (PNAS) and 2011 (Science); Lombard and Phillipson 2010 (Antiquity). Coordinates Wikidata Q1322486."
+  tags: [archaeology, science-technology]
+- id: site-diepkloof
+  type: site
+  title: "Diepkloof: engraved ostrich eggshells"
+  lane: prehistory
+  start: { year: -65000, approx: true }
+  end: { year: -55000, approx: true }
+  location: { lon: 18.4528, lat: -32.3867, confidence: high, note: "Rock shelter near Elands Bay, Western Cape." }
+  entry: prehistory-middle-stone-age
+  source: "Texier et al. 2010 (PNAS): engraved ostrich-eggshell containers in Howiesons Poort layers, about 60,000 years. Coordinates Wikidata Q2666120."
+  tags: [archaeology, art-literature]
+- id: site-bizmoune
+  type: site
+  title: "Bizmoune Cave: the oldest shell beads"
+  lane: prehistory
+  start: { year: -150000, approx: true }
+  end: { year: -142000, approx: true }
+  location: { lon: -9.65, lat: 31.42, confidence: low, note: "Approximate; inland south-east of Essaouira, Morocco." }
+  entry: prehistory-middle-stone-age
+  source: "Sehasseh et al. 2021 (Science Advances): 33 perforated Tritia gibbosula shells, most from deposits at least 142,000 years old."
+  tags: [archaeology, art-literature]
+- id: site-taforalt
+  type: site
+  title: "Taforalt (Grotte des Pigeons): shell beads"
+  lane: prehistory
+  date: { year: -82000, approx: true }
+  location: { lon: -2.4083, lat: 34.8106, confidence: high, note: "Beni Snassen mountains, north-eastern Morocco." }
+  entry: prehistory-middle-stone-age
+  source: "Bouzouggar et al. 2007 (PNAS): perforated shell beads about 82,000 years old. Coordinates English Wikipedia."
+  tags: [archaeology, art-literature]
+- id: site-katanda
+  type: site
+  title: "Katanda: barbed bone points"
+  lane: prehistory
+  date: { year: -90000, approx: true }
+  location: { lon: 29.62, lat: -0.05, confidence: low, note: "Approximate; Upper Semliki valley, Democratic Republic of the Congo." }
+  entry: prehistory-middle-stone-age
+  source: "Yellen et al. 1995 and Brooks et al. 1995 (Science): bone points dated by TL, ESR and U-series to about 90,000 years; the date is debated."
+  tags: [archaeology, science-technology]
+- id: site-panga-ya-saidi
+  type: site
+  title: "Panga ya Saidi: the burial of Mtoto"
+  lane: prehistory
+  date: { year: -78000, approx: true }
+  location: { lon: 39.7358, lat: -3.6786, confidence: high, note: "Cave in the coastal hinterland of Kenya." }
+  entry: prehistory-middle-palaeolithic
+  source: "Martinón-Torres et al. 2021 (Nature): child burial dated by OSL to about 78,300 years. Coordinates English Wikipedia."
+  tags: [archaeology, human-evolution, religion]
+- id: site-shinfa-metema
+  type: site
+  title: "Shinfa-Metema 1: through the Toba eruption"
+  lane: prehistory
+  date: { year: -74000, approx: true }
+  location: { lon: 36.2, lat: 12.75, confidence: low, note: "Approximate; lowlands of north-western Ethiopia by the Shinfa River." }
+  entry: prehistory-middle-palaeolithic
+  source: "Kappelman et al. 2024 (Nature): Youngest Toba Tuff cryptotephra about 74,000 years old, fish remains and possible arrowheads."
+  tags: [archaeology, climate-environment]
+- id: site-toba-eruption
+  type: site
+  title: "Toba super-eruption"
+  lane: prehistory
+  date: { year: -74000, approx: true }
+  location: { lon: 98.88, lat: 2.68, confidence: high, note: "Toba caldera (Lake Toba), northern Sumatra." }
+  entry: prehistory-middle-palaeolithic
+  source: "Youngest Toba Tuff, about 74,000 years ago (Ar-Ar, Storey et al. 2012); coordinates as place lake-toba."
+  tags: [climate-environment]

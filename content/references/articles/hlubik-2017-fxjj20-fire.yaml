@@ -1,0 +1,15 @@
+id: hlubik-2017-fxjj20-fire
+kind: article
+category: research
+title: "Researching the Nature of Fire at 1.5 Mya on the Site of FxJj20 AB, Koobi Fora, Kenya, Using High-Resolution Spatial Analysis and FTIR Spectrometry"
+authors: ["Sarah Hlubik", "Francesco Berna", "Craig Feibel", "et al."]
+journal: "Current Anthropology"
+year: 2017
+doi: "10.1086/692530"
+openAccess: false
+link: "https://doi.org/10.1086/692530"
+note: "Spatial and spectroscopic analysis of burnt material at FxJj 20 AB, Koobi Fora, about 1.5 million years old, a candidate for early fire use. Technical; the case is suggestive rather than conclusive."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -1500000, end: -1500000 }

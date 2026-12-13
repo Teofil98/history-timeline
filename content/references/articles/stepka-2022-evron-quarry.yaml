@@ -1,0 +1,15 @@
+id: stepka-2022-evron-quarry
+kind: article
+category: research
+title: "Hidden signatures of early fire at Evron Quarry (1.0 to 0.8 Mya)"
+authors: ["Zane Stepka", "Ido Azuri", "Liora Kolska Horwitz", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2022
+doi: "10.1073/pnas.2123439119"
+openAccess: true
+link: "https://doi.org/10.1073/pnas.2123439119"
+note: "Machine-learning analysis of spectroscopic data detects heating in flint tools and tusk from Evron Quarry, Israel, 1.0–0.8 million years old. Technical; free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -1000000, end: -800000 }

@@ -1,0 +1,15 @@
+id: pomeroy-2020-shanidar-z
+kind: article
+category: research
+title: "New Neanderthal remains associated with the 'flower burial' at Shanidar Cave"
+authors: ["Emma Pomeroy", "Paul Bennett", "Chris O. Hunt", "et al."]
+journal: "Antiquity"
+year: 2020
+doi: "10.15184/aqy.2019.207"
+openAccess: true
+link: "https://doi.org/10.15184/aqy.2019.207"
+note: "Reports Shanidar Z, a Neanderthal skeleton found next to the famous 'flower burial', and new evidence on deliberate burial at Shanidar Cave. Free to read."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [human-evolution, archaeology, religion]
+periodCovered: { start: -75000, end: -65000 }

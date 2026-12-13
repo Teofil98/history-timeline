@@ -1,0 +1,15 @@
+id: leakey-2012-koobi-fora-early-homo
+kind: article
+category: research
+title: "New fossils from Koobi Fora in northern Kenya confirm taxonomic diversity in early Homo"
+authors: ["Meave G. Leakey", "Fred Spoor", "M. Christopher Dean", "et al."]
+journal: "Nature"
+year: 2012
+doi: "10.1038/nature11322"
+openAccess: false
+link: "https://doi.org/10.1038/nature11322"
+note: "A face (KNM-ER 62000) and jaws from Koobi Fora match the KNM-ER 1470 skull, supporting a second early Homo species alongside H. habilis. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology]
+periodCovered: { start: -2000000, end: -1780000 }

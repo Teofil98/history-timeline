@@ -1,0 +1,194 @@
+# Places for prehistory writer group b: the Lower Palaeolithic, Homo erectus, the Acheulean and
+# the control of fire. Coordinates come from Wikidata or English Wikipedia coordinate templates
+# (which usually derive from site publications or GeoNames) unless the source line says otherwise.
+# None of these sites is in Pleiades.
+
+# ---------- Africa ----------
+- id: lake-turkana
+  name: Lake Turkana
+  altNames: [Lake Rudolf, Turkana Basin]
+  kind: lake
+  lane: prehistory
+  location: { lon: 36.1167, lat: 3.5833, confidence: high }
+  zoom: 12
+  description: "Long desert lake in the Rift Valley of northern Kenya. The sediments around it, at Koobi Fora on the east shore and West Turkana (Lomekwi, Kokiselei, Nariokotome) on the west, hold the richest record of early hominins and early stone tools."
+  source: "English Wikipedia coordinates (Lake Turkana)"
+- id: koobi-fora
+  name: Koobi Fora
+  altNames: [East Turkana]
+  kind: site
+  lane: prehistory
+  location: { lon: 36.1872, lat: 3.9478, confidence: medium }
+  description: "Ridge and fossil field on the east shore of Lake Turkana, Kenya, worked by Richard Leakey's team from 1968. Its sediments of about 2–1.4 million years ago yielded early Homo, Homo erectus (KNM-ER 3733), Oldowan sites and contested traces of early fire."
+  source: "English Wikipedia coordinates (Koobi Fora); the fossil field covers a large area, so the point is representative"
+- id: olduvai-gorge
+  name: Olduvai Gorge
+  altNames: [Oldupai Gorge]
+  kind: site
+  lane: prehistory
+  location: { lon: 35.3512, lat: -2.9936, confidence: medium }
+  description: "Gorge in northern Tanzania cut through some 2 million years of lake and river deposits. Excavated by Louis and Mary Leakey from the 1930s, it gave the Oldowan industry its name and yielded Homo habilis, Paranthropus boisei, Homo erectus and early Acheulean tools."
+  source: "English Wikipedia coordinates (Olduvai Gorge), checked against OpenStreetMap: the point is on the main gorge by the Olduvai Gorge Museum, near the junction with the side gorge and the FLK sites; the gorge itself runs for some 50 km east–west."
+- id: konso
+  name: Konso
+  altNames: [Konso-Gardula, Konso Formation]
+  kind: site
+  lane: prehistory
+  location: { lon: 37.442, lat: 5.34, confidence: low }
+  description: "Fossil and archaeological area in southern Ethiopia whose volcanic-ash-dated sediments contain some of the oldest Acheulean hand axes, about 1.75 million years old, and a hand axe made of hippopotamus bone about 1.4 million years old."
+  source: "Approximate: the point is Karati, the main town of Konso (English Wikipedia coordinates); the Konso Formation localities lie in the same district"
+- id: chesowanja
+  name: Chesowanja
+  kind: site
+  lane: prehistory
+  location: { lon: 36.2, lat: 0.65, confidence: medium }
+  description: "Early Stone Age site east of Lake Baringo in the Kenyan Rift where burned clay found with Oldowan tools about 1.42 million years old was proposed in 1981 as an early trace of fire use; the claim remains unproven."
+  source: "Wikidata Q115590741 (coordinates given to two decimal places)"
+- id: swartkrans
+  name: Swartkrans
+  kind: site
+  lane: prehistory
+  location: { lon: 27.7223, lat: -26.0189, confidence: medium }
+  description: "Limestone cave in the Cradle of Humankind, South Africa, with fossils of Paranthropus robustus and early Homo. Burned bones from its Member 3, roughly a million years old or more, are among the early claims for fire use."
+  source: "Point about 1.3 km west of Sterkfontein, across the Blaauwbank valley, as the Wits Sterkfontein Caves site describes it (-26.019, 27.722). The Wikipedia/Wikidata point (25.929° S, 27.789° E) is the centroid of the 'Sterkfontein, Swartkrans, Kromdraai and Environs' World Heritage property, not the cave, and is not used."
+- id: drimolen
+  name: Drimolen
+  kind: site
+  lane: prehistory
+  location: { lon: 27.7558, lat: -25.9689, confidence: high }
+  description: "Cave site north of Johannesburg in the Cradle of Humankind, South Africa. Its deposits of about 2.04–1.95 million years ago yielded the oldest known Homo erectus braincase (DNH 134) alongside Paranthropus robustus."
+  source: "Wikidata Q1259042"
+- id: wonderwerk-cave
+  name: Wonderwerk Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 23.5539, lat: -27.845, confidence: high }
+  description: "Large dolomite cave in the Northern Cape, South Africa, with a record running from the Oldowan to recent times. Burned bone and plant ash in place in its Acheulean layers, about a million years old, are the oldest widely accepted evidence of fire used by humans."
+  source: "English Wikipedia coordinates (Wonderwerk Cave)"
+
+# ---------- Near East, Caucasus and South Asia ----------
+- id: dmanisi
+  name: Dmanisi
+  kind: site
+  lane: prehistory
+  location: { lon: 44.3426, lat: 41.3364, confidence: high }
+  description: "Medieval town site on a promontory above the Mashavera and Pinezauri rivers in southern Georgia. Beneath it, deposits of 1.85–1.77 million years ago hold the oldest human fossils outside Africa: five skulls, jaws and limb bones of early Homo with Oldowan tools."
+  source: "English Wikipedia coordinates (Dmanisi historic site), 41°20′11″N 44°20′33″E; the modern town of Dmanisi lies about 10 km to the west"
+- id: ubeidiya
+  name: "'Ubeidiya"
+  altNames: [Ubeidiya]
+  kind: site
+  lane: prehistory
+  location: { lon: 35.5619, lat: 32.6886, confidence: high }
+  description: "Early Pleistocene site in the Jordan Valley south of the Sea of Galilee, Israel, with tilted lake-shore layers holding the oldest Acheulean tools outside Africa, about 1.4 million years old (estimates range from about 1.6 to 1.2 million)."
+  source: "English Wikipedia coordinates (Ubeidiya prehistoric site)"
+- id: gesher-benot-yaaqov
+  name: "Gesher Benot Ya'aqov"
+  altNames: [GBY, Bridge of the Daughters of Jacob]
+  kind: site
+  lane: prehistory
+  location: { lon: 35.6283, lat: 33.0103, confidence: high }
+  description: "Waterlogged Acheulean site on the Jordan River north of the Sea of Galilee, Israel, about 780,000 years old. It preserves wood, seeds, fruit and fish bones with hand axes and cleavers, and burned material that is among the earliest good evidence of controlled fire and cooking."
+  source: "English Wikipedia coordinates (Gesher Benot Ya'aqov), 33°0′37″N 35°37′42″E"
+- id: qesem-cave
+  name: Qesem Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 34.98, lat: 32.11, confidence: medium }
+  description: "Cave east of Tel Aviv, Israel, occupied about 420,000–200,000 years ago by people of the Acheulo-Yabrudian culture. A large central hearth used repeatedly around 300,000 years ago marks habitual use of fire."
+  source: "English Wikipedia coordinates (Qesem Cave), given to two decimal places"
+- id: attirampakkam
+  name: Attirampakkam
+  kind: site
+  lane: prehistory
+  location: { lon: 79.8889, lat: 13.2306, confidence: high }
+  description: "Palaeolithic site north-west of Chennai, Tamil Nadu, India. Its earliest Acheulean layers are about 1.5 million years old, and its Middle Palaeolithic begins about 385,000 years ago."
+  source: "English Wikipedia coordinates (Attirampakkam), 13°13′50″N 79°53′20″E"
+
+# ---------- East and South-east Asia ----------
+- id: shangchen
+  name: Shangchen
+  kind: site
+  lane: prehistory
+  location: { lon: 109.4856, lat: 34.2186, confidence: high }
+  description: "Loess section near Gongwangling in Lantian county, Shaanxi, China, with stone tools in layers dated from about 2.12 to 1.26 million years ago, the oldest evidence of hominins outside Africa."
+  source: "English Wikipedia coordinates (Shangchen)"
+- id: gongwangling
+  name: Gongwangling
+  altNames: [Lantian]
+  kind: site
+  lane: prehistory
+  location: { lon: 109.47, lat: 34.19, confidence: low }
+  description: "Hill in Lantian county, Shaanxi, China, where a Homo erectus cranium (\"Lantian Man\") was found in 1964; it is now dated to about 1.63 million years ago, the oldest in northern China."
+  source: "Approximate: placed a few kilometres from the Shangchen section, which the 2018 Nature paper (Zhu et al.) describes as near Gongwangling"
+- id: zhoukoudian
+  name: Zhoukoudian
+  altNames: [Choukoutien, Dragon Bone Hill, Peking Man Site]
+  kind: site
+  lane: prehistory
+  location: { lon: 115.9461, lat: 39.6797, confidence: high }
+  description: "Limestone hill with cave fissures about 50 km south-west of Beijing. Locality 1 yielded the \"Peking Man\" Homo erectus fossils (1921–37), whose lower layers are about 770,000 years old; Upper Cave holds modern humans of about 35,000 years ago."
+  source: "Wikidata Q13659137"
+- id: bose-basin
+  name: Bose Basin
+  altNames: [Baise Basin]
+  kind: region
+  lane: prehistory
+  location: { lon: 106.619, lat: 23.903, confidence: medium }
+  zoom: 20
+  description: "River basin around Baise (Bose) in Guangxi, southern China, where well-made bifaces lie in the same layer as tektites dated to 803,000 years ago, a challenge to the \"Movius Line\"."
+  source: "English Wikipedia coordinates (Baise, the city at the centre of the basin)"
+- id: sangiran
+  name: Sangiran
+  kind: site
+  lane: prehistory
+  location: { lon: 110.8333, lat: -7.45, confidence: high }
+  description: "Eroded dome of sediments north of Surakarta (Solo), Central Java, Indonesia, a UNESCO World Heritage site. It has yielded more than a hundred Homo erectus fossils, from about 1.3 million years ago onwards."
+  source: "English Wikipedia coordinates (Sangiran)"
+- id: trinil
+  name: Trinil
+  kind: site
+  lane: prehistory
+  location: { lon: 111.3578, lat: -7.3743, confidence: high }
+  description: "Site on the Solo River in East Java, Indonesia, where Eugène Dubois found the first Homo erectus fossil (\"Java Man\") in 1891. Its fossil layer is about 540,000–430,000 years old and also yielded an engraved shell."
+  source: "English Wikipedia coordinates (Trinil)"
+- id: ngandong
+  name: Ngandong
+  kind: site
+  lane: prehistory
+  location: { lon: 111.44, lat: -7.28, confidence: low }
+  description: "River-terrace site on the Solo River in Blora regency, Central Java, Indonesia, where a dozen Homo erectus skullcaps were excavated in 1931–33. Dated in 2020 to 117,000–108,000 years ago, they are the last known Homo erectus."
+  source: "Approximate: on the Solo River between Menden (to the north) and Sembungan (5 km to the south), as described in Rizal et al. 2020; point placed from OpenStreetMap"
+
+# ---------- Europe ----------
+- id: atapuerca
+  name: Atapuerca
+  altNames: [Sierra de Atapuerca]
+  kind: site
+  lane: prehistory
+  location: { lon: -3.5222, lat: 42.3667, confidence: high }
+  description: "Limestone hills east of Burgos, Spain, cut by a railway trench that exposed cave fillings: the Sima del Elefante (1.4–1.1 million years), Gran Dolina (Homo antecessor) and the Sima de los Huesos (430,000 years)."
+  source: "English Wikipedia coordinates (Atapuerca Mountains)"
+- id: boxgrove
+  name: Boxgrove
+  altNames: [Eartham Pit]
+  kind: site
+  lane: prehistory
+  location: { lon: -0.6874, lat: 50.8703, confidence: high }
+  description: "Quarry near Chichester, West Sussex, England, preserving an Acheulean landscape of about 480,000 years ago on a former coastline: hand-axe knapping scatters, a butchered horse, antler hammers and a human shin bone."
+  source: "Wikidata Q2600371 (Eartham Pit, Boxgrove)"
+- id: schoningen
+  name: Schöningen
+  altNames: [Schoningen]
+  kind: site
+  lane: prehistory
+  location: { lon: 10.9883, lat: 52.1372, confidence: high }
+  description: "Open-cast lignite mine in Lower Saxony, Germany, where lake-shore deposits preserved wooden throwing spears and butchered horses. Long dated to about 300,000 years ago, the spear layer was redated in 2025 to about 200,000 years."
+  source: "English Wikipedia coordinates (Schöningen spears)"
+- id: barnham
+  name: Barnham
+  kind: site
+  lane: prehistory
+  location: { lon: 0.747, lat: 52.38, confidence: medium }
+  description: "Village near Thetford in Suffolk, England, whose old clay pit preserves an Acheulean site of about 400,000 years ago. Repeatedly heated clay, burned hand axes and pyrite found there were published in 2025 as the earliest evidence of fire-making."
+  source: "English Wikipedia coordinates (Barnham, Suffolk); the excavation lies just outside the village"

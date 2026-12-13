@@ -1,0 +1,225 @@
+# Places for the earliest hominins, the australopithecines, early Homo and the first stone tools
+# (prehistory writer group a). Fossil localities are often spread over many square kilometres of
+# badlands; points mark the area, and the confidence says how closely. Wikidata coordinates were
+# checked against published site descriptions where they could be. Lake Turkana, Koobi Fora,
+# Olduvai Gorge, Swartkrans and Drimolen are in prehistory-b.yaml.
+
+# ---------- Chad ----------
+- id: toros-menalla
+  name: Toros-Menalla
+  kind: site
+  lane: prehistory
+  location: { lon: 17.5, lat: 16.2, confidence: low }
+  zoom: 20
+  description: "A fossil area of wind-scoured sandstone in the Djurab Desert of northern Chad, where Michel Brunet's team found the 7-million-year-old skull of Sahelanthropus ([[p:prehistory-p-toumai|Toumaï]]) at locality TM 266 in 2001."
+  source: "Paleobiology Database point via Wikipedia (16.2° N, 17.5° E), rounded; TM 266 lies within the area."
+- id: koro-toro
+  name: Koro Toro
+  kind: site
+  lane: prehistory
+  location: { lon: 18.5, lat: 16.065, confidence: low }
+  zoom: 20
+  description: "A fossil area in the Bahr el Ghazal region of northern Chad, where the 3.5-million-year-old jaw of Australopithecus bahrelghazali ('Abel') was found in 1995."
+  source: "Coordinates of the settlement of Koro Toro (Wikipedia); the fossil localities lie in the surrounding desert."
+
+# ---------- Kenya ----------
+- id: tugen-hills
+  name: Tugen Hills
+  kind: region
+  lane: prehistory
+  location: { lon: 35.875, lat: 0.753, confidence: medium }
+  zoom: 12
+  description: "A range of hills in the Kenyan Rift west of Lake Baringo whose sediments span much of the last 15 million years; the Lukeino Formation there yielded Orrorin tugenensis, about 6 million years old."
+  source: "Wikipedia/Wikidata (Q7851625) coordinates for the Tugen Hills; the Orrorin localities (Kapsomin, Cheboit and others) lie on the eastern flank."
+- id: kanapoi
+  name: Kanapoi
+  kind: site
+  lane: prehistory
+  location: { lon: 36.067, lat: 2.317, confidence: medium }
+  zoom: 20
+  description: "A fossil site south-west of Lake Turkana, Kenya, whose 4.2–4.1-million-year-old deposits gave the type specimens of Australopithecus anamensis."
+  source: "Wikidata Q24236261."
+- id: lomekwi
+  name: Lomekwi
+  kind: site
+  lane: prehistory
+  location: { lon: 35.850, lat: 3.911, confidence: medium }
+  zoom: 20
+  description: "Fossil and archaeological localities west of Lake Turkana, Kenya: the source of the 3.5-million-year-old Kenyanthropus platyops skull and, at Lomekwi 3, of the oldest known stone tools, about 3.3 million years old."
+  source: "Wikidata Q19833854."
+- id: lokalalei
+  name: Lokalalei
+  kind: site
+  lane: prehistory
+  location: { lon: 35.88, lat: 4.07, confidence: low }
+  zoom: 20
+  description: "Archaeological sites in the Nachukui Formation west of Lake Turkana, Kenya, about 2.34 million years old; at Lokalalei 2C refitted flakes show early Oldowan knappers working cores with skill and control."
+  source: "Approximate position in the Nachukui Formation from published maps of West Turkana sites; not an exact site coordinate."
+- id: ileret
+  name: Ileret
+  kind: site
+  lane: prehistory
+  location: { lon: 36.227, lat: 4.312, confidence: medium }
+  zoom: 20
+  description: "A village and fossil area at the north-east corner of Lake Turkana, Kenya, in the northern Koobi Fora Formation, known for Homo habilis and Paranthropus fossils, the Namorotukunan Oldowan site and 1.5-million-year-old footprints."
+  source: "Wikipedia coordinates for Ileret village (4°18′42″N, 36°13′38″E)."
+- id: kanjera-south
+  name: Kanjera South
+  kind: site
+  lane: prehistory
+  location: { lon: 34.55, lat: -0.34, confidence: low }
+  zoom: 20
+  description: "An Oldowan site on the Homa Peninsula of Lake Victoria, Kenya, about 2 million years old, with butchered antelope bones and stone carried from sources more than 10 km away."
+  source: "Approximate position on the Homa Peninsula from published site maps; not an exact site coordinate."
+- id: nyayanga
+  name: Nyayanga
+  kind: site
+  lane: prehistory
+  location: { lon: 34.452, lat: -0.399, confidence: medium }
+  zoom: 20
+  description: "A site on the Homa Peninsula of Lake Victoria, Kenya, where Oldowan tools about 2.9 million years old were found with butchered hippopotamus bones and teeth of Paranthropus (published 2023)."
+  source: "Wikipedia coordinates for Nyayanga (0°23′55″S, 34°27′07″E)."
+
+# ---------- Ethiopia ----------
+- id: afar
+  name: Afar
+  altNames: [Afar Triangle, Afar Depression]
+  kind: region
+  lane: prehistory
+  location: { lon: 40.8, lat: 11.5, confidence: medium }
+  zoom: 6
+  description: "The low, hot rift basin of north-eastern Ethiopia where the Awash River runs out into the desert; its dated volcanic sediments have yielded Ardipithecus, Lucy, Selam, the oldest Homo and the oldest Oldowan tools."
+  source: "Approximate centre of the Afar region of Ethiopia."
+- id: middle-awash
+  name: Middle Awash
+  kind: region
+  lane: prehistory
+  location: { lon: 40.45, lat: 10.4, confidence: low }
+  zoom: 12
+  description: "A study area along the Awash River in Ethiopia's Afar, worked by Tim White, Berhane Asfaw and their colleagues since 1981, whose sediments span about 6 million years of human evolution, from Ardipithecus to early Homo sapiens at Herto."
+  source: "Approximate centre of the Middle Awash research area from published maps (Wikidata Q499030 gives only a rounded 10° N, 40° E)."
+- id: aramis
+  name: Aramis
+  kind: site
+  lane: prehistory
+  location: { lon: 40.45, lat: 10.5, confidence: low }
+  zoom: 20
+  description: "Fossil localities west of the Awash River in the Middle Awash, Ethiopia, where Ardipithecus ramidus, including the skeleton [[p:prehistory-p-ardi|Ardi]], was found in 4.4-million-year-old sediments."
+  source: "Approximate position in the Middle Awash from published maps; not an exact site coordinate."
+- id: bouri
+  name: Bouri
+  kind: site
+  lane: prehistory
+  location: { lon: 40.530, lat: 10.287, confidence: medium }
+  zoom: 20
+  description: "A peninsula and fossil area in the Middle Awash, Ethiopia, where Australopithecus garhi and cut-marked animal bones about 2.5 million years old were found in 1996–1999."
+  source: "Wikidata Q3643194 (Bouri Formation)."
+- id: hadar
+  name: Hadar
+  kind: site
+  lane: prehistory
+  location: { lon: 40.600, lat: 11.193, confidence: medium }
+  zoom: 20
+  description: "Fossil badlands on the Awash River in the Afar, Ethiopia, where Donald Johanson's team found [[p:prehistory-p-lucy|Lucy]] in 1974 and the 'First Family' (AL 333) in 1975, about 3.2 million years old."
+  source: "Wikidata Q1567353."
+- id: dikika
+  name: Dikika
+  kind: site
+  lane: prehistory
+  location: { lon: 40.583, lat: 11.083, confidence: medium }
+  zoom: 20
+  description: "A fossil area on the south bank of the Awash River, opposite Hadar, Ethiopia, where the child skeleton [[p:prehistory-p-selam|Selam]] (3.3 million years) and disputed cut-marked bones (3.39 million years) were found."
+  source: "Wikidata Q1225305."
+- id: gona
+  name: Gona
+  kind: site
+  lane: prehistory
+  location: { lon: 40.35, lat: 11.1, confidence: low }
+  zoom: 20
+  description: "A fossil and archaeological area west of Hadar in the Afar, Ethiopia, where Sileshi Semaw's team found Oldowan tools about 2.6 million years old and fossils of Ardipithecus ramidus."
+  source: "Approximate position west of Hadar from published maps of the Gona Palaeoanthropological Research Project; not an exact site coordinate."
+- id: ledi-geraru
+  name: Ledi-Geraru
+  kind: site
+  lane: prehistory
+  location: { lon: 40.867, lat: 11.35, confidence: medium }
+  zoom: 20
+  description: "A research area in the Afar, Ethiopia, where the oldest fossil attributed to Homo (LD 350-1, 2.8 million years) and Oldowan tools of 2.58 million years were found."
+  source: "Wikidata Q20982430."
+- id: woranso-mille
+  name: Woranso-Mille
+  kind: site
+  lane: prehistory
+  location: { lon: 40.55, lat: 11.6, confidence: low }
+  zoom: 14
+  description: "A research area in the central Afar, Ethiopia, led by Yohannes Haile-Selassie, with fossils from about 3.8 to 3.3 million years ago: the MRD cranium of Australopithecus anamensis, the 'Big Man' skeleton and the Burtele foot of A. deyiremeda."
+  source: "Approximate position north of the town of Mille from published maps; not an exact site coordinate."
+- id: mille-logya
+  name: Mille-Logya
+  kind: site
+  lane: prehistory
+  location: { lon: 40.8, lat: 11.5, confidence: low }
+  zoom: 14
+  description: "A research area in the Afar, Ethiopia, between the towns of Mille and Logya, where a jaw of Paranthropus 2.9–2.5 million years old, the first from the Afar, was reported in 2026."
+  source: "Approximate position between Mille and Logya; the project has not published an exact locality."
+- id: omo
+  name: Omo valley
+  altNames: [Lower Omo, Shungura Formation]
+  kind: river
+  lane: prehistory
+  location: { lon: 35.95, lat: 5.0, confidence: medium }
+  zoom: 12
+  description: "The lower valley of the Omo River in southern Ethiopia, where it flows into Lake Turkana; its Shungura Formation holds a long, well-dated record of fossils from about 3.6 to 1 million years ago, including Paranthropus aethiopicus and early stone tools."
+  source: "Approximate position of the Shungura Formation outcrops on the lower Omo River."
+
+# ---------- Tanzania and Malawi ----------
+- id: laetoli
+  name: Laetoli
+  kind: site
+  lane: prehistory
+  location: { lon: 35.19, lat: -3.22, confidence: medium }
+  zoom: 20
+  description: "A fossil site south of Olduvai Gorge in northern Tanzania, where Mary Leakey's team uncovered the 3.66-million-year-old footprint trails of upright-walking hominins in 1978."
+  source: "Published site position (c. 3°13′S, 35°11′E). Wikipedia and Wikidata give a point that duplicates Olduvai Gorge, so it is not used."
+- id: uraha
+  name: Uraha
+  kind: site
+  lane: prehistory
+  location: { lon: 33.95, lat: -10.1, confidence: low }
+  zoom: 20
+  description: "A fossil site near Karonga in northern Malawi where the jaw UR 501, about 2.4 million years old and attributed to Homo rudolfensis, was found in 1991."
+  source: "Approximate position near Karonga, Malawi; not an exact site coordinate."
+
+# ---------- South Africa ----------
+- id: taung
+  name: Taung
+  kind: site
+  lane: prehistory
+  location: { lon: 24.748, lat: -27.5625, confidence: low }
+  zoom: 20
+  description: "A town in South Africa's North West Province near the Buxton limeworks, where quarrying in 1924 exposed the skull of the [[p:prehistory-p-taung-child|Taung Child]], the first australopithecine."
+  source: "Wikipedia coordinates for the town of Taung; the limeworks and fossil site lie a few kilometres away."
+- id: sterkfontein
+  name: Sterkfontein
+  kind: site
+  lane: prehistory
+  location: { lon: 27.7346, lat: -26.0157, confidence: high }
+  zoom: 24
+  description: "A limestone cave north-west of Johannesburg, in the 'Cradle of Humankind' World Heritage Site, excavated since 1936; it has yielded hundreds of Australopithecus fossils, including Mrs. Ples and [[p:prehistory-p-little-foot|Little Foot]]."
+  source: "Wikipedia/Wikidata (Q1476862)."
+- id: kromdraai
+  name: Kromdraai
+  kind: site
+  lane: prehistory
+  location: { lon: 27.7499, lat: -26.0115, confidence: medium }
+  zoom: 24
+  description: "A cave site about 1.5 km east of Sterkfontein, South Africa, where in 1938 a schoolboy found the first fossil of Paranthropus robustus, which Robert Broom named."
+  source: "OpenStreetMap archaeological-site node for Kromdraai (-26.0114, 27.7500). The Wikidata point (Q653322, 25.929° S, 27.789° E) is the centroid of the World Heritage property, not the site, and is not used."
+- id: malapa
+  name: Malapa
+  kind: site
+  lane: prehistory
+  location: { lon: 27.8013, lat: -25.8951, confidence: high }
+  zoom: 24
+  description: "A collapsed cave in the Cradle of Humankind, South Africa, where the skeletons of Australopithecus sediba, 1.98 million years old, were found from 2008."
+  source: "Wikidata Q1167179."

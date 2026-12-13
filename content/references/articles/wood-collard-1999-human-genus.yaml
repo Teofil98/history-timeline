@@ -1,0 +1,15 @@
+id: wood-collard-1999-human-genus
+kind: article
+category: review
+title: "The Human Genus"
+authors: ["Bernard Wood", "Mark Collard"]
+journal: "Science"
+year: 1999
+doi: "10.1126/science.284.5411.65"
+openAccess: false
+link: "https://doi.org/10.1126/science.284.5411.65"
+note: "Influential review arguing that H. habilis and H. rudolfensis are better placed in Australopithecus, with Homo starting with H. erectus/ergaster. Academic."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -2500000, end: -1500000 }

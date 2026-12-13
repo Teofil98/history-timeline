@@ -1,0 +1,15 @@
+id: akhilesh-2018-attirampakkam-middle-palaeolithic
+kind: article
+category: research
+title: "Early Middle Palaeolithic culture in India around 385–172 ka reframes Out of Africa models"
+authors: ["Kumar Akhilesh", "Shanti Pappu", "Haresh M. Rajapara", "et al."]
+journal: "Nature"
+year: 2018
+doi: "10.1038/nature25444"
+openAccess: false
+link: "https://doi.org/10.1038/nature25444"
+note: "Levallois-based Middle Palaeolithic tools at Attirampakkam, India, from about 385,000 years ago, earlier than expected if modern humans brought them. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -385000, end: -172000 }

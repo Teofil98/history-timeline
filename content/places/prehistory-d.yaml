@@ -1,0 +1,130 @@
+# Places for the Middle Palaeolithic / Middle Stone Age group (writer d).
+# Coordinates from Wikidata (Q-ids given) or Wikipedia infoboxes, rounded to four decimals;
+# where no published point exists the location is approximate and marked low.
+- id: jebel-irhoud
+  name: Jebel Irhoud
+  altNames: [Djebel Irhoud, Jbel Irhoud]
+  kind: site
+  lane: prehistory
+  location: { lon: -8.8725, lat: 31.855, confidence: high }
+  description: "A limestone hill about 50 km south-east of Safi, Morocco, where barite miners broke into a filled cave in 1961; its fossils, about 315,000 years old, are the oldest known of the Homo sapiens lineage."
+  marker: site-jebel-irhoud
+  entry: prehistory-jebel-irhoud
+  source: "Wikipedia infobox (31°51′18″N 8°52′21″W)"
+- id: florisbad
+  name: Florisbad
+  kind: site
+  lane: prehistory
+  location: { lon: 26.0667, lat: -28.7667, confidence: high }
+  description: "A mineral spring north-west of Bloemfontein, Free State, South Africa, whose deposits yielded the Florisbad skull in 1932, dated to about 259,000 years ago, and a long Middle Stone Age record."
+  marker: site-florisbad
+  source: "Wikidata Q5461901 (Florisbad archaeological and paleontological site)"
+- id: omo-kibish
+  name: Omo Kibish
+  altNames: [Kibish Formation, Kamoya's Hominid Site]
+  kind: site
+  lane: prehistory
+  location: { lon: 35.92, lat: 5.40, confidence: low }
+  description: "Exposures of the Kibish Formation near the lower Omo River in southern Ethiopia, where Richard Leakey's expedition found the Omo I and Omo II skulls in 1967; Omo I is at least 233,000 years old."
+  marker: site-omo-kibish
+  source: "Approximate: the Kibish exposures along the lower Omo near 5°24'N, 35°54'E, where the published locality of Nakaa'kire lies near the Omo II site; KHS is a few kilometres away. Wikidata Q1627142 and Q3882284 give a point (4.80°N) some 65 km too far south."
+- id: herto
+  name: Herto
+  altNames: [Herto Bouri]
+  kind: site
+  lane: prehistory
+  location: { lon: 40.53, lat: 10.287, confidence: low }
+  description: "A village and fossil locality on the Bouri peninsula in the Middle Awash, Afar, Ethiopia, where three skulls of early Homo sapiens about 160,000 years old were found in 1997."
+  marker: site-herto
+  source: "Wikidata Q3643194 (Bouri Formation); the Herto localities lie on the Bouri peninsula, exact point not published"
+- id: blombos-cave
+  name: Blombos Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 21.2225, lat: -34.4144, confidence: high }
+  description: "A small sea cave in the Blombos Private Nature Reserve on the southern Cape coast of South Africa, with Middle Stone Age layers of about 100,000–70,000 years ago containing engraved ochre, shell beads and the oldest known drawing."
+  marker: site-blombos-cave
+  entry: prehistory-blombos-cave
+  source: "Wikidata Q884971"
+- id: pinnacle-point
+  name: Pinnacle Point
+  kind: site
+  lane: prehistory
+  location: { lon: 22.0895, lat: -34.2079, confidence: high }
+  description: "A rocky headland near Mossel Bay, South Africa, whose caves (PP13B, PP5-6) record shellfish gathering, ochre use and heat-treated silcrete from about 164,000 years ago and occupation through the Toba eruption."
+  marker: site-pinnacle-point
+  source: "Wikidata Q1814354"
+- id: olorgesailie
+  name: Olorgesailie
+  kind: site
+  lane: prehistory
+  location: { lon: 36.45, lat: -1.58, confidence: medium }
+  description: "A basin in the southern Kenya Rift with a record of hand-axe making from about 1.2 million years ago and the earliest dated Middle Stone Age, about 320,000–295,000 years ago, with obsidian carried tens of kilometres and pigments."
+  source: "Wikidata Q3881916"
+- id: kathu-pan
+  name: Kathu Pan
+  kind: site
+  lane: prehistory
+  location: { lon: 23.05, lat: -27.7, confidence: medium }
+  description: "A group of sinkhole sites near Kathu in the Northern Cape, South Africa; at Kathu Pan 1 stone points about 500,000 years old show damage from being hafted on spears."
+  source: "Wikidata Q6377154"
+- id: sibudu-cave
+  name: Sibudu Cave
+  altNames: [Sibudu]
+  kind: site
+  lane: prehistory
+  location: { lon: 31.0859, lat: -29.5226, confidence: high }
+  description: "A rock shelter above the Tongati River in KwaZulu-Natal, South Africa, occupied about 77,000–38,000 years ago, with the oldest known plant bedding, compound glues and possible early arrowheads."
+  marker: site-sibudu
+  source: "Wikidata Q1322486"
+- id: diepkloof
+  name: Diepkloof Rock Shelter
+  altNames: [Diepkloof]
+  kind: site
+  lane: prehistory
+  location: { lon: 18.4528, lat: -32.3867, confidence: high }
+  description: "A rock shelter near Elands Bay in the Western Cape, South Africa, with hundreds of fragments of engraved ostrich-eggshell water containers about 65,000–55,000 years old."
+  marker: site-diepkloof
+  source: "Wikidata Q2666120"
+- id: bizmoune-cave
+  name: Bizmoune Cave
+  kind: site
+  lane: prehistory
+  location: { lon: -9.65, lat: 31.42, confidence: low }
+  description: "A cave in the hills inland from Essaouira, Morocco, where 33 perforated sea shells at least 142,000 years old, the oldest known beads, were excavated."
+  marker: site-bizmoune
+  source: "Approximate: placed inland south-east of Essaouira as described by Sehasseh et al. 2021; no published coordinates"
+- id: taforalt
+  name: Taforalt
+  altNames: [Grotte des Pigeons]
+  kind: site
+  lane: prehistory
+  location: { lon: -2.4083, lat: 34.8106, confidence: high }
+  description: "A large cave in the Beni Snassen mountains of north-eastern Morocco, with shell beads about 82,000 years old and later a large Iberomaurusian cemetery."
+  marker: site-taforalt
+  source: "Wikipedia (Grotte des Pigeons) coordinates"
+- id: katanda
+  name: Katanda
+  kind: site
+  lane: prehistory
+  location: { lon: 29.62, lat: -0.05, confidence: low }
+  description: "A group of sites on the Semliki River below Lake Edward in the Democratic Republic of the Congo, where barbed bone points with catfish remains were dated to about 90,000 years ago, a date still debated."
+  marker: site-katanda
+  source: "Approximate: Upper Semliki valley north of Ishango (Yellen et al. 1995); no published coordinates"
+- id: panga-ya-saidi
+  name: Panga ya Saidi
+  kind: site
+  lane: prehistory
+  location: { lon: 39.7358, lat: -3.6786, confidence: high }
+  description: "A cave in the coastal hills of Kenya, inland from Kilifi, with a record from the Middle Stone Age to recent times and the burial of the child Mtoto about 78,000 years ago."
+  marker: site-panga-ya-saidi
+  source: "Wikipedia (Panga ya Saidi) coordinates"
+- id: shinfa-metema
+  name: Shinfa-Metema 1
+  altNames: [Shinfa-Metema]
+  kind: site
+  lane: prehistory
+  location: { lon: 36.2, lat: 12.75, confidence: low }
+  description: "An open-air site by the seasonal Shinfa River in the lowlands of north-western Ethiopia, where Toba ash about 74,000 years old lies among Middle Stone Age tools and fish bones."
+  marker: site-shinfa-metema
+  source: "Approximate: Metema district by the Shinfa River (Kappelman et al. 2024); exact coordinates not published"

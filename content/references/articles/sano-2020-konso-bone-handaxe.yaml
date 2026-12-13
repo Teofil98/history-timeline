@@ -1,0 +1,15 @@
+id: sano-2020-konso-bone-handaxe
+kind: article
+category: research
+title: "A 1.4-million-year-old bone handaxe from Konso, Ethiopia, shows advanced tool technology in the early Acheulean"
+authors: ["Katsuhiro Sano", "Yonas Beyene", "Shigehiro Katoh", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2020
+doi: "10.1073/pnas.2006370117"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.2006370117"
+note: "A handaxe flaked from a hippopotamus femur at Konso, about 1.4 million years old, the oldest known bone handaxe. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution, archaeology, science-technology]
+periodCovered: { start: -1400000, end: -1400000 }

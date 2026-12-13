@@ -1,0 +1,15 @@
+id: moorjani-2016-primate-molecular-clock
+kind: article
+category: research
+title: "Variation in the molecular clock of primates"
+authors: ["Priya Moorjani", "Carlos Eduardo G. Amorim", "Peter F. Arndt", "Molly Przeworski"]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2016
+doi: "10.1073/pnas.1600374113"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.1600374113"
+note: "Shows that mutation rates vary among primates, which can shift genetic estimates of the human–chimpanzee split by millions of years. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -10000000, end: -6000000 }

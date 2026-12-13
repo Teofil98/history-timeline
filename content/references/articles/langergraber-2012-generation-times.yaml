@@ -1,0 +1,15 @@
+id: langergraber-2012-generation-times
+kind: article
+category: research
+title: "Generation times in wild chimpanzees and gorillas suggest earlier divergence times in great ape and human evolution"
+authors: ["Kevin E. Langergraber", "Kay Prüfer", "Carolyn Rowney", "et al."]
+journal: "Proceedings of the National Academy of Sciences"
+year: 2012
+doi: "10.1073/pnas.1211740109"
+openAccess: false
+link: "https://doi.org/10.1073/pnas.1211740109"
+note: "Longer ape generation times push genetic estimates of the human–chimpanzee split back to at least 7–8 million years ago, matching early fossils. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [human-evolution]
+periodCovered: { start: -10000000, end: -7000000 }

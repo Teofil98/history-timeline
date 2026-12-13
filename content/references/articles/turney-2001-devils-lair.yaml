@@ -1,0 +1,15 @@
+id: turney-2001-devils-lair
+kind: article
+category: research
+title: "Early Human Occupation at Devil's Lair, Southwestern Australia 50,000 Years Ago"
+authors: ["Chris S. M. Turney", "Michael I. Bird", "L. Keith Fifield", "et al."]
+journal: "Quaternary Research"
+year: 2001
+doi: "10.1006/qres.2000.2195"
+openAccess: false
+link: "https://doi.org/10.1006/qres.2000.2195"
+note: "Dating of Devil's Lair cave in south-western Australia shows people there by about 50,000–45,000 years ago. Technical."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -48000, end: -46000 }

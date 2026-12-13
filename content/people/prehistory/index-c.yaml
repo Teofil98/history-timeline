@@ -1,0 +1,308 @@
+description: Tier D records for prehistory writer group c (Middle Pleistocene humans, the Neanderthals, the Denisovans, Homo floresiensis and Homo luzonensis, Homo naledi).
+records:
+# ---------- Middle Pleistocene humans ----------
+- id: prehistory-p-atd6-69
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: ATD6-69
+  altNames: [Boy of Gran Dolina]
+  gender: unknown
+  roles: [known-from-remains]
+  died: { year: -850000, approx: true }
+  silhouette: { culture: prehistoric }
+  summary: The partial face of a child aged about ten or eleven from level TD6 of Gran Dolina, Atapuerca, Spain, about 850,000 years old; part of the type material of Homo antecessor, with a strikingly modern-looking hollowed cheek.
+  confidence: medium
+- id: prehistory-p-mauer-1
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Mauer 1
+  altNames: [Mauer jaw, Heidelberg jaw]
+  gender: unknown
+  roles: [known-from-remains]
+  died: { year: -609000, approx: true }
+  silhouette: { culture: prehistoric }
+  summary: A massive, chinless lower jaw found on 21 October 1907 in the Grafenrain sand pit at Mauer near Heidelberg, Germany; the type specimen of Homo heidelbergensis (Schoetensack, 1908), dated to about 609,000 ± 40,000 years ago.
+  confidence: high
+- id: prehistory-p-bodo-1
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Bodo
+  altNames: [Bodo cranium, Bodo 1]
+  gender: unknown
+  roles: [known-from-remains]
+  died: { year: -600000, approx: true }
+  silhouette: { culture: prehistoric }
+  summary: A large face and partial braincase found in 1976 in the Middle Awash, Ethiopia, about 600,000 years old, with cut marks that suggest defleshing; proposed in 2021 as the type specimen of Homo bodoensis.
+  confidence: medium
+- id: prehistory-p-sima-cranium-17
+  image:
+    file: assets/portraits/prehistory-p-sima-cranium-17.webp
+    kind: photograph
+    caption: "Cranium 17 from the Sima de los Huesos, with its two unhealed fractures (figure from Sala et al. 2015, PLoS ONE)"
+    source: https://commons.wikimedia.org/wiki/File:Cr%C3%A2ne_17_de_la_Sima_de_los_Huesos.png
+    author: "Nohemi Sala, Juan Luis Arsuaga et al."
+    license: CC BY 4.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Cranium 17
+  altNames: [Sima de los Huesos Cranium 17]
+  gender: unknown
+  roles: [known-from-remains]
+  died: { year: -430000, approx: true }
+  silhouette: { culture: prehistoric }
+  summary: A skull from the Sima de los Huesos, Atapuerca, about 430,000 years old, with two penetrating fractures above the left eye made by the same object before death; read by its describers (2015) as the oldest known homicide.
+  confidence: medium
+- id: prehistory-p-kabwe-1
+  image:
+    file: assets/portraits/prehistory-p-kabwe-1.webp
+    kind: photograph
+    caption: "Cast of the Kabwe 1 (Broken Hill) skull, Gothenburg Natural History Museum"
+    source: https://commons.wikimedia.org/wiki/File:Homo_heidelbergensis_(Kabwe_1_cast)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8556.jpg
+    author: "Gunnar Creutz"
+    license: CC BY-SA 4.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Kabwe 1
+  altNames: [Broken Hill skull, Rhodesian Man]
+  gender: unknown
+  roles: [known-from-remains]
+  died: { year: -299000, approx: true }
+  silhouette: { culture: prehistoric }
+  summary: An almost complete skull with huge brow ridges found by miners at Broken Hill (Kabwe), Zambia, in June 1921; the type of Homo rhodesiensis, directly dated in 2020 to about 299,000 ± 25,000 years ago. Its teeth show severe decay and abscesses.
+  confidence: high
+- id: prehistory-p-petralona-1
+  image:
+    file: assets/portraits/prehistory-p-petralona-1.webp
+    kind: photograph
+    caption: "The Petralona skull, still covered by stalagmite, in Petralona Cave"
+    source: https://commons.wikimedia.org/wiki/File:Petralona_skull_covered_by_stalagmite.jpg
+    author: "Nadina (Wikimedia Commons user)"
+    license: CC BY-SA 3.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Petralona 1
+  altNames: [Petralona skull]
+  gender: unknown
+  roles: [known-from-remains]
+  died: { year: -286000, approx: true, display: "at least c. 286,000 years ago" }
+  silhouette: { culture: prehistoric }
+  summary: A skull found in 1960 cemented to the wall of Petralona Cave in Chalkidiki, Greece; its age was disputed for decades until the calcite grown on it was dated in 2025 to 286,000 ± 9,000 years ago, a minimum age for the skull.
+  confidence: medium
+- id: prehistory-p-harbin-cranium
+  image:
+    file: assets/portraits/prehistory-p-harbin-cranium.webp
+    kind: photograph
+    caption: "The Harbin cranium (figure from Fu et al. 2025, Cell)"
+    source: https://commons.wikimedia.org/wiki/File:Homo_longi_holotype.jpg
+    author: "Fu et al. (2025)"
+    license: CC BY 4.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 3
+  name: Harbin cranium
+  altNames: [Dragon Man, Harbin skull, Homo longi holotype]
+  gender: male
+  roles: [known-from-remains]
+  died: { year: -146000, approx: true, display: "at least c. 146,000 years ago" }
+  silhouette: { culture: prehistoric }
+  summary: A huge, nearly complete skull found in 1933 at Harbin, north-east China, hidden for decades and named Homo longi ("Dragon Man") in 2021; in 2025 proteins and mitochondrial DNA showed it to be a Denisovan, the first Denisovan skull. Probably a man of about fifty.
+  confidence: medium
+# ---------- Neanderthals ----------
+- id: prehistory-p-engis-2
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Engis 2
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: The skull of a Neanderthal child found in 1829–30 by Philippe-Charles Schmerling in the caves at Engis, Belgium; the first Neanderthal fossil ever found, though recognised as one only in the 1930s.
+  confidence: high
+- id: prehistory-p-gibraltar-1
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Gibraltar 1
+  altNames: [Forbes' Quarry skull]
+  gender: female
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: The skull of an adult Neanderthal woman found in 1848 at Forbes' Quarry, Gibraltar, eight years before the Neander Valley find; its importance was recognised only after 1856.
+  confidence: high
+- id: prehistory-p-feldhofer-1
+  image:
+    file: assets/portraits/prehistory-p-feldhofer-1.webp
+    kind: photograph
+    caption: "Cast of the Neanderthal 1 skullcap from the Feldhofer Grotto, Gothenburg Natural History Museum"
+    source: https://commons.wikimedia.org/wiki/File:Homo_neanderthalensis_(cast_of_Neanderthal_1_skullcap)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8790.jpg
+    author: "Gunnar Creutz"
+    license: CC BY-SA 4.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 3
+  name: Feldhofer 1
+  altNames: [Neanderthal 1, Neanderthal type specimen]
+  gender: male
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: The skullcap and limb bones found in August 1856 in the Kleine Feldhofer Grotte in the Neander Valley near Düsseldorf; the type specimen of Homo neanderthalensis (King, 1864) and, in 1997, the source of the first Neanderthal DNA.
+  confidence: high
+- id: prehistory-p-kebara-2
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Kebara 2
+  altNames: [Moshe]
+  gender: male
+  roles: [known-from-remains]
+  died: { year: -58000, approx: true, display: "c. 60,000 years ago" }
+  silhouette: { culture: prehistoric }
+  summary: The skeleton of an adult Neanderthal man, without its skull, buried about 60,000 years ago in Kebara Cave on Mount Carmel, Israel, and excavated in 1983; it preserves the first Neanderthal hyoid bone, closely similar to a modern human's.
+  confidence: medium
+- id: prehistory-p-shanidar-4
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Shanidar 4
+  altNames: [Flower burial]
+  gender: male
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: A Neanderthal from Shanidar Cave, Iraqi Kurdistan, excavated by Ralph Solecki in 1960; pollen clumps in the soil around him were read as a burial on a bed of flowers, but are now thought more likely to have been brought in by burrowing rodents.
+  confidence: medium
+- id: prehistory-p-shanidar-z
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Shanidar Z
+  gender: female
+  roles: [known-from-remains]
+  died: { year: -70000, approx: true, display: "more than c. 70,000 years ago" }
+  silhouette: { culture: prehistoric }
+  summary: A Neanderthal, probably a woman in her mid-forties, buried more than 70,000 years ago in Shanidar Cave, Iraqi Kurdistan; first exposed in 2016 and excavated in 2018–19 by a Cambridge-led team, her face was reconstructed from more than 200 skull fragments in 2024.
+  confidence: medium
+- id: prehistory-p-denisova-5
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Denisova 5
+  altNames: [Altai Neanderthal]
+  gender: female
+  roles: [known-from-remains]
+  died: { year: -110000, approx: true, display: "c. 130,000–90,000 years ago" }
+  silhouette: { culture: prehistoric }
+  summary: A Neanderthal woman known from a toe bone found in 2010 in Denisova Cave, Siberia, whose high-quality genome (2014) showed that her parents were as closely related as half-siblings.
+  confidence: high
+- id: prehistory-p-thorin
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Thorin
+  gender: male
+  roles: [known-from-remains]
+  died: { year: -44000, approx: true, display: "c. 50,000–42,000 years ago" }
+  silhouette: { culture: prehistoric }
+  summary: A late Neanderthal man whose remains, found at Grotte Mandrin in the Rhône valley, France, from 2015, date to about 50,000–42,000 years ago; nicknamed after the Tolkien character, he had a genome (2024) that showed that he belonged to a lineage isolated from other Neanderthals for some 50,000 years.
+  confidence: medium
+# ---------- Denisovans ----------
+- id: prehistory-p-denisova-3
+  lane: prehistory
+  tier: D
+  importance: 3
+  name: Denisova 3
+  altNames: [Denisova finger bone, X-woman]
+  gender: female
+  roles: [known-from-remains]
+  died: { year: -62000, approx: true, display: "c. 76,000–52,000 years ago" }
+  silhouette: { culture: prehistoric }
+  summary: The tip of a little finger of a girl, found in 2008 in Denisova Cave, Siberia; its DNA (2010) revealed the Denisovans, and its high-coverage genome (2012) is one of the best ancient genomes known.
+  confidence: high
+- id: prehistory-p-xiahe-mandible
+  image:
+    file: assets/portraits/prehistory-p-xiahe-mandible.webp
+    kind: photograph
+    caption: "The Xiahe mandible, side view with its two molars"
+    source: https://commons.wikimedia.org/wiki/File:Xiahe_mandible.jpg
+    author: "Dongju Zhang"
+    license: CC BY-SA 4.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Xiahe mandible
+  altNames: [Xiahe jaw, Xiahe 1]
+  gender: unknown
+  roles: [known-from-remains]
+  died: { year: -160000, approx: true, display: "at least c. 160,000 years ago" }
+  silhouette: { culture: prehistoric }
+  summary: Half of a robust lower jaw found by a Buddhist monk in 1980 in Baishiya Karst Cave, 3,280 m up on the Tibetan Plateau; identified in 2019 by its proteins as the first Denisovan found outside Denisova Cave, at least 160,000 years old.
+  confidence: high
+- id: prehistory-p-tnh2-1
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: TNH2-1
+  altNames: [Cobra Cave tooth]
+  gender: female
+  roles: [known-from-remains]
+  died: { year: -147000, approx: true, display: "c. 164,000–131,000 years ago" }
+  silhouette: { culture: prehistoric }
+  summary: A lower molar of a child, probably a girl, found in 2018 at Tam Ngu Hao 2 (Cobra Cave), northern Laos, about 164,000–131,000 years old, and attributed by its shape to a Denisovan.
+  confidence: low
+- id: prehistory-p-penghu-1
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Penghu 1
+  gender: male
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: A robust lower jaw dredged by fishermen from the Penghu Channel between Taiwan and the Penghu Islands; identified in 2025 by its proteins as that of a Denisovan man. It has not been dated directly; the fauna dredged with it suggests either 190,000–130,000 or 70,000–10,000 years ago.
+  confidence: medium
+# ---------- Homo floresiensis and Homo luzonensis ----------
+- id: prehistory-p-callao-1
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: CCH1
+  altNames: [Callao Man, Callao metatarsal]
+  gender: unknown
+  roles: [known-from-remains]
+  died: { year: -65000, approx: true, display: "c. 67,000 years ago" }
+  silhouette: { culture: prehistoric }
+  summary: A foot bone (third metatarsal) found in 2007 by Armand Salvador Mijares in Callao Cave, Luzon, the Philippines, dated to about 67,000 years ago; first published in 2010 as an indeterminate member of Homo, it was assigned in 2019 to Homo luzonensis.
+  confidence: medium
+# ---------- Homo naledi ----------
+- id: prehistory-p-leti
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Leti
+  gender: unknown
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: The skull fragments and teeth of a Homo naledi child of about four to six years, found in a narrow passage of the Dinaledi system in the Rising Star cave and published in 2021; the name comes from the Setswana word for "the lost one".
+  confidence: medium

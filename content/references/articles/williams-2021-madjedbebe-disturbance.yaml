@@ -1,0 +1,15 @@
+id: williams-2021-madjedbebe-disturbance
+kind: article
+category: research
+title: "Identifying disturbance in archaeological sites in tropical northern Australia: Implications for previously proposed 65,000-year continental occupation date"
+authors: ["Martin A. J. Williams", "Nigel A. Spooner", "Kathryn McDonnell", "James F. O'Connell"]
+journal: "Geoarchaeology"
+year: 2021
+doi: "10.1002/gea.21822"
+openAccess: false
+link: "https://doi.org/10.1002/gea.21822"
+note: "Argues that termites and other processes could have moved artefacts down through the sediments at Madjedbebe and Nauwalabila, so the 65,000-year date is unsafe. Technical; critical of Clarkson et al. 2017 (online 2020)."
+verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, migration]
+periodCovered: { start: -65000, end: -45000 }

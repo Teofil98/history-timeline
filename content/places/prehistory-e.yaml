@@ -1,0 +1,218 @@
+# Places for prehistory writer group e: the dispersal of modern humans out of Africa and the
+# peopling of Sahul. Coordinates from Wikidata (P625) or Wikipedia unless the source line says
+# otherwise; regions get a representative point.
+
+# ---------- the early exits ----------
+- id: misliya-cave
+  name: Misliya Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 34.9724, lat: 32.7413, confidence: high }
+  description: "A collapsed cave on the western slope of Mount Carmel, Israel, with a long Middle Palaeolithic sequence; it yielded the jaw of Misliya 1, about 190,000 years old, the oldest Homo sapiens fossil known outside Africa."
+  source: "Wikidata Q12409386 (P625)."
+- id: apidima-cave
+  name: Apidima Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 22.3617, lat: 36.6669, confidence: high }
+  description: "A group of sea caves on the Mani peninsula of southern Greece; two skulls found there in 1978 were studied anew in 2019, one (Apidima 1) claimed as an early Homo sapiens more than 210,000 years old, the other as an early Neanderthal."
+  source: "Wikidata Q15067212 (P625)."
+- id: skhul-cave
+  name: Skhul Cave
+  altNames: [Es-Skhul, Mugharet es-Skhul]
+  kind: site
+  lane: prehistory
+  location: { lon: 34.9661, lat: 32.6707, confidence: high }
+  description: "A small cave in the Nahal Me'arot valley on Mount Carmel, Israel, where burials of early Homo sapiens, about 120,000–90,000 years old, were excavated in 1931–1932; part of the Mount Carmel caves World Heritage Site."
+  source: "English Wikipedia (Skhul Cave) coordinates, at the Nahal Me'arot caves; Wikidata Q287341 gives a point 5 km to the south."
+- id: qafzeh-cave
+  name: Qafzeh Cave
+  altNames: [Jebel Qafzeh]
+  kind: site
+  lane: prehistory
+  location: { lon: 35.3180, lat: 32.6885, confidence: high }
+  description: "A cave south of Nazareth, Israel, with graves of early Homo sapiens about 100,000–90,000 years old, accompanied by ochre, pierced shells and, in one grave, deer antlers."
+  source: "Wikidata Q2121357 (P625)."
+- id: al-wusta
+  name: Al Wusta
+  kind: site
+  lane: prehistory
+  location: { lon: 39.0, lat: 27.9, confidence: low }
+  description: "A dried lake basin between the dunes of the western Nefud desert, Saudi Arabia, where a Homo sapiens finger bone about 88,000 years old was found in 2016 with Middle Palaeolithic tools and the bones of hippopotamus."
+  source: "Groucutt et al. 2018 (Nature Ecology & Evolution) place it in the western Nefud a few kilometres from Ti's al Ghaddah; exact coordinates are not published in the text, so the point is approximate."
+- id: fuyan-cave
+  name: Fuyan Cave
+  altNames: [Daoxian Cave]
+  kind: site
+  lane: prehistory
+  location: { lon: 111.4803, lat: 25.6508, confidence: high }
+  description: "A limestone cave in Daoxian County, Hunan, China, where 47 modern human teeth were reported in 2015 as 80,000–120,000 years old; later direct dating of teeth from the cave gave Holocene ages, and the claim is disputed."
+  source: "Wikidata Q24083360 (P625)."
+- id: lida-ajer
+  name: Lida Ajer
+  kind: site
+  lane: prehistory
+  location: { lon: 100.6, lat: -0.25, confidence: low }
+  description: "A cave in the Padang Highlands of western Sumatra, Indonesia, whose teeth, excavated in the 1880s, were redated in 2017 to about 73,000–63,000 years ago and identified as Homo sapiens."
+  source: "Approximate point in the Padang Highlands near Payakumbuh, after Westaway et al. 2017 (Nature); exact cave coordinates not consulted."
+- id: tam-pa-ling
+  name: Tam Pa Ling
+  kind: site
+  lane: prehistory
+  location: { lon: 103.4097, lat: 20.2086, confidence: high }
+  description: "A cave on Pa Hang mountain in northern Laos where a modern human skull and jaw were found from 2009; the oldest remains have been dated to about 86,000–68,000 years ago."
+  source: "Wikidata Q27922296 (P625)."
+- id: jwalapuram
+  name: Jwalapuram
+  kind: site
+  lane: prehistory
+  location: { lon: 78.14, lat: 15.32, confidence: low }
+  description: "A group of sites in the Jurreru valley of Andhra Pradesh, India, where Middle Palaeolithic tools lie both below and above the ash of the Toba eruption of about 74,000 years ago."
+  source: "Approximate point at Jwalapuram village, Banaganapalle mandal, Kurnool district (village listings); Wikidata Q6319278 wrongly gives the coordinates of Kurnool city, about 55 km to the north."
+- id: bab-el-mandeb
+  name: Bab-el-Mandeb
+  altNames: [Bab al-Mandab, Gate of Tears]
+  kind: region
+  lane: prehistory
+  location: { lon: 43.333, lat: 12.583, confidence: high }
+  description: "The strait between the Horn of Africa and Arabia at the mouth of the Red Sea, about 30 km wide today; at low Ice Age sea levels it narrowed to a few kilometres of water, a likely crossing for the southern route out of Africa."
+  source: "English Wikipedia (Bab-el-Mandeb) coordinates."
+- id: lake-toba
+  name: Lake Toba
+  kind: lake
+  lane: prehistory
+  location: { lon: 98.88, lat: 2.68, confidence: high }
+  description: "The crater lake in northern Sumatra left by the Toba super-eruption of about 74,000 years ago, one of the largest eruptions of the Pleistocene."
+  source: "Wikidata Q183360 / English Wikipedia coordinates."
+
+# ---------- the first modern humans in Europe ----------
+- id: bacho-kiro-cave
+  name: Bacho Kiro Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 25.4303, lat: 42.9467, confidence: high }
+  description: "A cave near Dryanovo in northern Bulgaria whose Initial Upper Palaeolithic layers hold the oldest securely dated Homo sapiens in Europe, about 46,000–44,000 years old."
+  source: "Wikidata Q4838907 (P625)."
+- id: ranis
+  name: Ranis (Ilsenhöhle)
+  altNames: [Ilsenhöhle, Ilsenhöhle Ranis]
+  kind: site
+  lane: prehistory
+  location: { lon: 11.5649, lat: 50.6626, confidence: high }
+  description: "A cave below Ranis castle in Thuringia, Germany; re-excavated in 2016–2022, it showed that the leaf-point industry once credited to Neanderthals was made by Homo sapiens about 47,000–45,000 years ago, whose genomes are the oldest modern human genomes yet sequenced."
+  source: "German Wikipedia (Ilsenhöhle) coordinates."
+- id: zlaty-kun
+  name: Zlatý kůň
+  altNames: [Koněprusy caves]
+  kind: site
+  lane: prehistory
+  location: { lon: 14.0673, lat: 49.9151, confidence: high }
+  description: "A limestone hill with the Koněprusy caves in the Bohemian Karst, Czechia, where the skull of a woman who lived about 45,000 years ago was found in 1950."
+  source: "Wikidata Q3890135 (Koněprusy Caves, P625)."
+- id: grotte-mandrin
+  name: Grotte Mandrin
+  altNames: [Mandrin Cave]
+  kind: site
+  lane: prehistory
+  location: { lon: 4.7714, lat: 44.4696, confidence: high }
+  description: "A rock shelter above the Rhône valley in southern France with alternating Neanderthal and early modern human layers; a child's tooth with points of the Neronian industry, about 54,000 years old, has been claimed as the oldest Homo sapiens in Europe."
+  source: "Wikidata Q3117102 (P625)."
+- id: pestera-cu-oase
+  name: Peștera cu Oase
+  altNames: [Oase Cave, Cave with Bones]
+  kind: site
+  lane: prehistory
+  location: { lon: 21.8333, lat: 45.0167, confidence: high }
+  description: "A karst cave in the Banat of south-western Romania where the jaw of Oase 1, about 40,000 years old, and the skull of a second individual were found in 2002–2003."
+  source: "Wikidata Q946978 (P625)."
+
+# ---------- Sunda, Wallacea and Sahul ----------
+- id: sunda
+  name: Sunda
+  altNames: [Sundaland, Sunda Shelf]
+  kind: region
+  lane: prehistory
+  location: { lon: 108.0, lat: 2.0, confidence: medium }
+  description: "The Ice Age extension of mainland Southeast Asia: at low sea level the Malay Peninsula, Sumatra, Java, Bali and Borneo were joined by dry land across the shallow Sunda Shelf."
+  source: "Representative point on the Sunda Shelf (South China Sea between Borneo and the Malay Peninsula)."
+- id: wallacea
+  name: Wallacea
+  kind: region
+  lane: prehistory
+  location: { lon: 123.0, lat: -3.0, confidence: medium }
+  description: "The islands between Sunda and Sahul, among them Sulawesi, Lombok, Flores, Timor and the Moluccas, which were never joined to either continent; every route to Australia crossed their straits by sea."
+  source: "Representative point in the Banda Sea region."
+- id: sahul
+  name: Sahul
+  altNames: [Sahul Shelf, Meganesia, Greater Australia]
+  kind: region
+  lane: prehistory
+  location: { lon: 135.0, lat: -12.0, confidence: medium }
+  description: "The Ice Age continent that joined Australia, New Guinea and Tasmania at low sea level, across what are now the Arafura Sea, the Torres Strait and Bass Strait."
+  source: "Representative point on the drowned Sahul (Arafura) Shelf."
+- id: sulawesi
+  name: Sulawesi
+  altNames: [Celebes]
+  kind: island
+  lane: prehistory
+  location: { lon: 121.0, lat: -2.0, confidence: medium }
+  description: "The large island of Wallacea east of Borneo, stepping stone of the northern route to Sahul; its limestone caves hold the oldest dated figurative paintings."
+  source: "Representative point near the centre of the island."
+- id: timor
+  name: Timor
+  kind: island
+  lane: prehistory
+  location: { lon: 125.0, lat: -9.3, confidence: medium }
+  description: "The easternmost large island of the Lesser Sunda chain, the last stepping stone of the southern route to Sahul; people fished the open sea from its caves by about 42,000 years ago."
+  source: "Representative point near the centre of the island."
+- id: leang-karampuang
+  name: Leang Karampuang
+  kind: site
+  lane: prehistory
+  location: { lon: 119.68, lat: -4.98, confidence: low }
+  description: "A limestone cave in the Maros-Pangkep karst of South Sulawesi with a painting of a pig and three human figures at least 51,200 years old, the oldest dated figurative art."
+  source: "Approximate point in the Maros-Pangkep karst (Leang-Leang area, Maros Regency); the cave's exact coordinates were not found in the sources consulted."
+- id: jerimalai
+  name: Jerimalai
+  kind: site
+  lane: prehistory
+  location: { lon: 127.2683, lat: -8.3939, confidence: high }
+  description: "A limestone shelter near the eastern tip of Timor, in Timor-Leste, where fish bones show people catching tuna and other open-sea fish about 42,000 years ago."
+  source: "English Wikipedia (Jerimalai) coordinates."
+- id: madjedbebe
+  name: Madjedbebe
+  altNames: [Malakunanja II]
+  kind: site
+  lane: prehistory
+  location: { lon: 132.883, lat: -12.5, confidence: medium }
+  description: "A sandstone rock shelter on the edge of the Arnhem Land escarpment, in Mirarr country near Kakadu, Northern Territory; its lowest artefacts, dated to about 65,000 years ago, are the oldest claimed evidence of people in Australia."
+  source: "Wikidata Q8563176 (P625), given to about 0.01°."
+- id: ivane-valley
+  name: Ivane Valley
+  kind: region
+  lane: prehistory
+  location: { lon: 147.2, lat: -8.45, confidence: low }
+  description: "A valley at about 2,000 m in the highlands of Papua New Guinea, near Kosipe, where people gathered pandanus nuts and yams and made waisted stone tools 49,000–44,000 years ago."
+  source: "Approximate point near Kosipe mission, Central Province, after Summerhayes et al. 2010 (Science)."
+- id: warratyi
+  name: Warratyi
+  kind: site
+  lane: prehistory
+  location: { lon: 138.9592, lat: -30.5921, confidence: high }
+  description: "A rock shelter in the northern Flinders Ranges of South Australia, occupied from about 49,000–46,000 years ago, with early ochre and gypsum pigments and bones of the giant marsupial Diprotodon."
+  source: "Wikidata Q27886463 (P625)."
+- id: devils-lair
+  name: Devil's Lair
+  kind: site
+  lane: prehistory
+  location: { lon: 115.1065, lat: -34.0676, confidence: high }
+  description: "A limestone cave near Cape Leeuwin in the far southwest of Western Australia, with artefacts and hearths; people were in the area by about 48,000 years ago."
+  source: "Wikidata Q5267180 (P625)."
+- id: lake-mungo
+  name: Lake Mungo
+  altNames: [Willandra Lakes, Mungo National Park]
+  kind: lake
+  lane: prehistory
+  location: { lon: 143.0833, lat: -33.75, confidence: high }
+  description: "A dry lake bed in the Willandra Lakes Region World Heritage Area of western New South Wales, country of the Barkindji (Paakantyi), Mutthi Mutthi and Ngiyampaa peoples, where Mungo Lady and Mungo Man were buried some 40,000 years ago."
+  source: "Wikidata Q452812 / English Wikipedia coordinates."
