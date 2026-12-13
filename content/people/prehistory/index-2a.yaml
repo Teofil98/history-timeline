@@ -1,0 +1,100 @@
+description: "Tier D records for individuals known from remains in prehistory part 2, writer group a: the Upper Palaeolithic and Ice Age art."
+records:
+- id: prehistory-p-sungir-2
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Sungir 2
+  altNames: ["Sunghir 2", "S2"]
+  died: { year: -32000, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  places: { died: "Sungir, near Vladimir, Russia" }
+  silhouette: { culture: prehistoric }
+  summary: "A boy of about twelve buried head to head with Sungir 3 at Sungir about 34,000 years ago, in a grave with thousands of mammoth-ivory beads, carved ivory animals and spears of straightened mammoth tusk. His genome shows he was not a close relative of the others buried at the site."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-sungir-3
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Sungir 3
+  altNames: ["Sunghir 3", "S3"]
+  died: { year: -32000, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  places: { died: "Sungir, near Vladimir, Russia" }
+  silhouette: { culture: prehistoric }
+  summary: "A child of about ten buried with Sungir 2 about 34,000 years ago under thousands of ivory beads, with ivory spears beside him; long thought to be a girl, he was shown to be male by his genome (Sikora et al. 2017). His thigh bones were short and bowed from a developmental condition."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-tianyuan-man
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: Tianyuan man
+  altNames: ["Tianyuan 1"]
+  died: { year: -38000, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  places: { died: "Tianyuan Cave, near Zhoukoudian, Beijing" }
+  silhouette: { culture: prehistoric }
+  summary: "A man in his forties or fifties, known from a partial skeleton excavated in 2003 in Tianyuan Cave near Beijing and dated to about 40,000 years ago (42,000–39,000 cal BP), one of the oldest modern humans in East Asia. His DNA (Fu et al. 2013) relates him to the ancestors of present-day East Asians and Native Americans."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-dolni-vestonice-13
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Dolní Věstonice 13
+  altNames: ["DV 13"]
+  died: { year: -29000, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  places: { died: "Dolní Věstonice, Moravia" }
+  silhouette: { culture: prehistoric }
+  summary: "A young man buried with DV 14 and DV 15 in the Gravettian triple burial of Dolní Věstonice, about 31,000 years ago, with ochre on his head and pierced teeth and shells as ornaments."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-dolni-vestonice-14
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Dolní Věstonice 14
+  altNames: ["DV 14"]
+  died: { year: -29000, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  places: { died: "Dolní Věstonice, Moravia" }
+  silhouette: { culture: prehistoric }
+  summary: "A young man buried in the triple burial of Dolní Věstonice about 31,000 years ago, lying face down beside DV 15, with ochre on his head."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-dolni-vestonice-15
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: Dolní Věstonice 15
+  altNames: ["DV 15"]
+  died: { year: -29000, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  places: { died: "Dolní Věstonice, Moravia" }
+  silhouette: { culture: prehistoric }
+  summary: "The central figure of the Dolní Věstonice triple burial, about 31,000 years ago, whose skeleton shows a developmental disorder; long argued to be a woman, he was shown to be male by ancient DNA (Mittnik et al. 2016)."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-il-principe
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "Il Principe"
+  altNames: ["The Prince", "Arene Candide 1", "the Young Prince of Arene Candide"]
+  died: { year: -25600, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  places: { died: "Arene Candide cave, Liguria, Italy" }
+  silhouette: { culture: prehistoric }
+  summary: "An adolescent of about fifteen buried at Arene Candide on the Ligurian coast 27,900–27,300 years ago, on a bed of red ochre with a cap of hundreds of pierced shells, antler batons and a long flint blade in his hand. His injuries to the jaw, shoulder and skull suggest he was mauled by a bear and survived a few days (Sparacello et al. 2025)."
+  completeness: full
+  confidence: medium

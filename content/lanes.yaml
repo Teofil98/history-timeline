@@ -17,7 +17,7 @@ groups:
 
 lanes:
   # Global
-  - { id: prehistory, name: "Human origins & prehistory", group: global, color: "#8A7F6A", order: 10, start: { year: -7000000, approx: true }, end: { year: -2500, approx: true }, overviewEntry: prehistory-overview, completeness: partial, completenessNote: "Being written in full depth: part 1 (to c. 45,000 BC) first, then part 2 (to the invention of writing)." }
+  - { id: prehistory, name: "Human origins & prehistory", group: global, color: "#8A7F6A", order: 10, start: { year: -7000000, approx: true }, end: { year: -2500, approx: true }, overviewEntry: prehistory-overview, completeness: full }
   - { id: world, name: "World events", group: global, color: "#6B7A8F", order: 20, start: { year: 1492 }, completeness: planned }
 
   # Mediterranean & Near East

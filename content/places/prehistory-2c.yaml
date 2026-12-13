@@ -1,0 +1,277 @@
+# Places for the Natufian culture, Göbekli Tepe, the Neolithic Revolution in the Fertile Crescent,
+# Çatalhöyük and the Neolithic worldwide (prehistory writer group 2c). Coordinates were taken from
+# OpenStreetMap (Nominatim) and Wikidata and checked against site descriptions where possible;
+# several Levantine caves are approximate and marked low. Mehrgarh, Jiahu, Kuk Swamp, Guilá Naquitz,
+# Takarkori and Talheim are in prehistory-2d.yaml, Xianrendong Cave in prehistory-2b.yaml.
+
+# ---------- Regions, rivers, seas ----------
+- id: fertile-crescent
+  name: Fertile Crescent
+  kind: region
+  lane: prehistory
+  location: { lon: 40.0, lat: 35.5, confidence: low }
+  zoom: 5
+  description: "The arc of hills and plains from the Jordan valley through northern Syria and south-eastern Turkey to the Zagros mountains, where the wild ancestors of wheat, barley, lentils, sheep, goats, cattle and pigs lived and where farming began after about 9700 BC. The name was coined by the American Egyptologist James Henry Breasted in 1916."
+  source: "Schematic centre point of the region (northern Syria); the region has no exact boundary."
+- id: levant
+  name: Levant
+  kind: region
+  lane: prehistory
+  location: { lon: 35.8, lat: 32.8, confidence: low }
+  zoom: 7
+  description: "The lands along the eastern shore of the Mediterranean, today Israel, Palestine, Jordan, Lebanon and western Syria; home of the Natufian foragers and of some of the first farming villages."
+  source: "Schematic centre point in the southern Levant (upper Jordan valley)."
+- id: zagros
+  name: Zagros Mountains
+  altNames: ["Zagros"]
+  kind: region
+  lane: prehistory
+  location: { lon: 47.0, lat: 34.3, confidence: low }
+  zoom: 7
+  description: "The long mountain range of western Iran and north-eastern Iraq, the eastern arm of the Fertile Crescent, where goats were first herded and wild cereals cultivated in the tenth and ninth millennia BC."
+  source: "Schematic point in the central Zagros near Kermanshah."
+- id: euphrates
+  name: Euphrates
+  kind: river
+  lane: prehistory
+  location: { lon: 38.4, lat: 35.9, confidence: low }
+  zoom: 6
+  description: "The longer of the two rivers of Mesopotamia, flowing from eastern Turkey through Syria and Iraq to the Persian Gulf; along its upper and middle course lay early farming villages such as Abu Hureyra, Mureybet and Jerf el Ahmar."
+  source: "Point on the middle Euphrates near Abu Hureyra (OpenStreetMap)."
+- id: tigris
+  name: Tigris
+  kind: river
+  lane: prehistory
+  location: { lon: 43.15, lat: 36.35, confidence: low }
+  zoom: 6
+  description: "The eastern river of Mesopotamia, rising in south-eastern Turkey near Çayönü and flowing past Mosul and Baghdad to join the Euphrates near the Gulf."
+  source: "Point on the river at Mosul (OpenStreetMap)."
+- id: sea-of-galilee
+  name: Sea of Galilee
+  altNames: ["Lake Kinneret", "Lake Tiberias"]
+  kind: lake
+  lane: prehistory
+  location: { lon: 35.59, lat: 32.82, confidence: high }
+  zoom: 14
+  description: "A freshwater lake in the northern Jordan valley; on its south-western shore lies Ohalo II, a camp of hunter-gatherers about 23,000 years old."
+  source: "Centre of the lake (OpenStreetMap/Wikidata)."
+- id: mount-carmel
+  name: Mount Carmel
+  kind: mountain
+  lane: prehistory
+  location: { lon: 35.05, lat: 32.73, confidence: medium }
+  zoom: 14
+  description: "A limestone ridge running south-east from Haifa on the coast of Israel; its caves (Tabun, el-Wad, Skhul, Kebara, Raqefet) hold a record of human occupation from the Lower Palaeolithic to the Natufian."
+  source: "Central point of the ridge (Wikidata/OpenStreetMap)."
+- id: konya-plain
+  name: Konya plain
+  kind: region
+  lane: prehistory
+  location: { lon: 32.85, lat: 37.6, confidence: low }
+  zoom: 10
+  description: "A wide, flat basin of central Anatolia around Konya, once wetter and marshy, where Çatalhöyük grew beside the Çarşamba river."
+  source: "Schematic point on the plain near Çatalhöyük."
+- id: cyprus
+  name: Cyprus
+  kind: island
+  lane: prehistory
+  location: { lon: 33.2, lat: 35.0, confidence: high }
+  zoom: 9
+  description: "The island in the eastern Mediterranean, reached by boat by hunter-gatherers and then, by about 8500 BC, by farmers who brought domestic cattle, goats, sheep and pigs, an early sign of managed animals."
+  source: "Centre of the island (Wikidata)."
+- id: karacadag
+  name: Karacadağ
+  kind: mountain
+  lane: prehistory
+  location: { lon: 39.829, lat: 37.711, confidence: medium }
+  zoom: 12
+  description: "A broad basalt shield volcano between Şanlıurfa and Diyarbakır in south-eastern Turkey, where genetic studies place the closest wild relatives of domestic einkorn wheat."
+  source: "Summit of the volcano (OpenStreetMap, Nominatim)."
+- id: hasan-dag
+  name: Hasan Dağ
+  altNames: ["Hasan Dağı", "Mount Hasan"]
+  kind: mountain
+  lane: prehistory
+  location: { lon: 34.165, lat: 38.127, confidence: high }
+  zoom: 12
+  description: "A twin-peaked volcano in central Anatolia, about 130 km north-east of Çatalhöyük; pumice from its summit dated to about 6960 BC suggests an eruption that the people of Çatalhöyük could have seen, perhaps shown in a wall painting."
+  source: "Summit (OpenStreetMap, Nominatim)."
+- id: sanliurfa
+  name: Şanlıurfa
+  altNames: ["Urfa", "Edessa"]
+  kind: city
+  lane: prehistory
+  location: { lon: 38.792, lat: 37.160, confidence: high }
+  zoom: 14
+  description: "City of south-eastern Turkey, ancient Edessa; its museum houses finds from Göbekli Tepe, Nevalı Çori and the other Pre-Pottery Neolithic sites of the region."
+  source: "City centre (OpenStreetMap, Nominatim)."
+
+# ---------- Natufian sites (Levant) ----------
+- id: shuqba-cave
+  name: Shuqba Cave
+  altNames: ["Mugharet Shuqba"]
+  kind: site
+  lane: prehistory
+  location: { lon: 35.04, lat: 31.99, confidence: low }
+  zoom: 20
+  description: "A cave in the Wadi en-Natuf north-west of Jerusalem, excavated by Dorothy Garrod in 1928; its finds gave the Natufian culture its name."
+  source: "Village of Shuqba (OpenStreetMap); the cave lies in the wadi close to the village."
+- id: el-wad
+  name: el-Wad Cave
+  altNames: ["Mugharet el-Wad", "Nahal Me'arot"]
+  kind: site
+  lane: prehistory
+  location: { lon: 34.967, lat: 32.670, confidence: medium }
+  zoom: 20
+  description: "A cave and terrace in the Nahal Me'arot valley on Mount Carmel, excavated by Dorothy Garrod in 1929–1933; its terrace held a large Natufian settlement and cemetery with shell-decorated burials."
+  source: "Nahal Me'arot caves (Tabun–el-Wad group), Wikidata/OpenStreetMap; the caves lie within a few hundred metres of each other."
+- id: ain-mallaha
+  name: Ain Mallaha
+  altNames: ["Eynan", "ʿAin Mallaha"]
+  kind: site
+  lane: prehistory
+  location: { lon: 35.579, lat: 33.087, confidence: medium }
+  zoom: 20
+  description: "A Natufian village by the former Lake Hula in the upper Jordan valley, excavated from 1955; its round stone-founded houses and its burial of an elderly person, probably a woman, with a puppy are among the best-known evidence of the first settled foragers."
+  source: "Wikidata (Q2915013)."
+- id: hayonim-cave
+  name: Hayonim Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 35.218, lat: 32.920, confidence: medium }
+  zoom: 20
+  description: "A cave in western Galilee with Middle Palaeolithic, Upper Palaeolithic and Natufian layers; in the Natufian it held small round stone structures and burials, and on its terrace dogs were buried with people."
+  source: "Wikidata (Q3128874)."
+- id: hilazon-tachtit
+  name: Hilazon Tachtit
+  altNames: ["Hilazon Tachtit Cave", "Ḥilazon Taḥtit"]
+  kind: site
+  lane: prehistory
+  location: { lon: 35.29, lat: 32.90, confidence: low }
+  zoom: 20
+  description: "A small cave on the northern slope of Nahal Hilazon in the western Galilee, a Late Natufian burial site used 12,400–12,000 years ago; it held the grave of a woman of about 45 with more than 50 tortoise shells and animal parts, interpreted as a shaman."
+  source: "Approximate: the Nahal Hilazon valley beside the Karmiel–Misgav road (OpenStreetMap); excavation reports describe the cave halfway down the northern bank."
+- id: raqefet-cave
+  name: Raqefet Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 35.077, lat: 32.654, confidence: medium }
+  zoom: 20
+  description: "A cave on the eastern slopes of Mount Carmel used as a Natufian burial place 13,700–11,700 years ago; some graves were lined with flowers, and residues in its stone mortars have been claimed as the oldest beer."
+  source: "Cave entrance mapped in OpenStreetMap (Nominatim)."
+- id: shubayqa
+  name: Shubayqa
+  altNames: ["Shubayqa 1", "Qa' Shubayqa"]
+  kind: site
+  lane: prehistory
+  location: { lon: 37.228, lat: 32.406, confidence: medium }
+  zoom: 18
+  description: "A basin with seasonal lakes in the basalt desert of north-eastern Jordan; its site Shubayqa 1, occupied from about 14,600 to 11,600 years ago, has given the oldest known bread, baked by Natufian foragers."
+  source: "Shubayqa Archaeological Project site database, University of Copenhagen (Shubayqa 1: 32.406° N, 37.228° E)."
+- id: ohalo-ii
+  name: Ohalo II
+  kind: site
+  lane: prehistory
+  location: { lon: 35.57, lat: 32.72, confidence: low }
+  zoom: 20
+  description: "A submerged camp of hunter-gatherers on the south-western shore of the Sea of Galilee, about 23,000 years old, exposed when the lake level fell in 1989; its brush huts and plant remains, including wild barley and wheat, show intensive plant gathering long before farming."
+  source: "Approximate: the south-western shore of the lake about 9 km south of Tiberias, as described in the excavation reports."
+
+# ---------- Pre-Pottery Neolithic sites ----------
+- id: gobekli-tepe
+  name: Göbekli Tepe
+  altNames: ["Göbeklitepe"]
+  kind: site
+  lane: prehistory
+  entry: prehistory-gobekli-tepe
+  location: { lon: 38.9225, lat: 37.2231, confidence: high }
+  zoom: 22
+  description: "A mound north-east of Şanlıurfa in south-eastern Turkey with circular enclosures of carved T-shaped pillars built about 9500–8000 BC; a UNESCO World Heritage Site since 2018."
+  source: "Wikidata (Q214944), consistent with OpenStreetMap."
+- id: karahan-tepe
+  name: Karahan Tepe
+  kind: site
+  lane: prehistory
+  location: { lon: 39.3027, lat: 37.0917, confidence: medium }
+  zoom: 20
+  description: "A Pre-Pottery Neolithic site in the Tektek mountains east of Şanlıurfa, excavated since 2019, with T-pillar buildings partly cut into the bedrock, including a chamber with a carved human head and a group of pillars."
+  source: "Archaeological site mapped in OpenStreetMap (Nominatim)."
+- id: nevali-cori
+  name: Nevalı Çori
+  kind: site
+  lane: prehistory
+  location: { lon: 38.6056, lat: 37.5183, confidence: medium }
+  zoom: 20
+  description: "An early Neolithic village on a tributary of the Euphrates in south-eastern Turkey, excavated in 1983–1991 and then flooded by the Atatürk Dam reservoir; its cult building with T-shaped pillars foreshadowed the discoveries at Göbekli Tepe."
+  source: "Wikidata (Q1151606); the site is now under the reservoir."
+- id: jericho
+  name: Jericho
+  altNames: ["Tell es-Sultan"]
+  kind: site
+  lane: prehistory
+  location: { lon: 35.4446, lat: 31.8717, confidence: high }
+  zoom: 20
+  description: "Tell es-Sultan, the ancient mound of Jericho beside a spring in the lower Jordan valley; in the Pre-Pottery Neolithic it had a stone wall and an 8.5-metre tower, and later plastered skulls."
+  source: "Wikidata (Q2402267)."
+- id: ain-ghazal
+  name: "'Ain Ghazal"
+  altNames: ["Ayn Ghazal", "Ain Ghazal"]
+  kind: site
+  lane: prehistory
+  location: { lon: 35.976, lat: 31.988, confidence: high }
+  zoom: 20
+  description: "A large Neolithic village on the north-eastern edge of Amman, Jordan, occupied for some three thousand years; two caches of lime-plaster statues found there in 1983 and 1985 are among the oldest large human figures."
+  source: "Wikidata (Q423625)."
+- id: abu-hureyra
+  name: Abu Hureyra
+  altNames: ["Tell Abu Hureyra"]
+  kind: site
+  lane: prehistory
+  location: { lon: 38.40, lat: 35.8667, confidence: medium }
+  zoom: 20
+  description: "A mound on the middle Euphrates in Syria, excavated in 1972–1973 before it was flooded by Lake Assad; it spans a Natufian-period foragers' hamlet and a large Pre-Pottery Neolithic farming town."
+  source: "Wikidata (Q1754526); the site is now under the reservoir."
+- id: cayonu
+  name: Çayönü
+  kind: site
+  lane: prehistory
+  location: { lon: 39.725, lat: 38.216, confidence: high }
+  zoom: 20
+  description: "A Pre-Pottery Neolithic village near Ergani in Diyarbakır province, Turkey, excavated from 1964; known for its grill-plan buildings, its 'Skull Building', early copper working and early domestic pigs."
+  source: "Wikidata (Q272720)."
+- id: ganj-dareh
+  name: Ganj Dareh
+  kind: site
+  lane: prehistory
+  location: { lon: 47.476, lat: 34.272, confidence: low }
+  zoom: 20
+  description: "A small Neolithic mound in the Kermanshah region of the Zagros, Iran, where the herd profiles of goats show managed herding by about 8000 BC; ancient genomes from it belong to a population distinct from the first farmers of the Levant and Anatolia."
+  source: "Archaeological site mapped in OpenStreetMap (Nominatim), Harsin county, Kermanshah; not checked against the excavation plan."
+- id: atlit-yam
+  name: Atlit-Yam
+  kind: site
+  lane: prehistory
+  location: { lon: 34.93, lat: 32.71, confidence: low }
+  zoom: 18
+  description: "A Neolithic village now 8–12 m under the sea off the coast of Atlit, Israel, flooded by the rising Mediterranean; its skeletons gave some of the oldest DNA evidence of tuberculosis."
+  source: "Approximate: offshore from Atlit (OpenStreetMap), as described in the excavation reports."
+
+# ---------- Çatalhöyük ----------
+- id: catalhoyuk
+  name: Çatalhöyük
+  altNames: ["Çatal Höyük", "Catalhoyuk"]
+  kind: site
+  lane: prehistory
+  entry: prehistory-catalhoyuk
+  location: { lon: 32.8283, lat: 37.6675, confidence: high }
+  zoom: 22
+  description: "Two Neolithic and Chalcolithic mounds on the Konya plain of central Anatolia, the East Mound (about 7100–5950 BC) and the West Mound (about 6000–5500 BC); a UNESCO World Heritage Site since 2012."
+  source: "Wikidata (Q192522), consistent with OpenStreetMap (East Mound)."
+- id: chogha-golan
+  name: Chogha Golan
+  kind: site
+  lane: prehistory
+  location: { lon: 46.271, lat: 33.377, confidence: low }
+  zoom: 20
+  description: "A Pre-Pottery Neolithic mound in the Zagros foothills of Ilam province, western Iran, where wild barley and other cereals were cultivated from about 11,700 years ago and domestic-type emmer wheat appeared about 9,800 years ago."
+  source: "Locality of Chogha Golan, Mehran county, Ilam (OpenStreetMap, Nominatim); not checked against the excavation plan."

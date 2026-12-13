@@ -1,0 +1,403 @@
+# Site markers for the Natufian culture, Göbekli Tepe, the Neolithic Revolution, Çatalhöyük and the
+# Neolithic (prehistory writer group 2c). Each marker is shown for the span of the site's use.
+
+- id: site-ohalo-ii
+  type: site
+  title: 'Ohalo II: brush huts and wild cereals, 23,000 years ago'
+  lane: prehistory
+  start:
+    year: -21100
+    approx: true
+  end:
+    year: -20900
+    approx: true
+  location:
+    lon: 35.57
+    lat: 32.72
+    confidence: low
+    note: South-western shore of the Sea of Galilee, about 9 km south of Tiberias; approximate.
+  entry: prehistory-natufian-culture
+  source: 'Nadel et al.; Snir et al., PLOS ONE 10 (2015): about 23,000 cal BP.'
+  tags:
+  - archaeology
+  - agriculture
+- id: site-shuqba-cave
+  type: site
+  title: 'Shuqba Cave: the Natufian named'
+  lane: prehistory
+  start:
+    year: -13000
+    approx: true
+  end:
+    year: -9700
+    approx: true
+  location:
+    lon: 35.04
+    lat: 31.99
+    confidence: low
+    note: Wadi en-Natuf near the village of Shuqba; approximate.
+  entry: prehistory-natufian-culture
+  source: Garrod, Proceedings of the Prehistoric Society 8 (1942); Bar-Yosef, Evolutionary Anthropology 6 (1998).
+  tags:
+  - archaeology
+- id: site-el-wad
+  type: site
+  title: 'el-Wad: Natufian village and cemetery'
+  lane: prehistory
+  start:
+    year: -13000
+    approx: true
+  end:
+    year: -9700
+    approx: true
+  location:
+    lon: 34.967
+    lat: 32.67
+    confidence: medium
+    note: Nahal Me'arot, Mount Carmel.
+  entry: prehistory-natufian-culture
+  source: Garrod and Bate, The Stone Age of Mount Carmel (1937); Bar-Yosef (1998).
+  tags:
+  - archaeology
+  - religion
+- id: site-ain-mallaha
+  type: site
+  title: 'Ain Mallaha (Eynan): round houses and the puppy burial'
+  lane: prehistory
+  start:
+    year: -13000
+    approx: true
+  end:
+    year: -9700
+    approx: true
+  location:
+    lon: 35.579
+    lat: 33.087
+    confidence: medium
+    note: Former shore of Lake Hula, upper Jordan valley.
+  entry: prehistory-natufian-culture
+  source: Perrot (1966); Davis and Valla, Nature 276 (1978); Valla et al. (2017).
+  tags:
+  - archaeology
+  - building-architecture
+- id: site-hayonim-cave
+  type: site
+  title: 'Hayonim Cave and Terrace: Natufian houses and dog burials'
+  lane: prehistory
+  start:
+    year: -13000
+    approx: true
+  end:
+    year: -10000
+    approx: true
+  location:
+    lon: 35.218
+    lat: 32.92
+    confidence: medium
+    note: Western Galilee.
+  entry: prehistory-natufian-culture
+  source: Bar-Yosef and Belfer-Cohen; Bar-Yosef, Evolutionary Anthropology 6 (1998).
+  tags:
+  - archaeology
+- id: site-shubayqa-1
+  type: site
+  title: 'Shubayqa 1: the oldest bread, 14,400 years ago'
+  lane: prehistory
+  start:
+    year: -12650
+    approx: true
+  end:
+    year: -9650
+    approx: true
+  location:
+    lon: 37.228
+    lat: 32.406
+    confidence: medium
+    note: North shore of Qa' Shubayqa, north-eastern Jordan.
+  entry: prehistory-natufian-culture
+  source: 'Arranz-Otaegui et al., PNAS 115 (2018): occupation 14,600–11,600 cal BP; bread about 14,400 cal BP.'
+  tags:
+  - archaeology
+  - agriculture
+- id: site-raqefet-cave
+  type: site
+  title: 'Raqefet Cave: flower-lined graves and the beer claim'
+  lane: prehistory
+  start:
+    year: -11750
+    approx: true
+  end:
+    year: -9750
+    approx: true
+  location:
+    lon: 35.077
+    lat: 32.654
+    confidence: medium
+    note: Eastern slopes of Mount Carmel.
+  entry: prehistory-natufian-culture
+  source: 'Nadel et al., PNAS 110 (2013): 13,700–11,700 cal BP; Liu et al., Journal of Archaeological Science: Reports 21 (2018).'
+  tags:
+  - archaeology
+  - religion
+- id: site-hilazon-tachtit
+  type: site
+  title: 'Hilazon Tachtit: the "shaman" burial'
+  lane: prehistory
+  start:
+    year: -10450
+    approx: true
+  end:
+    year: -10050
+    approx: true
+  location:
+    lon: 35.29
+    lat: 32.9
+    confidence: low
+    note: Northern slope of Nahal Hilazon, western Galilee; approximate.
+  entry: prehistory-natufian-culture
+  source: 'Grosman, Munro and Belfer-Cohen, PNAS 105 (2008): Natufian use of the cave 12,400–12,000 cal BP; Munro and Grosman, PNAS 107 (2010).'
+  tags:
+  - archaeology
+  - religion
+- id: site-abu-hureyra
+  type: site
+  title: 'Abu Hureyra: from foragers'' hamlet to farming town'
+  lane: prehistory
+  start:
+    year: -11500
+    approx: true
+  end:
+    year: -5550
+    approx: true
+  location:
+    lon: 38.4
+    lat: 35.8667
+    confidence: medium
+    note: Middle Euphrates, Syria; now under Lake Assad. The Epipalaeolithic hamlet and the Neolithic town are separated by a gap.
+  entry: prehistory-neolithic-revolution
+  source: 'Moore, Hillman and Legge, Village on the Euphrates (2000): Abu Hureyra 1 about 13,500–11,500 cal BP, Abu Hureyra 2 about 10,600–7500 cal BP; Hillman et al., The Holocene 11 (2001).'
+  tags:
+  - archaeology
+  - agriculture
+- id: site-gobekli-tepe
+  type: site
+  title: 'Göbekli Tepe: T-pillar enclosures'
+  lane: prehistory
+  start:
+    year: -9500
+    approx: true
+  end:
+    year: -8000
+    approx: true
+  location:
+    lon: 38.9225
+    lat: 37.2231
+    confidence: high
+    note: Germuş mountains, about 15 km north-east of Şanlıurfa.
+  entry: prehistory-gobekli-tepe
+  source: Dietrich et al., Antiquity 86 (2012); Clare, e-Forschungsberichte des DAI (2020).
+  tags:
+  - archaeology
+  - religion
+  - building-architecture
+- id: site-karahan-tepe
+  type: site
+  title: 'Karahan Tepe: rock-cut pillar buildings'
+  lane: prehistory
+  start:
+    year: -9400
+    approx: true
+  end:
+    year: -8000
+    approx: true
+  location:
+    lon: 39.3027
+    lat: 37.0917
+    confidence: medium
+    note: Tektek mountains, east of Şanlıurfa.
+  entry: prehistory-gobekli-tepe
+  source: 'Karul, Türk Arkeoloji ve Etnografya Dergisi (2021); Taş Tepeler project. Dates approximate: roughly contemporary with Göbekli Tepe.'
+  tags:
+  - archaeology
+  - religion
+- id: site-nevali-cori
+  type: site
+  title: 'Nevalı Çori: an early Neolithic village with a pillar shrine'
+  lane: prehistory
+  start:
+    year: -8600
+    approx: true
+  end:
+    year: -8000
+    approx: true
+  location:
+    lon: 38.6056
+    lat: 37.5183
+    confidence: medium
+    note: Now under the Atatürk Dam reservoir.
+  entry: prehistory-neolithic-revolution
+  source: Hauptmann, in Neolithic in Turkey (1999). Dates approximate.
+  tags:
+  - archaeology
+  - religion
+- id: site-jericho
+  type: site
+  title: 'Jericho (Tell es-Sultan): Neolithic wall and tower'
+  lane: prehistory
+  start:
+    year: -9600
+    approx: true
+  end:
+    year: -7000
+    approx: true
+  location:
+    lon: 35.4446
+    lat: 31.8717
+    confidence: high
+    note: Tell es-Sultan, beside the spring of Ein es-Sultan.
+  entry: prehistory-neolithic-revolution
+  source: Kenyon, Digging Up Jericho (1957); PPNA and PPNB levels, calibrated.
+  tags:
+  - archaeology
+  - building-architecture
+  - agriculture
+- id: site-ain-ghazal
+  type: site
+  title: '''Ain Ghazal: a Neolithic mega-site and its plaster statues'
+  lane: prehistory
+  start:
+    year: -8300
+    approx: true
+  end:
+    year: -5000
+    approx: true
+  location:
+    lon: 35.976
+    lat: 31.988
+    confidence: high
+    note: North-eastern Amman, Jordan.
+  entry: prehistory-neolithic-revolution
+  source: Rollefson, Simmons and Kafafi, Journal of Field Archaeology 19 (1992).
+  tags:
+  - archaeology
+  - art-literature
+- id: site-cayonu
+  type: site
+  title: 'Çayönü: Pre-Pottery Neolithic village'
+  lane: prehistory
+  start:
+    year: -8600
+    approx: true
+  end:
+    year: -6800
+    approx: true
+  location:
+    lon: 39.725
+    lat: 38.216
+    confidence: high
+    note: Near Ergani, Diyarbakır province.
+  entry: prehistory-neolithic-revolution
+  source: Çambel and Braidwood; Özdoğan, in Neolithic in Turkey (1999). Dates approximate.
+  tags:
+  - archaeology
+  - agriculture
+- id: site-ganj-dareh
+  type: site
+  title: 'Ganj Dareh: early goat herding in the Zagros'
+  lane: prehistory
+  start:
+    year: -8100
+    approx: true
+  end:
+    year: -7500
+    approx: true
+  location:
+    lon: 47.476
+    lat: 34.272
+    confidence: low
+    note: Kermanshah region, Iran; point from OpenStreetMap, not checked against the excavation plan.
+  entry: prehistory-neolithic-revolution
+  source: 'Zeder and Hesse, Science 287 (2000): managed goats about 10,000 years ago.'
+  tags:
+  - archaeology
+  - agriculture
+- id: site-atlit-yam
+  type: site
+  title: 'Atlit-Yam: a drowned Neolithic village'
+  lane: prehistory
+  start:
+    year: -6900
+    approx: true
+  end:
+    year: -6300
+    approx: true
+  location:
+    lon: 34.93
+    lat: 32.71
+    confidence: low
+    note: Under the sea off Atlit, Israel; approximate.
+  entry: prehistory-neolithic-revolution
+  source: 'Galili et al.; Hershkovitz et al., PLOS ONE 3 (2008): tuberculosis about 9,000 years ago.'
+  tags:
+  - archaeology
+  - disease-plague
+- id: site-catalhoyuk-east
+  type: site
+  title: 'Çatalhöyük East: Neolithic town'
+  lane: prehistory
+  start:
+    year: -7100
+    approx: true
+  end:
+    year: -5950
+    approx: true
+  location:
+    lon: 32.8283
+    lat: 37.6675
+    confidence: high
+    note: East Mound, Konya plain.
+  entry: prehistory-catalhoyuk
+  source: 'Larsen et al., PNAS 116 (2019): 7100–5950 cal BC.'
+  tags:
+  - archaeology
+  - urbanization
+  - religion
+- id: site-catalhoyuk-west
+  type: site
+  title: 'Çatalhöyük West: Early Chalcolithic settlement'
+  lane: prehistory
+  start:
+    year: -6000
+    approx: true
+  end:
+    year: -5500
+    approx: true
+  location:
+    lon: 32.822
+    lat: 37.666
+    confidence: medium
+    note: West Mound, across the former Çarşamba channel, a few hundred metres west of the East Mound.
+  entry: prehistory-catalhoyuk
+  source: Çatalhöyük Research Project; Hodder, Anatolian Studies 64 (2014).
+  tags:
+  - archaeology
+- id: site-chogha-golan
+  type: site
+  title: 'Chogha Golan: early cultivation in the Zagros'
+  lane: prehistory
+  start:
+    year: -9800
+    approx: true
+  end:
+    year: -7800
+    approx: true
+  location:
+    lon: 46.271
+    lat: 33.377
+    confidence: low
+    note: Zagros foothills, Ilam province, Iran; point from OpenStreetMap, approximate.
+  entry: prehistory-neolithic-revolution
+  source: 'Riehl, Zeidi and Conard, Science 341 (2013): cultivation from about 11,700 cal BP, domestic-type emmer by about 9,800 cal BP.'
+  tags:
+  - archaeology
+  - agriculture

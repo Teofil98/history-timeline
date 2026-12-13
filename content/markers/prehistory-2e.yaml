@@ -1,0 +1,257 @@
+# Site and route markers for the Copper Age, the Iceman, the horse and the wheel, and the invention of
+# writing (prehistory writer group 2e). Site markers are shown for the span of the find's age (calibrated
+# radiocarbon dates converted to BC). The two Yamnaya routes are schematic: they show the general direction
+# and order of the expansion, not tracks that anyone followed, and their dates are rounded.
+
+# ---------- The Copper Age ----------
+- id: site-belovode
+  type: site
+  title: "Belovode: the oldest securely dated copper smelting"
+  lane: prehistory
+  start: { year: -5350, approx: true }
+  end: { year: -4650, approx: true }
+  location: { lon: 21.435, lat: 44.317, confidence: low, note: "Near Veliko Laole, eastern Serbia; village point." }
+  entry: prehistory-copper-age
+  source: "Radivojević et al., Journal of Archaeological Science 37 (2010): smelting slag of about 5000 BC in a Vinča settlement occupied c. 5350–4650 BC."
+  tags: [science-technology, archaeology]
+- id: site-plocnik
+  type: site
+  title: "Pločnik: copper hoards and the oldest tin bronze"
+  lane: prehistory
+  start: { year: -5200, approx: true }
+  end: { year: -4650, approx: true }
+  location: { lon: 21.357, lat: 43.204, confidence: medium, note: "Village of Pločnik near Prokuplje, Serbia." }
+  entry: prehistory-copper-age
+  source: "Radivojević et al., Antiquity 87 (2013): tin bronze foil of c. 4650 BC from a Vinča settlement."
+  tags: [science-technology, archaeology]
+- id: site-rudna-glava
+  type: site
+  title: "Rudna Glava: Vinča copper mine"
+  lane: prehistory
+  start: { year: -5000, approx: true }
+  end: { year: -4500, approx: true }
+  location: { lon: 22.087, lat: 44.325, confidence: medium, note: "Village of Rudna Glava (Majdanpek), Serbia; the shafts lie nearby." }
+  entry: prehistory-copper-age
+  source: "Jovanović's excavations; fifth millennium BC from Vinča pottery in the shafts. Dates approximate."
+  tags: [science-technology, archaeology, economy]
+- id: site-tal-i-iblis
+  type: site
+  title: "Tal-i Iblis: early copper smelting in Iran"
+  lane: prehistory
+  start: { year: -5000, approx: true }
+  end: { year: -4000, approx: true }
+  location: { lon: 56.6, lat: 29.9, confidence: low, note: "Bardsir valley, Kerman, Iran; approximate point." }
+  entry: prehistory-copper-age
+  source: "Crucible smelting at Tal-i Iblis (Caldwell's excavations; Frame, dissertation, University of Arizona 2009); dating debated, late sixth to fifth millennium BC."
+  tags: [science-technology, archaeology]
+- id: site-varna-necropolis
+  type: site
+  title: "Varna: Copper Age cemetery and the oldest gold treasure"
+  lane: prehistory
+  start: { year: -4550, approx: true }
+  end: { year: -4400, approx: true }
+  location: { lon: 27.872, lat: 43.214, confidence: high, note: "Varna Chalcolithic Necropolis, Varna, Bulgaria (OpenStreetMap)." }
+  entry: prehistory-copper-age
+  source: "Higham et al., Antiquity 81 (2007) and Radiocarbon 60 (2018): modelled start 4596–4516 cal BC, end 4427–4341 cal BC; rounded to c. 4550–4400 BC."
+  tags: [archaeology, economy, trade]
+- id: site-provadia-solnitsata
+  type: site
+  title: "Provadia-Solnitsata: salt production and walled settlement"
+  lane: prehistory
+  start: { year: -5500, approx: true }
+  end: { year: -4200, approx: true }
+  location: { lon: 27.4725, lat: 43.1284, confidence: high, note: "Provadia, Bulgaria (OpenStreetMap)." }
+  entry: prehistory-copper-age
+  source: "Excavations of V. Nikolov: brine boiling from c. 5500 BC; stone walls c. 4700–4350 BC."
+  tags: [economy, trade, archaeology]
+- id: site-talianki
+  type: site
+  title: "Talianki: the largest Trypillia mega-site"
+  lane: prehistory
+  start: { year: -3950, approx: true }
+  end: { year: -3700, approx: true }
+  location: { lon: 30.562, lat: 48.803, confidence: medium, note: "By the village of Talianky, Cherkasy oblast, Ukraine." }
+  entry: prehistory-copper-age
+  source: "Trypillia mega-site research (Müller, Videiko and colleagues; Chapman, Gaydarska and colleagues); dates rounded within c. 4100–3600 BC."
+  tags: [urbanization, archaeology]
+- id: site-maidanetske
+  type: site
+  title: "Maidanetske: Trypillia mega-site"
+  lane: prehistory
+  start: { year: -4000, approx: true }
+  end: { year: -3600, approx: true }
+  location: { lon: 30.697, lat: 48.819, confidence: medium, note: "By the village of Maidanetske, Cherkasy oblast, Ukraine." }
+  entry: prehistory-copper-age
+  source: "Müller, Rassmann and Videiko (eds.), Trypillia Mega-Sites and European Prehistory (2016); dates rounded."
+  tags: [urbanization, archaeology]
+- id: site-nebelivka
+  type: site
+  title: "Nebelivka: Trypillia mega-site with assembly houses"
+  lane: prehistory
+  start: { year: -4100, approx: true }
+  end: { year: -3900, approx: true }
+  location: { lon: 30.579, lat: 48.636, confidence: medium, note: "By the village of Nebelivka, Kirovohrad oblast, Ukraine." }
+  entry: prehistory-copper-age
+  source: "Gaydarska (ed.), Early Urbanism in Europe: the Trypillia Megasites of the Ukrainian Forest-Steppe (2020); dates rounded."
+  tags: [urbanization, archaeology]
+- id: site-nahal-mishmar
+  type: site
+  title: "Nahal Mishmar: hoard of cast copper"
+  lane: prehistory
+  start: { year: -4000, approx: true }
+  end: { year: -3500, approx: true }
+  location: { lon: 35.35, lat: 31.385, confidence: low, note: "Cave of the Treasure, Nahal Mishmar, Judean Desert; approximate point on the ravine." }
+  entry: prehistory-copper-age
+  source: "Bar-Adon's excavation of 1961; Metropolitan Museum of Art (442 objects, 429 of copper); radiocarbon on the mat, Chalcolithic."
+  tags: [science-technology, religion, archaeology]
+- id: site-los-millares
+  type: site
+  title: "Los Millares: fortified Copper Age town"
+  lane: prehistory
+  start: { year: -3100, approx: true }
+  end: { year: -2200, approx: true }
+  location: { lon: -2.5226, lat: 36.965, confidence: high, note: "Yacimiento Los Millares, Santa Fe de Mondújar, Almería, Spain (OpenStreetMap)." }
+  entry: prehistory-copper-age
+  source: "Molina González et al., Trabajos de Prehistoria (2020): the necropolis was used at least c. 3100/3000–2200/2100 cal BC; see also Aranda Jiménez et al., Archaeological and Anthropological Sciences (2020), on its radiocarbon chronology."
+  tags: [archaeology, science-technology]
+
+# ---------- The Iceman ----------
+- id: site-otzi-tisenjoch
+  type: site
+  title: "Tisenjoch: the Iceman (Ötzi)"
+  lane: prehistory
+  start: { year: -3350, approx: true }
+  end: { year: -3120, approx: true }
+  location: { lon: 10.8404, lat: 46.7789, confidence: high, note: "Find spot below the Tisenjoch at 3,210 m, Ötztal Alps, South Tyrol, Italy, about 90 m from the Austrian border." }
+  entry: prehistory-otzi
+  source: "South Tyrol Museum of Archaeology (iceman.it); date 3350–3120 cal BC as summarised by Wang et al., Cell Genomics 3 (2023)."
+  tags: [archaeology]
+
+# ---------- The horse and the wheel ----------
+- id: site-flintbek
+  type: site
+  title: "Flintbek: wheel ruts under a long barrow"
+  lane: prehistory
+  start: { year: -3420, approx: true }
+  end: { year: -3385, approx: true }
+  location: { lon: 10.063, lat: 54.243, confidence: medium, note: "Flintbek near Kiel, Germany; barrow LA 3 lies near the village." }
+  entry: prehistory-horse-and-wheel
+  source: "Mischka, Antiquity 85 (2011): cart tracks under long barrow LA 3 dated 3420–3385 cal BC."
+  tags: [science-technology, archaeology]
+- id: site-bronocice
+  type: site
+  title: "Bronocice: one of the oldest pictures of a wagon"
+  lane: prehistory
+  start: { year: -3600, approx: true }
+  end: { year: -3370, approx: true }
+  location: { lon: 20.362, lat: 50.340, confidence: medium, note: "Village of Bronocice, Świętokrzyskie, Poland." }
+  entry: prehistory-horse-and-wheel
+  source: "Milisauskas and Kruk; Bakker et al., Antiquity 73 (1999); Funnel Beaker pot; animal bone from the same pit dated c. 3635–3370 cal BC, usually cited as c. 3400 BC."
+  tags: [science-technology, archaeology]
+- id: site-ljubljana-marshes-wheel
+  type: site
+  title: "Ljubljana Marshes: wooden wheel and axle"
+  lane: prehistory
+  start: { year: -3350, approx: true }
+  end: { year: -3100, approx: true }
+  location: { lon: 14.31, lat: 45.95, confidence: low, note: "Stare gmajne pile dwelling near Verd, Vrhnika, Slovenia; approximate point." }
+  entry: prehistory-horse-and-wheel
+  source: "Velušček, Čufar and Zupančič, 'Prazgodovinsko leseno kolo z osjo s kolišča Stare gmajne na Ljubljanskem barju', in Velušček (ed.), Koliščarska naselbina Stare gmajne in njen čas (Ljubljana, 2009); radiocarbon (VERA laboratory, Vienna) about 5,350–5,100 years old, c. 3350–3100 BC."
+  tags: [science-technology, archaeology]
+- id: site-maykop-kurgan
+  type: site
+  title: "Maykop kurgan"
+  lane: prehistory
+  start: { year: -3700, approx: true }
+  end: { year: -3500, approx: true }
+  location: { lon: 40.104, lat: 44.606, confidence: medium, note: "Within the town of Maykop, Adygea, Russia; town point." }
+  entry: prehistory-horse-and-wheel
+  source: "Veselovsky's excavation of 1897 (Hermitage Museum); Maykop culture c. 3950–3000 cal BC by radiocarbon; the date of the kurgan itself is approximate."
+  tags: [archaeology]
+- id: site-botai
+  type: site
+  title: "Botai: early horse herding or hunting"
+  lane: prehistory
+  start: { year: -3700, approx: true }
+  end: { year: -3100, approx: true }
+  location: { lon: 67.647, lat: 53.304, confidence: medium, note: "By the village of Botai, North Kazakhstan; village point." }
+  entry: prehistory-horse-and-wheel
+  source: "Outram et al., Science 323 (2009); Gaunitz et al., Science 360 (2018)."
+  tags: [agriculture, archaeology]
+- id: route-yamnaya-west
+  type: route
+  title: "The Yamnaya expansion westward (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [45.5, 48.5], date: { year: -3300, approx: true }, label: "Lower Volga and Don steppe, c. 3300 BC" }
+    - { coord: [35.0, 47.5], date: { year: -3200, approx: true }, label: "Dnieper steppe, c. 3200 BC" }
+    - { coord: [29.0, 45.3], date: { year: -3050, approx: true }, label: "Lower Danube, c. 3100–3000 BC" }
+    - { coord: [20.5, 47.0], date: { year: -2900, approx: true }, label: "Great Hungarian Plain, kurgans c. 3000–2800 BC" }
+    - { coord: [12.0, 51.5], date: { year: -2800, approx: true }, label: "Central Germany: Corded Ware with steppe ancestry, c. 2800 BC" }
+  entry: prehistory-horse-and-wheel
+  source: "Schematic. After Haak et al., Nature 522 (2015), Allentoft et al., Nature 522 (2015) and Anthony (2007); dates rounded."
+  tags: [migration]
+- id: route-yamnaya-east
+  type: route
+  title: "The Yamnaya expansion eastward to the Altai (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [45.5, 48.5], date: { year: -3300, approx: true }, label: "Lower Volga steppe, c. 3300 BC" }
+    - { coord: [56.0, 51.5], date: { year: -3200, approx: true }, label: "Southern Urals, c. 3200 BC" }
+    - { coord: [70.0, 51.0], date: { year: -3100, approx: true }, label: "Kazakh steppe" }
+    - { coord: [86.0, 51.5], date: { year: -3000, approx: true }, label: "Altai: Afanasievo culture, genetically close to the Yamnaya, c. 3000 BC" }
+  entry: prehistory-horse-and-wheel
+  source: "Schematic. After Allentoft et al., Nature 522 (2015) and Narasimhan et al., Science 365 (2019); dates rounded."
+  tags: [migration]
+
+# ---------- The invention of writing ----------
+- id: site-uruk-eanna
+  type: site
+  title: "Uruk: the Eanna precinct and the first writing"
+  lane: prehistory
+  start: { year: -3350, approx: true }
+  end: { year: -3000, approx: true }
+  location: { lon: 45.6385, lat: 31.3232, confidence: high, note: "Warka, Muthanna, Iraq (OpenStreetMap)." }
+  entry: prehistory-invention-of-writing
+  source: "Proto-cuneiform tablets of the Uruk IV and III phases (Nissen, Archéo-Nil 2016; Englund 1998)."
+  tags: [administration, art-literature, urbanization]
+- id: site-susa-early-writing
+  type: site
+  title: "Susa: clay envelopes, numerical tablets and proto-Elamite"
+  lane: prehistory
+  start: { year: -3500, approx: true }
+  end: { year: -2900, approx: true }
+  location: { lon: 48.255, lat: 32.19, confidence: medium, note: "Mounds beside Shush, Khuzestan, Iran." }
+  entry: prehistory-invention-of-writing
+  source: "Woods (ed.), Visible Language (2010); proto-Elamite c. 3100–2900 BC."
+  tags: [administration, archaeology]
+- id: site-godin-tepe
+  type: site
+  title: "Godin Tepe: numerical tablets"
+  lane: prehistory
+  start: { year: -3300, approx: true }
+  end: { year: -3100, approx: true }
+  location: { lon: 48.0687, lat: 34.5185, confidence: high, note: "Godin Tepe, Kangavar valley, Iran (OpenStreetMap)." }
+  entry: prehistory-invention-of-writing
+  source: "Woods (ed.), Visible Language (2010); late Uruk period, dates approximate."
+  tags: [administration, trade, archaeology]
+- id: site-jemdet-nasr
+  type: site
+  title: "Jemdet Nasr: proto-cuneiform tablets"
+  lane: prehistory
+  start: { year: -3100, approx: true }
+  end: { year: -2900, approx: true }
+  location: { lon: 44.7794, lat: 32.7181, confidence: high, note: "Jemdet Nasr, Babil, Iraq (OpenStreetMap)." }
+  entry: prehistory-invention-of-writing
+  source: "Excavations of 1926 and 1928; Uruk III / Jemdet Nasr period tablets."
+  tags: [administration, archaeology]
+- id: site-abydos-u-j
+  type: site
+  title: "Abydos, tomb U-j: the oldest Egyptian writing"
+  lane: prehistory
+  start: { year: -3320, approx: true }
+  end: { year: -3150, approx: true }
+  location: { lon: 31.908, lat: 26.1752, confidence: high, note: "Umm el-Qa'ab, Abydos, Upper Egypt (OpenStreetMap)." }
+  entry: prehistory-invention-of-writing
+  source: "Dreyer, Umm el-Qaab I (1998); date c. 3300 BC, debated (some prefer c. 3200)."
+  tags: [administration, art-literature, archaeology]

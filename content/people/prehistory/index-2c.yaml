@@ -1,0 +1,28 @@
+description: "Tier D records for individuals known from remains in the Natufian Levant (prehistory writer group 2c)."
+records:
+- id: prehistory-p-ain-mallaha-woman
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "The Ain Mallaha woman"
+  altNames: ["Ain Mallaha puppy burial", "Eynan H.104"]
+  died: { year: -12350, approx: true }
+  gender: female
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "An elderly person, usually described as a woman, buried in grave H.104 at the Natufian village of Ain Mallaha (Eynan) in the upper Jordan valley with one hand resting on a puppy three to five months old. Published by Simon Davis and François Valla in 1978 as 12,000 years old (an uncalibrated radiocarbon age), the grave belongs to the Early Natufian village, about 14,300 calendar years ago, and is one of the earliest burials of a dog with a person."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-hilazon-tachtit-woman
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "The Hilazon Tachtit woman"
+  altNames: ["The Hilazon Tachtit shaman"]
+  died: { year: -10250, approx: true }
+  gender: female
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "A small woman, about 45 years old and about 1.5 m tall, with congenital deformities of the pelvis and lower spine, buried 12,400–12,000 years ago in a specially built grave in Hilazon Tachtit Cave, western Galilee, with more than 50 tortoise shells, the forearm of a wild boar, the wing tip of a golden eagle, the tail of an aurochs, the pelvis of a leopard, two marten skulls and the foot of another adult. Her excavators (Grosman and colleagues, 2008) interpret her as a shaman, among the earliest known; the tortoises and aurochs bones point to funeral feasts (Munro and Grosman, 2010)."
+  completeness: full
+  confidence: medium

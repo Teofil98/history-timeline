@@ -1,0 +1,235 @@
+# Places for prehistory part 2, writer group a: the Upper Palaeolithic and Ice Age art.
+# Coordinates from OpenStreetMap (Nominatim), Wikidata (P625) or Wikipedia as the source line says;
+# regions and rivers get a representative point. Cave coordinates are the entrance or the visitor
+# point given by those sources; several decorated caves are deliberately not signposted.
+
+# ---------- painted caves and art sites ----------
+- id: chauvet-cave
+  name: Chauvet Cave
+  altNames: [Grotte Chauvet, Chauvet-Pont d'Arc]
+  kind: site
+  lane: prehistory
+  location: { lon: 4.4157, lat: 44.3881, confidence: high }
+  description: "A limestone cave above the Ardèche gorge near the Pont d'Arc, southern France, with more than 400 animal figures painted mostly about 36,000 years ago; sealed by rockfalls until its discovery in 1994."
+  entry: prehistory-chauvet-cave
+  marker: site-chauvet-cave
+  source: "OpenStreetMap (Grotte Chauvet, Vallon-Pont-d'Arc); Wikidata Q374096 agrees within 100 m."
+- id: lascaux
+  name: Lascaux
+  altNames: [Grotte de Lascaux, Lascaux Cave]
+  kind: site
+  lane: prehistory
+  location: { lon: 1.1710, lat: 45.0538, confidence: high }
+  description: "A cave above Montignac in the Vézère valley, Dordogne, painted with aurochs, horses, stags and bison about 21,000 years ago; found in 1940 and closed to the public since 1963."
+  entry: prehistory-lascaux
+  marker: site-lascaux
+  source: "OpenStreetMap (Grotte de Lascaux) and Wikidata Q172125 (P625)."
+- id: vezere
+  name: Vézère
+  kind: river
+  lane: prehistory
+  location: { lon: 1.01, lat: 44.94, confidence: medium }
+  description: "A river of the Dordogne, south-west France, whose valley around Les Eyzies and Montignac holds Lascaux, Font-de-Gaume, Cro-Magnon and dozens of other Palaeolithic sites, a World Heritage Site since 1979."
+  source: "Representative point on the river at Les Eyzies (OpenStreetMap); the river joins the Dordogne at Limeuil."
+- id: font-de-gaume
+  name: Font-de-Gaume
+  kind: site
+  lane: prehistory
+  location: { lon: 1.0289, lat: 44.9351, confidence: high }
+  description: "A cave at Les Eyzies in the Vézère valley with Magdalenian polychrome bison, one of the few painted caves still open to visitors; a bison drawn in charcoal was dated in 2026 to about 13,300 years ago."
+  marker: site-font-de-gaume
+  source: "OpenStreetMap (Grotte de Font-de-Gaume); Wikidata Q914743 agrees within 100 m."
+- id: altamira-cave
+  name: Altamira
+  altNames: [Cave of Altamira, Cueva de Altamira]
+  kind: site
+  lane: prehistory
+  location: { lon: -4.1197, lat: 43.3768, confidence: high }
+  description: "A cave near Santillana del Mar in Cantabria, Spain, whose ceiling of polychrome bison, painted in the Magdalenian, was the first Palaeolithic cave art to be recognised, in 1879, and long doubted."
+  marker: site-altamira
+  source: "OpenStreetMap (Cueva de Altamira) and Wikidata Q133575 (P625)."
+- id: el-castillo
+  name: El Castillo
+  altNames: [Cueva de El Castillo]
+  kind: site
+  lane: prehistory
+  location: { lon: -3.9653, lat: 43.2922, confidence: high }
+  description: "A cave in Puente Viesgo, Cantabria, with hand stencils and red discs; uranium-series dating gave one disc a minimum age of about 40,800 years, among the oldest cave paintings in Europe."
+  marker: site-el-castillo
+  source: "English Wikipedia (Cave of El Castillo) coordinates."
+- id: coa-valley
+  name: Côa Valley
+  altNames: [Vale do Côa, Foz Côa]
+  kind: region
+  lane: prehistory
+  location: { lon: -7.10, lat: 41.04, confidence: medium }
+  description: "The lower valley of the Côa river in northern Portugal, with thousands of Palaeolithic figures engraved on open-air rocks; a dam was abandoned to save them in 1995, and the valley became a World Heritage Site in 1998."
+  marker: site-coa-valley
+  source: "Representative point on the lower Côa between Vila Nova de Foz Côa and the Penascosa rock-art site (OpenStreetMap)."
+- id: swabian-jura
+  name: Swabian Jura
+  altNames: [Schwäbische Alb, Swabian Alb]
+  kind: region
+  lane: prehistory
+  location: { lon: 9.6, lat: 48.45, confidence: medium }
+  description: "A limestone upland in south-western Germany whose caves in the Ach and Lone valleys yielded the oldest known ivory figurines and flutes, about 40,000 years old; a World Heritage Site since 2017."
+  source: "Representative point between the Ach and Lone valleys; Wikipedia gives 48.3, 9.35 for the whole range."
+- id: hohle-fels
+  name: Hohle Fels
+  kind: site
+  lane: prehistory
+  location: { lon: 9.7540, lat: 48.3792, confidence: high }
+  description: "A cave in the Ach valley near Schelklingen, Swabian Jura, where the Venus of Hohle Fels and a vulture-bone flute, both about 40,000 years old, were found in 2008."
+  marker: site-hohle-fels
+  source: "OpenStreetMap (Hohle Fels, Schelklingen) and Wikidata Q875927 (P625)."
+- id: hohlenstein-stadel
+  name: Hohlenstein-Stadel
+  kind: site
+  lane: prehistory
+  location: { lon: 10.1724, lat: 48.5493, confidence: high }
+  description: "A cave in the Lone valley, Swabian Jura, where fragments of the Löwenmensch (Lion Man), an ivory figure with a lion's head about 40,000 years old, were found in 1939."
+  marker: site-hohlenstein-stadel
+  source: "Wikidata Q1498134 (P625)."
+- id: geissenklosterle
+  name: Geißenklösterle
+  altNames: [Geissenklösterle]
+  kind: site
+  lane: prehistory
+  location: { lon: 9.7722, lat: 48.3983, confidence: high }
+  description: "A cave in the Ach valley, Swabian Jura, with early Aurignacian layers more than 40,000 years old containing ivory figurines and flutes of swan bone and mammoth ivory."
+  marker: site-geissenklosterle
+  source: "Wikidata Q1282892 (P625)."
+- id: willendorf
+  name: Willendorf
+  kind: site
+  lane: prehistory
+  location: { lon: 15.4049, lat: 48.3228, confidence: medium }
+  description: "A village on the Danube in the Wachau, Austria, whose Palaeolithic sites yielded the Venus of Willendorf, a limestone figurine about 30,000 years old, in 1908, and some of the oldest Aurignacian layers in Europe."
+  marker: site-willendorf
+  source: "OpenStreetMap (Willendorf, Aggsbach); the sites lie at the edge of the village."
+- id: dolni-vestonice
+  name: Dolní Věstonice
+  kind: site
+  lane: prehistory
+  location: { lon: 16.6445, lat: 48.8882, confidence: medium }
+  description: "A village below the Pavlov Hills in southern Moravia, Czech Republic, beside Gravettian camps of mammoth hunters about 31,000–29,000 years old, known for the triple burial and the fired-clay Venus."
+  marker: site-dolni-vestonice
+  source: "OpenStreetMap (Dolní Věstonice village); the excavated sites lie on the slopes within about 1 km."
+- id: kostenki
+  name: Kostenki
+  altNames: [Kostyonki, Kostenki-Borshchevo]
+  kind: site
+  lane: prehistory
+  location: { lon: 39.0469, lat: 51.3945, confidence: medium }
+  description: "A group of more than twenty Upper Palaeolithic sites on the Don south of Voronezh, Russia, from the earliest modern humans in Europe to circular mammoth-bone structures about 25,000 years old."
+  marker: site-kostenki
+  source: "OpenStreetMap (Kostyonki village, Khokholsky district); the sites spread along the river for several kilometres."
+- id: mezhyrich
+  name: Mezhyrich
+  altNames: [Mezhirich, Mizhyrich]
+  kind: site
+  lane: prehistory
+  location: { lon: 31.4317, lat: 49.625, confidence: medium }
+  description: "A village near Kaniv in central Ukraine, where huts built of mammoth bones, one walled with stacked jaws, were excavated from 1966; recent dating puts them about 18,000 years ago."
+  marker: site-mezhyrich
+  source: "English Wikipedia (Mezhyrich, Cherkasy Oblast) village coordinates; the site lies in the village."
+- id: sungir
+  name: Sungir
+  altNames: [Sunghir, Sungir']
+  kind: site
+  lane: prehistory
+  location: { lon: 40.5025, lat: 56.1761, confidence: medium }
+  description: "An open-air Upper Palaeolithic site on the Klyazma river at Vladimir, Russia, with burials about 34,000 years old covered in thousands of mammoth-ivory beads."
+  marker: site-sungir
+  source: "English Wikipedia (Sungir) coordinates."
+- id: arene-candide
+  name: Arene Candide
+  kind: site
+  lane: prehistory
+  location: { lon: 8.3264, lat: 44.1618, confidence: medium }
+  description: "A cave on the Ligurian coast near Finale Ligure, Italy, with the rich Gravettian burial of 'Il Principe', about 27,600 years old, and a cemetery of the end of the Ice Age."
+  marker: site-arene-candide
+  source: "English Wikipedia (Arene Candide) coordinates."
+- id: bonn-oberkassel
+  name: Bonn-Oberkassel
+  altNames: [Oberkassel]
+  kind: site
+  lane: prehistory
+  location: { lon: 7.1667, lat: 50.7139, confidence: medium }
+  description: "A district of Bonn, Germany, where a quarry yielded in 1914 the burial of a man, a woman and a sick dog about 14,000 years old, among the oldest undisputed dogs."
+  marker: site-bonn-oberkassel
+  source: "English Wikipedia (Oberkassel, Bonn) district coordinates; the find spot was a basalt quarry nearby."
+- id: kesslerloch
+  name: Kesslerloch
+  kind: site
+  lane: prehistory
+  location: { lon: 8.6933, lat: 47.7452, confidence: high }
+  description: "A cave at Thayngen near Schaffhausen, Switzerland, with Magdalenian engraved art and the remains of a dog about 14,200 years old whose genome links it to later European dogs."
+  marker: site-kesslerloch
+  source: "OpenStreetMap (Kesslerloch cave entrances, Thayngen)."
+
+# ---------- Asia, Africa and Australia ----------
+- id: tianyuan-cave
+  name: Tianyuan Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 115.88, lat: 39.66, confidence: low }
+  description: "A cave in Fangshan district, south-west of Beijing, a few kilometres from Zhoukoudian, where the skeleton of a man about 40,000 years old, one of the oldest modern humans in East Asia, was excavated in 2003."
+  marker: site-tianyuan-cave
+  source: "Approximate: Huangshandian village area, about 6 km south-west of Zhoukoudian, from the site description in Shang et al. 2007 (PNAS); exact coordinates not found."
+- id: yana-rhs
+  name: Yana RHS
+  altNames: [Yana Rhinoceros Horn Site]
+  kind: site
+  lane: prehistory
+  location: { lon: 135.4297, lat: 70.7236, confidence: medium }
+  description: "A site on the lower Yana river in north-eastern Siberia, at 71° N, occupied about 32,000 years ago by mammoth hunters, the oldest known human presence in the high Arctic."
+  marker: site-yana-rhs
+  source: "English Wikipedia (Yana Rhinoceros Horn Site) coordinates."
+- id: border-cave
+  name: Border Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 31.9889, lat: -27.0249, confidence: high }
+  description: "A cave in the Lebombo Mountains on the border of South Africa and Eswatini, with a long Middle and Later Stone Age sequence; organic tools about 44,000 years old resemble those of the San."
+  marker: site-border-cave
+  source: "English Wikipedia (Border Cave) coordinates."
+- id: apollo-11-cave
+  name: Apollo 11 Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 17.10, lat: -27.75, confidence: medium }
+  description: "A rock shelter in the Huns Mountains of southern Namibia where painted stone slabs about 30,000 years old, the oldest figurative art in Africa, were found in 1969."
+  marker: site-apollo-11-cave
+  source: "English Wikipedia (Apollo 11 Cave) coordinates, given to two decimals."
+- id: maros-pangkep
+  name: Maros-Pangkep karst
+  altNames: [Maros karst, Maros-Pangkep]
+  kind: region
+  lane: prehistory
+  location: { lon: 119.65, lat: -4.95, confidence: low }
+  description: "A limestone karst in South Sulawesi, Indonesia, whose caves hold hand stencils and paintings of animals and people more than 40,000 years old, including Leang Tedongnge, Leang Bulu' Sipong 4 and Leang Karampuang."
+  source: "Approximate representative point in the karst near the Leang-Leang caves, north-east of Maros town."
+- id: muna-island
+  name: Muna Island
+  kind: island
+  lane: prehistory
+  location: { lon: 122.5, lat: -5.0, confidence: medium }
+  description: "An island off south-east Sulawesi, Indonesia, whose cave Liang Metanduno has a hand stencil dated in 2026 to at least 67,800 years ago, the oldest dated rock art known."
+  source: "English Wikipedia (Muna Island) coordinates, representative point."
+- id: lubang-jeriji-saleh
+  name: Lubang Jeriji Saléh
+  kind: site
+  lane: prehistory
+  location: { lon: 117.3291, lat: 1.2415, confidence: low }
+  description: "A limestone cave in the Sangkulirang-Mangkalihat karst of East Kalimantan, Borneo, with a painting of a wild ox at least 40,000 years old and later purple hand stencils."
+  marker: site-lubang-jeriji-saleh
+  source: "English Wikipedia (Lubang Jeriji Saléh) coordinates; treated as approximate."
+- id: kimberley
+  name: Kimberley
+  kind: region
+  lane: prehistory
+  location: { lon: 125.5, lat: -16.5, confidence: medium }
+  description: "The northernmost region of Western Australia, with one of the world's largest bodies of rock art, from naturalistic animals about 17,000 years old to the Gwion and Wanjina figures."
+  marker: site-kimberley-rock-art
+  source: "Representative point in the northern Kimberley, where the dated paintings lie (Finch et al. 2021)."

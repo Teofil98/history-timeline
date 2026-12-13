@@ -42,3 +42,4 @@
 - { id: foreign-general, label: Foreign general, description: "Commander of a power outside this lane." }
 - { id: legendary, label: Legendary, description: "Known only from tradition; historicity doubtful." }
 - { id: known-from-remains, label: Known from remains, description: "A prehistoric individual known from a skeleton, fossil or body rather than from writing." }
+- { id: official, label: Official, description: "Administrator, scribe or other office-holder below the ruler." }

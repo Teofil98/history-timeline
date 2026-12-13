@@ -1,0 +1,38 @@
+description: "Tier D records for prehistory writer group 2e (the Copper Age, the horse and the wheel, and the invention of writing). Ötzi has his own Tier B card (otzi.md)."
+records:
+- id: prehistory-p-varna-grave-43
+  image:
+    file: assets/portraits/prehistory-p-varna-grave-43.webp
+    kind: photograph
+    caption: "Grave 43 of the Varna cemetery as displayed in the Varna Archaeological Museum"
+    source: https://commons.wikimedia.org/wiki/File:Grave_43_(Varna_Archaeology_Museum)_(36755886415).jpg
+    author: "Gabriele Burchielli"
+    license: CC BY 2.0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "The man of Varna grave 43"
+  altNames: ["Varna grave 43", "Varna I grave 43"]
+  died: { year: -4500, approx: true, display: "c. 4550–4400 BC" }
+  gender: male
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "An adult man buried in the Copper Age cemetery of Varna, Bulgaria, in the mid-fifth millennium BC, with more gold than any other grave of the time (by the usual count about 1.5 kg, in nearly a thousand objects), a gold-sheathed axe-sceptre, copper tools and Spondylus-shell bracelets. Usually read as a chief or another man of high rank; his grave is displayed in the Varna Archaeological Museum."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-kushim
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "Kushim"
+  altNames: ["KU.ŠIM", "Kušim"]
+  died: { year: -3100, approx: true, display: "c. 3200–3000 BC (Uruk III)" }
+  gender: unknown
+  roles: [official]
+  silhouette: { culture: prehistoric }
+  summary: "A name or title written with the signs KU and ŠIM on about eighteen proto-cuneiform tablets of the Uruk III phase (c. 3200–3000 BC), apparently for an official responsible for barley used in brewing; one tablet (Schøyen Collection MS 1717) records about 135,000 litres of barley over 37 months. Often called the first named person in history, but the signs may be an office or an institution rather than a personal name."
+  completeness: full
+  confidence: low

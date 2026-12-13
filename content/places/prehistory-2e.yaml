@@ -1,0 +1,261 @@
+# Places for the Copper Age, the Iceman, the horse and the wheel, and the invention of writing
+# (prehistory writer group 2e). Coordinates come from OpenStreetMap (Nominatim) and were checked
+# against the site descriptions; where only the nearest village is mapped, the point marks the village
+# and the confidence says so. Çayönü is defined by writer group 2c (Neolithic).
+
+# ---------- The Balkans and the Black Sea ----------
+- id: belovode
+  name: Belovode
+  kind: site
+  lane: prehistory
+  location: { lon: 21.435, lat: 44.317, confidence: low }
+  zoom: 30
+  description: "A Vinča culture settlement in eastern Serbia, near the village of Veliko Laole, where slag from smelting copper ore about 5000 BC is the oldest securely dated evidence of metal smelting."
+  source: "OpenStreetMap point for Veliko Laole (Petrovac na Mlavi); the site lies close to the village (Radivojević et al., Journal of Archaeological Science 2010)."
+- id: plocnik
+  name: Pločnik
+  kind: site
+  lane: prehistory
+  location: { lon: 21.357, lat: 43.204, confidence: medium }
+  zoom: 30
+  description: "A Vinča culture settlement near Prokuplje in southern Serbia, known for copper hoards and a tiny piece of tin bronze foil of about 4650 BC, the oldest known tin bronze."
+  source: "OpenStreetMap point for the village of Pločnik (Prokuplje); the site lies at the village (Radivojević et al., Antiquity 2013)."
+- id: rudna-glava
+  name: Rudna Glava
+  kind: site
+  lane: prehistory
+  location: { lon: 22.087, lat: 44.325, confidence: medium }
+  zoom: 30
+  description: "A copper mine of the Vinča culture in eastern Serbia, worked in the fifth millennium BC through narrow shafts following the ore; one of the oldest mines in Europe."
+  source: "OpenStreetMap point for the village of Rudna Glava (Majdanpek); the ancient shafts lie on a hillside near the village."
+- id: vinca-belo-brdo
+  name: Vinča–Belo Brdo
+  kind: site
+  lane: prehistory
+  location: { lon: 20.622, lat: 44.761, confidence: high }
+  zoom: 30
+  description: "A large settlement mound on the Danube near Belgrade, Serbia, occupied from about 5300 to 4500 BC, which gave its name to the Vinča culture."
+  source: "OpenStreetMap (Belo Brdo, Vinča, Belgrade)."
+- id: varna-necropolis
+  name: Varna Necropolis
+  altNames: ["Varna I cemetery", "Varna Chalcolithic Necropolis"]
+  kind: site
+  lane: prehistory
+  location: { lon: 27.872, lat: 43.214, confidence: high }
+  zoom: 30
+  description: "A Copper Age cemetery on the western edge of Varna, Bulgaria, used about 4550–4400 BC, whose 294 graves held about 3,000 gold objects, the oldest great gold treasure in the world."
+  source: "OpenStreetMap archaeological site 'Varna Chalcolithic Necropolis'."
+- id: provadia-solnitsata
+  name: Provadia-Solnitsata
+  kind: site
+  lane: prehistory
+  location: { lon: 27.4725, lat: 43.1284, confidence: high }
+  zoom: 30
+  description: "A prehistoric salt-production centre and walled settlement near Provadia, Bulgaria, where brine was boiled in clay vessels from about 5500 to 4200 BC."
+  source: "OpenStreetMap (Provadia-Solnitsata)."
+- id: talianki
+  name: Talianki
+  altNames: ["Talianky", "Tal'yanki"]
+  kind: site
+  lane: prehistory
+  location: { lon: 30.562, lat: 48.803, confidence: medium }
+  zoom: 28
+  description: "The largest of the Trypillia mega-sites in central Ukraine, a settlement of about 320 hectares with rings of houses, occupied in the early fourth millennium BC."
+  source: "OpenStreetMap point for the village of Talianky (Cherkasy oblast); the site lies beside the village."
+- id: maidanetske
+  name: Maidanetske
+  altNames: ["Maidanets'ke", "Majdanetske"]
+  kind: site
+  lane: prehistory
+  location: { lon: 30.697, lat: 48.819, confidence: medium }
+  zoom: 28
+  description: "A Trypillia mega-site of about 200 hectares in central Ukraine, with some 2,300–3,000 houses in concentric rings, occupied in the early fourth millennium BC."
+  source: "OpenStreetMap point for the village of Maidanetske (Cherkasy oblast); the site lies beside the village."
+- id: nebelivka
+  name: Nebelivka
+  kind: site
+  lane: prehistory
+  location: { lon: 30.579, lat: 48.636, confidence: medium }
+  zoom: 28
+  description: "A Trypillia mega-site of about 238 hectares in central Ukraine, with large 'assembly houses' among its rings of dwellings, occupied in the early fourth millennium BC."
+  source: "OpenStreetMap point for the village of Nebelivka (Kirovohrad oblast); the site lies beside the village."
+- id: deriivka
+  name: Deriivka
+  altNames: ["Dereivka"]
+  kind: site
+  lane: prehistory
+  location: { lon: 33.777, lat: 48.915, confidence: low }
+  zoom: 28
+  description: "A Copper Age settlement of the Sredny Stog culture on the Dnieper in Ukraine, once claimed as the site of the first horse riding; the key horse skull later proved to be from the Iron Age."
+  source: "OpenStreetMap point for the village of Deriivka (Kirovohrad oblast); the site lay on the right bank of the Dnieper by the village and is now under the Kamianske reservoir."
+
+- id: los-millares
+  name: Los Millares
+  kind: site
+  lane: prehistory
+  location: { lon: -2.5226, lat: 36.965, confidence: high }
+  zoom: 30
+  description: "A Copper Age town in Almería, south-eastern Spain, occupied about 3100–2200 BC, with three stone walls, outlying forts, copper workshops and some 80 collective tombs."
+  source: "OpenStreetMap archaeological site (Yacimiento Los Millares, Santa Fe de Mondújar)."
+
+# ---------- The Near East ----------
+- id: tal-i-iblis
+  name: Tal-i Iblis
+  kind: site
+  lane: prehistory
+  location: { lon: 56.6, lat: 29.9, confidence: low }
+  zoom: 28
+  description: "A Chalcolithic mound in the Bardsir valley of Kerman province, south-eastern Iran, about 80 km south-west of Kerman, where crucible fragments show copper smelting in the fifth millennium BC."
+  source: "Approximate point in the Bardsir (Mashiz) plain, Kerman, from OpenStreetMap; the exact mound was not located."
+- id: nahal-mishmar
+  name: Nahal Mishmar
+  altNames: ["Cave of the Treasure"]
+  kind: site
+  lane: prehistory
+  location: { lon: 35.35, lat: 31.385, confidence: low }
+  zoom: 30
+  description: "A dry ravine in the Judean Desert running to the Dead Sea, where in 1961 a cave yielded a hoard of more than 400 copper objects hidden around 4000–3500 BC."
+  source: "OpenStreetMap line of the Nahal Mishmar stream; the Cave of the Treasure lies on the ravine's cliffs, point approximate."
+- id: eridu
+  name: Eridu
+  altNames: ["Tell Abu Shahrain"]
+  kind: site
+  lane: prehistory
+  location: { lon: 45.9923, lat: 30.8180, confidence: high }
+  zoom: 28
+  description: "One of the oldest towns of southern Mesopotamia, where a temple was rebuilt again and again on the same spot from the Ubaid period onward."
+  source: "OpenStreetMap archaeological site (Eridu / Tell Abu Shahrain)."
+- id: uruk
+  name: Uruk
+  altNames: ["Warka", "Erech", "Unug"]
+  kind: site
+  lane: prehistory
+  location: { lon: 45.6385, lat: 31.3232, confidence: high }
+  zoom: 26
+  description: "A city in southern Mesopotamia, the largest of the fourth millennium BC, in whose Eanna precinct the earliest written tablets, proto-cuneiform, were found."
+  source: "OpenStreetMap archaeological site (Warka)."
+- id: jemdet-nasr
+  name: Jemdet Nasr
+  kind: site
+  lane: prehistory
+  location: { lon: 44.7794, lat: 32.7181, confidence: high }
+  zoom: 28
+  description: "A mound near Kish in central Iraq, where proto-cuneiform tablets of about 3100–3000 BC were found; it gave its name to the period after Uruk IV."
+  source: "OpenStreetMap archaeological site (Jemdet Nasr)."
+- id: susa
+  name: Susa
+  altNames: ["Shush"]
+  kind: site
+  lane: prehistory
+  location: { lon: 48.255, lat: 32.19, confidence: medium }
+  zoom: 26
+  description: "An ancient city in Khuzestan, south-western Iran, where clay envelopes, numerical tablets and the proto-Elamite script record the beginnings of writing in Iran."
+  source: "Point on the archaeological mounds beside the modern town of Shush (OpenStreetMap town point 32.200, 48.249, shifted to the mounds)."
+- id: godin-tepe
+  name: Godin Tepe
+  kind: site
+  lane: prehistory
+  location: { lon: 48.0687, lat: 34.5185, confidence: high }
+  zoom: 28
+  description: "A mound in the central Zagros of western Iran, on the route to the Iranian Plateau, where numerical tablets and seals of the late fourth millennium BC were found."
+  source: "OpenStreetMap archaeological site (Godin Tepe)."
+- id: abydos
+  name: Abydos
+  altNames: ["Umm el-Qa'ab", "Abdju"]
+  kind: site
+  lane: prehistory
+  location: { lon: 31.908, lat: 26.1752, confidence: high }
+  zoom: 28
+  description: "A sacred site in Upper Egypt whose cemetery of Umm el-Qa'ab holds the tombs of the earliest kings, including tomb U-j with the oldest Egyptian writing, about 3300 BC."
+  source: "OpenStreetMap point for Umm el-Qa'ab, the royal cemetery of Abydos."
+
+# ---------- The Alps ----------
+- id: tisenjoch
+  name: Tisenjoch
+  altNames: ["Giogo di Tisa", "Hauslabjoch (former name of the find spot)", "Ötzi find site"]
+  kind: site
+  lane: prehistory
+  location: { lon: 10.8414, lat: 46.7786, confidence: high }
+  zoom: 34
+  entry: prehistory-otzi
+  description: "A pass at about 3,200 m in the Ötztal Alps on the border between Austria and Italy, where the Iceman, Ötzi, was found in a rocky gully in 1991; a stone pyramid marks the spot."
+  source: "OpenStreetMap (Tisenjoch – Giogo di Tisa, Schnals/Senales); the find spot lies about 90 m from the border on the Italian side (South Tyrol Museum of Archaeology)."
+- id: otztal-alps
+  name: Ötztal Alps
+  kind: region
+  lane: prehistory
+  location: { lon: 10.85, lat: 46.85, confidence: medium }
+  zoom: 20
+  description: "A high mountain range of the Eastern Alps on the border of Tyrol (Austria) and South Tyrol (Italy), crossed by ancient routes between the valleys on either side."
+  source: "Approximate centre of the range (OpenStreetMap)."
+- id: bolzano
+  name: Bolzano
+  altNames: ["Bozen"]
+  kind: city
+  lane: prehistory
+  location: { lon: 11.3548, lat: 46.4983, confidence: high }
+  zoom: 28
+  description: "The capital of South Tyrol in northern Italy, home of the museum that keeps the Iceman."
+  source: "OpenStreetMap."
+- id: south-tyrol-museum-of-archaeology
+  name: South Tyrol Museum of Archaeology
+  altNames: ["Südtiroler Archäologiemuseum", "Museo Archeologico dell'Alto Adige", "Ötzi Museum"]
+  kind: building
+  lane: prehistory
+  location: { lon: 11.3496, lat: 46.4998, confidence: high }
+  zoom: 34
+  entry: prehistory-otzi
+  description: "The museum in Bolzano where the Iceman has been kept in a cold cell and shown to visitors since 1998, together with his clothing and equipment."
+  source: "OpenStreetMap (Via Museo 43, Bolzano)."
+
+# ---------- Wheels, wagons and the steppe ----------
+- id: flintbek
+  name: Flintbek
+  kind: site
+  lane: prehistory
+  location: { lon: 10.063, lat: 54.243, confidence: medium }
+  zoom: 28
+  description: "A village near Kiel in northern Germany with a group of Neolithic long barrows; under barrow LA 3 lie wheel ruts of about 3400 BC, among the oldest traces of wheeled vehicles."
+  source: "OpenStreetMap point for Flintbek; the barrow group lies in the surrounding fields (Mischka, Antiquity 2011)."
+- id: bronocice
+  name: Bronocice
+  kind: site
+  lane: prehistory
+  location: { lon: 20.362, lat: 50.340, confidence: medium }
+  zoom: 28
+  description: "A village about 50 km north-east of Kraków, Poland, beside a large Neolithic settlement where a pot of about 3400 BC incised with wagons, one of the oldest pictures of a wheeled vehicle, was found."
+  source: "OpenStreetMap point for the village of Bronocice; the site lies beside it."
+- id: ljubljana-marshes
+  name: Ljubljana Marshes
+  altNames: ["Ljubljansko barje"]
+  kind: region
+  lane: prehistory
+  location: { lon: 14.43, lat: 45.98, confidence: medium }
+  zoom: 24
+  description: "A wetland south of Ljubljana, Slovenia, with prehistoric pile-dwelling settlements; at Stare gmajne one of them preserved a wooden wheel and axle of about 3350–3100 BC."
+  source: "Approximate centre of the Ljubljansko barje (OpenStreetMap)."
+- id: maykop
+  name: Maykop
+  altNames: ["Maikop", "Oshad kurgan"]
+  kind: site
+  lane: prehistory
+  location: { lon: 40.104, lat: 44.606, confidence: medium }
+  zoom: 26
+  description: "A town in the north-western Caucasus, where a great burial mound excavated in 1897 gave its name to the Maykop culture of the fourth millennium BC."
+  source: "OpenStreetMap point for the town of Maykop; the kurgan lay within the modern town."
+- id: botai
+  name: Botai
+  kind: site
+  lane: prehistory
+  location: { lon: 67.647, lat: 53.304, confidence: medium }
+  zoom: 28
+  description: "A settlement of pit-houses in northern Kazakhstan, about 3700–3100 BC, whose bones are almost all of horses; the earliest claimed evidence for horse herding and milking."
+  source: "OpenStreetMap point for the village of Botai (Aiyrtau district, North Kazakhstan); the site lies by the village."
+- id: pontic-caspian-steppe
+  name: Pontic–Caspian steppe
+  kind: region
+  lane: prehistory
+  location: { lon: 42.0, lat: 47.5, confidence: low }
+  zoom: 12
+  description: "The grassland stretching from the lower Danube across Ukraine and southern Russia to the Ural River, north of the Black and Caspian seas; the home of the Yamnaya herders."
+  source: "Approximate centre of the region."

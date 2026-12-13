@@ -1,0 +1,192 @@
+# Places for prehistory part 2, writer group b: the Last Glacial Maximum, the peopling of the
+# Americas, the megafaunal extinctions and the end of the Ice Age. Coordinates from Wikidata (P625)
+# or OpenStreetMap unless the source line says otherwise; regions and lakes get a representative
+# point. Sites whose exact position is not published are marked confidence: low.
+
+# ---------- regions and lakes ----------
+- id: beringia
+  name: Beringia
+  altNames: [Bering land bridge]
+  kind: region
+  lane: prehistory
+  location: { lon: -170.0, lat: 64.0, confidence: low }
+  zoom: 3
+  description: "The land between north-east Siberia and Alaska, including the floor of today's Bering and Chukchi Seas, which was dry when the sea stood low in the Ice Age. The ancestors of Native Americans lived in or near it during the Last Glacial Maximum."
+  source: "Representative point in the Bering Strait region; extent after Lambeck et al. 2014 sea levels."
+- id: ice-free-corridor
+  name: Ice-free corridor
+  kind: region
+  lane: prehistory
+  location: { lon: -118.0, lat: 56.0, confidence: low }
+  zoom: 4
+  description: "The gap that opened between the Cordilleran and Laurentide ice sheets along the eastern foot of the Rocky Mountains as they melted, fully open by about 13,800 years ago; its narrowest, last-opened part lay in the Peace River region of northern Alberta and British Columbia."
+  source: "Representative point in the Peace River region; opening after Clark et al. 2022 (PNAS) and Pedersen et al. 2016 (Nature)."
+- id: lake-agassiz
+  name: Lake Agassiz
+  kind: lake
+  lane: prehistory
+  location: { lon: -97.5, lat: 50.5, confidence: low }
+  zoom: 4
+  description: "A vast lake of meltwater that formed in front of the retreating Laurentide ice sheet in central North America at the end of the Ice Age; changes in its outlets may have triggered the Younger Dryas, and its final drainage into Hudson Bay about 8,200 years ago caused a short cold event."
+  source: "Representative point in southern Manitoba, in the basin of the lake (today's Lake Winnipeg and Red River valley)."
+- id: ngrip
+  name: NorthGRIP
+  altNames: [NGRIP, North Greenland Ice Core Project]
+  kind: site
+  lane: prehistory
+  location: { lon: -42.32, lat: 75.10, confidence: high }
+  description: "Ice-core drilling site in central north Greenland (1996–2004). A section of its core at 1,492.45 m depth is the global reference point (GSSP) for the start of the Holocene, 11,700 years before AD 2000."
+  source: "Wikidata Q133697724 and Q55602572 (GSSP coordinates, P625); Walker et al. 2009 (Journal of Quaternary Science)."
+- id: wrangel-island
+  name: Wrangel Island
+  kind: island
+  lane: prehistory
+  location: { lon: -179.4, lat: 71.23, confidence: high }
+  zoom: 6
+  description: "An Arctic island between the East Siberian and Chukchi Seas, cut off from the mainland by the rising sea at the end of the Ice Age. The last woolly mammoths lived there until about 4,000 years ago."
+  source: "Wikidata Q106594 (P625)."
+- id: lynchs-crater
+  name: Lynch's Crater
+  kind: site
+  lane: prehistory
+  location: { lon: 145.70, lat: -17.367, confidence: medium }
+  description: "A volcanic crater swamp on the Atherton Tableland of north-eastern Queensland whose sediments record more than 100,000 years of vegetation, fire and, through dung-fungus spores, the decline of the megafauna about 41,000 years ago."
+  source: "Wikidata Q14935478 (P625)."
+
+# ---------- the Last Glacial Maximum ----------
+- id: cosquer-cave
+  name: Cosquer Cave
+  altNames: [Grotte Cosquer]
+  kind: site
+  lane: prehistory
+  location: { lon: 5.4492, lat: 43.2028, confidence: high }
+  description: "A painted cave in the Calanques near Marseille whose entrance now lies 37 metres below the sea; its hand stencils and animals, among them seals and great auks, were made between about 33,000 and 20,000 years ago. Its entrance was found by the diver Henri Cosquer in 1985 and the paintings were made public in 1991."
+  source: "Wikidata Q747992 (P625), Cape Morgiou."
+- id: parpallo-cave
+  name: Parpalló
+  altNames: [Cova del Parpalló]
+  kind: site
+  lane: prehistory
+  location: { lon: -0.2717, lat: 39.0042, confidence: medium }
+  description: "A cave in the hills near Gandia, Valencia, excavated in 1929–1931, which yielded more than 5,000 stone plaquettes engraved or painted with animals, mostly from the Solutrean and Magdalenian."
+  source: "Wikidata Q8464929 (P625)."
+- id: mal-ta
+  name: Mal'ta
+  kind: site
+  lane: prehistory
+  location: { lon: 103.5422, lat: 52.8278, confidence: medium }
+  description: "An Upper Palaeolithic site on the Belaya River west of Lake Baikal, Siberia, known for ivory figurines and the burial of a boy about 24,000 years ago whose genome links Ice Age Siberians to Native Americans and western Eurasians."
+  source: "Wikidata Q35464055 (P625)."
+- id: xianrendong-cave
+  name: Xianrendong
+  altNames: [Xianren Cave]
+  kind: site
+  lane: prehistory
+  location: { lon: 117.1732, lat: 28.7361, confidence: medium }
+  description: "A limestone cave in Wannian county, Jiangxi, southern China, with pottery sherds dated to about 20,000–19,000 years ago, the oldest known pottery."
+  source: "Wikidata Q2812194 (P625)."
+
+# ---------- the peopling of the Americas ----------
+- id: white-sands
+  name: White Sands
+  altNames: [White Sands National Park, Lake Otero]
+  kind: site
+  lane: prehistory
+  location: { lon: -106.33, lat: 32.78, confidence: low }
+  description: "A national park in the Tularosa Basin of New Mexico whose dried lake beds (Ice Age Lake Otero) preserve human footprints dated to about 23,000–21,000 years ago, beside tracks of mammoths and giant ground sloths."
+  source: "OpenStreetMap (White Sands National Park); the footprint locality is not published to the metre, so the park's position is used."
+- id: bluefish-caves
+  name: Bluefish Caves
+  kind: site
+  lane: prehistory
+  location: { lon: -140.58, lat: 67.15, confidence: medium }
+  description: "Three small caves above the Bluefish River in the northern Yukon, Canada, whose cut-marked animal bones have been claimed as evidence of people in eastern Beringia about 24,000 years ago, a contested interpretation."
+  source: "Wikidata Q885987 gives 64.1353° N, 140.5186° W, which is in the wrong part of the Yukon; corrected to 67°09′ N, 140°35′ W (English Wikipedia, consistent with the Bluefish River on OpenStreetMap), south-west of Old Crow."
+- id: upward-sun-river
+  name: Upward Sun River
+  altNames: [Xaasaa Na', Little Delta Dune]
+  kind: site
+  lane: prehistory
+  location: { lon: -146.72, lat: 64.27, confidence: low }
+  description: "A site on a dune above the Tanana River in central Alaska, known in the Middle Tanana language as Xaasaa Na', where a cremated child and two infant girls were buried about 11,500 years ago."
+  source: "Approximate: near the mouth of the Little Delta River on the Tanana (OpenStreetMap), consistent with the site number 49XBD-298 (Big Delta quadrangle). The coordinates on Wikipedia (64.2008° N, 149.4937° W) lie outside that quadrangle and are not used."
+- id: monte-verde
+  name: Monte Verde
+  kind: site
+  lane: prehistory
+  location: { lon: -73.2044, lat: -41.5047, confidence: medium }
+  description: "A waterlogged campsite on Chinchihuapi Creek near Puerto Montt, southern Chile, about 14,500 years old, with remains of huts, wooden tools, seaweed and medicinal plants; its acceptance in 1997 ended the Clovis-first model."
+  source: "Wikidata Q975775 (P625)."
+- id: paisley-caves
+  name: Paisley Caves
+  kind: site
+  lane: prehistory
+  location: { lon: -120.551, lat: 42.7613, confidence: medium }
+  description: "Rock shelters above an Ice Age lake basin in south-central Oregon where human coprolites with Native American DNA are dated to about 14,300 years ago."
+  source: "Wikidata Q837970 (P625)."
+- id: coopers-ferry
+  name: Cooper's Ferry
+  altNames: [Nipéhe]
+  kind: site
+  lane: prehistory
+  location: { lon: -116.396, lat: 45.906, confidence: medium }
+  description: "A site on the lower Salmon River in western Idaho, on the traditional land of the Nez Perce, with stemmed points and features dated to about 16,000 years ago."
+  source: "Wikidata Q116148277 (P625)."
+- id: page-ladson
+  name: Page-Ladson
+  kind: site
+  lane: prehistory
+  location: { lon: -83.9577, lat: 30.1702, confidence: medium }
+  description: "A drowned sinkhole in the Aucilla River, Florida, where stone tools lie with the bones of a mastodon butchered or scavenged about 14,550 years ago."
+  source: "Wikidata Q3485462 (P625)."
+- id: friedkin-site
+  name: Debra L. Friedkin site
+  altNames: [Buttermilk Creek, Friedkin site]
+  kind: site
+  lane: prehistory
+  location: { lon: -97.663, lat: 30.904, confidence: medium }
+  description: "A site on Buttermilk Creek in central Texas where about 16,000 artefacts of the 'Buttermilk Creek Complex' lie beneath a Clovis layer, dated by luminescence to about 15,500–13,200 years ago."
+  source: "OpenStreetMap (Buttermilk Creek, Bell County); the site lies on the creek a short distance from the Gault site."
+- id: gault-site
+  name: Gault site
+  kind: site
+  lane: prehistory
+  location: { lon: -97.666, lat: 30.9034, confidence: medium }
+  description: "A large site on Buttermilk Creek in central Texas, rich in Clovis tools, with a lower assemblage of projectile points dated by luminescence to 16,000–20,000 years ago."
+  source: "Wikidata Q1496228 (P625)."
+- id: blackwater-draw
+  name: Blackwater Draw
+  altNames: [Blackwater Draw Locality 1]
+  kind: site
+  lane: prehistory
+  location: { lon: -103.3244, lat: 34.2778, confidence: high }
+  description: "An Ice Age spring and pond near Clovis and Portales, New Mexico, where finds of fluted points with mammoth bones in the 1930s gave the Clovis culture its name."
+  source: "Wikidata Q47145451 (P625)."
+- id: folsom-site
+  name: Folsom site
+  kind: site
+  lane: prehistory
+  location: { lon: -104.071, lat: 36.8817, confidence: medium }
+  description: "A bison kill site on Wild Horse Arroyo near Folsom, New Mexico, where a fluted point found between the ribs of an extinct bison in 1927 proved that people had lived in North America in the Ice Age."
+  source: "Wikidata Q5464869 (P625)."
+- id: anzick-site
+  name: Anzick site
+  kind: site
+  lane: prehistory
+  location: { lon: -110.6517, lat: 45.985, confidence: medium }
+  description: "A rock-shelter burial near Wilsall, Montana, found in 1968, where a small child was buried about 12,800 years ago with more than a hundred Clovis stone and antler tools covered in red ochre."
+  source: "Wikidata Q19864463 (P625)."
+- id: hoyo-negro
+  name: Hoyo Negro
+  kind: site
+  lane: prehistory
+  location: { lon: -87.46, lat: 20.25, confidence: low }
+  description: "A deep, flooded pit in the Sac Actun cave system of the Yucatán Peninsula, Mexico, whose floor held the skeleton of a teenage girl, Naia, about 13,000–12,000 years old, with bones of extinct animals."
+  source: "Approximate: the Sac Actun system near Tulum, Quintana Roo (OpenStreetMap); the position of the pit is not published."
+- id: arroyo-seco-2
+  name: Arroyo Seco 2
+  kind: site
+  lane: prehistory
+  location: { lon: -60.2442, lat: -38.3606, confidence: high }
+  description: "A site on the Pampas near Tres Arroyos, Buenos Aires province, Argentina, where people butchered extinct horses and giant ground sloths about 14,000 years ago; it also has a large Holocene cemetery."
+  source: "Politis et al. 2016 (PLOS ONE): 38°21'38\" S, 60°14'39\" W, just outside Tres Arroyos. Wikidata Q105749889 points to a different place in Córdoba province and is not used."

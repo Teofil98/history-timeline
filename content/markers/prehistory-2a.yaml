@@ -1,0 +1,246 @@
+# Markers for prehistory part 2, writer group a: the Upper Palaeolithic and Ice Age art.
+# Site markers are dated by the age of the finds, converted from calibrated years before AD 1950
+# ("cal BP") to BC by subtracting 1,950 and rounding. Minimum ages (uranium-series on calcite over
+# paintings) are given as single dates. Coordinates as in content/places/prehistory-2a.yaml.
+
+# ---------- the Upper Palaeolithic: people and settlements ----------
+- id: site-sungir
+  type: site
+  title: Sungir
+  lane: prehistory
+  date: { year: -32000, approx: true }
+  location: { lon: 40.5025, lat: 56.1761, confidence: medium, note: "Klyazma river at Vladimir, Russia." }
+  entry: prehistory-upper-palaeolithic
+  source: "Burials directly dated to about 34,000 cal BP (Nalawade-Chavan et al. 2014, PLoS ONE; Sikora et al. 2017, Science). Coordinates English Wikipedia."
+  tags: [archaeology, religion]
+- id: site-dolni-vestonice
+  type: site
+  title: Dolní Věstonice
+  lane: prehistory
+  start: { year: -29500, approx: true }
+  end: { year: -27000, approx: true }
+  location: { lon: 16.6445, lat: 48.8882, confidence: medium, note: "Pavlov Hills, southern Moravia; village point." }
+  entry: prehistory-upper-palaeolithic
+  source: "Gravettian (Pavlovian) camps of about 31,000–29,000 cal BP: the triple burial (sexed by Mittnik et al. 2016, PLoS ONE), the fired-clay Venus and ceramic figurines. Coordinates OpenStreetMap."
+  tags: [archaeology, art-literature, religion]
+- id: site-arene-candide
+  type: site
+  title: Arene Candide
+  lane: prehistory
+  start: { year: -25700, approx: true }
+  end: { year: -9300, approx: true }
+  location: { lon: 8.3264, lat: 44.1618, confidence: medium, note: "Ligurian coast near Finale Ligure, Italy." }
+  entry: prehistory-upper-palaeolithic
+  source: "The Gravettian burial of 'Il Principe', 27,900–27,300 cal BP (Sparacello et al. 2025, JASS), and the Final Epigravettian cemetery, 12,820–11,180 cal BP (Sparacello et al. 2018). Coordinates English Wikipedia."
+  tags: [archaeology, religion]
+- id: site-kostenki
+  type: site
+  title: Kostenki 11 mammoth-bone circle
+  lane: prehistory
+  date: { year: -23000, approx: true }
+  location: { lon: 39.0469, lat: 51.3945, confidence: medium, note: "Kostenki on the Don, Voronezh oblast; village point for the group of sites." }
+  entry: prehistory-upper-palaeolithic
+  source: "A ring of mammoth bones about 12.5 m across, about 25,000 years old (Pryor et al. 2020, Antiquity). Coordinates OpenStreetMap."
+  tags: [archaeology]
+- id: site-mezhyrich
+  type: site
+  title: Mezhyrich mammoth-bone dwellings
+  lane: prehistory
+  start: { year: -16300, approx: true }
+  end: { year: -15800, approx: true }
+  location: { lon: 31.4317, lat: 49.625, confidence: medium, note: "Village near Kaniv, Cherkasy oblast, Ukraine." }
+  entry: prehistory-upper-palaeolithic
+  source: "Mammoth Bone Structure 4 dated to 18,248–17,764 cal BP (Chu, Shydlovskyi and Maier 2025, Open Research Europe). Coordinates English Wikipedia."
+  tags: [archaeology]
+- id: site-yana-rhs
+  type: site
+  title: Yana RHS
+  lane: prehistory
+  date: { year: -30000, approx: true }
+  location: { lon: 135.4297, lat: 70.7236, confidence: medium, note: "Lower Yana river, Sakha (Yakutia), 71° N." }
+  entry: prehistory-upper-palaeolithic
+  source: "About 27,000 radiocarbon years BP, about 32,000 cal BP (Pitulko et al. 2004, Science); human genomes about 31,600 years old (Sikora et al. 2019, Nature). Coordinates English Wikipedia."
+  tags: [archaeology, migration]
+- id: site-tianyuan-cave
+  type: site
+  title: Tianyuan Cave
+  lane: prehistory
+  date: { year: -38000, approx: true }
+  location: { lon: 115.88, lat: 39.66, confidence: low, note: "Fangshan district, Beijing, about 6 km from Zhoukoudian; approximate." }
+  entry: prehistory-upper-palaeolithic
+  source: "The Tianyuan man, about 42,000–39,000 cal BP (Shang et al. 2007, PNAS); DNA in Fu et al. 2013 (PNAS)."
+  tags: [archaeology, human-evolution]
+- id: site-border-cave
+  type: site
+  title: Border Cave (Early Later Stone Age)
+  lane: prehistory
+  date: { year: -42000, approx: true }
+  location: { lon: 31.9889, lat: -27.0249, confidence: high, note: "Lebombo Mountains, South Africa–Eswatini border." }
+  entry: prehistory-upper-palaeolithic
+  source: "Organic artefacts of San type about 44,000 years old (d'Errico et al. 2012, PNAS). Coordinates English Wikipedia."
+  tags: [archaeology]
+- id: site-bonn-oberkassel
+  type: site
+  title: Bonn-Oberkassel double burial with dog
+  lane: prehistory
+  date: { year: -12100, approx: true }
+  location: { lon: 7.1667, lat: 50.7139, confidence: medium, note: "Oberkassel district of Bonn; district point." }
+  entry: prehistory-upper-palaeolithic
+  source: "A man, a woman and a young dog that had survived canine distemper, about 14,000 cal BP (Janssens et al. 2018, Journal of Archaeological Science). Coordinates English Wikipedia."
+  tags: [archaeology, agriculture]
+- id: site-kesslerloch
+  type: site
+  title: Kesslerloch
+  lane: prehistory
+  start: { year: -14000, approx: true }
+  end: { year: -12000, approx: true }
+  location: { lon: 8.6933, lat: 47.7452, confidence: high, note: "Thayngen, canton of Schaffhausen, Switzerland." }
+  entry: prehistory-upper-palaeolithic
+  source: "Magdalenian cave; the oldest dog genome, about 14,200 years old (Bergström et al. 2026, Nature). Coordinates OpenStreetMap."
+  tags: [archaeology, agriculture]
+
+# ---------- Ice Age art ----------
+- id: site-liang-metanduno
+  type: site
+  title: Liang Metanduno (Muna Island)
+  lane: prehistory
+  date: { year: -65800, approx: true }
+  location: { lon: 122.67, lat: -4.88, confidence: low, note: "Approximate: the Liangkobori rock-art area near Raha, Muna Island." }
+  entry: prehistory-ice-age-art
+  source: "A hand stencil with a minimum age of about 67,800 years by laser-ablation U-series on overlying calcite (Oktaviana et al. 2026, Nature)."
+  tags: [archaeology, art-literature]
+- id: site-leang-tedongnge
+  type: site
+  title: Leang Tedongnge
+  lane: prehistory
+  date: { year: -43500, approx: true }
+  location: { lon: 119.70, lat: -4.80, confidence: low, note: "Maros-Pangkep karst, South Sulawesi; approximate." }
+  entry: prehistory-ice-age-art
+  source: "A painted Sulawesi warty pig with a minimum age of 45,500 years by U-series (Brumm et al. 2021, Science Advances)."
+  tags: [archaeology, art-literature]
+- id: site-lubang-jeriji-saleh
+  type: site
+  title: Lubang Jeriji Saléh
+  lane: prehistory
+  date: { year: -38000, approx: true }
+  location: { lon: 117.3291, lat: 1.2415, confidence: low, note: "Sangkulirang-Mangkalihat karst, East Kalimantan; approximate." }
+  entry: prehistory-ice-age-art
+  source: "A painted animal with a minimum age of 40,000 years by U-series (Aubert et al. 2018, Nature). Coordinates English Wikipedia."
+  tags: [archaeology, art-literature]
+- id: site-el-castillo
+  type: site
+  title: El Castillo
+  lane: prehistory
+  start: { year: -38850, approx: true }
+  end: { year: -12000, approx: true }
+  location: { lon: -3.9653, lat: 43.2922, confidence: high, note: "Puente Viesgo, Cantabria, Spain." }
+  entry: prehistory-ice-age-art
+  source: "A red disc with a minimum U-series age of 40,800 years (Pike et al. 2012, Science); art continued into the Magdalenian. Coordinates English Wikipedia."
+  tags: [archaeology, art-literature]
+- id: site-geissenklosterle
+  type: site
+  title: Geißenklösterle
+  lane: prehistory
+  start: { year: -41000, approx: true }
+  end: { year: -36000, approx: true }
+  location: { lon: 9.7722, lat: 48.3983, confidence: high, note: "Ach valley near Blaubeuren, Swabian Jura." }
+  entry: prehistory-ice-age-art
+  source: "Early Aurignacian layers with ivory figurines and bone and ivory flutes (Higham et al. 2012, Journal of Human Evolution). Coordinates Wikidata Q1282892."
+  tags: [archaeology, art-literature]
+- id: site-hohle-fels
+  type: site
+  title: Hohle Fels
+  lane: prehistory
+  start: { year: -40000, approx: true }
+  end: { year: -36000, approx: true }
+  location: { lon: 9.7540, lat: 48.3792, confidence: high, note: "Ach valley near Schelklingen, Swabian Jura." }
+  entry: prehistory-ice-age-art
+  source: "The Venus of Hohle Fels and a vulture-bone flute from the basal Aurignacian, at least 35,000 cal BP and probably about 40,000 (Conard 2009; Conard, Malina and Münzel 2009, Nature). Coordinates OpenStreetMap."
+  tags: [archaeology, art-literature]
+- id: site-hohlenstein-stadel
+  type: site
+  title: Hohlenstein-Stadel (Lion Man)
+  lane: prehistory
+  date: { year: -38000, approx: true }
+  location: { lon: 10.1724, lat: 48.5493, confidence: high, note: "Lone valley, Swabian Jura." }
+  entry: prehistory-ice-age-art
+  source: "The Löwenmensch ivory figure, about 40,000 years old (Museum Ulm). Coordinates Wikidata Q1498134."
+  tags: [archaeology, art-literature, religion]
+- id: site-chauvet-cave
+  type: site
+  title: Chauvet Cave
+  lane: prehistory
+  start: { year: -35000, approx: true }
+  end: { year: -26000, approx: true }
+  location: { lon: 4.4157, lat: 44.3881, confidence: high, note: "Above the Ardèche gorge near the Pont d'Arc." }
+  entry: prehistory-chauvet-cave
+  source: "Two phases of human visits, about 37,000–33,500 and 31,000–28,000 cal BP (Quiles et al. 2016, PNAS). Coordinates OpenStreetMap."
+  tags: [archaeology, art-literature]
+- id: site-willendorf
+  type: site
+  title: Willendorf (the Venus)
+  lane: prehistory
+  date: { year: -28000, approx: true }
+  location: { lon: 15.4049, lat: 48.3228, confidence: medium, note: "Wachau, Danube valley, Lower Austria; village point." }
+  entry: prehistory-ice-age-art
+  source: "The Venus of Willendorf, about 30,000 years old (Weber et al. 2022, Scientific Reports). Coordinates OpenStreetMap."
+  tags: [archaeology, art-literature]
+- id: site-apollo-11-cave
+  type: site
+  title: Apollo 11 Cave
+  lane: prehistory
+  date: { year: -28000, approx: true }
+  location: { lon: 17.10, lat: -27.75, confidence: medium, note: "Huns Mountains, southern Namibia." }
+  entry: prehistory-ice-age-art
+  source: "Painted stone slabs from layers about 30,000 years old (Wendt 1976, South African Archaeological Bulletin; chronology revised by Vogelsang et al. 2010). Coordinates English Wikipedia."
+  tags: [archaeology, art-literature]
+- id: site-coa-valley
+  type: site
+  title: Côa Valley rock art
+  lane: prehistory
+  start: { year: -28000, approx: true }
+  end: { year: -10000, approx: true }
+  location: { lon: -7.10, lat: 41.04, confidence: medium, note: "Lower Côa valley, northern Portugal; representative point." }
+  entry: prehistory-ice-age-art
+  source: "Open-air engravings mostly about 30,000–12,000 years old, dated by style and by luminescence on covering sediments (Côa Parque; Aubry et al.). Coordinates OpenStreetMap."
+  tags: [archaeology, art-literature]
+- id: site-lascaux
+  type: site
+  title: Lascaux
+  lane: prehistory
+  start: { year: -19850, approx: true }
+  end: { year: -19050, approx: true }
+  location: { lon: 1.1710, lat: 45.0538, confidence: high, note: "Montignac, Vézère valley, Dordogne." }
+  entry: prehistory-lascaux
+  source: "Reindeer bones from the decorated galleries dated to 21,800–21,000 cal BP (Ducasse and Langlais 2019, Paléo). Coordinates OpenStreetMap."
+  tags: [archaeology, art-literature]
+- id: site-altamira
+  type: site
+  title: Altamira
+  lane: prehistory
+  start: { year: -34000, approx: true }
+  end: { year: -14500, approx: true }
+  location: { lon: -4.1197, lat: 43.3768, confidence: high, note: "Santillana del Mar, Cantabria, Spain." }
+  entry: prehistory-ice-age-art
+  source: "Marks with minimum U-series ages of about 36,000 years (Pike et al. 2012, Science); the polychrome bison radiocarbon-dated to the Magdalenian. Coordinates OpenStreetMap."
+  tags: [archaeology, art-literature]
+- id: site-font-de-gaume
+  type: site
+  title: Font-de-Gaume
+  lane: prehistory
+  start: { year: -14000, approx: true }
+  end: { year: -11200, approx: true }
+  location: { lon: 1.0289, lat: 44.9351, confidence: high, note: "Les Eyzies, Vézère valley, Dordogne." }
+  entry: prehistory-ice-age-art
+  source: "Charcoal figures radiocarbon-dated to about 16,000–13,200 cal BP (Reiche et al. 2026, PNAS). Coordinates OpenStreetMap."
+  tags: [archaeology, art-literature]
+- id: site-kimberley-rock-art
+  type: site
+  title: Kimberley rock paintings
+  lane: prehistory
+  start: { year: -15500, approx: true }
+  end: { year: -9900, approx: true }
+  location: { lon: 125.5, lat: -16.5, confidence: low, note: "Northern Kimberley, Western Australia; representative point for many sites." }
+  entry: prehistory-ice-age-art
+  source: "A kangaroo painting about 17,300 years old and Gwion figures about 12,000 years old, dated by radiocarbon on mud-wasp nests (Finch et al. 2020, Science Advances; 2021, Nature Human Behaviour)."
+  tags: [archaeology, art-literature]

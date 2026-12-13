@@ -1,0 +1,44 @@
+description: "Tier D records for individuals known from remains in prehistory part 2, writer group b: the Last Glacial Maximum and the peopling of the Americas. Names given by descendant communities are used where they exist. No images, out of respect for these ancestors and their descendants."
+records:
+- id: prehistory-p-usr1
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "Xach'itee'aanenh t'eede gaay"
+  altNames: ["USR1", "Upward Sun River infant 1", "Sunrise child-girl"]
+  died: { year: -9550, approx: true, display: "c. 9550 BC" }
+  gender: female
+  roles: [known-from-remains]
+  places: { died: "Upward Sun River (Xaasaa Na'), Tanana River, Alaska" }
+  silhouette: { culture: prehistoric }
+  summary: "An infant girl of about six to twelve weeks buried with another infant about 11,500 years ago at Upward Sun River in central Alaska, covered in red ochre with decorated antler rods and dart points; the local Native community named her 'sunrise child-girl'. Her genome (Moreno-Mayar et al. 2018) revealed the Ancient Beringians, a population that split from other Native American ancestors about 22,000–18,000 years ago."
+  completeness: full
+  confidence: high
+- id: prehistory-p-usr2
+  lane: prehistory
+  tier: D
+  importance: 1
+  name: "Yełkaanenh t'eede gaay"
+  altNames: ["USR2", "Upward Sun River infant 2", "Dawn twilight child-girl"]
+  died: { year: -9550, approx: true, display: "c. 9550 BC" }
+  gender: female
+  roles: [known-from-remains]
+  places: { died: "Upward Sun River (Xaasaa Na'), Tanana River, Alaska" }
+  silhouette: { culture: prehistoric }
+  summary: "A girl who died before or at birth, at about 30 weeks of gestation, buried with USR1 about 11,500 years ago at Upward Sun River, Alaska; the local Native community named her 'dawn twilight child-girl'. Her DNA shows she was a close relative of USR1 but with a different mitochondrial lineage."
+  completeness: full
+  confidence: high
+- id: prehistory-p-mal-ta-boy
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "The Mal'ta boy"
+  altNames: ["MA-1", "Mal'ta 1"]
+  died: { year: -22000, approx: true, display: "c. 22,000 BC" }
+  gender: male
+  roles: [known-from-remains]
+  places: { died: "Mal'ta, near Lake Baikal, Siberia" }
+  silhouette: { culture: prehistoric }
+  summary: "A boy of about three or four years buried at Mal'ta near Lake Baikal about 24,000 years ago with ivory ornaments. His genome (Raghavan et al. 2014) defined the 'Ancient North Eurasians', related to later western Eurasians and to Native Americans, who owe perhaps 14–38% of their ancestry to this population."
+  completeness: full
+  confidence: high

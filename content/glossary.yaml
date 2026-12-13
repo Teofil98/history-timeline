@@ -634,3 +634,293 @@
   term: insular dwarfism
   language: english
   definition: "The evolution of smaller body size in large animals isolated on islands, as in the dwarf elephants (Stegodon) of Flores."
+
+# ---------- Prehistory part 2: the Upper Palaeolithic to writing (2026-12-13) ----------
+- id: cal-bc
+  term: cal BC / cal BP
+  language: english
+  definition: "Calibrated radiocarbon dates: raw radiocarbon ages corrected against tree rings, cave formations and other records to give calendar years. \"BP\" means before AD 1950, so 12,000 cal BP is about 10,050 BC."
+- id: aurignacian
+  term: Aurignacian
+  language: english
+  definition: "The first widespread Upper Palaeolithic culture of Europe, about 43,000–33,000 years ago: blades, bone and antler points, beads, and the earliest figurative art, such as the Swabian ivory figurines and the paintings of Chauvet."
+- id: gravettian
+  term: Gravettian
+  language: english
+  definition: "The Upper Palaeolithic culture that spread across Europe from about 33,000 to 24,000 years ago, known for 'Venus' figurines, mammoth-bone dwellings and rich burials."
+- id: solutrean
+  term: Solutrean
+  language: english
+  definition: "A culture of France and Iberia during the coldest part of the last Ice Age, roughly 25,000–20,000 years ago (in south-western France it gave way to the Badegoulian about 23,000 years ago), known for thin, leaf-shaped points made by fine pressure flaking."
+- id: magdalenian
+  term: Magdalenian
+  language: english
+  definition: "The last major Upper Palaeolithic culture of western Europe, roughly 21,000–14,000 years ago: reindeer hunting, bone harpoons, much engraved and carved portable art, and many of the painted caves, such as Font-de-Gaume and Altamira's polychromes. Lascaux, now dated to about 21,500–21,000 years ago, falls at the transition from the Badegoulian to the Magdalenian."
+- id: refugium
+  term: refugium
+  language: english
+  definition: "An area where plants, animals or people survived a harsh period, such as southern Europe and parts of Siberia during the Last Glacial Maximum, and from which they later spread again."
+- id: beringia
+  term: Beringia
+  language: english
+  definition: "The land between north-east Siberia and Alaska, including the dry floor of today's Bering Sea, which joined Asia and America when the sea stood low during the Ice Age."
+- id: bolling-allerod
+  term: Bølling–Allerød
+  language: english
+  definition: "The warm phase at the end of the last Ice Age, about 14,700–12,900 years ago (c. 12,750–10,950 BC), when the ice sheets retreated fast and sea level rose."
+- id: younger-dryas
+  term: Younger Dryas
+  language: english
+  definition: "A sudden return to near-glacial cold in the Northern Hemisphere, about 12,900–11,700 years ago (c. 10,950–9700 BC), between the Bølling–Allerød warm phase and the Holocene."
+- id: clovis
+  term: Clovis
+  language: english
+  definition: "A North American culture of about 13,000–12,700 years ago, named after Clovis, New Mexico, and known for large fluted spear points. It was long thought to be the first in the Americas; older sites have since shown that it was not."
+- id: microlith
+  term: microlith
+  language: english
+  definition: "A very small stone blade or segment of a blade, often geometric, set in rows into arrows, spears or knives. Microliths are typical of the late Upper Palaeolithic, the Epipalaeolithic and the Mesolithic."
+- id: epipalaeolithic
+  term: Epipalaeolithic
+  language: english
+  definition: "The last hunter-gatherer phase in the Near East and some other regions, roughly 23,000 to 11,700 years ago, between the Upper Palaeolithic and the Neolithic. The Natufian is its final culture in the Levant."
+- id: domestication
+  term: domestication
+  language: english
+  definition: "The long process by which plants and animals came to depend on people and changed genetically under human care: cereals whose ears no longer shatter, larger seeds, smaller and tamer animals."
+- id: pre-pottery-neolithic
+  term: Pre-Pottery Neolithic (PPNA, PPNB)
+  language: english
+  definition: "The first farming phases of the Levant and upper Mesopotamia, before pottery: PPNA, about 9700–8500 BC (early cultivation, round houses, the tower of Jericho), and PPNB, about 8500–6500 BC (domestic crops and animals, rectangular houses, large villages)."
+- id: tell
+  term: tell
+  language: english
+  definition: "A mound built up from the debris of many generations of mud-brick settlement on the same spot, common in the Near East and south-east Europe."
+- id: pastoralism
+  term: pastoralism
+  language: english
+  definition: "A way of life based mainly on herding animals (sheep, goats, cattle, later horses and camels), often moving with the herds between seasonal pastures."
+- id: secondary-products
+  term: secondary products
+  language: english
+  definition: "Uses of animals beyond meat and hides: milk, wool, traction for ploughs and carts, riding. Andrew Sherratt argued in 1981 that they spread together in the fourth millennium BC; residues in pottery show that milk was used much earlier."
+- id: linear-pottery
+  term: Linear Pottery culture (LBK)
+  language: english
+  definition: "The first farmers of central Europe, about 5500–4900 BC, named after the incised bands on their pottery (Linearbandkeramik). They lived in large timber longhouses along the loess river valleys."
+- id: megalith
+  term: megalith
+  language: english
+  definition: "A large stone used in a monument: standing alone or in rows (menhirs), in a chamber of upright stones under a capstone (dolmens), in passage tombs or in stone circles."
+- id: passage-tomb
+  term: passage tomb
+  language: english
+  definition: "A megalithic burial chamber reached by a long, narrow stone passage and covered by a mound, such as Newgrange in Ireland or Maeshowe in Orkney."
+- id: chalcolithic
+  term: Chalcolithic (Copper Age)
+  language: english
+  definition: "The period when copper was used and smelted alongside stone tools, before bronze. In the Near East and south-east Europe it runs roughly from 5000 to 3300 BC; elsewhere later, in central and western Europe until about 2200 BC."
+- id: smelting
+  term: smelting
+  language: english
+  definition: "Extracting metal from ore by heating it with charcoal, which removes the oxygen (sulphide ores must first be roasted). To obtain molten copper and separate it from the slag needs about 1,100–1,200 °C, reached in furnaces or crucibles with blowpipes or bellows."
+- id: kurgan
+  term: kurgan
+  language: english
+  definition: "A burial mound of the Eurasian steppe, raised over one or more graves; the Yamnaya and many later steppe peoples buried their dead under kurgans."
+- id: yamnaya
+  term: Yamnaya culture
+  language: english
+  definition: "Herders of the Pontic–Caspian steppe, about 3300–2600 BC, who used wagons and buried their dead under kurgans. Ancient DNA shows that their ancestry spread widely into Europe and Central Asia after 3000 BC."
+- id: proto-cuneiform
+  term: proto-cuneiform
+  language: english
+  definition: "The earliest stage of Mesopotamian writing, on clay tablets from Uruk and other cities from about 3350 to 3000 BC, used mainly for accounts of grain, animals, textiles and workers."
+- id: cuneiform
+  term: cuneiform
+  language: english
+  definition: "The wedge-shaped script of Mesopotamia, pressed into clay with a cut reed. It grew out of proto-cuneiform and was used for some 3,000 years, for Sumerian, Akkadian and many other languages."
+- id: bulla
+  term: bulla (clay envelope)
+  language: english
+  definition: "A hollow clay ball containing small clay tokens and sealed on the outside, used in Mesopotamia and Iran in the fourth millennium BC to record goods; one of the precursors of writing."
+- id: cylinder-seal
+  term: cylinder seal
+  language: english
+  definition: "A small stone cylinder carved with a design that was rolled across wet clay to mark ownership or authority. It appeared in Mesopotamia in the Uruk period, shortly before writing."
+- id: loess
+  term: loess
+  language: english
+  definition: "Wind-blown silt laid down in thick blankets during cold, dry glacial times. It makes fertile soils, which later drew the first farmers of central Europe and northern China."
+- id: permafrost
+  term: permafrost
+  language: english
+  definition: "Ground that stays frozen all year round, at least below its surface layer."
+- id: microblade
+  term: microblade
+  language: english
+  definition: "A tiny, standardised blade pressed off a wedge-shaped core and set in rows into bone or antler points; typical of north-east Asia and the early Americas."
+- id: laurel-leaf-point
+  term: laurel-leaf point
+  language: english
+  definition: "A thin, leaf-shaped spear point worked on both faces, the hallmark of the Solutrean culture."
+- id: deglaciation
+  term: deglaciation
+  language: english
+  definition: "The melting back of the ice sheets at the end of a glacial period; for the last Ice Age, from about 19,000 to 7,000 years ago."
+- id: heinrich-event
+  term: Heinrich event
+  language: english
+  definition: "A mass discharge of icebergs from the North American ice sheet into the North Atlantic, found as layers of ice-rafted debris on the sea floor. The cold phases around them are called Heinrich Stadials."
+- id: amoc
+  term: Atlantic overturning circulation (AMOC)
+  language: english
+  definition: "The system of ocean currents that carries warm surface water north in the Atlantic and sinks it near Greenland. When it weakens, the lands around the North Atlantic cool sharply."
+- id: megafauna
+  term: megafauna
+  language: english
+  definition: "Large animals, usually defined as land animals over 44 kg, such as mammoths, giant ground sloths and Australia's diprotodons."
+- id: sporormiella
+  term: Sporormiella
+  language: english
+  definition: "A fungus that grows on the dung of large herbivores. Counts of its spores in lake sediments show how common large animals were and when they declined."
+- id: b2k
+  term: b2k
+  language: english
+  definition: "Years before AD 2000, the convention used in Greenland ice-core dating; the start of the Holocene is 11,700 b2k."
+- id: sedentism
+  term: sedentism
+  language: english
+  definition: "Living in one place for most or all of the year instead of moving camp with the seasons. In the Levant it came before farming, with the Natufians."
+- id: founder-crops
+  term: founder crops
+  language: english
+  definition: "The eight plants domesticated first in the Fertile Crescent: emmer and einkorn wheat, barley, lentil, pea, chickpea, bitter vetch and flax (the botanist Daniel Zohary's term)."
+- id: protracted-model
+  term: protracted model
+  language: english
+  definition: "The view that domestication in south-west Asia took thousands of years of cultivating and herding wild forms in many places, rather than happening quickly in one place."
+- id: neolithic-demographic-transition
+  term: Neolithic demographic transition
+  language: english
+  definition: "The rise in birth rates after farming was adopted, seen in a higher share of children in cemeteries (Jean-Pierre Bocquet-Appel's term)."
+- id: bucranium
+  term: bucranium (plural bucrania)
+  language: latin
+  definition: "A bull's skull or horns set into a wall or bench as decoration or for ritual, as at Çatalhöyük."
+- id: demic-diffusion
+  term: demic diffusion
+  language: english
+  definition: "The spread of a way of life, such as farming, through the movement of the people who practise it, as opposed to its adoption by neighbours (cultural diffusion)."
+- id: domestication-syndrome
+  term: domestication syndrome
+  language: english
+  definition: "The set of traits that mark domestic plants or animals off from their wild ancestors, such as ears that no longer shatter, larger seeds, or tameness and smaller size."
+- id: phytolith
+  term: phytolith
+  language: english
+  definition: "A microscopic silica body formed in plant cells. Phytoliths survive after the plant decays and can identify plants such as rice, maize or bananas."
+- id: flotation
+  term: flotation
+  language: english
+  definition: "Recovering charred seeds and plant remains by washing excavated soil in water, so that the light material floats free."
+- id: sedimentary-ancient-dna
+  term: sedimentary ancient DNA (sedaDNA)
+  language: english
+  definition: "DNA of plants and animals preserved in lake, sea-floor or cave sediments, which shows what lived in a place even when no bones survive."
+- id: western-hunter-gatherers
+  term: Western Hunter-Gatherers
+  language: english
+  definition: "The genetic population of most of Mesolithic western and central Europe, descended from people who spread there from the south-east about 14,000 years ago."
+- id: kitchen-midden
+  term: kitchen midden
+  language: english
+  definition: "A heap of discarded shells, bones and other refuse at a settlement; Danish shell middens gave the name."
+- id: cardial-ware
+  term: Impressed and Cardial Ware
+  language: english
+  definition: "The pottery of the first farmers on the Mediterranean coasts, decorated with impressions; Cardial Ware with the edge of the cockle shell (Cardium)."
+- id: dolmen
+  term: dolmen
+  language: english
+  definition: "A megalithic chamber of upright stones roofed by one or more large capstones, originally often covered by a mound."
+- id: menhir
+  term: menhir
+  language: english
+  definition: "A single large standing stone, alone or in rows, as at Carnac."
+- id: maritime-pioneer-colonisation
+  term: maritime pioneer colonisation
+  language: english
+  definition: "The spread of farmers by sea in leaps to suitable coastal places, proposed for the fast spread of farming along the western Mediterranean."
+- id: native-copper
+  term: native copper
+  language: english
+  definition: "Copper found in nature as pure metal, which can be hammered into shape cold; it was worked thousands of years before copper was smelted from ore."
+- id: annealing
+  term: annealing
+  language: english
+  definition: "Reheating hammered metal so that it becomes soft again and does not crack under further hammering."
+- id: arsenical-copper
+  term: arsenical copper
+  language: english
+  definition: "Copper containing a few per cent of arsenic, harder and easier to cast than pure copper; the main alloy of the fourth millennium BC, before tin bronze."
+- id: lost-wax-casting
+  term: lost-wax casting
+  language: english
+  definition: "Making a metal object by coating a wax model in clay, melting the wax out and pouring metal into the hollow; among its earliest known uses is the Nahal Mishmar hoard."
+- id: mega-site
+  term: mega-site
+  language: english
+  definition: "One of the giant settlements of the Trypillia culture in Ukraine, of 100 to over 300 hectares, in the late fifth and early fourth millennia BC."
+- id: cenotaph
+  term: cenotaph
+  language: english
+  definition: "A grave or monument with no body in it; several of the richest graves at Varna are cenotaphs."
+- id: numerical-tablet
+  term: numerical tablet
+  language: english
+  definition: "A clay tablet carrying only number signs and seal impressions, from about 3500–3350 BC, the stage just before proto-cuneiform."
+- id: lexical-list
+  term: lexical list
+  language: english
+  definition: "A standard list of signs or words grouped by subject (officials, animals, vessels), used to teach and standardise the script; the earliest come from Uruk."
+- id: serekh
+  term: serekh
+  language: other
+  definition: "The rectangular frame, shaped like a palace façade, in which the names of the earliest Egyptian kings were written."
+- id: proto-elamite
+  term: proto-Elamite
+  language: english
+  definition: "An undeciphered script used in Iran from about 3100 to 2900 BC, mainly for accounts; it shares number systems and the tablet format with proto-cuneiform and was probably inspired by it."
+- id: protohistory
+  term: protohistory
+  language: english
+  definition: "The time of peoples who did not write themselves but are mentioned by others who did."
+- id: proto-indo-european
+  term: Proto-Indo-European
+  language: english
+  definition: "The reconstructed common ancestor of the Indo-European languages, from Sanskrit and Persian to Greek, Latin and English, spoken some time before 3000 BC; where is debated (the steppe or Anatolia)."
+- id: parietal-art
+  term: parietal art
+  language: english
+  definition: "Art on cave walls, ceilings and rock faces, as opposed to portable art."
+- id: portable-art
+  term: portable art (mobiliary art)
+  language: english
+  definition: "Carved, engraved or modelled objects that could be carried: figurines, engraved plaques, decorated tools and ornaments."
+- id: spear-thrower
+  term: spear-thrower (atlatl)
+  language: english
+  definition: "A hooked stick or antler rod that lengthens the arm and launches a light spear or dart with much greater force; in Europe it is known from the Solutrean or Magdalenian on."
+- id: dansgaard-oeschger-event
+  term: Dansgaard–Oeschger event
+  language: english
+  definition: "One of the abrupt warmings of several degrees within decades, followed by slower cooling, recorded in Greenland ice cores during the last glaciation."
+- id: epigravettian
+  term: Epigravettian
+  language: english
+  definition: "The late Upper Palaeolithic cultures of Italy, the Balkans and eastern Europe after the Gravettian, roughly 20,000–11,000 years ago, alongside the Magdalenian of the west."
+- id: badegoulian
+  term: Badegoulian
+  language: english
+  definition: "A short-lived culture of France, about 23,000–21,000 years ago, between the Solutrean and the Magdalenian."

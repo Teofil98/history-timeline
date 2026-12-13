@@ -28,6 +28,7 @@ references:
   - { ref: green-2010-neanderthal-genome }
   - { ref: reich-2010-denisovans }
   - { ref: oktaviana-2024-sulawesi-narrative-art }
+  - { ref: oktaviana-2026-muna-hand-stencil, note: "Muna hand stencil, at least 67,800 years old" }
   - { ref: bennett-2021-white-sands }
   - { ref: clark-2009-last-glacial-maximum }
   - { ref: wu-2012-xianrendong-pottery, note: "Pottery 20,000 years ago, long before farming" }
@@ -107,7 +108,7 @@ The [[e:prehistory-upper-palaeolithic|Upper Palaeolithic]], from about 45,000 ye
 
 ## Art and belief
 
-Ochre was gathered and ground in Africa from at least 300,000 years ago, and at [[e:prehistory-blombos-cave|Blombos Cave]] engraved ochre and shell beads date to about 75,000 years ago; whether Neanderthals made art too is debated. The oldest dated figurative painting, a pig with human figures on [[l:sulawesi|Sulawesi]], is at least 51,200 years old. In Europe, carved figurines and flutes appear about 40,000 years ago, and the great painted caves of [[e:prehistory-chauvet-cave|Chauvet]] (about 36,000 years ago) and [[e:prehistory-lascaux|Lascaux]] (about 19,000) show an art of animals that lasted over 20,000 years ([[e:prehistory-ice-age-art|Ice Age art]]). Deliberate burial appears among both Neanderthals and early modern humans, at [[l:skhul-cave|Skhul]] and [[l:qafzeh-cave|Qafzeh]] about [[d:-100000|100,000 years ago]]; at [[l:lake-mungo|Lake Mungo]] in Australia [[p:prehistory-p-mungo-lady|Mungo Lady]] was cremated and [[p:prehistory-p-mungo-man|Mungo Man]] buried covered in ochre some [[d:-40000|40,000 years ago]].
+Ochre was gathered and ground in Africa from at least 300,000 years ago, and at [[e:prehistory-blombos-cave|Blombos Cave]] engraved ochre and shell beads date to about 75,000 years ago; whether Neanderthals made art too is debated. The oldest dated figurative painting, a pig with human figures on [[l:sulawesi|Sulawesi]], is at least 51,200 years old, and a hand stencil on the nearby island of [[l:muna-island|Muna]], at least 67,800 years old, is the oldest dated rock art of any kind. In Europe, carved figurines and flutes appear about 40,000 years ago, and the great painted caves of [[e:prehistory-chauvet-cave|Chauvet]] (about 36,000 years ago) and [[e:prehistory-lascaux|Lascaux]] (about 21,000) show an art of animals that lasted over 20,000 years ([[e:prehistory-ice-age-art|Ice Age art]]). Deliberate burial appears among both Neanderthals and early modern humans, at [[l:skhul-cave|Skhul]] and [[l:qafzeh-cave|Qafzeh]] about [[d:-100000|100,000 years ago]]; at [[l:lake-mungo|Lake Mungo]] in Australia [[p:prehistory-p-mungo-lady|Mungo Lady]] was cremated and [[p:prehistory-p-mungo-man|Mungo Man]] buried covered in ochre some [[d:-40000|40,000 years ago]].
 
 Belief itself leaves no direct trace, and interpretations of shamanism, fertility cults or ancestor worship remain conjecture. The monumental pillars of [[e:prehistory-gobekli-tepe|Göbekli Tepe]], carved by hunter-gatherers about [[d:-9500|9500 BC]], show ritual gathering on a large scale before farming was established. Neolithic towns such as [[e:prehistory-catalhoyuk|Çatalhöyük]] buried their dead under house floors, and from about 4800 BC the builders of [[e:prehistory-megaliths|megaliths]] raised tombs and stone circles along the Atlantic coasts of Europe.
 

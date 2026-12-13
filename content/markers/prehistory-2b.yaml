@@ -1,0 +1,267 @@
+# Markers for prehistory part 2, writer group b: the Last Glacial Maximum, the peopling of the
+# Americas, the megafaunal extinctions and the end of the Ice Age. Site markers are dated by the age
+# of the finds; radiocarbon ages are calibrated and converted to BC (cal BP minus 1,950). The two
+# route markers are schematic: they show possible routes and their order, not tracks that anyone
+# followed, and their dates are rounded to the archaeological and geological estimates in the entries.
+
+# ---------- routes into the Americas (schematic) ----------
+- id: route-americas-pacific-coast
+  type: route
+  title: "Into the Americas along the Pacific coast (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [-172.0, 64.5], date: { year: -18000, approx: true }, label: "Beringia: the isolated ancestral population (the 'Beringian standstill'), c. 23,000–15,000 BC" }
+    - { coord: [-160.0, 56.0], date: { year: -15500, approx: true }, label: "South coast of Beringia and the Alaska Peninsula" }
+    - { coord: [-134.5, 56.0], date: { year: -15000, approx: true }, label: "Outer coast of south-east Alaska, free of ice by c. 15,000 BC" }
+    - { coord: [-131.5, 52.5], date: { year: -14800, approx: true }, label: "Coast of British Columbia and Haida Gwaii" }
+    - { coord: [-124.0, 46.2], date: { year: -14600, approx: true }, label: "Mouth of the Columbia River; Cooper's Ferry upriver, c. 14,600–13,300 BC" }
+    - { coord: [-120.5, 35.0], date: { year: -14200, approx: true }, label: "California: the 'kelp highway'" }
+    - { coord: [-106.0, 23.0], date: { year: -13800, approx: true }, label: "Pacific coast of Mexico" }
+    - { coord: [-79.5, 8.8], date: { year: -13300, approx: true }, label: "Isthmus of Panama" }
+    - { coord: [-80.5, -5.0], date: { year: -13000, approx: true }, label: "Pacific coast of Peru" }
+    - { coord: [-73.2, -41.5], date: { year: -12500, approx: true }, label: "Monte Verde, southern Chile, c. 12,500 BC" }
+  entry: prehistory-peopling-of-the-americas
+  source: "Schematic. Coastal deglaciation after Lesnek et al. 2018 (Science Advances); the kelp highway after Erlandson et al. 2007; site ages after Davis et al. 2019 (Cooper's Ferry) and Dillehay et al. 2008 (Monte Verde). The Ice Age coastline lay tens of kilometres off today's. The White Sands footprints (c. 21,000–19,000 BC) imply people south of the ice before this route's dates, by a route that is unknown."
+  tags: [migration, exploration]
+- id: route-americas-ice-free-corridor
+  type: route
+  title: "The ice-free corridor, after it opened (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [-147.0, 64.5], date: { year: -12000, approx: true }, label: "Eastern Beringia (interior Alaska)" }
+    - { coord: [-135.0, 62.5], date: { year: -11900, approx: true }, label: "Yukon" }
+    - { coord: [-125.0, 59.5], date: { year: -11800, approx: true }, label: "Northern corridor: open from c. 12,500 BC; the whole corridor open by c. 11,800 BC" }
+    - { coord: [-118.0, 56.0], date: { year: -10650, approx: true }, label: "Peace River bottleneck: steppe plants, bison and mammoth by c. 10,650 BC" }
+    - { coord: [-114.0, 51.0], date: { year: -10500, approx: true }, label: "Southern end of the corridor (Alberta)" }
+    - { coord: [-110.6, 46.0], date: { year: -10400, approx: true }, label: "Northern Plains (Montana)" }
+  entry: prehistory-peopling-of-the-americas
+  source: "Schematic. Opening after Clark et al. 2022 (PNAS, cosmogenic exposure dating: fully open c. 13,800 years ago); viability after Heintzman et al. 2016 (PNAS, bison by c. 13,000 years ago) and Pedersen et al. 2016 (Nature, c. 12,600 years ago). The corridor opened too late for the first Americans; it may have carried later movements in both directions."
+  tags: [migration, exploration]
+
+# ---------- the Last Glacial Maximum ----------
+- id: site-cosquer-cave
+  type: site
+  title: Cosquer Cave
+  lane: prehistory
+  start: { year: -31000, approx: true }
+  end: { year: -18000, approx: true }
+  location: { lon: 5.4492, lat: 43.2028, confidence: high, note: "Cape Morgiou, Marseille; the entrance is 37 m below today's sea." }
+  entry: prehistory-last-glacial-maximum
+  source: "Paintings dated by radiocarbon to about 33,000–20,000 years ago (French Ministry of Culture; LSCE). Coordinates Wikidata Q747992."
+  tags: [archaeology, art-literature]
+- id: site-parpallo-cave
+  type: site
+  title: Parpalló
+  lane: prehistory
+  start: { year: -24000, approx: true }
+  end: { year: -11000, approx: true }
+  location: { lon: -0.2717, lat: 39.0042, confidence: medium, note: "Near Gandia, Valencia, Spain." }
+  entry: prehistory-last-glacial-maximum
+  source: "More than 5,000 engraved and painted plaquettes in Solutrean and Magdalenian layers (excavated by Pericot, 1929–1931). Dates approximate. Coordinates Wikidata Q8464929."
+  tags: [archaeology, art-literature]
+- id: site-mal-ta
+  type: site
+  title: "Mal'ta"
+  lane: prehistory
+  start: { year: -22500, approx: true }
+  end: { year: -21500, approx: true }
+  location: { lon: 103.5422, lat: 52.8278, confidence: medium, note: "Belaya River, Irkutsk oblast, Siberia." }
+  entry: prehistory-last-glacial-maximum
+  source: "Burial of the boy MA-1, about 24,000 years old, whose genome was published by Raghavan et al. 2014 (Nature). Coordinates Wikidata Q35464055."
+  tags: [archaeology, migration]
+- id: site-xianrendong-cave
+  type: site
+  title: Xianrendong
+  lane: prehistory
+  start: { year: -18000, approx: true }
+  end: { year: -17000, approx: true }
+  location: { lon: 117.1732, lat: 28.7361, confidence: medium, note: "Wannian county, Jiangxi, China." }
+  entry: prehistory-last-glacial-maximum
+  source: "Pottery dated to about 20,000–19,000 cal BP (Wu et al. 2012, Science). Coordinates Wikidata Q2812194."
+  tags: [archaeology, science-technology]
+
+# ---------- the peopling of the Americas ----------
+- id: site-white-sands
+  type: site
+  title: "White Sands footprints"
+  lane: prehistory
+  start: { year: -21000, approx: true }
+  end: { year: -19000, approx: true }
+  location: { lon: -106.33, lat: 32.78, confidence: low, note: "White Sands National Park, New Mexico; the footprint locality is not published exactly." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Seed dates of about 23,000–21,000 cal BP (Bennett et al. 2021, Science), supported by pollen and luminescence (Pigati et al. 2023, Science) and lake-mud dates (Holliday et al. 2025, Science Advances)."
+  tags: [archaeology, migration]
+- id: site-bluefish-caves
+  type: site
+  title: "Bluefish Caves (contested)"
+  lane: prehistory
+  start: { year: -22000, approx: true }
+  end: { year: -12000, approx: true }
+  location: { lon: -140.58, lat: 67.15, confidence: medium, note: "Northern Yukon, Canada; Wikidata's latitude corrected (see places file)." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Cut-marked bones claimed as about 24,000 cal BP (Bourgeon, Burke and Higham 2017, PLOS ONE); the human origin of the oldest marks is contested."
+  tags: [archaeology, migration]
+- id: site-coopers-ferry
+  type: site
+  title: "Cooper's Ferry"
+  lane: prehistory
+  start: { year: -14600, approx: true }
+  end: { year: -13300, approx: true }
+  location: { lon: -116.396, lat: 45.906, confidence: medium, note: "Lower Salmon River, Idaho." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Earliest occupation 16,560–15,280 cal BP (Davis et al. 2019, Science). Coordinates Wikidata Q116148277."
+  tags: [archaeology, migration]
+- id: site-paisley-caves
+  type: site
+  title: Paisley Caves
+  lane: prehistory
+  start: { year: -12350, approx: true }
+  end: { year: -10800, approx: true }
+  location: { lon: -120.551, lat: 42.7613, confidence: medium, note: "South-central Oregon." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Human coprolites dated to 12,300 radiocarbon years BP, about 14,300 cal BP (Gilbert et al. 2008, Science); Western Stemmed points as old as Clovis (Jenkins et al. 2012, Science). Coordinates Wikidata Q837970."
+  tags: [archaeology, migration]
+- id: site-page-ladson
+  type: site
+  title: Page-Ladson
+  lane: prehistory
+  start: { year: -12650, approx: true }
+  end: { year: -12550, approx: true }
+  location: { lon: -83.9577, lat: 30.1702, confidence: medium, note: "Aucilla River, Florida, under 9 m of water." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Stone tools and a butchered mastodon about 14,550 cal BP, from 71 radiocarbon ages (Halligan et al. 2016, Science Advances). Coordinates Wikidata Q3485462."
+  tags: [archaeology, migration]
+- id: site-friedkin-buttermilk-creek
+  type: site
+  title: "Debra L. Friedkin site (Buttermilk Creek)"
+  lane: prehistory
+  start: { year: -13500, approx: true }
+  end: { year: -11200, approx: true }
+  location: { lon: -97.663, lat: 30.904, confidence: medium, note: "Buttermilk Creek, Bell County, Texas." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Buttermilk Creek Complex beneath Clovis, luminescence ages about 15,500–13,200 years ago (Waters et al. 2011, Science). Coordinates OpenStreetMap."
+  tags: [archaeology, migration]
+- id: site-gault
+  type: site
+  title: Gault site
+  lane: prehistory
+  start: { year: -14000, approx: true }
+  end: { year: -10800, approx: true }
+  location: { lon: -97.666, lat: 30.9034, confidence: medium, note: "Buttermilk Creek, Bell County, Texas." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Rich Clovis occupation; a lower assemblage with luminescence ages of 16,000–20,000 years (Williams et al. 2018, Science Advances) is less widely accepted. Dates shown are approximate. Coordinates Wikidata Q1496228."
+  tags: [archaeology, migration]
+- id: site-monte-verde
+  type: site
+  title: Monte Verde
+  lane: prehistory
+  start: { year: -12600, approx: true }
+  end: { year: -12000, approx: true }
+  location: { lon: -73.2044, lat: -41.5047, confidence: medium, note: "Chinchihuapi Creek near Puerto Montt, Chile." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Monte Verde II, about 14,500 cal BP (Dillehay 1997); seaweeds dated to 14,220–13,980 cal BP (Dillehay et al. 2008, Science). Coordinates Wikidata Q975775."
+  tags: [archaeology, migration]
+- id: site-arroyo-seco-2
+  type: site
+  title: Arroyo Seco 2
+  lane: prehistory
+  start: { year: -12100, approx: true }
+  end: { year: -11100, approx: true }
+  location: { lon: -60.2442, lat: -38.3606, confidence: high, note: "Just outside Tres Arroyos, Buenos Aires province, Argentina." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Butchered extinct horse and giant ground sloth, 12,170 radiocarbon years BP, 14,147–13,814 cal BP (Politis et al. 2016, PLOS ONE). Coordinates from Politis et al. 2016 (38°21'38\" S, 60°14'39\" W)."
+  tags: [archaeology, migration]
+- id: site-anzick
+  type: site
+  title: "Anzick burial"
+  lane: prehistory
+  start: { year: -10850, approx: true }
+  end: { year: -10750, approx: true }
+  location: { lon: -110.6517, lat: 45.985, confidence: medium, note: "Near Wilsall, Montana." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Burial of a child with Clovis tools, about 12,800 cal BP (Rasmussen et al. 2014, Nature; Becerra-Valdivia et al. 2018, PNAS). The child was reburied in 2014. Coordinates Wikidata Q19864463."
+  tags: [archaeology, migration]
+- id: site-blackwater-draw
+  type: site
+  title: "Blackwater Draw (Clovis)"
+  lane: prehistory
+  start: { year: -11100, approx: true }
+  end: { year: -10800, approx: true }
+  location: { lon: -103.3244, lat: 34.2778, confidence: high, note: "Locality 1, near Portales and Clovis, New Mexico." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Type site of the Clovis culture, about 13,050–12,750 cal BP (Waters et al. 2020, Science Advances). Coordinates Wikidata Q47145451."
+  tags: [archaeology, migration]
+- id: site-folsom
+  type: site
+  title: Folsom site
+  lane: prehistory
+  start: { year: -10700, approx: true }
+  end: { year: -10300, approx: true }
+  location: { lon: -104.071, lat: 36.8817, confidence: medium, note: "Wild Horse Arroyo, north-eastern New Mexico." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Bison kill with Folsom points; dates approximate, within the Folsom period of roughly 12,800–12,000 cal BP. Coordinates Wikidata Q5464869."
+  tags: [archaeology, migration]
+- id: site-hoyo-negro
+  type: site
+  title: "Hoyo Negro (Naia)"
+  lane: prehistory
+  start: { year: -11000, approx: true }
+  end: { year: -10000, approx: true }
+  location: { lon: -87.46, lat: 20.25, confidence: low, note: "Sac Actun cave system, Quintana Roo, Mexico; approximate." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Skeleton of a teenage girl dated to about 13,000–12,000 cal BP by uranium-series on calcite and radiocarbon (Chatters et al. 2014, Science)."
+  tags: [archaeology, migration]
+- id: site-upward-sun-river
+  type: site
+  title: "Upward Sun River (Xaasaa Na')"
+  lane: prehistory
+  start: { year: -9600, approx: true }
+  end: { year: -9500, approx: true }
+  location: { lon: -146.72, lat: 64.27, confidence: low, note: "Tanana River, central Alaska; approximate." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Burials of a cremated child and two infants, about 11,500 cal BP (Potter et al. 2014, PNAS); the USR1 genome defines the Ancient Beringians (Moreno-Mayar et al. 2018, Nature)."
+  tags: [archaeology, migration]
+- id: site-kennewick
+  type: site
+  title: "The Ancient One (Kennewick)"
+  lane: prehistory
+  start: { year: -6600, approx: true }
+  end: { year: -6400, approx: true }
+  location: { lon: -119.18, lat: 46.228, confidence: medium, note: "Columbia Park, Kennewick, Washington, on the Columbia River." }
+  entry: prehistory-peopling-of-the-americas
+  source: "Remains about 8,500 years old (Rasmussen et al. 2015, Nature); reburied by the Columbia Plateau tribes in 2017. Coordinates OpenStreetMap (Columbia Park)."
+  tags: [archaeology, migration]
+
+# ---------- the megafaunal extinctions ----------
+- id: site-lynchs-crater
+  type: site
+  title: "Lynch's Crater"
+  lane: prehistory
+  start: { year: -39500, approx: true }
+  end: { year: -38500, approx: true }
+  location: { lon: 145.70, lat: -17.367, confidence: medium, note: "Atherton Tableland, Queensland." }
+  entry: prehistory-megafaunal-extinctions
+  source: "Collapse of Sporormiella dung-fungus spores about 41,000 years ago, followed by more fire and a shift to sclerophyll vegetation (Rule et al. 2012, Science). Coordinates Wikidata Q14935478."
+  tags: [climate-environment, archaeology]
+- id: site-wrangel-island
+  type: site
+  title: "Wrangel Island: the last mammoths"
+  lane: prehistory
+  start: { year: -8000, approx: true }
+  end: { year: -2050, approx: true }
+  location: { lon: -179.4, lat: 71.23, confidence: high, note: "Island in the Arctic Ocean off Chukotka." }
+  entry: prehistory-megafaunal-extinctions
+  source: "Mammoths isolated by the rising sea about 10,000 years ago and extinct about 4,000 years ago (Vartanyan et al. 1993, Nature; Dehasque et al. 2024, Cell). Coordinates Wikidata Q106594."
+  tags: [climate-environment]
+
+# ---------- the end of the Ice Age ----------
+- id: site-ngrip
+  type: site
+  title: "NorthGRIP: the start of the Holocene"
+  lane: prehistory
+  start: { year: -9750, approx: true }
+  end: { year: -9650, approx: true }
+  location: { lon: -42.32, lat: 75.10, confidence: high, note: "Central north Greenland ice sheet." }
+  entry: prehistory-end-of-the-ice-age
+  source: "Holocene GSSP in the NGRIP2 ice core, 11,700 years b2k with a maximum counting error of 99 years (Walker et al. 2009, Journal of Quaternary Science). Coordinates Wikidata Q133697724."
+  tags: [climate-environment]

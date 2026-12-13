@@ -1,0 +1,48 @@
+description: "Tier D records for individuals known from remains in the Mesolithic, the spread of farming and the megaliths (prehistory part 2, writer group d)."
+records:
+- id: prehistory-p-loschbour-man
+  image:
+    file: assets/portraits/prehistory-p-loschbour-man.webp
+    kind: photograph
+    caption: "The Loschbour skeleton on museum display (skull)"
+    source: https://commons.wikimedia.org/wiki/File:Loschbur-Mann_IMG_4779.jpg
+    author: "Ingozwank (Wikimedia Commons user)"
+    license: Public domain
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page and API metadata (license, author and description checked)"
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "Loschbour man"
+  died: { year: -6100, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "A hunter-gatherer buried about 8,000 years ago in the Loschbour rock shelter in Luxembourg, found in 1935. His genome, published by Lazaridis and colleagues in 2014, became the reference for the Western Hunter-Gatherer ancestry of Europeans, and carried variants associated with dark skin and blue eyes."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-la-brana-1
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "La Braña 1"
+  died: { year: -5000, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "A Mesolithic man buried about 7,000 years ago in the cave of La Braña-Arintero in the mountains of León, northern Spain, found in 2006 with a second man. His genome (Olalde and colleagues, 2014) showed variants associated with dark skin and blue eyes, and he could not digest milk as an adult."
+  completeness: full
+  confidence: medium
+- id: prehistory-p-newgrange-man
+  lane: prehistory
+  tier: D
+  importance: 2
+  name: "Newgrange man (NG10)"
+  died: { year: -3200, approx: true }
+  gender: male
+  roles: [known-from-remains]
+  silhouette: { culture: prehistoric }
+  summary: "An adult man whose bones lay in the central chamber of the passage tomb of Newgrange, Ireland, about 3200 BC. His genome (Cassidy and colleagues, 2020) shows that his parents were first-degree relatives, which the authors read as a sign of a hereditary elite; the interpretation is debated."
+  completeness: full
+  confidence: medium

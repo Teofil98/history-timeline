@@ -1,0 +1,510 @@
+# Site markers and schematic routes for the Mesolithic, Doggerland, the spread of farming into
+# Europe, the megaliths and the other centres of farming (prehistory part 2, writer group d).
+# Each site marker is shown for the span of the dated activity; routes are schematic.
+
+# ---------- Doggerland and the Mesolithic ----------
+- id: site-colinda-point
+  type: site
+  title: "Leman and Ower Banks: the Colinda barbed point"
+  lane: prehistory
+  start: { year: -12000, approx: true }
+  end: { year: -11300, approx: true }
+  location: { lon: 2.1, lat: 53.2, confidence: low, note: "Fished up in a lump of peat between the Leman and Ower Banks, about 40 km off Norfolk, in 1931; the exact spot is unknown." }
+  entry: prehistory-doggerland
+  source: "Direct AMS date reported as OxA-1950, 11,740 ± 150 radiocarbon years BP (Canadian Archaeological Radiocarbon Database, 'Leman and Ower Banks point'; not checked against the Oxford date list), calibrated here to roughly 12,000–11,300 BC."
+  tags: [archaeology, climate-environment]
+- id: site-brown-bank
+  type: site
+  title: "Brown Bank: Mesolithic finds from the North Sea floor"
+  lane: prehistory
+  start: { year: -9500, approx: true }
+  end: { year: -6500, approx: true }
+  location: { lon: 3.32, lat: 52.54, confidence: medium, note: "Centre of the Brown Bank sand ridge; bone and antler tools and human bones come from the sea floor of the area and from sand dredged there." }
+  entry: prehistory-doggerland
+  source: "Van der Plicht et al. 2016, Journal of Archaeological Science: Reports 10 (Mesolithic human remains from the southern North Sea); Missiaen et al. 2021, Quaternary International (Brown Bank surveys of 2018–2019)."
+  tags: [archaeology, climate-environment]
+- id: site-dogger-bank-island
+  type: site
+  title: "Dogger Bank: the last island of Doggerland"
+  lane: prehistory
+  start: { year: -7000, approx: true }
+  end: { year: -5000, approx: true }
+  location: { lon: 2.4, lat: 54.9, confidence: medium, note: "Centre of the Dogger Bank; the size and lifetime of the island depend on models of relative sea level." }
+  entry: prehistory-doggerland
+  source: "Walker et al. 2020, Antiquity 94: 1409–1425 (Dogger archipelago on the reconstruction for 7000 cal BP); Allaby et al. 2026, PNAS 123(11) (final submergence of the Southern River area possibly as late as the sixth millennium BP). The island's size and lifetime are model-dependent."
+  tags: [climate-environment]
+- id: site-storegga-slide
+  type: site
+  title: "The Storegga Slide and tsunami, c. 6200 BC"
+  lane: prehistory
+  start: { year: -6250, approx: true }
+  end: { year: -6150, approx: true }
+  location: { lon: 4.0, lat: 63.5, confidence: low, note: "Approximate headwall of the submarine landslide off Møre, western Norway." }
+  entry: prehistory-doggerland
+  source: "About 8,150 cal BP (c. 6200 BC): Walker et al. 2020, Antiquity; Weninger et al. 2008, Documenta Praehistorica 35; late-autumn timing from Rydgren and Bondevik 2015, Geology 43: 111–114."
+  tags: [climate-environment]
+- id: site-star-carr
+  type: site
+  title: "Star Carr: Early Mesolithic lakeside site"
+  lane: prehistory
+  start: { year: -9300, approx: true }
+  end: { year: -8500, approx: true }
+  location: { lon: -0.4233, lat: 54.2142, confidence: medium, note: "On the shore of the former Lake Flixton, Vale of Pickering, North Yorkshire (Wikipedia coordinates)." }
+  entry: prehistory-mesolithic
+  source: "Milner, Conneller and Taylor (eds) 2018, Star Carr vols 1–2: occupation from 9335–9275 to 8525–8440 cal BC."
+  tags: [archaeology]
+- id: site-goughs-cave-cheddar-man
+  type: site
+  title: "Gough's Cave: Cheddar Man"
+  lane: prehistory
+  start: { year: -8540, approx: true }
+  end: { year: -8000, approx: true }
+  location: { lon: -2.7656, lat: 51.2820, confidence: high, note: "Gough's Cave, Cheddar Gorge, Somerset (OpenStreetMap)." }
+  entry: prehistory-mesolithic
+  source: "Two direct radiocarbon dates, 8540–7990 and 8470–8230 cal BC (Meiklejohn 2011, cited by the Natural History Museum); genome: Brace et al. 2019, Nature Ecology & Evolution 3."
+  tags: [archaeology, human-evolution]
+- id: site-pesse-canoe
+  type: site
+  title: "Pesse: the oldest known boat"
+  lane: prehistory
+  start: { year: -8040, approx: true }
+  end: { year: -7510, approx: true }
+  location: { lon: 6.4505, lat: 52.7724, confidence: medium, note: "Village of Pesse, Drenthe; the canoe was found nearby during motorway building in 1955." }
+  entry: prehistory-mesolithic
+  source: "Radiocarbon date of the canoe, 8040–7510 BC (Drents Museum; Wikipedia 'Pesse canoe')."
+  tags: [archaeology, science-technology]
+- id: site-lepenski-vir
+  type: site
+  title: "Lepenski Vir: the Iron Gates village"
+  lane: prehistory
+  start: { year: -6200, approx: true }
+  end: { year: -5900, approx: true }
+  location: { lon: 22.0242, lat: 44.5611, confidence: medium, note: "Relocated site and museum above the original position, now flooded by the Iron Gates reservoir (Wikidata Q906669)." }
+  entry: prehistory-mesolithic
+  source: "Borić et al. 2018, Scientific Reports 8 (trapezoidal houses about 6200–5900 cal BC); earlier Mesolithic occupation not shown."
+  tags: [archaeology, building-architecture, art-literature]
+- id: site-skateholm
+  type: site
+  title: "Skateholm: Late Mesolithic cemeteries"
+  lane: prehistory
+  start: { year: -5500, approx: true }
+  end: { year: -4800, approx: true }
+  location: { lon: 13.4724, lat: 55.3794, confidence: medium, note: "Hamlet of Skateholm, Scania; the cemeteries lie close by." }
+  entry: prehistory-mesolithic
+  source: "Larsson 2016, 'Some aspects of mortuary practices at the Late Mesolithic cemeteries at Skateholm' (Mesolithic Burials, Halle): 65 graves at Skateholm I, 22 at Skateholm II; late sixth to early fifth millennium cal BC, approximate."
+  tags: [archaeology, religion]
+- id: site-vedbaek-bogebakken
+  type: site
+  title: "Vedbæk–Bøgebakken: Mesolithic cemetery"
+  lane: prehistory
+  start: { year: -5300, approx: true }
+  end: { year: -4800, approx: true }
+  location: { lon: 12.5653, lat: 55.8541, confidence: medium, note: "Town of Vedbæk, north of Copenhagen; the cemetery lies within it." }
+  entry: prehistory-mesolithic
+  source: "National Museum of Denmark; Wikipedia 'Vedbæk' (22 burials found in 1975, Ertebølle culture); the date is approximate."
+  tags: [archaeology, religion]
+- id: site-ertebolle
+  type: site
+  title: "Ertebølle: the shell midden"
+  lane: prehistory
+  start: { year: -5400, approx: true }
+  end: { year: -3950, approx: true }
+  location: { lon: 9.1846, lat: 56.8142, confidence: medium, note: "Hamlet of Ertebølle on the Limfjord; the midden is at the shore." }
+  entry: prehistory-mesolithic
+  source: "Danish Agency for Culture and Palaces site sign (5400–3900 BC); excavated 1893–1897."
+  tags: [archaeology, economy]
+- id: site-blatterhohle
+  type: site
+  title: "Blätterhöhle: hunter-gatherers beside farmers"
+  lane: prehistory
+  start: { year: -3900, approx: true }
+  end: { year: -3000, approx: true }
+  location: { lon: 7.5515, lat: 51.3575, confidence: high, note: "Cave entrance at Hagen-Holthausen (OpenStreetMap)." }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Bollongino et al. 2013, Science 342: 479–481 (fourth-millennium BC burials of farmers and of hunter-gatherers)."
+  tags: [archaeology, agriculture]
+
+# ---------- Farming spreads into Europe ----------
+- id: route-farming-danubian
+  type: route
+  title: "Farming into Europe: the Danubian route (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [32.83, 37.67], date: { year: -7000, approx: true }, label: "Central Anatolia: farming villages such as Çatalhöyük, before 7000 BC" }
+    - { coord: [29.6, 40.2], date: { year: -6600, approx: true }, label: "North-western Anatolia (Marmara region): farmers by c. 6600 BC" }
+    - { coord: [22.83, 39.35], date: { year: -6500, approx: true }, label: "Thessaly (Sesklo): farming villages by c. 6500 BC" }
+    - { coord: [22.25, 40.59], date: { year: -6400, approx: true }, label: "Macedonia (Nea Nikomedeia): c. 6400 BC" }
+    - { coord: [20.71, 44.81], date: { year: -6200, approx: true }, label: "Central Balkans (Starčevo): Starčevo–Körös–Criș farmers from c. 6200 BC" }
+    - { coord: [17.5, 47.0], date: { year: -5500, approx: true }, label: "Transdanubia, western Hungary: the Linear Pottery culture (LBK) emerges c. 5500 BC" }
+    - { coord: [8.7, 50.1], date: { year: -5300, approx: true }, label: "Rhine–Main region: LBK longhouses by c. 5300 BC" }
+    - { coord: [3.5, 49.4], date: { year: -5100, approx: true }, label: "Paris Basin (Aisne valley): LBK by c. 5100 BC" }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Schematic. Earliest-farming dates from Pinhasi et al. 2005 (PLOS Biology); Greek Neolithic c. 6500 BC (Thessaly); LBK origin and spread from formal modelling of longhouse dates (c. 5500 cal BC, rapid dispersal in the 54th century cal BC). Each date is the approximate first appearance of farming in the region."
+  tags: [agriculture, migration]
+- id: route-farming-mediterranean
+  type: route
+  title: "Farming into Europe: the Mediterranean route (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [23.13, 37.42], date: { year: -6500, approx: true }, label: "Southern Greece (Franchthi Cave): farming in the seventh millennium BC" }
+    - { coord: [16.4, 43.5], date: { year: -6000, approx: true }, label: "Dalmatian coast: Impressed Ware farmers c. 6000 BC" }
+    - { coord: [15.5, 41.5], date: { year: -6000, approx: true }, label: "Apulia, southern Italy: Impressed Ware villages c. 6000 BC" }
+    - { coord: [8.33, 44.16], date: { year: -5800, approx: true }, label: "Liguria: Cardial Ware c. 5800 BC" }
+    - { coord: [3.3, 43.3], date: { year: -5700, approx: true }, label: "Languedoc, southern France: Cardial Ware c. 5800–5600 BC" }
+    - { coord: [-0.36, 38.84], date: { year: -5550, approx: true }, label: "Valencia (Cova de l'Or): Cardial farmers c. 5600–5500 BC" }
+    - { coord: [-8.6, 39.5], date: { year: -5400, approx: true }, label: "Portugal (Almonda, Estremadura): Neolithic c. 5400 BC" }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Schematic: the spread was by sea along the coasts, in leaps. Dates of first farming from Zilhão 2001 (PNAS 98: 14180–14185, c. 5400 cal BC in Portugal) and Pinhasi et al. 2005; Impressed and Cardial Ware dates approximate."
+  tags: [agriculture, migration]
+- id: route-farming-to-the-north-and-west
+  type: route
+  title: "Farming reaches Britain, Ireland and Scandinavia (schematic)"
+  lane: prehistory
+  waypoints:
+    - { coord: [3.5, 49.4], date: { year: -5000, approx: true }, label: "Northern France: farmers established by c. 5000 BC" }
+    - { coord: [1.6, 50.4], label: "Channel coast: crossing to Britain (route uncertain)" }
+    - { coord: [0.5, 51.3], date: { year: -4000, approx: true }, label: "South-east England: first Neolithic, c. 4050–3900 BC" }
+    - { coord: [-1.5, 53.5], date: { year: -3850, approx: true }, label: "Northern England and Scotland: farming within two or three centuries" }
+    - { coord: [-6.5, 53.6], date: { year: -3750, approx: true }, label: "Ireland: farming by c. 3750 BC" }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Schematic. British Neolithic from c. 4050 cal BC (Whittle, Healy and Bayliss 2011, Gathering Time); farmer ancestry from the Mediterranean route via France (Brace et al. 2019). Southern Scandinavia (Funnel Beaker culture) also took up farming about 4000 BC, by a separate route from northern Germany, not drawn."
+  tags: [agriculture, migration]
+- id: site-franchthi-cave
+  type: site
+  title: "Franchthi Cave: from foragers to farmers"
+  lane: prehistory
+  start: { year: -7000, approx: true }
+  end: { year: -6000, approx: true }
+  location: { lon: 23.1313, lat: 37.4225, confidence: high, note: "Cave entrance on the coast of the Argolid (OpenStreetMap)." }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Perlès et al., Antiquity: early seventh-millennium AMS dates from domestic seeds in the Initial Neolithic."
+  tags: [archaeology, agriculture]
+- id: site-sesklo
+  type: site
+  title: "Sesklo: Neolithic tell in Thessaly"
+  lane: prehistory
+  start: { year: -6500, approx: true }
+  end: { year: -4800, approx: true }
+  location: { lon: 22.8336, lat: 39.3545, confidence: medium, note: "Village of Sesklo near Volos; the mound lies just outside it." }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Greek Early and Middle Neolithic; dates approximate (Neolithic Thessaly from c. 6500/6400 cal BC)."
+  tags: [archaeology, agriculture]
+- id: site-nea-nikomedeia
+  type: site
+  title: "Nea Nikomedeia: early farming village"
+  lane: prehistory
+  start: { year: -6400, approx: true }
+  end: { year: -6000, approx: true }
+  location: { lon: 22.2507, lat: 40.5880, confidence: medium, note: "Village of Nea Nikomedeia, Imathia; the site is at its edge." }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Early Neolithic of Macedonia; approximate dates from the excavations of the 1960s and later radiocarbon studies."
+  tags: [archaeology, agriculture]
+- id: site-starcevo
+  type: site
+  title: "Starčevo: Early Neolithic of the central Balkans"
+  lane: prehistory
+  start: { year: -6200, approx: true }
+  end: { year: -5500, approx: true }
+  location: { lon: 20.7056, lat: 44.8068, confidence: medium, note: "Village of Starčevo near Pančevo, Serbia, type site of the Starčevo culture." }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Starčevo–Körös–Criș complex, about 6200–5500 cal BC (approximate)."
+  tags: [archaeology, agriculture]
+- id: site-talheim
+  type: site
+  title: "Talheim: the death pit"
+  lane: prehistory
+  date: { year: -5000, approx: true }
+  location: { lon: 9.1954, lat: 49.0845, confidence: medium, note: "Village of Talheim near Heilbronn; the pit was found in a garden in 1983." }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Wahl and König 1987; Wahl and Trautmann 2012: 34 people killed about 5000 BC."
+  tags: [archaeology, warfare]
+- id: site-schoneck-kilianstadten
+  type: site
+  title: "Schöneck-Kilianstädten: the massacre grave"
+  lane: prehistory
+  date: { year: -5000, approx: true }
+  location: { lon: 8.8551, lat: 50.2005, confidence: medium, note: "Kilianstädten, Schöneck, north-east of Frankfurt." }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Meyer et al. 2015, PNAS 112: 11217–11222 (at least 26 people; late LBK)."
+  tags: [archaeology, warfare]
+- id: site-herxheim
+  type: site
+  title: "Herxheim: deposits of more than a thousand people"
+  lane: prehistory
+  start: { year: -5000, approx: true }
+  end: { year: -4950, approx: true }
+  location: { lon: 8.2156, lat: 49.1463, confidence: medium, note: "Herxheim bei Landau, Palatinate; the enclosure lies at the edge of the town." }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Boulestin et al. 2009, Antiquity 83: 968–982 (at least 500 individuals, probably more than 1,000; deposits in the last decades of the settlement)."
+  tags: [archaeology, religion]
+- id: site-cova-de-l-or
+  type: site
+  title: "Cova de l'Or: Cardial farmers in Valencia"
+  lane: prehistory
+  start: { year: -5600, approx: true }
+  end: { year: -5000, approx: true }
+  location: { lon: -0.3642, lat: 38.8447, confidence: high, note: "Cave entrance near Beniarrés, Alicante (OpenStreetMap)." }
+  entry: prehistory-spread-of-farming-into-europe
+  source: "Early Neolithic (Cardial) occupation; Zilhão 2001, PNAS 98 (dates on short-lived samples from the earliest Neolithic of eastern Iberia)."
+  tags: [archaeology, agriculture]
+
+# ---------- Megaliths ----------
+- id: site-barnenez
+  type: site
+  title: "Barnenez: long cairn with eleven passage tombs"
+  lane: prehistory
+  start: { year: -4600, approx: true }
+  end: { year: -4000, approx: true }
+  location: { lon: -3.8584, lat: 48.6676, confidence: high, note: "Cairn de Barnenez, Plouezoc'h, Finistère (OpenStreetMap)." }
+  entry: prehistory-megaliths
+  source: "Two building stages in the later fifth millennium cal BC; published dates range from c. 4850 to 4000 BC and are debated (Encyclopedia of Prehistory, 'Barnenez')."
+  tags: [archaeology, building-architecture, religion]
+- id: site-carnac
+  type: site
+  title: "Carnac: the alignments and mounds"
+  lane: prehistory
+  start: { year: -4700, approx: true }
+  end: { year: -3300, approx: true }
+  location: { lon: -3.06, lat: 47.60, confidence: medium, note: "Midpoint of the Ménec, Kermario and Kerlescan alignments." }
+  entry: prehistory-megaliths
+  source: "Tumulus Saint-Michel first phase 4782–4594 cal BC (Schulz Paulsson 2019, PNAS 116: 3460–3465); the alignments are poorly dated, probably fifth–fourth millennium BC."
+  tags: [archaeology, building-architecture, religion]
+- id: site-locmariaquer-grand-menhir
+  type: site
+  title: "Locmariaquer: the Grand Menhir Brisé"
+  lane: prehistory
+  start: { year: -4600, approx: true }
+  end: { year: -4000, approx: true }
+  location: { lon: -2.9501, lat: 47.5713, confidence: high, note: "Grand Menhir Brisé d'Er Grah (OpenStreetMap)." }
+  entry: prehistory-megaliths
+  source: "French Ministry of Culture (megaliths of Locmariaquer, 4700–3800 BC); erected around the mid-fifth millennium BC, fallen and broken later."
+  tags: [archaeology, building-architecture]
+- id: site-menga
+  type: site
+  title: "Menga: the great dolmen of Antequera"
+  lane: prehistory
+  start: { year: -3800, approx: true }
+  end: { year: -3600, approx: true }
+  location: { lon: -4.5483, lat: 37.0242, confidence: high, note: "Dolmen de Menga, Antequera (OpenStreetMap)." }
+  entry: prehistory-megaliths
+  source: "García Sanjuán et al. 2022/2023, Quaternary Research (multi-method dating of the construction); Lozano Rodríguez et al. 2024, Science Advances 10, doi:10.1126/sciadv.adp1295 (about 3800–3600 BC; engineering of the construction)."
+  tags: [archaeology, building-architecture, religion]
+- id: site-newgrange
+  type: site
+  title: "Newgrange: passage tomb and solstice light"
+  lane: prehistory
+  start: { year: -3200, approx: true }
+  end: { year: -2900, approx: true }
+  location: { lon: -6.4756, lat: 53.6947, confidence: high, note: "Brú na Bóinne, County Meath (OpenStreetMap)." }
+  entry: prehistory-megaliths
+  source: "Office of Public Works, Ireland (built about 3200 BC); Cassidy et al. 2020, Nature 582: 384–388."
+  tags: [archaeology, building-architecture, religion]
+- id: site-knowth
+  type: site
+  title: "Knowth: passage tombs and megalithic art"
+  lane: prehistory
+  start: { year: -3300, approx: true }
+  end: { year: -2900, approx: true }
+  location: { lon: -6.4914, lat: 53.7012, confidence: high, note: "Brú na Bóinne, County Meath (OpenStreetMap)." }
+  entry: prehistory-megaliths
+  source: "Main mound late fourth millennium BC (Office of Public Works, Brú na Bóinne)."
+  tags: [archaeology, building-architecture, art-literature]
+- id: site-ness-of-brodgar
+  type: site
+  title: "Ness of Brodgar: Neolithic complex in Orkney"
+  lane: prehistory
+  start: { year: -3100, approx: true }
+  end: { year: -2400, approx: true }
+  location: { lon: -3.2157, lat: 58.9973, confidence: high, note: "Between the Ring of Brodgar and the Stones of Stenness (OpenStreetMap)." }
+  entry: prehistory-megaliths
+  source: "Card et al. 2018, European Journal of Archaeology 21: 217–263 (piered buildings in use by the 30th century cal BC; cattle deposits mid-25th to 23rd century cal BC)."
+  tags: [archaeology, building-architecture]
+- id: site-maeshowe
+  type: site
+  title: "Maeshowe: chambered cairn aligned on the midwinter sunset"
+  lane: prehistory
+  start: { year: -2800, approx: true }
+  end: { year: -2500, approx: true }
+  location: { lon: -3.1882, lat: 58.9965, confidence: high, note: "Maes Howe, Stenness, Orkney (OpenStreetMap)." }
+  entry: prehistory-megaliths
+  source: "Built around 2800 BC (Historic Environment Scotland; Griffiths 2016)."
+  tags: [archaeology, building-architecture, religion]
+- id: site-stonehenge
+  type: site
+  title: "Stonehenge"
+  lane: prehistory
+  start: { year: -3000, approx: true }
+  end: { year: -1600, approx: true }
+  location: { lon: -1.8262, lat: 51.1788, confidence: high, note: "Salisbury Plain, Wiltshire (OpenStreetMap)." }
+  entry: prehistory-megaliths
+  source: "Darvill et al. 2012, Antiquity 86: 1021–1040 (five stages, c. 3000 to c. 1600 BC; the sarsens c. 2500 BC)."
+  tags: [archaeology, building-architecture, religion]
+- id: site-carn-goedog
+  type: site
+  title: "Carn Goedog: a bluestone quarry for Stonehenge"
+  lane: prehistory
+  date: { year: -3000, approx: true }
+  location: { lon: -4.7253, lat: 51.9655, confidence: high, note: "Outcrop on the north slope of the Preseli hills, Pembrokeshire (OpenStreetMap)." }
+  entry: prehistory-megaliths
+  source: "Parker Pearson et al. 2019, Antiquity 93: 45–62 (megalith quarrying about 3000 BC)."
+  tags: [archaeology, building-architecture]
+- id: site-ggantija
+  type: site
+  title: "Ġgantija: Maltese temples"
+  lane: prehistory
+  start: { year: -3600, approx: true }
+  end: { year: -2500, approx: true }
+  location: { lon: 14.2691, lat: 36.0472, confidence: high, note: "Xagħra, Gozo (OpenStreetMap)." }
+  entry: prehistory-megaliths
+  source: "Maltese temple period, Ġgantija phase from c. 3600 BC to the end of the Tarxien phase c. 2500 BC (Heritage Malta chronology)."
+  tags: [archaeology, building-architecture, religion]
+- id: site-hal-saflieni
+  type: site
+  title: "Ħal Saflieni Hypogeum"
+  lane: prehistory
+  start: { year: -3600, approx: true }
+  end: { year: -2500, approx: true }
+  location: { lon: 14.5069, lat: 35.8695, confidence: high, note: "Paola (Raħal Ġdid), Malta (OpenStreetMap)." }
+  entry: prehistory-megaliths
+  source: "Rock-cut cemetery of the Maltese temple period (Saflieni phase c. 3300–3000 BC; in use from the Ġgantija to the Tarxien phase)."
+  tags: [archaeology, religion]
+
+# ---------- Other centres of farming ----------
+- id: site-cishan
+  type: site
+  title: "Cishan: early millet storage pits"
+  lane: prehistory
+  start: { year: -8300, approx: true }
+  end: { year: -5500, approx: true }
+  location: { lon: 114.099, lat: 36.575, confidence: low, note: "Town of Cishan near Wu'an, Hebei; the excavated site lies nearby." }
+  entry: prehistory-other-centres-of-farming
+  source: "Lu et al. 2009, PNAS 106: 7367–7372 (broomcorn millet from about 10,300 to 8,700 cal BP; earliest dates debated)."
+  tags: [archaeology, agriculture]
+- id: site-jiahu
+  type: site
+  title: "Jiahu: rice, pigs and bone flutes"
+  lane: prehistory
+  start: { year: -7000, approx: true }
+  end: { year: -5700, approx: true }
+  location: { lon: 113.6614, lat: 33.6144, confidence: medium, note: "Wuyang county, Henan (Wikidata Q1688860)." }
+  entry: prehistory-other-centres-of-farming
+  source: "Jiahu, about 7000–5700 BC; McGovern et al. 2004, PNAS 101 (fermented beverage residues)."
+  tags: [archaeology, agriculture]
+- id: site-shangshan
+  type: site
+  title: "Shangshan: early rice in the lower Yangtze"
+  lane: prehistory
+  start: { year: -8000, approx: true }
+  end: { year: -6500, approx: true }
+  location: { lon: 119.9714, lat: 29.4558, confidence: medium, note: "Pujiang county, Zhejiang (Wikidata Q2276969)." }
+  entry: prehistory-other-centres-of-farming
+  source: "Zuo et al. 2017, PNAS 114: 6486–6491 (rice phytoliths about 9,400 cal BP)."
+  tags: [archaeology, agriculture]
+- id: site-kuahuqiao
+  type: site
+  title: "Kuahuqiao: waterlogged village with a dugout canoe"
+  lane: prehistory
+  start: { year: -6000, approx: true }
+  end: { year: -5000, approx: true }
+  location: { lon: 120.2183, lat: 30.1442, confidence: medium, note: "Xiaoshan, Hangzhou (Wikidata Q1736445)." }
+  entry: prehistory-other-centres-of-farming
+  source: "Kuahuqiao, about 8,000–7,000 years ago (Zhejiang Provincial Institute of Cultural Relics and Archaeology; Fuller et al.)."
+  tags: [archaeology, agriculture]
+- id: site-tianluoshan
+  type: site
+  title: "Tianluoshan: rice domestication in progress"
+  lane: prehistory
+  start: { year: -5000, approx: true }
+  end: { year: -4500, approx: true }
+  location: { lon: 121.3792, lat: 30.0241, confidence: medium, note: "Yuyao, Zhejiang (Wikidata Q15912996)." }
+  entry: prehistory-other-centres-of-farming
+  source: "Fuller et al. 2009, Science 323: 1607–1610 (non-shattering rice rising from 27% to 39%, 6,900–6,600 years ago, about 4950–4650 BC)."
+  tags: [archaeology, agriculture]
+- id: site-kuk-swamp
+  type: site
+  title: "Kuk Swamp: farming in the New Guinea highlands"
+  lane: prehistory
+  start: { year: -8270, approx: true }
+  end: { year: -2000, approx: true }
+  location: { lon: 144.3371, lat: -5.7848, confidence: high, note: "Kuk Early Agricultural Site, Western Highlands, Papua New Guinea (OpenStreetMap)." }
+  entry: prehistory-other-centres-of-farming
+  source: "Denham et al. 2003, Science 301: 189–193 (phase 1 10,220–9910 cal BP; mounds 6950–6440 cal BP; ditches 4350–3980 cal BP)."
+  tags: [archaeology, agriculture]
+- id: site-guila-naquitz
+  type: site
+  title: "Guilá Naquitz: the oldest domestic squash"
+  lane: prehistory
+  start: { year: -8000, approx: true }
+  end: { year: -4300, approx: true }
+  location: { lon: -96.40, lat: 16.94, confidence: low, note: "Approximate: between Yagul and Mitla, Oaxaca." }
+  entry: prehistory-other-centres-of-farming
+  source: "Smith 1997, Science 276: 932–934 (squash 10,000–8,000 years ago); Piperno and Flannery 2001, PNAS 98 (maize cobs about 6,250 years old)."
+  tags: [archaeology, agriculture]
+- id: site-xihuatoxtla
+  type: site
+  title: "Xihuatoxtla: the earliest maize"
+  lane: prehistory
+  date: { year: -6700, approx: true }
+  location: { lon: -99.43, lat: 18.31, confidence: low, note: "Approximate: central Balsas valley, Guerrero." }
+  entry: prehistory-other-centres-of-farming
+  source: "Piperno et al. 2009, PNAS 106: 5019–5024 (maize starch and phytoliths about 8,700 cal BP)."
+  tags: [archaeology, agriculture]
+- id: site-nanchoc
+  type: site
+  title: "Ñanchoc valley: squash, peanut and cotton"
+  lane: prehistory
+  start: { year: -8500, approx: true }
+  end: { year: -4300, approx: true }
+  location: { lon: -79.24, lat: -6.96, confidence: low, note: "Approximate: town of Ñanchoc, Zaña valley, northern Peru." }
+  entry: prehistory-other-centres-of-farming
+  source: "Dillehay et al. 2007, Science 316: 1890–1893 (direct dates 9240–5500 radiocarbon years BP)."
+  tags: [archaeology, agriculture]
+- id: site-llanos-de-moxos
+  type: site
+  title: "Llanos de Moxos: manioc and squash on forest islands"
+  lane: prehistory
+  start: { year: -8900, approx: true }
+  end: { year: -4900, approx: true }
+  location: { lon: -64.6, lat: -14.99, confidence: low, note: "Approximate centre of the study area in the Llanos de Moxos, Beni, Bolivia." }
+  entry: prehistory-other-centres-of-farming
+  source: "Lombardo et al. 2020, Nature 581: 190–193 (forest islands from about 10,850 cal BP; manioc 10,350, squash 10,250, maize 6,850 cal BP)."
+  tags: [archaeology, agriculture]
+- id: site-phillips-spring
+  type: site
+  title: "Phillips Spring: early squash in eastern North America"
+  lane: prehistory
+  date: { year: -3075, approx: true }
+  location: { lon: -93.3, lat: 38.0, confidence: low, note: "Approximate: Pomme de Terre River, Hickory County, Missouri." }
+  entry: prehistory-other-centres-of-farming
+  source: "Smith 2006, PNAS 103: 12223–12228 (domestic squash directly dated to 5,025 cal BP)."
+  tags: [archaeology, agriculture]
+- id: site-takarkori
+  type: site
+  title: "Takarkori: early dairying in the green Sahara"
+  lane: prehistory
+  start: { year: -5200, approx: true }
+  end: { year: -3800, approx: true }
+  location: { lon: 10.5, lat: 24.8, confidence: low, note: "Approximate: Tadrart Acacus, south-western Libya." }
+  entry: prehistory-other-centres-of-farming
+  source: "Dunne et al. 2012, Nature 486: 390–394 (milk residues in pottery, fifth millennium BC)."
+  tags: [archaeology, agriculture]
+- id: site-kassala-kg23
+  type: site
+  title: "KG23 near Kassala: domestic sorghum"
+  lane: prehistory
+  start: { year: -3500, approx: true }
+  end: { year: -3000, approx: true }
+  location: { lon: 36.42, lat: 15.43, confidence: low, note: "Approximate: near Kassala, eastern Sudan." }
+  entry: prehistory-other-centres-of-farming
+  source: "Winchell et al. 2017, Current Anthropology 58 (Butana Group, about 3500–3000 BC)."
+  tags: [archaeology, agriculture]
+- id: site-mehrgarh
+  type: site
+  title: "Mehrgarh: the first farming village of South Asia"
+  lane: prehistory
+  start: { year: -7000, approx: true }
+  end: { year: -2600, approx: true }
+  location: { lon: 67.6096, lat: 29.3873, confidence: medium, note: "At the foot of the Bolan Pass, Kachhi district, Balochistan (OpenStreetMap)." }
+  entry: prehistory-other-centres-of-farming
+  source: "French Archaeological Mission (J.-F. Jarrige): Period I from about 7000 BC (date debated); occupation to about 2600 BC."
+  tags: [archaeology, agriculture]

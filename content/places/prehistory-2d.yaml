@@ -1,0 +1,319 @@
+# Places for the Mesolithic, Doggerland, the spread of farming into Europe, the megaliths and the
+# other centres of farming (prehistory part 2, writer group d). Coordinates were looked up in
+# OpenStreetMap (Nominatim) and Wikidata and compared; monuments are precise, sea-floor features
+# and some early farming sites are only approximate, as the confidence says.
+
+# ---------- Doggerland and the North Sea ----------
+- id: dogger-bank
+  name: Dogger Bank
+  kind: region
+  lane: prehistory
+  location: { lon: 2.4, lat: 54.9, confidence: medium }
+  description: "A large shallow sandbank in the middle of the North Sea, 15–36 metres deep, formed on glacial moraine; it was the high ground of [[e:prehistory-doggerland|Doggerland]] and one of its last parts to be drowned."
+  source: "OpenStreetMap feature 'Dogger Bank' (centre about 55.0° N, 2.4° E), moved slightly south to the centre of the bank."
+- id: leman-and-ower-banks
+  name: Leman and Ower Banks
+  kind: region
+  lane: prehistory
+  location: { lon: 2.1, lat: 53.2, confidence: low }
+  description: "Sandbanks in the southern North Sea about 40 km off the Norfolk coast, between which the trawler Colinda fished up a lump of peat containing a barbed antler point in 1931."
+  source: "Approximate midpoint between the Leman and Ower banks on Admiralty charts; the exact find spot is not known."
+- id: brown-bank
+  name: Brown Bank
+  altNames: [Bruine Bank]
+  kind: region
+  lane: prehistory
+  location: { lon: 3.32, lat: 52.54, confidence: medium }
+  description: "A sand ridge in the southern North Sea midway between England and the Netherlands, whose sea floor has yielded Mesolithic bone tools and human remains and was surveyed for drowned settlement sites in 2018–2019."
+  source: "OpenStreetMap feature 'Bruine Bank' (52.54° N, 3.32° E)."
+- id: storegga-slide
+  name: Storegga Slide
+  kind: region
+  lane: prehistory
+  location: { lon: 4.0, lat: 63.5, confidence: low }
+  description: "The scar of a huge submarine landslide on the continental slope off western Norway, about 8,150 years ago, whose tsunami struck the coasts of Norway, Scotland and the remnants of Doggerland."
+  source: "Approximate position of the slide's headwall off Møre, Norway, from published maps of the Storegga Slide; the slide covers a wide area."
+
+# ---------- Mesolithic Europe ----------
+- id: star-carr
+  name: Star Carr
+  kind: site
+  lane: prehistory
+  location: { lon: -0.4233, lat: 54.2142, confidence: medium }
+  description: "An Early Mesolithic site on the shore of the vanished Lake Flixton in North Yorkshire, used for about 800 years from about 9300 BC, famous for its antler headdresses, timber platforms and one of Britain's oldest houses."
+  source: "Wikipedia (54°12′51″ N, 0°25′24″ W); the OpenStreetMap places named Star Carr are other farms."
+- id: goughs-cave
+  name: Gough's Cave
+  kind: site
+  lane: prehistory
+  location: { lon: -2.7656, lat: 51.2820, confidence: high }
+  description: "A show cave in Cheddar Gorge, Somerset, where the skeleton of [[p:prehistory-p-cheddar-man|Cheddar Man]] was found in 1903; it was also used by Late Palaeolithic hunters."
+  source: "OpenStreetMap cave entrance 'Gough's Cave' (51.2820° N, 2.7656° W)."
+- id: pesse
+  name: Pesse
+  kind: site
+  lane: prehistory
+  location: { lon: 6.4505, lat: 52.7724, confidence: medium }
+  description: "A village in Drenthe, Netherlands, where a pine dugout canoe of about 8000–7500 BC, the oldest known boat, was found in 1955 during the building of a motorway."
+  source: "OpenStreetMap, village of Pesse (Hoogeveen); the find spot lay near the A28 motorway close by."
+- id: lepenski-vir
+  name: Lepenski Vir
+  kind: site
+  lane: prehistory
+  location: { lon: 22.0242, lat: 44.5611, confidence: medium }
+  description: "A Mesolithic and Early Neolithic settlement in the Iron Gates gorge of the Danube in Serbia, with trapezoidal houses and carved boulders of about 6200–5900 BC; it was moved up the slope before the Iron Gates dam flooded its original place."
+  source: "Wikidata Q906669 (44.5611° N, 22.0242° E), close to the OpenStreetMap position of the site museum."
+- id: skateholm
+  name: Skateholm
+  kind: site
+  lane: prehistory
+  location: { lon: 13.4724, lat: 55.3794, confidence: medium }
+  description: "A hamlet on the south coast of Scania, Sweden, beside two Late Mesolithic cemeteries of the late sixth and early fifth millennia BC with about 65 and 22 graves, including graves of dogs."
+  source: "OpenStreetMap hamlet of Skateholm (55.379° N, 13.472° E); the cemeteries lie close by."
+- id: vedbaek
+  name: Vedbæk
+  kind: site
+  lane: prehistory
+  location: { lon: 12.5653, lat: 55.8541, confidence: medium }
+  description: "A coastal town north of Copenhagen, where the Mesolithic cemetery of Bøgebakken, with 22 burials of about 5000 BC, was found in 1975."
+  source: "OpenStreetMap, town of Vedbæk (55.854° N, 12.565° E); the cemetery lies within the town."
+- id: ertebolle
+  name: Ertebølle
+  kind: site
+  lane: prehistory
+  location: { lon: 9.1846, lat: 56.8142, confidence: medium }
+  description: "A hamlet on the Limfjord in northern Jutland, Denmark, whose great shell midden, excavated in the 1890s, gave its name to the Late Mesolithic Ertebølle culture."
+  source: "OpenStreetMap hamlet of Ertebølle (56.814° N, 9.185° E); the midden is at the shore close by."
+- id: blatterhohle
+  name: Blätterhöhle
+  kind: site
+  lane: prehistory
+  location: { lon: 7.5515, lat: 51.3575, confidence: high }
+  description: "A small cave at Hagen in western Germany where Mesolithic hunter-gatherers and, thousands of years later, both farmers and hunter-gatherers of the fourth millennium BC were buried."
+  source: "OpenStreetMap cave entrance 'Blätterhöhle' (51.3575° N, 7.5515° E)."
+
+# ---------- Farming in Europe ----------
+- id: franchthi-cave
+  name: Franchthi Cave
+  kind: site
+  lane: prehistory
+  location: { lon: 23.1313, lat: 37.4225, confidence: high }
+  description: "A cave on the coast of the Argolid in southern Greece, used from the Upper Palaeolithic to the Neolithic, whose layers record the change from foraging to farming in the seventh millennium BC."
+  source: "OpenStreetMap cave entrance 'Franchthi Cave' (37.4225° N, 23.1313° E)."
+- id: sesklo
+  name: Sesklo
+  kind: site
+  lane: prehistory
+  location: { lon: 22.8336, lat: 39.3545, confidence: medium }
+  description: "A Neolithic settlement mound near Volos in Thessaly, Greece, occupied from about 6500 BC, which gave its name to the Sesklo culture."
+  source: "OpenStreetMap, village of Sesklo (39.354° N, 22.834° E); the excavated mound lies just outside the village."
+- id: nea-nikomedeia
+  name: Nea Nikomedeia
+  kind: site
+  lane: prehistory
+  location: { lon: 22.2507, lat: 40.5880, confidence: medium }
+  description: "An Early Neolithic village of about 6400 BC in Greek Macedonia, one of the earliest farming settlements in Europe, excavated in the 1960s."
+  source: "OpenStreetMap, village of Nea Nikomedeia (40.588° N, 22.251° E); the site lies at its edge."
+- id: cova-de-l-or
+  name: Cova de l'Or
+  kind: site
+  lane: prehistory
+  location: { lon: -0.3642, lat: 38.8447, confidence: high }
+  description: "A cave in the hills of Alicante, in the Valencian region of Spain, with Cardial pottery, cereals and domestic animals from the first farmers of eastern Iberia, about 5600–5500 BC."
+  source: "OpenStreetMap cave entrance 'Cova de l'Or' (38.845° N, 0.364° W)."
+- id: talheim
+  name: Talheim
+  kind: site
+  lane: prehistory
+  location: { lon: 9.1954, lat: 49.0845, confidence: medium }
+  description: "A village near Heilbronn in south-western Germany where a pit with 34 people killed about 5000 BC, at the end of the Linear Pottery culture, was found in 1983."
+  source: "OpenStreetMap, village of Talheim, Landkreis Heilbronn (49.085° N, 9.195° E); the find spot lies in the village."
+- id: schoneck-kilianstadten
+  name: Schöneck-Kilianstädten
+  kind: site
+  lane: prehistory
+  location: { lon: 8.8551, lat: 50.2005, confidence: medium }
+  description: "A village north-east of Frankfurt where a mass grave of at least 26 people killed at the end of the Linear Pottery culture was excavated in 2006."
+  source: "OpenStreetMap, Kilianstädten, Schöneck (50.200° N, 8.855° E); the grave lay nearby."
+- id: herxheim
+  name: Herxheim
+  kind: site
+  lane: prehistory
+  location: { lon: 8.2156, lat: 49.1463, confidence: medium }
+  description: "A Linear Pottery settlement in the Palatinate, Germany, whose enclosure ditches held the broken and cut bones of more than a thousand people, deposited about 5000–4950 BC."
+  source: "OpenStreetMap, municipality of Herxheim bei Landau (49.146° N, 8.216° E); the site lies at the edge of the town."
+
+# ---------- Megaliths ----------
+- id: barnenez
+  name: Barnenez
+  kind: site
+  lane: prehistory
+  location: { lon: -3.8584, lat: 48.6676, confidence: high }
+  description: "A long stone cairn on the north coast of Brittany, about 72 metres long, with eleven passage tombs built in two stages in the fifth millennium BC; one of the oldest megalithic monuments in Europe."
+  source: "OpenStreetMap, Cairn de Barnenez (48.6676° N, 3.8584° W)."
+- id: carnac
+  name: Carnac
+  kind: site
+  lane: prehistory
+  location: { lon: -3.06, lat: 47.60, confidence: medium }
+  description: "A town in southern Brittany whose rows of about 3,000 standing stones (Le Ménec, Kermario, Kerlescan) and great mounds form the largest group of megaliths in the world."
+  source: "Midpoint of the Ménec–Kerlescan alignments from OpenStreetMap (Kerlescan 47.604° N, 3.048° W)."
+- id: locmariaquer
+  name: Locmariaquer
+  kind: site
+  lane: prehistory
+  location: { lon: -2.9501, lat: 47.5713, confidence: high }
+  description: "A village on the Gulf of Morbihan in Brittany, site of the Grand Menhir Brisé, a 20-metre standing stone of about 280 tonnes that fell and broke into four pieces, and of the passage tomb of the Table des Marchand."
+  source: "OpenStreetMap, Grand Menhir Brisé d'Er Grah (47.5713° N, 2.9501° W)."
+- id: menga
+  name: Dolmen of Menga
+  altNames: [Menga, Antequera dolmens]
+  kind: site
+  lane: prehistory
+  location: { lon: -4.5483, lat: 37.0242, confidence: high }
+  description: "A huge dolmen at Antequera in Andalusia, built around 3800–3600 BC of about thirty great stones, the largest capstone weighing about 150 tonnes; it faces the mountain of La Peña de los Enamorados."
+  source: "OpenStreetMap, Dolmen de Menga (37.0242° N, 4.5483° W)."
+- id: newgrange
+  name: Newgrange
+  altNames: [Brú na Bóinne]
+  kind: site
+  lane: prehistory
+  location: { lon: -6.4756, lat: 53.6947, confidence: high }
+  description: "A great passage tomb in the Boyne valley of Ireland, built about 3200 BC, whose roof box lets the rising sun of the winter solstice light its chamber."
+  source: "OpenStreetMap archaeological site 'Newgrange' (53.6947° N, 6.4756° W)."
+- id: knowth
+  name: Knowth
+  kind: site
+  lane: prehistory
+  location: { lon: -6.4914, lat: 53.7012, confidence: high }
+  description: "The largest passage tomb of the Boyne valley, Ireland, with two passages and the richest collection of megalithic art in Europe, built in the late fourth millennium BC."
+  source: "OpenStreetMap archaeological site 'Knowth' (53.7012° N, 6.4914° W)."
+- id: maeshowe
+  name: Maeshowe
+  kind: site
+  lane: prehistory
+  location: { lon: -3.1882, lat: 58.9965, confidence: high }
+  description: "A chambered cairn in Orkney, built around 2800 BC, into whose chamber the setting sun shines in the weeks around the winter solstice."
+  source: "OpenStreetMap, Maes Howe (58.9965° N, 3.1882° W)."
+- id: stonehenge
+  name: Stonehenge
+  kind: site
+  lane: prehistory
+  location: { lon: -1.8262, lat: 51.1788, confidence: high }
+  description: "The stone circle on Salisbury Plain in southern England, begun as an earthwork enclosure about 3000 BC, with bluestones from west Wales and great sarsen stones raised about 2500 BC."
+  source: "OpenStreetMap archaeological site 'Stonehenge' (51.1788° N, 1.8262° W)."
+- id: carn-goedog
+  name: Carn Goedog
+  kind: site
+  lane: prehistory
+  location: { lon: -4.7253, lat: 51.9655, confidence: high }
+  description: "A rocky outcrop in the Preseli hills of Pembrokeshire, Wales, the main source of Stonehenge's spotted dolerite bluestones, quarried about 3000 BC."
+  source: "OpenStreetMap peak 'Carn Goedog' (51.9655° N, 4.7253° W)."
+- id: ggantija
+  name: Ġgantija
+  kind: site
+  lane: prehistory
+  location: { lon: 14.2691, lat: 36.0472, confidence: high }
+  description: "Two megalithic temples at Xagħra on the island of Gozo, Malta, built from about 3600 BC; among the oldest free-standing stone buildings in the world."
+  source: "OpenStreetMap, It-Tempji tal-Ġgantija (36.0472° N, 14.2691° E)."
+- id: hal-saflieni
+  name: Ħal Saflieni Hypogeum
+  kind: site
+  lane: prehistory
+  location: { lon: 14.5069, lat: 35.8695, confidence: high }
+  description: "An underground cemetery cut into the rock at Paola, Malta, over several centuries of the fourth and third millennia BC, with chambers carved to imitate the temples above ground."
+  source: "OpenStreetMap, L-Ipoġew ta' Ħal Saflieni (35.8695° N, 14.5069° E)."
+
+# ---------- Other centres of farming ----------
+- id: cishan
+  name: Cishan
+  kind: site
+  lane: prehistory
+  location: { lon: 114.099, lat: 36.575, confidence: low }
+  description: "An early Neolithic site near Wu'an in Hebei, northern China, whose storage pits held broomcorn millet dated to about 8300 BC, among the earliest evidence of millet farming."
+  source: "OpenStreetMap, town of Cishan (36.575° N, 114.099° E); the excavated site lies near the town."
+- id: jiahu
+  name: Jiahu
+  kind: site
+  lane: prehistory
+  location: { lon: 113.6614, lat: 33.6144, confidence: medium }
+  description: "A Neolithic village of about 7000–5700 BC in Wuyang county, Henan, China, with early rice, domestic pigs, bone flutes and residues of a fermented drink."
+  source: "Wikidata Q1688860 (33.614° N, 113.661° E)."
+- id: shangshan
+  name: Shangshan
+  kind: site
+  lane: prehistory
+  location: { lon: 119.9714, lat: 29.4558, confidence: medium }
+  description: "An early Holocene site in Pujiang county, Zhejiang, China, where rice husks tempered the pottery and rice phytoliths have been dated to about 9,400 years ago."
+  source: "Wikidata Q2276969 (29.456° N, 119.971° E)."
+- id: kuahuqiao
+  name: Kuahuqiao
+  kind: site
+  lane: prehistory
+  location: { lon: 120.2183, lat: 30.1442, confidence: medium }
+  description: "A waterlogged village of about 6000–5000 BC near Hangzhou, Zhejiang, China, with a dugout canoe and early, still largely wild rice."
+  source: "Wikidata Q1736445 (30.144° N, 120.218° E), beside the site museum."
+- id: tianluoshan
+  name: Tianluoshan
+  kind: site
+  lane: prehistory
+  location: { lon: 121.3792, lat: 30.0241, confidence: medium }
+  description: "A waterlogged village of the Hemudu culture near Yuyao, Zhejiang, China, about 5000–4500 BC, where rice remains record domestication in progress."
+  source: "Wikidata Q15912996 (30.024° N, 121.379° E)."
+- id: kuk-swamp
+  name: Kuk Swamp
+  altNames: [Kuk Early Agricultural Site]
+  kind: site
+  lane: prehistory
+  location: { lon: 144.3371, lat: -5.7848, confidence: high }
+  description: "A wetland in the Wahgi valley of the New Guinea highlands, near Mount Hagen, with drains and planting mounds that record the independent invention of farming; a World Heritage Site since 2008."
+  source: "OpenStreetMap, Kuk Early Agricultural World Heritage Site (5.785° S, 144.337° E)."
+- id: guila-naquitz
+  name: Guilá Naquitz
+  kind: site
+  lane: prehistory
+  location: { lon: -96.40, lat: 16.94, confidence: low }
+  description: "A small dry cave in the Oaxaca valley of Mexico, between Yagul and Mitla, with the oldest domestic squash in the Americas (about 8000 BC) and early maize cobs."
+  source: "Approximate: the cave lies in the 'Prehistoric Caves of Yagul and Mitla' World Heritage property between Yagul (16.958° N, 96.449° W) and Mitla (16.921° N, 96.362° W); Wikidata's point (16.975° N, 96.309° W) lies east of Mitla and was not used."
+- id: xihuatoxtla
+  name: Xihuatoxtla
+  kind: site
+  lane: prehistory
+  location: { lon: -99.43, lat: 18.31, confidence: low }
+  description: "A rock shelter in the central Balsas valley of Guerrero, Mexico, near the home of maize's wild ancestor, where maize starch and phytoliths on grinding tools date to about 6700 BC."
+  source: "Approximate: the Xihuatoxtla stream in Guerrero (Wikidata Q34945360, 18.309° N, 99.434° W), near which the shelter lies (Piperno et al. 2009)."
+- id: nanchoc-valley
+  name: Ñanchoc valley
+  kind: region
+  lane: prehistory
+  location: { lon: -79.24, lat: -6.96, confidence: low }
+  description: "A tributary valley of the Zaña river on the western slopes of the Andes in northern Peru, where early villages grew squash, peanuts and cotton."
+  source: "Approximate position of the town of Ñanchoc (Cajamarca), in the valley studied by Dillehay et al. 2007."
+- id: phillips-spring
+  name: Phillips Spring
+  kind: site
+  lane: prehistory
+  location: { lon: -93.3, lat: 38.0, confidence: low }
+  description: "A spring-side site on the Pomme de Terre River in Missouri, USA, with the oldest directly dated domestic squash in eastern North America, about 3000 BC."
+  source: "Approximate: Hickory County, Missouri, on the Pomme de Terre River (Smith 2006); exact coordinates are not published."
+- id: takarkori
+  name: Takarkori
+  kind: site
+  lane: prehistory
+  location: { lon: 10.5, lat: 24.8, confidence: low }
+  description: "A rock shelter in the Tadrart Acacus mountains of south-western Libya, where pottery residues show that herders were processing milk in the fifth millennium BC."
+  source: "Approximate position in the central Tadrart Acacus; the shelter's exact coordinates are not given in the publications consulted."
+- id: kassala
+  name: Kassala
+  kind: site
+  lane: prehistory
+  location: { lon: 36.42, lat: 15.43, confidence: low }
+  description: "A city in eastern Sudan near which the site KG23 yielded pottery with impressions of domestic sorghum chaff from the fourth millennium BC."
+  source: "OpenStreetMap, city of Kassala (15.432° N, 36.417° E); KG23 lies in the surrounding plain."
+- id: mehrgarh
+  name: Mehrgarh
+  kind: site
+  lane: prehistory
+  location: { lon: 67.6096, lat: 29.3873, confidence: medium }
+  description: "A Neolithic site at the foot of the Bolan Pass in Baluchistan, Pakistan, the oldest known farming village of South Asia, founded around 7000 BC or somewhat later."
+  source: "OpenStreetMap, Mehrgarh (29.387° N, 67.610° E)."
