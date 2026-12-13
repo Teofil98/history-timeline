@@ -4,18 +4,32 @@
   "title": "Lane groups and lanes (content/lanes.yaml)",
   "type": "object",
   "additionalProperties": false,
-  "required": ["groups", "lanes"],
+  "required": [
+    "groups",
+    "lanes",
+    "slices"
+  ],
   "properties": {
     "groups": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "name", "order"],
+        "required": [
+          "id",
+          "name",
+          "order"
+        ],
         "properties": {
-          "id": { "$ref": "common.schema.json#/$defs/id" },
-          "name": { "type": "string" },
-          "order": { "type": "integer" }
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "order": {
+            "type": "integer"
+          }
         }
       }
     },
@@ -24,20 +38,120 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "name", "group", "color", "order", "start", "completeness"],
+        "required": [
+          "id",
+          "name",
+          "group",
+          "color",
+          "order",
+          "start"
+        ],
         "properties": {
-          "id": { "$ref": "common.schema.json#/$defs/id" },
-          "name": { "type": "string" },
-          "group": { "$ref": "common.schema.json#/$defs/id" },
-          "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
-          "order": { "type": "integer" },
-          "start": { "$ref": "common.schema.json#/$defs/histDate" },
-          "end": { "$ref": "common.schema.json#/$defs/histDate" },
-          "overviewEntry": { "$ref": "common.schema.json#/$defs/id" },
-          "successors": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "uniqueItems": true },
-          "stub": { "type": "boolean", "description": "Exists mainly so crossovers resolve; little content yet." },
-          "completeness": { "$ref": "common.schema.json#/$defs/completeness" },
-          "completenessNote": { "type": "string" }
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "group": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "color": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "order": {
+            "type": "integer"
+          },
+          "start": {
+            "$ref": "common.schema.json#/$defs/histDate"
+          },
+          "end": {
+            "$ref": "common.schema.json#/$defs/histDate"
+          },
+          "overviewEntry": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "successors": {
+            "type": "array",
+            "items": {
+              "$ref": "common.schema.json#/$defs/id"
+            },
+            "uniqueItems": true
+          },
+          "stub": {
+            "type": "boolean",
+            "description": "Exists mainly so crossovers resolve; little content yet."
+          },
+          "depth": {
+            "type": "array",
+            "description": "Year ranges written at full, partial or brief depth, in time order; the rest of the lane's span is planned. The lane's overall completeness is derived from these.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "from",
+                "to",
+                "level"
+              ],
+              "properties": {
+                "from": {
+                  "type": "integer"
+                },
+                "to": {
+                  "type": "integer"
+                },
+                "level": {
+                  "enum": [
+                    "full",
+                    "partial",
+                    "brief"
+                  ]
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "completenessNote": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "slices": {
+      "type": "array",
+      "description": "Time slices: the units in which the timeline is written. Each gets a brief pass over every lane, then a full-depth pass when the owner calls for it (DECISIONS.md, 2026-12-13).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "start"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "start": {
+            "type": "integer"
+          },
+          "end": {
+            "type": "integer",
+            "description": "Omit for the slice that runs to the present."
+          },
+          "provisional": {
+            "type": "boolean",
+            "description": "Boundaries proposed, not yet agreed or worked on."
+          },
+          "note": {
+            "type": "string"
+          }
         }
       }
     }

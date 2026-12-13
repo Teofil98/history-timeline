@@ -59,6 +59,18 @@ Every entry, person, lane and office has `completeness`:
 
 Use `completenessNote` to say what is missing ("Economy section still short").
 
+### Lanes: depth by period, not one label
+
+A lane is not marked with a single `completeness`. It lists the year ranges written at each depth in `depth` (`content/lanes.yaml`); every part of its span not listed is planned:
+
+```yaml
+depth: [{ from: -4000, to: -2350, level: full }, { from: -2350, to: -2000, level: brief }]
+```
+
+- The timeline is written in **time slices** (`slices:` at the top of `content/lanes.yaml`). Each slice gets a brief pass over every lane, then a full-depth pass when the owner asks for it. A lane can be full for one slice and brief or planned for the next.
+- **Update the ranges at the end of every pass**: raise a range to `full` only when every entry inside it is full. The validator warns when an entry lying wholly inside a range is below that range's level (overviews are exempt).
+- The overall lane status, the Coverage view (key C: lanes × slices) and the story book's depth badges are all derived from these ranges.
+
 ## Required sections
 
 Headings are `## ` level, spelled exactly as below. They are enforced for `partial` and `full` entries. If nothing is known, write "Little is known." and the reason; never leave a heading out.

@@ -22,7 +22,7 @@ type Files = Record<string, string>;
 
 function baseFiles(): Files {
   return {
-    'content/lanes.yaml': `groups:\n  - { id: g, name: G, order: 1 }\nlanes:\n  - { id: test, name: Test, group: g, color: "#112233", order: 1, start: { year: -753 }, end: { year: 476 }, completeness: partial }\n`,
+    'content/lanes.yaml': `groups:\n  - { id: g, name: G, order: 1 }\nlanes:\n  - { id: test, name: Test, group: g, color: "#112233", order: 1, start: { year: -753 }, end: { year: 476 }, depth: [{ from: -753, to: -509, level: full }] }\nslices:\n  - { id: s1, name: Kings, start: -753, end: -509 }\n  - { id: s2, name: Rest, start: -509 }\n`,
     'content/tags.yaml': `- { id: politics, label: Politics, description: "x" }\n`,
     'content/roles.yaml': `- { id: ruler, label: Ruler, description: "x" }\n- { id: consul, label: Consul, description: "x" }\n`,
     'content/offices/test.yaml': `lane: test\noffices:\n  - { id: consul, name: Consul, description: "x", completeness: planned }\n`,
@@ -148,6 +148,31 @@ describe('validateCorpus', () => {
     const errs = errorsOf(f).join('\n');
     expect(errs).toMatch(/completeness is "planned" but the file has body text/);
     expect(errs).toMatch(/Placeholder text found \(TODO\)/);
+  });
+
+  it('checks depth ranges and that entries match the depth their lane claims', () => {
+    const f = baseFiles();
+    const issues = (g: typeof f) =>
+      run(g)
+        .issues.map((i) => i.message)
+        .join('\n');
+    f['content/lanes.yaml'] = f['content/lanes.yaml']!.replace(
+      'level: full }]',
+      'level: full }, { from: -600, to: -500, level: brief }]',
+    );
+    expect(issues(f)).toMatch(/depth ranges overlap or are out of order at -600/);
+    f['content/lanes.yaml'] = f['content/lanes.yaml']!.replace(
+      '{ from: -600, to: -500, level: brief }',
+      '{ from: -509, to: -400, level: brief }',
+    );
+    expect(issues(f)).not.toMatch(/overlap/);
+    f['content/entries/test/founder.md'] = f['content/entries/test/founder.md']!.replace(
+      'completeness: full',
+      'completeness: partial',
+    );
+    expect(issues(f)).toMatch(
+      /lane "test" is marked full for -753…-509, but this entry is partial/,
+    );
   });
 
   it('rejects duplicate ids and undefined offices', () => {

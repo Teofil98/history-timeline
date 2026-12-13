@@ -7,6 +7,7 @@ import type {
   GlossaryTerm,
   Place,
   Lane,
+  Slice,
   LaneGroup,
   Manifest,
   Marker,
@@ -61,6 +62,8 @@ class DataStore {
   manifest: Manifest | null = null;
   groups: LaneGroup[] = [];
   lanes: Lane[] = [];
+  /** Time slices in order (content/lanes.yaml). */
+  slices: Slice[] = [];
   laneById = new Map<string, Lane>();
   entries: EntryIndex[] = [];
   entryById = new Map<string, EntryIndex>();
@@ -99,7 +102,7 @@ class DataStore {
       const [manifest, lanes, entries, people, refs, fic, markers, stories, keyframes, offices, tags, roles, glossary, places] =
         await Promise.all([
           loadJson<Manifest>('manifest.json'),
-          loadJson<{ groups: LaneGroup[]; lanes: Lane[] }>('lanes.json'),
+          loadJson<{ groups: LaneGroup[]; lanes: Lane[]; slices: Slice[] }>('lanes.json'),
           loadJson<EntryIndex[]>('entries-index.json'),
           loadJson<Person[]>('people-index.json'),
           loadJson<CatalogItem[]>('references.json'),
@@ -117,6 +120,7 @@ class DataStore {
       this.groups = [...lanes.groups].sort((a, b) => a.order - b.order);
       this.lanes = [...lanes.lanes].sort((a, b) => a.order - b.order);
       for (const l of this.lanes) this.laneById.set(l.id, l);
+      this.slices = lanes.slices ?? [];
 
       this.entries = entries;
       for (const e of entries) {

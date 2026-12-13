@@ -1,7 +1,8 @@
 /* Shapes of the build output in public/data (see scripts/build-content.ts). */
 import type { HistDate } from '../util/years';
 
-export type Completeness = 'full' | 'partial' | 'brief' | 'planned';
+import type { Completeness, DepthRange } from '../util/depth';
+export type { Completeness, DepthRange, Slice } from '../util/depth';
 
 export interface Cite {
   ref: string;
@@ -27,6 +28,9 @@ export interface Lane {
   overviewEntry?: string;
   successors?: string[];
   stub?: boolean;
+  /** Year ranges written at full/partial/brief depth; the rest is planned (util/depth.ts). */
+  depth?: DepthRange[];
+  /** Overall completeness, derived from `depth` by the build. */
   completeness: Completeness;
   completenessNote?: string;
 }

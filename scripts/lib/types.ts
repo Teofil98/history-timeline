@@ -1,6 +1,7 @@
 /* Shapes of content after YAML parsing. Schemas in /schemas are the source of truth;
    these types cover the fields the scripts read. */
 import type { HistDate } from '../../src/util/years';
+import type { DepthRange, Slice } from '../../src/util/depth';
 
 export type Completeness = 'full' | 'partial' | 'brief' | 'planned';
 
@@ -108,13 +109,15 @@ export interface Lane {
   overviewEntry?: string;
   successors?: string[];
   stub?: boolean;
-  completeness: Completeness;
+  /** Year ranges written at full/partial/brief depth; the rest is planned (src/util/depth.ts). */
+  depth?: DepthRange[];
   completenessNote?: string;
 }
 
 export interface LanesFile {
   groups: { id: string; name: string; order: number }[];
   lanes: Lane[];
+  slices: Slice[];
 }
 
 export interface VocabItem {

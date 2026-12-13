@@ -1,7 +1,24 @@
 # Lane groups and civilization lanes (PLAN.md 6.3, 10.3, Section 14).
 # Years: historical numbering, no year 0. Omit `end` for lanes that continue to today.
-# completeness (PLAN.md 11.4): full | partial | brief | planned.
+# depth: year ranges written at full | partial | brief depth (PLAN.md 11.4); the rest of a lane's span
+#   is planned. The lane's overall completeness is derived from it, and the Coverage view shows it
+#   per slice. Update the ranges whenever a pass is finished (DECISIONS.md, 2026-12-13).
 # Lane dates are approximate frames for drawing; entries carry the precise dates.
+
+# Time slices: the units in which the timeline is written. Each gets a brief pass over every lane,
+# then a full-depth pass when the owner calls for it. Only the first two are agreed; the rest are
+# provisional and may be redrawn when they are reached.
+slices:
+  - { id: prehistory, name: "Human origins and prehistory", start: -7000000, end: -3500, note: "The prehistory lane, at full depth." }
+  - { id: first-cities, name: "The first cities and states", start: -3500, end: -2000, note: "Slice 1. Brief pass done; full-depth pass for every lane under way." }
+  - { id: bronze-age, name: "Bronze Age kingdoms", start: -2000, end: -1200, provisional: true }
+  - { id: iron-age, name: "Iron Age kingdoms and empires", start: -1200, end: -500, provisional: true }
+  - { id: classical, name: "The classical world", start: -500, end: 200, provisional: true }
+  - { id: late-antiquity, name: "Late antiquity", start: 200, end: 600, provisional: true }
+  - { id: early-middle-ages, name: "The early Middle Ages", start: 600, end: 1000, provisional: true }
+  - { id: middle-ages, name: "The high and late Middle Ages", start: 1000, end: 1500, provisional: true }
+  - { id: early-modern, name: "The early modern world", start: 1500, end: 1800, provisional: true }
+  - { id: modern, name: "The modern world", start: 1800, provisional: true }
 
 groups:
   - { id: global, name: "Global / Prehistory", order: 10 }
@@ -17,58 +34,58 @@ groups:
 
 lanes:
   # Global
-  - { id: prehistory, name: "Human origins & prehistory", group: global, color: "#8A7F6A", order: 10, start: { year: -7000000, approx: true }, end: { year: -2500, approx: true }, overviewEntry: prehistory-overview, completeness: full }
-  - { id: world, name: "World events", group: global, color: "#6B7A8F", order: 20, start: { year: 1492 }, completeness: planned }
+  - { id: prehistory, name: "Human origins & prehistory", group: global, color: "#8A7F6A", order: 10, start: { year: -7000000, approx: true }, end: { year: -2500, approx: true }, overviewEntry: prehistory-overview, depth: [{ from: -7000000, to: -2500, level: full }] }
+  - { id: world, name: "World events", group: global, color: "#6B7A8F", order: 20, start: { year: 1492 } }
 
   # Mediterranean & Near East
-  - { id: mesopotamia, name: "Mesopotamia", group: mediterranean-near-east, color: "#B08D57", order: 10, start: { year: -4000, approx: true }, end: { year: -539 }, overviewEntry: mesopotamia-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
-  - { id: egypt, name: "Egypt", group: mediterranean-near-east, color: "#D4A72C", order: 20, start: { year: -4000, approx: true }, overviewEntry: egypt-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
-  - { id: anatolia-levant, name: "Anatolia & Levant", group: mediterranean-near-east, color: "#8C6D3F", order: 30, start: { year: -3300, approx: true }, end: { year: -546 }, overviewEntry: anatolia-levant-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
-  - { id: carthage, name: "Carthage", group: mediterranean-near-east, color: "#7E3F98", order: 40, start: { year: -814, dating: traditional }, end: { year: -146 }, stub: true, completeness: planned, completenessNote: "Stub lane in Drop 1 so crossovers from Rome resolve." }
-  - { id: persia, name: "Persia / Iran", group: mediterranean-near-east, color: "#2E8B57", order: 50, start: { year: -550 }, stub: true, completeness: planned, completenessNote: "Stub lane in Drop 1 so crossovers to Parthia resolve." }
-  - { id: greece, name: "Greece", group: mediterranean-near-east, color: "#3A6EA5", order: 60, start: { year: -3200, approx: true }, overviewEntry: greece-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
-  - { id: rome, name: "Rome", group: mediterranean-near-east, color: "#B22222", order: 70, start: { year: -753, dating: traditional }, end: { year: 476 }, overviewEntry: rome-overview, successors: [byzantium, italy, france, iberia], completeness: partial, completenessNote: "Full depth for the Kingdom and the Republic to 264 BC; 264 BC – AD 476 still to be written (paused while the timeline is taken from the beginning)." }
-  - { id: byzantium, name: "Byzantium", group: mediterranean-near-east, color: "#6A1B9A", order: 80, start: { year: 330 }, end: { year: 1453 }, successors: [ottomans], completeness: planned }
-  - { id: islamic-world, name: "Islamic world", group: mediterranean-near-east, color: "#1B7F4C", order: 90, start: { year: 610, approx: true }, end: { year: 1517 }, completeness: planned }
-  - { id: ottomans, name: "Ottoman Empire / Turkey", group: mediterranean-near-east, color: "#2F6F4F", order: 100, start: { year: 1299, approx: true }, completeness: planned }
+  - { id: mesopotamia, name: "Mesopotamia", group: mediterranean-near-east, color: "#B08D57", order: 10, start: { year: -4000, approx: true }, end: { year: -539 }, overviewEntry: mesopotamia-overview, depth: [{ from: -4000, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
+  - { id: egypt, name: "Egypt", group: mediterranean-near-east, color: "#D4A72C", order: 20, start: { year: -4000, approx: true }, overviewEntry: egypt-overview, depth: [{ from: -4000, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
+  - { id: anatolia-levant, name: "Anatolia & Levant", group: mediterranean-near-east, color: "#8C6D3F", order: 30, start: { year: -3300, approx: true }, end: { year: -546 }, overviewEntry: anatolia-levant-overview, depth: [{ from: -3300, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
+  - { id: carthage, name: "Carthage", group: mediterranean-near-east, color: "#7E3F98", order: 40, start: { year: -814, dating: traditional }, end: { year: -146 }, stub: true, completenessNote: "Stub lane in Drop 1 so crossovers from Rome resolve." }
+  - { id: persia, name: "Persia / Iran", group: mediterranean-near-east, color: "#2E8B57", order: 50, start: { year: -550 }, stub: true, completenessNote: "Stub lane in Drop 1 so crossovers to Parthia resolve." }
+  - { id: greece, name: "Greece", group: mediterranean-near-east, color: "#3A6EA5", order: 60, start: { year: -3200, approx: true }, overviewEntry: greece-overview, depth: [{ from: -3200, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
+  - { id: rome, name: "Rome", group: mediterranean-near-east, color: "#B22222", order: 70, start: { year: -753, dating: traditional }, end: { year: 476 }, overviewEntry: rome-overview, successors: [byzantium, italy, france, iberia], depth: [{ from: -753, to: -264, level: full }], completenessNote: "Full depth for the Kingdom and the Republic to 264 BC; 264 BC – AD 476 still to be written (paused while the timeline is taken from the beginning)." }
+  - { id: byzantium, name: "Byzantium", group: mediterranean-near-east, color: "#6A1B9A", order: 80, start: { year: 330 }, end: { year: 1453 }, successors: [ottomans] }
+  - { id: islamic-world, name: "Islamic world", group: mediterranean-near-east, color: "#1B7F4C", order: 90, start: { year: 610, approx: true }, end: { year: 1517 } }
+  - { id: ottomans, name: "Ottoman Empire / Turkey", group: mediterranean-near-east, color: "#2F6F4F", order: 100, start: { year: 1299, approx: true } }
 
   # Europe
-  - { id: prehistoric-europe, name: "Bronze & Iron Age Europe", group: europe, color: "#6D8B74", order: 5, start: { year: -3500, approx: true }, end: { year: 500, approx: true }, completeness: planned, completenessNote: "Added for slice 1 (c. 3500–2000 BC), to be written at full depth: Corded Ware, Bell Beakers, Stonehenge, Únětice. Later the Urnfield, Hallstatt and La Tène peoples, the Gauls, Iberians and Germanic peoples. End date to be fixed when the Iron Age slices are planned." }
-  - { id: france, name: "Franks / France", group: europe, color: "#2B4C9B", order: 10, start: { year: 481 }, completeness: planned }
-  - { id: britain, name: "Britain / England", group: europe, color: "#C0392B", order: 20, start: { year: 450, approx: true }, completeness: planned }
-  - { id: germany, name: "Holy Roman Empire / Germany / Central Europe", group: europe, color: "#5D5D5D", order: 30, start: { year: 936 }, completeness: planned }
-  - { id: iberia, name: "Iberia", group: europe, color: "#C9A227", order: 40, start: { year: 415, approx: true }, completeness: planned }
-  - { id: italy, name: "Italy (post-Roman)", group: europe, color: "#3C8D5A", order: 50, start: { year: 476 }, completeness: planned }
-  - { id: scandinavia, name: "Scandinavia / Vikings", group: europe, color: "#4A7FA7", order: 60, start: { year: 793 }, completeness: planned }
-  - { id: russia, name: "Russia", group: europe, color: "#7A9E3B", order: 70, start: { year: 862, dating: traditional }, completeness: planned }
-  - { id: eastern-europe, name: "Eastern Europe / Balkans", group: europe, color: "#A0522D", order: 80, start: { year: 681 }, completeness: planned }
+  - { id: prehistoric-europe, name: "Bronze & Iron Age Europe", group: europe, color: "#6D8B74", order: 5, start: { year: -3500, approx: true }, end: { year: 500, approx: true }, completenessNote: "Added for slice 1 (c. 3500–2000 BC), to be written at full depth: Corded Ware, Bell Beakers, Stonehenge, Únětice. Later the Urnfield, Hallstatt and La Tène peoples, the Gauls, Iberians and Germanic peoples. End date to be fixed when the Iron Age slices are planned." }
+  - { id: france, name: "Franks / France", group: europe, color: "#2B4C9B", order: 10, start: { year: 481 } }
+  - { id: britain, name: "Britain / England", group: europe, color: "#C0392B", order: 20, start: { year: 450, approx: true } }
+  - { id: germany, name: "Holy Roman Empire / Germany / Central Europe", group: europe, color: "#5D5D5D", order: 30, start: { year: 936 } }
+  - { id: iberia, name: "Iberia", group: europe, color: "#C9A227", order: 40, start: { year: 415, approx: true } }
+  - { id: italy, name: "Italy (post-Roman)", group: europe, color: "#3C8D5A", order: 50, start: { year: 476 } }
+  - { id: scandinavia, name: "Scandinavia / Vikings", group: europe, color: "#4A7FA7", order: 60, start: { year: 793 } }
+  - { id: russia, name: "Russia", group: europe, color: "#7A9E3B", order: 70, start: { year: 862, dating: traditional } }
+  - { id: eastern-europe, name: "Eastern Europe / Balkans", group: europe, color: "#A0522D", order: 80, start: { year: 681 } }
 
   # Steppe & Central Asia
-  - { id: steppe, name: "Steppe & Central Asia", group: steppe-central-asia, color: "#9C7A3C", order: 10, start: { year: -3100, approx: true }, overviewEntry: steppe-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
+  - { id: steppe, name: "Steppe & Central Asia", group: steppe-central-asia, color: "#9C7A3C", order: 10, start: { year: -3100, approx: true }, overviewEntry: steppe-overview, depth: [{ from: -3100, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
 
   # South Asia
-  - { id: india, name: "South Asia", group: south-asia, color: "#E07B39", order: 10, start: { year: -3300, approx: true }, overviewEntry: india-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
+  - { id: india, name: "South Asia", group: south-asia, color: "#E07B39", order: 10, start: { year: -3300, approx: true }, overviewEntry: india-overview, depth: [{ from: -3300, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
 
   # East Asia
-  - { id: china, name: "China", group: east-asia, color: "#D9443A", order: 10, start: { year: -3300, approx: true }, overviewEntry: china-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
-  - { id: japan, name: "Japan", group: east-asia, color: "#C2185B", order: 20, start: { year: -14000, approx: true }, overviewEntry: japan-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
-  - { id: korea, name: "Korea", group: east-asia, color: "#3F51B5", order: 30, start: { year: -2333, dating: traditional }, overviewEntry: korea-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
+  - { id: china, name: "China", group: east-asia, color: "#D9443A", order: 10, start: { year: -3300, approx: true }, overviewEntry: china-overview, depth: [{ from: -3300, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
+  - { id: japan, name: "Japan", group: east-asia, color: "#C2185B", order: 20, start: { year: -14000, approx: true }, overviewEntry: japan-overview, depth: [{ from: -14000, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
+  - { id: korea, name: "Korea", group: east-asia, color: "#3F51B5", order: 30, start: { year: -2333, dating: traditional }, overviewEntry: korea-overview, depth: [{ from: -8000, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
 
   # Southeast Asia
-  - { id: southeast-asia, name: "Southeast Asia", group: southeast-asia, color: "#00897B", order: 10, start: { year: -3000, approx: true }, completeness: planned, completenessNote: "Frame moved back for slice 1 (c. 3500–2000 BC), to be written at full depth: late Hoabinhian foragers and the first rice and millet farmers." }
+  - { id: southeast-asia, name: "Southeast Asia", group: southeast-asia, color: "#00897B", order: 10, start: { year: -3000, approx: true }, completenessNote: "Frame moved back for slice 1 (c. 3500–2000 BC), to be written at full depth: late Hoabinhian foragers and the first rice and millet farmers." }
 
   # Africa
-  - { id: nubia, name: "Nubia / Kush", group: africa, color: "#8D6E63", order: 10, start: { year: -3800, approx: true }, end: { year: 350, approx: true }, overviewEntry: nubia-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
-  - { id: ethiopia, name: "Aksum / Ethiopia", group: africa, color: "#689F38", order: 20, start: { year: 100, approx: true }, completeness: planned }
-  - { id: west-africa, name: "West Africa", group: africa, color: "#F9A825", order: 30, start: { year: 300, approx: true }, end: { year: 1903 }, completeness: planned }
-  - { id: east-southern-africa, name: "East & Southern Africa", group: africa, color: "#AD7A2B", order: 40, start: { year: 800, approx: true }, end: { year: 1897 }, completeness: planned }
-  - { id: africa-modern, name: "Modern Africa", group: africa, color: "#5D8A3A", order: 50, start: { year: 1500, approx: true }, completeness: planned }
+  - { id: nubia, name: "Nubia / Kush", group: africa, color: "#8D6E63", order: 10, start: { year: -3800, approx: true }, end: { year: 350, approx: true }, overviewEntry: nubia-overview, depth: [{ from: -3800, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
+  - { id: ethiopia, name: "Aksum / Ethiopia", group: africa, color: "#689F38", order: 20, start: { year: 100, approx: true } }
+  - { id: west-africa, name: "West Africa", group: africa, color: "#F9A825", order: 30, start: { year: 300, approx: true }, end: { year: 1903 } }
+  - { id: east-southern-africa, name: "East & Southern Africa", group: africa, color: "#AD7A2B", order: 40, start: { year: 800, approx: true }, end: { year: 1897 } }
+  - { id: africa-modern, name: "Modern Africa", group: africa, color: "#5D8A3A", order: 50, start: { year: 1500, approx: true } }
 
   # Americas
-  - { id: mesoamerica, name: "Mesoamerica", group: americas, color: "#00838F", order: 10, start: { year: -7000, approx: true }, end: { year: 1521 }, completeness: planned, completenessNote: "Frame moved back for slice 1 (c. 3500–2000 BC), to be written at full depth: the Archaic period, maize farming and the first villages, before the Olmecs." }
-  - { id: andes, name: "Andes", group: americas, color: "#B5651D", order: 20, start: { year: -7000, approx: true }, end: { year: 1572 }, overviewEntry: andes-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
-  - { id: north-america, name: "North America", group: americas, color: "#455A64", order: 30, start: { year: -14000, approx: true }, overviewEntry: north-america-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
-  - { id: latin-america, name: "Latin America (modern)", group: americas, color: "#7CB342", order: 40, start: { year: 1492 }, completeness: planned }
+  - { id: mesoamerica, name: "Mesoamerica", group: americas, color: "#00838F", order: 10, start: { year: -7000, approx: true }, end: { year: 1521 }, completenessNote: "Frame moved back for slice 1 (c. 3500–2000 BC), to be written at full depth: the Archaic period, maize farming and the first villages, before the Olmecs." }
+  - { id: andes, name: "Andes", group: americas, color: "#B5651D", order: 20, start: { year: -7000, approx: true }, end: { year: 1572 }, overviewEntry: andes-overview, depth: [{ from: -7000, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
+  - { id: north-america, name: "North America", group: americas, color: "#455A64", order: 30, start: { year: -14000, approx: true }, overviewEntry: north-america-overview, depth: [{ from: -8000, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }
+  - { id: latin-america, name: "Latin America (modern)", group: americas, color: "#7CB342", order: 40, start: { year: 1492 } }
 
   # Oceania
-  - { id: oceania, name: "Oceania", group: oceania, color: "#0277BD", order: 10, start: { year: -60000, approx: true }, overviewEntry: oceania-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
+  - { id: oceania, name: "Oceania", group: oceania, color: "#0277BD", order: 10, start: { year: -60000, approx: true }, overviewEntry: oceania-overview, depth: [{ from: -6000, to: -2000, level: brief }], completenessNote: "Slice 1 (c. 3500–2000 BC): brief entries done, full depth next. Later slices still to come." }

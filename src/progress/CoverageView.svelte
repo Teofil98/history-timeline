@@ -1,141 +1,221 @@
 <script lang="ts">
   /**
-   * Coverage view (PLAN.md 11.4): how much of each lane is written in full depth, partially,
-   * briefly or only planned. Gaps are listed, never hidden.
+   * Coverage view (PLAN.md 11.4; DECISIONS.md 2026-12-13): how deeply each lane is written in
+   * each time slice. Rows are lanes, columns are slices; a cell shows the lane's depth there
+   * (full, partial, brief or planned, with the shares as a small bar). Gaps are shown, never hidden.
    */
   import { app } from '../state/app.svelte';
-  import { data } from '../data/store.svelte';
+  import { data, spanOf } from '../data/store.svelte';
   import { openEntry } from '../state/nav.svelte';
   import { formatRange, typeLabel, COMPLETENESS_LABEL } from '../util/format';
-  import { toAstro } from '../util/years';
+  import {
+    laneSliceDepth,
+    sliceBounds,
+    type Completeness,
+    type DepthOver,
+    type Slice,
+  } from '../util/depth';
+  import { depthSummary, shortYear, sliceYears } from '../story/library';
   import { tip } from '../ui/tooltip.svelte';
   import Window from '../ui/Window.svelte';
-  import type { Completeness, EntryIndex } from '../data/types';
+  import type { EntryIndex, Lane } from '../data/types';
 
   const LEVELS: Completeness[] = ['full', 'partial', 'brief', 'planned'];
-  const SHORT: Record<Completeness, string> = { full: 'Full', partial: 'Partial', brief: 'Brief', planned: 'Planned' };
+  const WORD: Record<Completeness, string> = {
+    full: 'Full',
+    partial: 'Partial',
+    brief: 'Brief',
+    planned: 'Planned',
+  };
 
-  let x = $state(120);
-  let y = $state(90);
-  let open = $state<string | null>(null);
-  let only = $state<Completeness | 'all'>('all');
+  let x = $state(80);
+  let y = $state(70);
+  let sliceId = $state('first-cities');
+  let laneId = $state<string | null>(null);
 
-  interface Row {
-    laneId: string;
-    name: string;
-    color: string;
-    status: Completeness;
-    note?: string;
-    counts: Record<Completeness, number>;
-    total: number;
-    people: { B: number; C: number; D: number };
-    entries: EntryIndex[];
+  const slice = $derived(data.slices.find((s) => s.id === sliceId) ?? data.slices[0]);
+
+  const groups = $derived(
+    data.groups
+      .map((g) => ({ group: g, lanes: data.lanes.filter((l) => l.group === g.id) }))
+      .filter((g) => g.lanes.length),
+  );
+
+  /** Lane × slice depth, computed once. */
+  const cells = $derived.by(() => {
+    const m = new Map<string, DepthOver | null>();
+    for (const l of data.lanes)
+      for (const s of data.slices) m.set(`${l.id}|${s.id}`, laneSliceDepth(l, s));
+    return m;
+  });
+  const cell = (l: Lane, s: Slice) => cells.get(`${l.id}|${s.id}`) ?? null;
+
+  function entriesIn(l: Lane, s: Slice): EntryIndex[] {
+    const [a, b] = sliceBounds(s);
+    return (data.entriesByLane.get(l.id) ?? []).filter((e) => {
+      const [ea, eb] = spanOf(e);
+      return e.type !== 'overview' && ea < b && eb > a;
+    });
   }
 
-  const groups = $derived.by(() => {
-    const peopleByLane = new Map<string, { B: number; C: number; D: number }>();
-    for (const p of data.people) {
-      const c = peopleByLane.get(p.lane) ?? { B: 0, C: 0, D: 0 };
-      if (p.tier === 'A' || p.tier === 'B') c.B++;
-      else c[p.tier]++;
-      peopleByLane.set(p.lane, c);
+  /** For the chosen slice: lanes by depth level. */
+  const sliceSummary = $derived.by(() => {
+    const by: Record<Completeness, Lane[]> = { full: [], partial: [], brief: [], planned: [] };
+    if (!slice) return by;
+    for (const l of data.lanes) {
+      const d = cell(l, slice);
+      if (d) by[d.level].push(l);
     }
-    return [...data.groups]
-      .sort((a, b) => a.order - b.order)
-      .map((g) => ({
-        group: g,
-        rows: data.lanes
-          .filter((l) => l.group === g.id)
-          .sort((a, b) => a.order - b.order)
-          .map((l): Row => {
-            const entries = [...(data.entriesByLane.get(l.id) ?? [])].sort((a, b) => toAstro(a.start.year) - toAstro(b.start.year));
-            const counts = { full: 0, partial: 0, brief: 0, planned: 0 };
-            for (const e of entries) counts[e.completeness]++;
-            return {
-              laneId: l.id,
-              name: l.name,
-              color: l.color,
-              status: l.completeness,
-              note: l.completenessNote,
-              counts,
-              total: entries.length,
-              people: peopleByLane.get(l.id) ?? { B: 0, C: 0, D: 0 },
-              entries,
-            };
-          }),
-      }));
+    return by;
   });
 
-  const totals = $derived.by(() => {
-    const t = { full: 0, partial: 0, brief: 0, planned: 0 };
-    for (const e of data.entries) t[e.completeness]++;
-    return t;
-  });
+  const detailLane = $derived(laneId ? data.laneById.get(laneId) : undefined);
+  const detailEntries = $derived(detailLane && slice ? entriesIn(detailLane, slice) : []);
+
+  function cellTitle(l: Lane, s: Slice, d: DepthOver): string {
+    const shares = LEVELS.filter((lv) => d.share[lv] > 0.005)
+      .map((lv) => `${Math.round(d.share[lv] * 100)}% ${lv}`)
+      .join(', ');
+    return `${l.name} in ${s.name} (${sliceYears(s)}): ${WORD[d.level].toLowerCase()} — ${shares}`;
+  }
+
+  function pick(l: Lane, s: Slice) {
+    const same = laneId === l.id && sliceId === s.id;
+    sliceId = s.id;
+    laneId = same ? null : l.id;
+  }
 </script>
 
 {#if app.coverageOpen}
-  <Window title="Coverage" icon="coverage" bind:x bind:y width={720} z={53} onclose={() => (app.coverageOpen = false)} maxHeight="calc(100vh - 150px)">
+  <Window
+    title="Coverage"
+    icon="coverage"
+    bind:x
+    bind:y
+    width={940}
+    z={53}
+    onclose={() => (app.coverageOpen = false)}
+    maxHeight="calc(100vh - 120px)"
+  >
     <div class="cv">
       <p class="intro">
-        How far each lane is written. <b>Full</b>: Rome-level depth. <b>Partial</b>: some sections still short. <b>Brief</b>: a short
-        outline entry, to be expanded. <b>Planned</b>: on the timeline, not yet written.
+        How deeply each lane is written, period by period. <b>Full</b>: Rome-level depth.
+        <b>Partial</b>: part of the period is full.
+        <b>Brief</b>: short outline entries, to be expanded. <b>Planned</b>: on the timeline, not
+        yet written. An empty cell means the lane does not exist in that period. Click a cell for
+        its entries.
       </p>
-      <div class="totals">
-        {#each LEVELS as lv (lv)}
-          <button class="chip c-{lv}" class:on={only === lv} onclick={() => (only = only === lv ? 'all' : lv)} title={COMPLETENESS_LABEL[lv]}>
-            {SHORT[lv]} <b>{totals[lv]}</b>
-          </button>
-        {/each}
-        <span class="sum">{data.entries.length} entries in {data.lanes.length} lanes</span>
+      <div class="legend">
+        {#each LEVELS as lv (lv)}<span><i class="c-{lv}"></i>{WORD[lv]}</span>{/each}
+        <span class="sum">
+          {data.entries.length} entries in {data.lanes.length} lanes · {data.slices.length} periods
+        </span>
       </div>
-      {#each groups as g (g.group.id)}
-        <h3>{g.group.name}</h3>
-        <table>
-          <tbody>
-            {#each g.rows as r (r.laneId)}
-              <tr class="lane" class:open={open === r.laneId}>
-                <td class="name">
-                  <button onclick={() => (open = open === r.laneId ? null : r.laneId)} disabled={!r.total} aria-expanded={open === r.laneId}>
-                    <span class="sw" style="background:{r.color}"></span>{r.name}
+
+      <div class="gridwrap">
+        <div class="grid" style="--cols:{data.slices.length}">
+          <div class="corner"></div>
+          {#each data.slices as s (s.id)}
+            <button
+              class="head"
+              class:on={s.id === sliceId}
+              class:prov={s.provisional}
+              onclick={() => ((sliceId = s.id), (laneId = null))}
+              title="{s.name}, {sliceYears(s)}{s.provisional ? ' (provisional)' : ''}"
+            >
+              <span>{shortYear(s.start)}</span><span>{shortYear(s.end)}</span>
+            </button>
+          {/each}
+
+          {#each groups as g (g.group.id)}
+            <div class="gname" style="grid-column: 1 / -1">{g.group.name}</div>
+            {#each g.lanes as l (l.id)}
+              <div
+                class="lname"
+                title={`${depthSummary(l)}${l.completenessNote ? `\n${l.completenessNote}` : ''}`}
+              >
+                <span class="sw" style="background:{l.color}"></span><span class="n">{l.name}</span>
+              </div>
+              {#each data.slices as s (s.id)}
+                {@const d = cell(l, s)}
+                {#if d}
+                  <button
+                    class="cell c-{d.level}"
+                    class:col={s.id === sliceId}
+                    class:sel={s.id === sliceId && l.id === laneId}
+                    onclick={() => pick(l, s)}
+                    title={cellTitle(l, s, d)}
+                    aria-label={cellTitle(l, s, d)}
+                  >
+                    {#if d.level !== 'planned' && d.share.planned > 0.02}
+                      <span class="share" style="width:{(1 - d.share.planned) * 100}%"></span>
+                    {/if}
                   </button>
-                </td>
-                <td class="status"><span class="badge c-{r.status}" title={r.note}>{SHORT[r.status]}</span></td>
-                <td class="bar">
-                  {#if r.total}
-                    <div class="stack" title="{r.counts.full} full · {r.counts.partial} partial · {r.counts.brief} brief · {r.counts.planned} planned">
-                      {#each LEVELS as lv (lv)}
-                        {#if r.counts[lv]}<span class="seg c-{lv}" style="flex:{r.counts[lv]}"></span>{/if}
-                      {/each}
-                    </div>
-                  {:else}
-                    <span class="none">no entries yet</span>
-                  {/if}
-                </td>
-                <td class="num">{r.counts.full}/{r.total}</td>
-                <td class="ppl" title="People: Tier A/B records, Tier C cards, Tier D records">
-                  {#if r.people.B + r.people.C + r.people.D}{r.people.B + r.people.C + r.people.D} people{/if}
-                </td>
-              </tr>
-              {#if open === r.laneId}
-                <tr class="detail">
-                  <td colspan="5">
-                    {#if r.note}<p class="note">{r.note}</p>{/if}
-                    <ul>
-                      {#each r.entries.filter((e) => only === 'all' || e.completeness === only) as e (e.id)}
-                        <li>
-                          <span class="dot c-{e.completeness}" title={COMPLETENESS_LABEL[e.completeness]}></span>
-                          <button class="entry" use:tip={{ kind: 'entry', id: e.id }} onclick={() => openEntry(e.id, { fly: true })}>{e.title}</button>
-                          <span class="meta">{typeLabel(e.type)} · {formatRange(e.start, e.end)}</span>
-                        </li>
-                      {/each}
-                    </ul>
-                  </td>
-                </tr>
-              {/if}
+                {:else}
+                  <div class="cell none" class:col={s.id === sliceId}></div>
+                {/if}
+              {/each}
             {/each}
-          </tbody>
-        </table>
-      {/each}
+          {/each}
+        </div>
+      </div>
+
+      {#if slice}
+        <section class="detail">
+          <h3>
+            {slice.name}
+            <span class="yrs">{sliceYears(slice)}{slice.provisional ? ' · provisional' : ''}</span>
+          </h3>
+          {#if slice.note}<p class="note">{slice.note}</p>{/if}
+          {#if detailLane}
+            <h4>
+              <span class="sw" style="background:{detailLane.color}"></span>{detailLane.name}
+              <button class="back" onclick={() => (laneId = null)}>all lanes</button>
+            </h4>
+            <p class="note">
+              {depthSummary(detailLane)}{detailLane.completenessNote
+                ? ` — ${detailLane.completenessNote}`
+                : ''}
+            </p>
+            {#if detailEntries.length}
+              <ul class="entries">
+                {#each detailEntries as e (e.id)}
+                  <li>
+                    <span class="dot c-{e.completeness}" title={COMPLETENESS_LABEL[e.completeness]}
+                    ></span>
+                    <button
+                      class="entry"
+                      use:tip={{ kind: 'entry', id: e.id }}
+                      onclick={() => openEntry(e.id, { fly: true })}
+                    >
+                      {e.title}
+                    </button>
+                    <span class="meta">{typeLabel(e.type)} · {formatRange(e.start, e.end)}</span>
+                  </li>
+                {/each}
+              </ul>
+            {:else}
+              <p class="none-t">No entries in this period yet.</p>
+            {/if}
+          {:else}
+            <dl class="levels">
+              {#each LEVELS as lv (lv)}
+                {#if sliceSummary[lv].length}
+                  <dt><i class="c-{lv}"></i>{WORD[lv]} <b>{sliceSummary[lv].length}</b></dt>
+                  <dd>
+                    {#each sliceSummary[lv] as l, i (l.id)}<button
+                        class="lanelink"
+                        onclick={() => (laneId = l.id)}
+                      >
+                        {l.name}
+                      </button>{i < sliceSummary[lv].length - 1 ? ' · ' : ''}{/each}
+                  </dd>
+                {/if}
+              {/each}
+            </dl>
+          {/if}
+        </section>
+      {/if}
     </div>
   </Window>
 {/if}
@@ -144,131 +224,222 @@
   .cv {
     padding: 0.6rem 0.9rem 0.9rem;
     font-size: 0.9rem;
+    background: #17130e;
+    display: flex;
+    flex-direction: column;
+    max-height: calc(100vh - 170px);
+  }
+  /* The grid scrolls on its own so the detail for the chosen cell stays in view. */
+  .gridwrap {
+    overflow-y: auto;
+    min-height: 120px;
+    flex: 1 1 auto;
+    padding-right: 4px;
   }
   .intro {
-    margin: 0 0 0.5rem;
-    color: var(--ink-soft, #5a4a32);
+    margin: 0 0 0.4rem;
+    color: var(--text-dim);
+    font-size: 0.86rem;
+    line-height: 1.4;
   }
-  .totals {
+  .legend {
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
+    gap: 0.9rem;
     align-items: center;
-    margin-bottom: 0.4rem;
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
   }
-  .chip {
-    border: 1px solid rgba(138, 109, 59, 0.5);
-    border-radius: 3px;
-    padding: 0.15rem 0.5rem;
-    background: rgba(255, 250, 235, 0.6);
-    cursor: pointer;
-    font: inherit;
-  }
-  .chip.on {
-    outline: 2px solid var(--accent, #8a6d3b);
+  .legend i,
+  .levels i {
+    display: inline-block;
+    width: 12px;
+    height: 10px;
+    border-radius: 2px;
+    margin-right: 0.3rem;
+    vertical-align: -1px;
   }
   .sum {
     margin-left: auto;
-    color: #6b5a40;
-    font-size: 0.85rem;
+    color: var(--text-dim);
   }
-  h3 {
-    margin: 0.8rem 0 0.2rem;
-    font-size: 0.8rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #6b5a40;
+  .grid {
+    display: grid;
+    grid-template-columns: 190px repeat(var(--cols), minmax(0, 1fr));
+    gap: 2px 3px;
+    align-items: stretch;
   }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-  }
-  td {
-    padding: 0.18rem 0.3rem;
-    border-bottom: 1px solid rgba(138, 109, 59, 0.15);
-    vertical-align: middle;
-  }
-  .name {
-    width: 34%;
-  }
-  .name button {
+  .head {
     all: unset;
     cursor: pointer;
-    display: inline-flex;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.68rem;
+    line-height: 1.15;
+    color: var(--text-dim);
+    position: sticky;
+    top: 0;
+    background: #17130e;
+    z-index: 1;
+    padding: 0.15rem 0 0.25rem;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+  }
+  .head span:first-child::after {
+    content: ' –';
+  }
+  .head.prov {
+    font-style: italic;
+    color: #8f846c;
+  }
+  .head.on {
+    color: var(--accent);
+    font-weight: 600;
+    border-bottom-color: var(--accent);
+  }
+  .gname {
+    margin-top: 0.45rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .lname {
+    display: flex;
     align-items: center;
     gap: 0.4rem;
-  }
-  .name button:disabled {
+    font-size: 0.84rem;
+    min-width: 0;
     cursor: default;
-    color: #7a6a52;
+  }
+  .lname .n {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .sw {
     width: 10px;
     height: 10px;
     border-radius: 2px;
     display: inline-block;
+    flex: none;
   }
-  .status {
-    width: 70px;
-  }
-  .badge {
-    font-size: 0.72rem;
-    padding: 0.05rem 0.35rem;
+  .cell {
+    all: unset;
+    position: relative;
+    height: 16px;
     border-radius: 2px;
-  }
-  .stack {
-    display: flex;
-    height: 9px;
-    border-radius: 2px;
+    cursor: pointer;
     overflow: hidden;
-    background: rgba(138, 109, 59, 0.12);
   }
-  .none {
-    font-size: 0.78rem;
-    color: #9a8a70;
-    font-style: italic;
+  .cell.none {
+    cursor: default;
+    background: transparent;
+    border: 1px dashed rgba(201, 166, 90, 0.12);
+    box-sizing: border-box;
   }
-  .num,
-  .ppl {
-    text-align: right;
-    white-space: nowrap;
-    font-size: 0.8rem;
-    color: #6b5a40;
-    width: 64px;
+  .cell.col:not(.none) {
+    box-shadow: 0 0 0 1px rgba(216, 178, 92, 0.55);
   }
-  .ppl {
-    width: 84px;
+  .cell.sel {
+    box-shadow: 0 0 0 2px var(--text) !important;
+  }
+  .cell:focus-visible {
+    outline: 2px solid #8a6d3b;
+  }
+  /* Part of the cell's period is still planned: the written share is marked underneath. */
+  .share {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    background: rgba(0, 0, 0, 0.45);
   }
   .c-full {
-    background: #4f7a3a;
-    color: #fff;
+    background: #5f8f45;
   }
   .c-partial {
-    background: #a8862e;
-    color: #fff;
+    background: #b8902f;
   }
   .c-brief {
-    background: #c9b27a;
-    color: #2a2010;
+    background: #cdb98a;
   }
   .c-planned {
-    background: repeating-linear-gradient(45deg, #d8cdb4 0 3px, #efe6d0 3px 6px);
-    color: #4a3d28;
+    background: repeating-linear-gradient(
+      45deg,
+      rgba(216, 205, 180, 0.3) 0 3px,
+      rgba(216, 205, 180, 0.08) 3px 6px
+    );
   }
-  .chip.c-full,
-  .chip.c-partial,
-  .chip.c-brief,
-  .chip.c-planned {
-    border-color: transparent;
+  .detail {
+    margin-top: 0.6rem;
+    border-top: 1px solid var(--frame-border);
+    padding-top: 0.5rem;
+    flex: 0 0 auto;
+    max-height: 34vh;
+    overflow-y: auto;
   }
-  .detail ul {
-    margin: 0.2rem 0 0.4rem;
+  h3 {
+    margin: 0;
+    font-size: 1rem;
+  }
+  .yrs {
+    font-weight: normal;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+  }
+  h3 {
+    color: var(--accent);
+  }
+  h4 {
+    margin: 0.5rem 0 0;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.95rem;
+  }
+  .back,
+  .lanelink {
+    all: unset;
+    cursor: pointer;
+    color: var(--link);
+  }
+  .back {
+    font-weight: normal;
+    font-size: 0.8rem;
+    margin-left: auto;
+  }
+  .back:hover,
+  .lanelink:hover {
+    text-decoration: underline;
+  }
+  .note {
+    margin: 0.2rem 0;
+    font-size: 0.82rem;
+    font-style: italic;
+    color: var(--text-dim);
+  }
+  .levels {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 0.25rem 0.6rem;
+    margin: 0.5rem 0 0;
+    font-size: 0.86rem;
+  }
+  .levels dt {
+    white-space: nowrap;
+  }
+  .levels dd {
+    margin: 0;
+  }
+  .entries {
+    margin: 0.3rem 0 0;
     padding: 0;
     list-style: none;
     columns: 2;
     column-gap: 1.2rem;
   }
-  .detail li {
+  .entries li {
     break-inside: avoid;
     display: flex;
     align-items: baseline;
@@ -285,18 +456,17 @@
   .entry {
     all: unset;
     cursor: pointer;
-    color: var(--link, #6b3a12);
+    color: var(--link);
   }
   .entry:hover {
     text-decoration: underline;
   }
   .meta {
     font-size: 0.75rem;
-    color: #8a7a60;
+    color: var(--text-dim);
   }
-  .note {
-    margin: 0.2rem 0;
-    font-size: 0.82rem;
+  .none-t {
     font-style: italic;
+    color: var(--text-dim);
   }
 </style>

@@ -13,6 +13,7 @@ import { hashPaths, walk, writeJson } from './lib/fsutil';
 import { GEO, OUT, ROOT } from './lib/paths';
 import type { CatalogItem, EntryFM, PersonFM } from './lib/types';
 import { formatDate } from '../src/util/years';
+import { laneLevel } from '../src/util/depth';
 
 export const CONTENT_INPUTS = [
   'content',
@@ -168,7 +169,11 @@ export function buildContent(): boolean {
 
   // ---- write ----
   fs.rmSync(OUT, { recursive: true, force: true });
-  writeJson(path.join(OUT, 'lanes.json'), corpus.lanes!.data);
+  // Lanes carry their depth ranges; the overall completeness is derived here (src/util/depth.ts).
+  writeJson(path.join(OUT, 'lanes.json'), {
+    ...corpus.lanes!.data,
+    lanes: corpus.lanes!.data.lanes.map((l) => ({ ...l, completeness: laneLevel(l) })),
+  });
   writeJson(path.join(OUT, 'tags.json'), corpus.tags!.data);
   writeJson(path.join(OUT, 'roles.json'), corpus.roles!.data);
   writeJson(

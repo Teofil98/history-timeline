@@ -8,6 +8,7 @@ import type { Corpus, Issue } from './content';
 import type { Completeness, EntryFM, PersonFM } from './types';
 import { DATE_LINK_RE, extractDateLinks, extractLinks, splitSections, wordCount } from './markdown';
 import { isHistYear, toAstro, type HistDate } from '../../src/util/years';
+import { LEVEL_RANK, laneBounds } from '../../src/util/depth';
 
 /** Required "## " headings per entry type (PLAN.md 11.2), enforced for full/partial entries. */
 export const REQUIRED_SECTIONS: Record<string, string[]> = {
@@ -250,6 +251,31 @@ export function validateCorpus(
       compareDates(lane.start, lane.end) > 0
     )
       err(l.file, `Lane "${id}": start is after end`);
+    // Depth ranges: in order, not overlapping, at least partly inside the lane.
+    const [la, lb] = laneBounds(lane);
+    let prevTo = -Infinity;
+    for (const r of lane.depth ?? []) {
+      const a = toAstro(r.from);
+      const b = toAstro(r.to);
+      if (b <= a) err(l.file, `Lane "${id}": depth range ${r.from}…${r.to} ends before it starts`);
+      if (a < prevTo) err(l.file, `Lane "${id}": depth ranges overlap or are out of order at ${r.from}`);
+      if (b <= la || a >= lb) warn(l.file, `Lane "${id}": depth range ${r.from}…${r.to} lies outside the lane's span`);
+      prevTo = b;
+    }
+  }
+
+  // ---------- slices ----------
+  {
+    const slices = lanesData?.slices ?? [];
+    const seen = new Set<string>();
+    for (const [i, s] of slices.entries()) {
+      if (seen.has(s.id)) err(corpus.lanes!.file, `Slice "${s.id}" is listed twice`);
+      seen.add(s.id);
+      if (s.end !== undefined && toAstro(s.end) <= toAstro(s.start)) err(corpus.lanes!.file, `Slice "${s.id}": ends before it starts`);
+      const next = slices[i + 1];
+      if (next && s.end !== next.start) warn(corpus.lanes!.file, `Slice "${s.id}" ends at ${s.end} but the next starts at ${next.start} (gap or overlap)`);
+      if (s.end === undefined && next) err(corpus.lanes!.file, `Slice "${s.id}" runs to the present but is not the last slice`);
+    }
   }
 
   // ---------- shared reference/fiction citation checks ----------
@@ -423,6 +449,17 @@ export function validateCorpus(
       checkSections(f, e.body, ['Overview']);
       const wc = wordCount(e.body ?? '');
       if (wc < 150 || wc > 400) warn(f, `brief entry has ${wc} words (target 150–400)`);
+    }
+
+    // The lane's depth ranges must not claim more than the entries deliver: an entry lying wholly
+    // inside a range must be written at least to that range's level (overviews span the whole lane).
+    const laneDepth = lanes.get(d.lane)?.data.depth;
+    if (laneDepth && d.type !== 'overview' && isHistYear(d.start?.year)) {
+      const a = toAstro(d.start.year);
+      const b = d.end && isHistYear(d.end.year) ? toAstro(d.end.year) : a;
+      for (const r of laneDepth)
+        if (a >= toAstro(r.from) && b <= toAstro(r.to) && LEVEL_RANK[d.completeness] < LEVEL_RANK[r.level])
+          warn(f, `lane "${d.lane}" is marked ${r.level} for ${r.from}…${r.to}, but this entry is ${d.completeness}`);
     }
   }
 
