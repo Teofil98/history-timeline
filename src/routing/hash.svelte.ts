@@ -1,11 +1,12 @@
 /**
- * URL hash routing (PLAN.md 6.6): #year=117, #entry=rome-trajan, #story=rome&chapter=42,
- * #entry=rome-trajan&year=106, #person=rome-p-agrippa. Chapters are 1-based in the URL.
+ * URL hash routing (PLAN.md 6.6): #year=117, #entry=rome-trajan, #story=rome&chapter=42&sub=2,
+ * #entry=rome-trajan&year=106, #person=rome-p-agrippa, #map=12.5,41.9,40 (lon,lat,zoom; read only).
+ * Chapters and subchapters are 1-based in the URL.
  * Entry, story and person changes push history entries; year changes only replace the URL.
  */
 import { app } from '../state/app.svelte';
 import { data } from '../data/store.svelte';
-import { goToChapter } from '../state/nav.svelte';
+import { goToChapter, goToSubchapter } from '../state/nav.svelte';
 import { toAstro } from '../util/years';
 
 let applying = false;
@@ -26,7 +27,11 @@ export function applyHash(hash: string): void {
   try {
     if (p.story && data.storyById.has(p.story)) {
       const ch = Math.max(1, Number(p.chapter ?? 1) || 1) - 1;
-      if (app.storyId !== p.story || app.chapter !== ch || app.mode !== 'story') goToChapter(p.story, ch, { showEvent: false });
+      const sub = p.sub ? Math.max(1, Number(p.sub) || 1) - 1 : -1;
+      if (app.storyId !== p.story || app.chapter !== ch || app.mode !== 'story' || app.subchapter !== sub) {
+        if (sub >= 0) goToSubchapter(p.story, ch, sub, { showEvent: false });
+        else goToChapter(p.story, ch, { showEvent: false });
+      }
     } else if (app.mode === 'story' && !p.story) {
       app.mode = 'explore';
     }
@@ -38,6 +43,9 @@ export function applyHash(hash: string): void {
       app.setDate(data.entryById.get(p.entry)!.start);
     }
     if (p.person && data.personById.has(p.person)) app.openPerson(p.person);
+    // #map=lon,lat,zoom shows a given view (applied last, so it wins over an entry's own view).
+    const m = p.map?.split(',').map(Number);
+    if (m && m.length === 3 && m.every(Number.isFinite)) app.requestFlyTo([m[0]!, m[1]!], m[2]!);
   } finally {
     queueMicrotask(() => (applying = false));
   }
@@ -45,7 +53,10 @@ export function applyHash(hash: string): void {
 
 function buildHash(): string {
   const parts: string[] = [];
-  if (app.mode === 'story' && app.storyId) parts.push(`story=${app.storyId}`, `chapter=${app.chapter + 1}`);
+  if (app.mode === 'story' && app.storyId) {
+    parts.push(`story=${app.storyId}`, `chapter=${app.chapter + 1}`);
+    if (app.subchapter >= 0) parts.push(`sub=${app.subchapter + 1}`);
+  }
   if (app.entryId) parts.push(`entry=${app.entryId}`);
   parts.push(`year=${app.year}`);
   const top = app.windows[app.windows.length - 1];
@@ -55,7 +66,7 @@ function buildHash(): string {
 
 /** Call once inside a component (needs an effect context). */
 export function useHashRouting(): void {
-  let lastStructural = location.hash.replace(/&?year=-?\d+/, '');
+  let lastStructural = location.hash.replace(/&?year=-?\d+/, '').replace(/&?map=[^&]*/, '');
   $effect(() => {
     if (!data.ready || !app.routeReady) return; // never overwrite a deep link before it has been applied
     const hash = buildHash();

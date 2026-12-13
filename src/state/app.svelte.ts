@@ -37,6 +37,8 @@ interface Persisted {
   laneOrder: string[];
   peopleLanes: string[]; // lanes whose People sub-lane is expanded
   speed: number;
+  /** Story playback also stops at subchapters (episodes inside a chapter). */
+  stopAtSubchapters: boolean;
   pinnedPeople: string[];
   pinnedEntries: string[];
   filters: Filters;
@@ -56,6 +58,7 @@ const defaults: Persisted = {
   laneOrder: [],
   peopleLanes: [],
   speed: 2,
+  stopAtSubchapters: true,
   pinnedPeople: [],
   pinnedEntries: [],
   filters: {
@@ -89,6 +92,7 @@ class AppState {
   anchor = $state<HistDate | null>(null);
   playing = $state(false);
   speed = $state(saved.speed);
+  stopAtSubchapters = $state(saved.stopAtSubchapters);
 
   mode = $state<Mode>('explore');
   mapMode = $state<MapMode>('political');
@@ -102,10 +106,14 @@ class AppState {
   readingMode = $state(saved.readingMode);
   /** Section to scroll to after the entry renders. */
   pendingSection = $state<string | null>(null);
+  /** Displayed text of a paragraph in pendingSection to scroll to and highlight. */
+  pendingFind = $state<string | null>(null);
 
   // Story mode.
   storyId = $state<string | null>(null);
   chapter = $state(0);
+  /** Current subchapter of the chapter, or -1 at the chapter's start. */
+  subchapter = $state(-1);
   returnStack = $state<{ storyId: string; chapter: number }[]>([]);
   storyEventOpen = $state(false);
 
@@ -171,12 +179,12 @@ class AppState {
     this.setT(Math.floor(this.t) + 0.5 + n);
   }
 
-  openEntry(id: string, opts: { keepHistory?: boolean; section?: string } = {}): void {
+  openEntry(id: string, opts: { keepHistory?: boolean; section?: string; find?: string } = {}): void {
     if (this.entryId === id && !opts.section) {
       this.panelCollapsed = false;
       return;
     }
-    if (!opts.keepHistory) {
+    if (!opts.keepHistory && this.entryId !== id) {
       const h = this.panelHistory.slice(0, this.panelIndex + 1);
       h.push(id);
       this.panelHistory = h.slice(-100);
@@ -184,6 +192,7 @@ class AppState {
     }
     this.entryId = id;
     this.pendingSection = opts.section ?? null;
+    this.pendingFind = opts.find ?? null;
     this.panelCollapsed = false;
   }
 
@@ -271,6 +280,7 @@ class AppState {
       laneOrder: this.laneOrder,
       peopleLanes: this.peopleLanes,
       speed: this.speed,
+      stopAtSubchapters: this.stopAtSubchapters,
       pinnedPeople: this.pinnedPeople,
       pinnedEntries: this.pinnedEntries,
       filters: this.filters,

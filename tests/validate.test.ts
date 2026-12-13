@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { loadCorpus } from '../scripts/lib/content';
-import { REQUIRED_SECTIONS, validateCorpus } from '../scripts/lib/validate';
+import { REQUIRED_SECTIONS, displayText, paragraphs, validateCorpus } from '../scripts/lib/validate';
 import { createRenderer, splitSections } from '../scripts/lib/markdown';
 
 const tmpDirs: string[] = [];
@@ -199,5 +199,15 @@ describe('markdown', () => {
       ['overview', 'Overview', 'A'],
       ['death-and-legacy', 'Death and legacy', 'B'],
     ]);
+  });
+});
+
+describe('subchapter paragraph matching', () => {
+  it('shows link labels and drops emphasis', () => {
+    expect(displayText('**[[l:alba-longa|Alba Longa]].** Cattle *raids*')).toBe('Alba Longa. Cattle raids');
+  });
+  it('splits paragraphs and list items', () => {
+    const md = 'First **para**.\n\n- **One.** a\n  more\n- **Two.** b\n\nLast.';
+    expect(paragraphs(md)).toEqual(['First para.', 'One. a more', 'Two. b', 'Last.']);
   });
 });

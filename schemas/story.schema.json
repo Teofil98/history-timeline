@@ -4,22 +4,99 @@
   "title": "Story (content/stories/*.yaml)",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "title", "lane", "chapters"],
+  "required": [
+    "id",
+    "title",
+    "lane",
+    "chapters"
+  ],
   "properties": {
-    "id": { "$ref": "common.schema.json#/$defs/id" },
-    "title": { "type": "string" },
-    "lane": { "$ref": "common.schema.json#/$defs/id" },
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "title": {
+      "type": "string"
+    },
+    "lane": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
     "chapters": {
       "type": "array",
       "minItems": 1,
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["entry"],
+        "required": [
+          "entry"
+        ],
         "properties": {
-          "entry": { "$ref": "common.schema.json#/$defs/id" },
-          "bridge": { "type": "string" },
-          "year": { "$ref": "common.schema.json#/$defs/histYear" }
+          "entry": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "bridge": {
+            "type": "string"
+          },
+          "year": {
+            "$ref": "common.schema.json#/$defs/histYear"
+          },
+          "subchapters": {
+            "description": "Smaller stops inside the chapter (episodes of a reign). Story playback can stop at each.",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "title"
+              ],
+              "anyOf": [
+                {
+                  "required": [
+                    "section"
+                  ]
+                },
+                {
+                  "required": [
+                    "text"
+                  ]
+                }
+              ],
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "date": {
+                  "$ref": "common.schema.json#/$defs/histDate",
+                  "description": "When it happened. Leave out when no date is recorded: playback then stops without moving time."
+                },
+                "when": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Label shown instead of a date when there is none (e.g. 'Legend, before the founding')."
+                },
+                "section": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Id (slug) of the section of the chapter's entry to show."
+                },
+                "find": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "Text (as displayed) of the paragraph in that section to scroll to and highlight."
+                },
+                "place": {
+                  "$ref": "common.schema.json#/$defs/id",
+                  "description": "Place (content/places) to fly to and pin."
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "One or two sentences shown in the story window."
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -27,7 +104,13 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "successors": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "uniqueItems": true }
+        "successors": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "uniqueItems": true
+        }
       }
     }
   }

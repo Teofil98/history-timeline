@@ -5,9 +5,9 @@ import addFormats from 'ajv-formats';
 import { ROOT, SCHEMAS } from './paths';
 import { walk } from './fsutil';
 import type { Corpus, Issue } from './content';
-import type { Completeness, EntryFM, PersonFM } from './types';
+import type { Completeness, EntryFM, PersonFM, Subchapter } from './types';
 import { extractLinks, splitSections, wordCount } from './markdown';
-import { isHistYear, toAstro, type HistDate } from '../../src/util/years';
+import { datePoint, dateToT, isHistYear, toAstro, type HistDate } from '../../src/util/years';
 
 /** Required "## " headings per entry type (PLAN.md 11.2), enforced for full/partial entries. */
 export const REQUIRED_SECTIONS: Record<string, string[]> = {
@@ -483,9 +483,34 @@ export function validateCorpus(
       if (!entries.has(c.entry)) err(s.file, `chapter entry "${c.entry}" not found`);
       if (seen.has(c.entry)) warn(s.file, `chapter entry "${c.entry}" appears twice`);
       seen.add(c.entry);
+      const ent = entries.get(c.entry);
+      if (c.subchapters && ent) checkSubchapters(s.file, c.entry, c.subchapters, ent.data, ent.body ?? '');
     }
     for (const x of d.endings?.successors ?? [])
       if (!lanes.has(x)) err(s.file, `successor lane "${x}" not found`);
+  }
+
+  function checkSubchapters(file: string, entryId: string, subs: Subchapter[], e: EntryFM, body: string): void {
+    const sections = splitSections(body);
+    const [a, b] = [dateToT(e.start, 'start'), dateToT(e.end ?? e.start, 'end')];
+    let last = -Infinity;
+    for (const sc of subs) {
+      const at = `${entryId} › "${sc.title}"`;
+      if (sc.section) {
+        const sec = sections.find((x) => x.id === sc.section);
+        if (!sec) err(file, `${at}: section "${sc.section}" not found (sections: ${sections.map((x) => x.id).join(', ')})`);
+        else if (sc.find && !paragraphs(sec.markdown).some((u) => u.startsWith(sc.find!)))
+          err(file, `${at}: no paragraph or list item in section "${sc.section}" starts with "${sc.find}"`);
+      } else if (sc.find) err(file, `${at}: "find" needs a "section"`);
+      if (sc.place && !places.has(sc.place)) err(file, `${at}: place "${sc.place}" not found`);
+      if (sc.date && sc.when) warn(file, `${at}: has both "date" and "when"; "when" is ignored`);
+      if (sc.date && isHistYear(sc.date.year)) {
+        const t = datePoint(sc.date);
+        if (t < a || t > b) err(file, `${at}: date is outside the entry's span`);
+        if (t < last) err(file, `${at}: dated subchapters must be in time order`);
+        last = Math.max(last, t);
+      }
+    }
   }
 
   // ---------- keyframes ----------
@@ -549,4 +574,24 @@ export function printIssues(
     out(file);
     for (const i of list) out(`  ${i.level === 'error' ? 'ERROR  ' : 'warning'} ${i.message}`);
   }
+}
+
+/** Paragraphs and list items of a Markdown text, as displayed (see displayText). */
+export function paragraphs(md: string): string[] {
+  const out: string[] = [];
+  for (const block of md.split(/\n\s*\n/)) {
+    if (/^\s*- /.test(block)) {
+      for (const item of block.split(/\n(?=\s*- )/)) out.push(displayText(item.replace(/^\s*- /, '')).trim());
+    } else out.push(displayText(block).trim());
+  }
+  return out;
+}
+
+/** Markdown as the reader sees it: link labels instead of link syntax, no emphasis markers. */
+export function displayText(md: string): string {
+  return md
+    .replace(/\[\[[a-z]:[^\]|]+\|([^\]]+)\]\]/g, '$1')
+    .replace(/\[\[[a-z]:([^\]]+)\]\]/g, '$1')
+    .replace(/[*_`]/g, '')
+    .replace(/\s+/g, ' ');
 }
