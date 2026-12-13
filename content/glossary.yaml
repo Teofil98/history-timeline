@@ -924,3 +924,137 @@
   term: Badegoulian
   language: english
   definition: "A short-lived culture of France, about 23,000–21,000 years ago, between the Solutrean and the Magdalenian."
+
+# ---------- World frame, c. 3500–2000 BC (2026-12-13) ----------
+- id: ensi
+  term: ensi
+  language: other
+  definition: "Sumerian for the ruler of a city-state; under the kings of Akkad and Ur III, the title of a provincial governor."
+- id: lugal
+  term: lugal
+  language: other
+  definition: "Sumerian for \"king\" (literally \"big man\"), the title of rulers who claimed more than one city or a higher rank."
+- id: en-priestess
+  term: en (high priest or priestess)
+  language: other
+  definition: "A Sumerian high priest or priestess. At Ur the en-priestess of the moon god Nanna was counted his wife; Sargon's daughter Enheduanna is the earliest whose name is well known."
+- id: ziggurat
+  term: ziggurat
+  language: other
+  definition: "A stepped temple tower of mud brick, built in Mesopotamian cities from the late third millennium BC on, such as Ur-Nammu's ziggurat at Ur."
+- id: bevelled-rim-bowl
+  term: bevelled-rim bowl
+  language: english
+  definition: "A crude, mould-made bowl found by the hundreds of thousands at Uruk-period sites, probably used to hand out rations of grain or bread."
+- id: amargi
+  term: amargi
+  language: other
+  definition: "Sumerian \"return to the mother\": release from debts and obligations, proclaimed by some rulers, such as Urukagina of Lagash."
+- id: bala
+  term: bala
+  language: other
+  definition: "The rotating tax system of the Ur III state, under which provinces took turns to send goods and labour to the centre."
+- id: sukkalmah
+  term: sukkalmah
+  language: other
+  definition: "\"Grand regent\": the title of the rulers of Elam from about 1970 BC."
+- id: eblaite
+  term: Eblaite
+  language: english
+  definition: "The Semitic language of the archives of Ebla (24th century BC), written in cuneiform with many Sumerian word-signs."
+- id: kura-araxes
+  term: Kura-Araxes culture
+  language: english
+  definition: "An Early Bronze Age culture of the southern Caucasus and eastern Anatolia (c. 3500–2500 BC), whose people and red-and-black pottery spread as far as the Levant (as Khirbet Kerak ware)."
+- id: corridor-house
+  term: corridor house
+  language: english
+  definition: "A large two-storey building of the Early Helladic II period on the Greek mainland, with rooms flanked by long corridors and stairs, such as the House of the Tiles at Lerna."
+- id: tholos-tomb-minoan
+  term: Mesara tholos tomb
+  language: english
+  definition: "A round, stone-built communal tomb of southern Crete, used for centuries by local communities from the Early Minoan period."
+- id: cycladic-figurine
+  term: Cycladic figurine
+  language: english
+  definition: "A stylised marble figure of the Early Bronze Age Cyclades, most often a standing woman with arms folded below the breasts. Looting has left most without a known findspot."
+- id: spoke-wheeled-chariot
+  term: spoke-wheeled chariot
+  language: english
+  definition: "A light two-wheeled vehicle with spoked wheels drawn by horses; the earliest known come from Sintashta graves of about 2000 BC."
+- id: bmac
+  term: BMAC
+  language: english
+  definition: "The Bactria–Margiana Archaeological Complex: Viktor Sarianidi's name for the Bronze Age oasis civilization of Central Asia, also called the Oxus civilization."
+- id: maat
+  term: ma'at
+  language: other
+  definition: "The Egyptian idea of cosmic and social order, truth and justice, which the king was bound to uphold against chaos."
+- id: mastaba
+  term: mastaba
+  language: other
+  definition: "A rectangular, bench-shaped tomb superstructure of mud brick or stone over a burial shaft, the standard elite tomb of early Egypt."
+- id: serdab
+  term: serdab
+  language: other
+  definition: "A sealed chamber in an Egyptian tomb holding a statue of the dead person, sometimes with an eye-slit to the offering room."
+- id: sed-festival
+  term: Sed festival
+  language: english
+  definition: "The Egyptian royal jubilee, usually held after thirty years of reign and then more often, to renew the king's power."
+- id: vizier
+  term: vizier
+  language: english
+  definition: "The highest official of the Egyptian state under the king, in charge of administration and justice."
+- id: nomarch
+  term: nomarch
+  language: english
+  definition: "The governor of a nome, one of the provinces of Egypt; nomarchs became powerful local rulers in the First Intermediate Period."
+- id: pyramid-texts
+  term: Pyramid Texts
+  language: english
+  definition: "Spells for the king's afterlife carved in the burial chambers of pyramids from Unas (late Fifth Dynasty) on; the oldest religious texts of Egypt."
+- id: dynasty-0
+  term: Dynasty 0
+  language: english
+  definition: "Modern name for the rulers of the late Naqada III period, before the First Dynasty, such as Iry-Hor, Ka and Scorpion."
+- id: horus-name
+  term: Horus name
+  language: english
+  definition: "The oldest of an Egyptian king's names, written inside a serekh topped by the falcon god Horus."
+- id: deffufa
+  term: deffufa
+  language: other
+  definition: "Nubian name for the massive mud-brick buildings of Kerma, such as the Western Deffufa, probably a temple."
+- id: cong
+  term: cong
+  language: other
+  definition: "A Liangzhu jade ritual object: a square tube with a round bore, often carved with faces."
+- id: bi-disc
+  term: bi
+  language: other
+  definition: "A flat jade disc with a central hole, a ritual object in China from the Neolithic onwards."
+- id: hangtu
+  term: hangtu (rammed earth)
+  language: other
+  definition: "Walls and platforms built by pounding layers of earth between boards, used in China from the Longshan period."
+- id: dogu
+  term: dogū
+  language: other
+  definition: "Clay figurines of the Jōmon period, often female and often found deliberately broken."
+- id: meluhha
+  term: Meluhha
+  language: other
+  definition: "The Mesopotamian name for a distant land of carnelian, ivory and fine woods reached by sea, most probably the Indus region."
+- id: altiplano
+  term: altiplano
+  language: other
+  definition: "The high plateau of the central Andes in southern Peru and Bolivia, about 3,500–4,000 m up, around Lake Titicaca."
+- id: khipu
+  term: khipu (quipu)
+  language: other
+  definition: "Knotted cords used in the Andes to record numbers and possibly other information, best known from the Inca; earlier examples are claimed."
+- id: shicra
+  term: shicra
+  language: other
+  definition: "A bag of twisted reed fibre that Late Preceramic builders on the Peruvian coast filled with stones and laid into their platform mounds."

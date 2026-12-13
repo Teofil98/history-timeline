@@ -1,0 +1,66 @@
+description: "Tier D records for the Korea lane in the first pass of the world frame: the figures of the Dangun myth and the monk who recorded it."
+records:
+- id: korea-p-dangun
+  lane: korea
+  tier: D
+  importance: 3
+  name: Dangun Wanggeom
+  displayName: Dangun
+  altNames: ["Tan'gun", "Dangun Wanggeom", "Tan'gun Wanggŏm"]
+  gender: male
+  roles: [ruler, legendary]
+  family: { father: korea-p-hwanung, mother: korea-p-ungnyeo }
+  silhouette: { culture: east-asian }
+  summary: "Legendary founder of Joseon (Gojoseon), the first Korean state, traditionally in 2333 BC; in the Samguk yusa he is the son of the heavenly prince Hwanung and a bear turned woman, rules for 1,500 years and becomes a mountain god."
+  completeness: brief
+  confidence: legendary
+- id: korea-p-hwanung
+  lane: korea
+  tier: D
+  importance: 1
+  name: Hwanung
+  gender: male
+  roles: [legendary]
+  family: { spouses: [korea-p-ungnyeo], children: [korea-p-dangun] }
+  silhouette: { culture: east-asian }
+  summary: "In the Dangun myth the son of the Lord of Heaven, Hwanin, who descended to Mount Taebaek with three thousand followers, turned a bear into a woman and fathered Dangun."
+  completeness: brief
+  confidence: legendary
+- id: korea-p-hwanin
+  lane: korea
+  tier: D
+  importance: 1
+  name: Hwanin
+  gender: male
+  roles: [legendary]
+  silhouette: { culture: east-asian }
+  summary: "The Lord of Heaven in the Dangun myth, father of Hwanung; the Samguk yusa glosses his name with that of the Buddhist god Indra (Jeseok)."
+  completeness: brief
+  confidence: legendary
+- id: korea-p-ungnyeo
+  lane: korea
+  tier: D
+  importance: 1
+  name: Ungnyeo
+  altNames: ["Bear Woman"]
+  gender: female
+  roles: [legendary]
+  family: { spouses: [korea-p-hwanung], children: [korea-p-dangun] }
+  silhouette: { culture: east-asian }
+  summary: "The 'bear woman' of the Dangun myth: a bear who became a woman after twenty-one days in the dark, eating mugwort and garlic, married Hwanung and bore Dangun."
+  completeness: brief
+  confidence: legendary
+- id: korea-p-iryeon
+  lane: korea
+  tier: D
+  importance: 2
+  name: Iryeon
+  altNames: ["Ilyon", "Il-yeon"]
+  born: { year: 1206 }
+  died: { year: 1289 }
+  gender: male
+  roles: [religious-leader, writer, historian]
+  silhouette: { culture: east-asian }
+  summary: "Buddhist monk of Goryeo (1206–1289) who compiled the Samguk yusa (Memorabilia of the Three Kingdoms) in the 1280s, a collection of history, legend and Buddhist tales that contains the oldest surviving account of Dangun."
+  completeness: brief
+  confidence: high

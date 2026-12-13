@@ -1,0 +1,110 @@
+# Markers for the Andes, North America and Oceania lanes, c. 3500–2000 BC (writer "new", world-frame
+# first pass). Dates are calibrated radiocarbon dates converted to BC; coordinates as in
+# content/places/new-3000bc.yaml. The Austronesian route is schematic.
+
+# ---------- the Andes ----------
+- id: site-chinchorro-morro-de-arica
+  type: site
+  title: Chinchorro cemeteries of Arica
+  lane: andes
+  start: { year: -5000, approx: true }
+  end: { year: -1700, approx: true }
+  location: { lon: -70.3240, lat: -18.4801, confidence: medium, note: "The north slope of the Morro de Arica headland (OpenStreetMap), where the Faldeo Norte del Morro de Arica and Colón 10 components of the World Heritage property lie." }
+  entry: andes-chinchorro
+  source: "Span of Chinchorro artificial mummification, about 5050–1720 BC (Arriaza 1995, Latin American Antiquity); UNESCO World Heritage inscription 2021 (Settlement and Artificial Mummification of the Chinchorro Culture in the Arica and Parinacota Region)."
+  tags: [archaeology, religion]
+- id: site-chinchorro-camarones
+  type: site
+  title: Camarones (Chinchorro)
+  lane: andes
+  start: { year: -5050, approx: true }
+  end: { year: -1700, approx: true }
+  location: { lon: -70.2622, lat: -19.1922, confidence: medium, note: "The mouth of the Camarones river (OpenStreetMap, Caleta Camarones); the Desembocadura de Camarones component of the World Heritage property." }
+  entry: andes-chinchorro
+  source: "The oldest known artificial Chinchorro mummy, a child of about 5050 BC (Arriaza 1995, Latin American Antiquity)."
+  tags: [archaeology, religion]
+- id: site-real-alto
+  type: site
+  title: Real Alto
+  lane: andes
+  start: { year: -3500, approx: true }
+  end: { year: -1500, approx: true }
+  location: { lon: -80.6536, lat: -2.3653, confidence: medium, note: "Chanduy valley, Santa Elena, Ecuador (Wikidata Q122746372)." }
+  entry: andes-valdivia
+  source: "Valdivia village occupied through the Valdivia sequence (Valdivia 1 about 3650–2650 BC: Kanomata et al. 2019, Antiquity); excavated by Lathrap, Marcos and Zeidler from the 1970s."
+  tags: [archaeology, urbanization]
+- id: site-aspero
+  type: site
+  title: Áspero
+  lane: andes
+  start: { year: -3000, approx: true }
+  end: { year: -1800, approx: true }
+  location: { lon: -77.7434, lat: -10.8152, confidence: medium, note: "Near the mouth of the Supe river, Puerto Supe, Peru (OpenStreetMap)." }
+  entry: andes-caral-supe
+  source: "Late Archaic (Late Preceramic) site with platform mounds, within the 3000–1800 BC span of the Norte Chico centres (Haas, Creamer and Ruiz 2004, Nature); Moseley and Willey 1973."
+  tags: [archaeology, building-architecture]
+- id: site-caral
+  type: site
+  title: Caral
+  lane: andes
+  start: { year: -2600, approx: true }
+  end: { year: -2000, approx: true }
+  location: { lon: -77.5203, lat: -10.8936, confidence: high, note: "Supe valley, Barranca, Peru (Wikidata Q219279); 23 km from the coast." }
+  entry: andes-caral
+  source: "Radiocarbon dates 2627–1977 cal BC for the monumental core (Shady, Haas and Creamer 2001, Science); UNESCO World Heritage Site since 2009 (Sacred City of Caral-Supe)."
+  tags: [archaeology, building-architecture, urbanization]
+
+# ---------- North America ----------
+- id: site-watson-brake
+  type: site
+  title: Watson Brake
+  lane: north-america
+  start: { year: -3500, approx: true }
+  end: { year: -3000, approx: true }
+  location: { lon: -92.1314, lat: 32.3684, confidence: high, note: "Ouachita Parish, Louisiana (Wikidata Q2552689)." }
+  entry: north-america-watson-brake
+  source: "Earthworks begun about 3500 BC, main mound-building from about 3350 BC, abandoned sometime after 3000 BC (Saunders et al. 2005, American Antiquity; Saunders et al. 1997, Science)."
+  tags: [archaeology, building-architecture]
+
+# ---------- Oceania ----------
+- id: route-austronesian-out-of-taiwan
+  type: route
+  title: "Out of Taiwan: the first Austronesian voyages (schematic)"
+  lane: oceania
+  waypoints:
+    - { coord: [121.2, 22.8], date: { year: -2300, approx: true }, label: "East coast of Taiwan" }
+    - { coord: [121.9, 20.45], date: { year: -2200, approx: true }, label: "Batanes Islands" }
+    - { coord: [121.66, 18.2], date: { year: -2200, approx: true }, label: "Nagsabaran, Cagayan valley, northern Luzon" }
+    - { coord: [123.9, 10.5], label: "Central Philippines" }
+    - { coord: [125.5, 7.0], label: "Mindanao" }
+    - { coord: [124.8, 1.5], label: "Northern Sulawesi and the Moluccas" }
+  entry: oceania-austronesian-expansion
+  source: "Schematic, after the 'out of Taiwan' model (Bellwood 2005, First Farmers; Hung et al. 2011, Antiquity): red-slipped pottery like that of eastern Taiwan appears in Batanes and the Cagayan valley by about 2200–2000 BC, and related settlements spread through the Philippines into Sulawesi and the Moluccas in the following centuries. Only the first stages are dated; the route is not a reconstruction of any single voyage."
+  tags: [migration, exploration]
+- id: site-nagsabaran
+  type: site
+  title: Nagsabaran
+  lane: oceania
+  date: { year: -2200, approx: true }
+  location: { lon: 121.66, lat: 18.20, confidence: low, note: "Approximate: near Lal-lo, lower Cagayan valley, Luzon; town point from OpenStreetMap." }
+  entry: oceania-austronesian-expansion
+  source: "Shell-midden site with red-slipped pottery of Taiwanese type, among the earliest Neolithic sites of the Philippines (Hung et al. 2011, Antiquity; Bellwood)."
+  tags: [archaeology, migration]
+- id: site-budj-bim
+  type: site
+  title: Budj Bim eel traps
+  lane: oceania
+  start: { year: -4600, approx: true }
+  location: { lon: 141.917, lat: -38.0667, confidence: medium, note: "Budj Bim (Mount Eccles) volcano, Victoria (Wikidata Q260465); the aquaculture systems lie on its lava flows." }
+  entry: oceania-mid-holocene-australia
+  source: "Gunditjmara aquaculture systems at least 6,600 years old (UNESCO nomination; World Heritage inscription 2019), in use into the nineteenth century and cared for by the Gunditjmara today."
+  tags: [archaeology, economy]
+- id: site-madura-cave
+  type: site
+  title: Madura Cave
+  lane: oceania
+  date: { year: -1250, approx: true }
+  location: { lon: 127.0406, lat: -31.9837, confidence: medium, note: "Nullarbor Plain, Western Australia (Wikidata Q21963194)." }
+  entry: oceania-mid-holocene-australia
+  source: "Dingo bones dated directly to 3348–3081 cal BP, the oldest firm evidence of the dingo in Australia (Balme, O'Connor and Fallon 2018, Scientific Reports)."
+  tags: [archaeology, climate-environment]

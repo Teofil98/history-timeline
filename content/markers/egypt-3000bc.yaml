@@ -1,0 +1,215 @@
+# Markers for the Egypt and Nubia lanes, c. 4000–2000 BC (world frame, first pass).
+# Dates follow Shaw (ed.), The Oxford History of Ancient Egypt (2000); all approximate.
+
+# ---------- Capitals ----------
+- id: city-hierakonpolis
+  type: city
+  title: "Hierakonpolis (Nekhen)"
+  lane: egypt
+  start: { year: -3800, approx: true }
+  location: { lon: 32.779728, lat: 25.097743, confidence: high, pleiades: "786037" }
+  capitalOf:
+    - { lane: egypt, start: -3500, end: -3100 }
+  entry: egypt-predynastic
+  source: "Pleiades 786037 (Nekhen/Hierakonpolis). One of the main centres of Upper Egypt in Naqada II–III; treating it as the lane's capital before unification is a simplification, since Naqada and Abydos were rival centres."
+  tags: [urbanization, politics]
+- id: city-thinis
+  type: city
+  title: "Thinis (This), home of the First Dynasty"
+  lane: egypt
+  start: { year: -3300, approx: true }
+  location: { lon: 31.841893, lat: 26.341487, confidence: low, pleiades: "756659", note: "The town has never been found; placed near Girga, north of Abydos, as in Pleiades." }
+  capitalOf:
+    - { lane: egypt, start: -3100, end: -3000 }
+  entry: egypt-narmer
+  source: "Pleiades 756659 (This). Manetho calls the first two dynasties 'Thinite'; the kings were buried at nearby Abydos, but government soon centred on Memphis."
+  tags: [urbanization, politics]
+- id: city-memphis
+  type: city
+  title: Memphis
+  lane: egypt
+  start: { year: -3000, approx: true }
+  location: { lon: 31.255061, lat: 29.849491, confidence: high, pleiades: "736963" }
+  capitalOf:
+    - { lane: egypt, start: -3000, end: -2160 }
+  entry: egypt-early-dynastic
+  source: "Pleiades 736963 (Memphis). Capital from the start of the First Dynasty to the end of the 8th Dynasty (Shaw 2000); tradition credits its founding to Menes."
+  tags: [urbanization, politics, administration]
+- id: city-herakleopolis
+  type: city
+  title: "Herakleopolis, seat of the 9th and 10th Dynasties"
+  lane: egypt
+  start: { year: -2160, approx: true }
+  location: { lon: 30.934575, lat: 29.085505, confidence: high, pleiades: "736920" }
+  capitalOf:
+    - { lane: egypt, start: -2160, end: -2025 }
+  entry: egypt-first-intermediate-period
+  source: "Pleiades 736920 (Herakleopolis). Capital of the northern kingdom in the First Intermediate Period, 2160–2025 BC (Shaw 2000)."
+  tags: [urbanization, politics]
+- id: city-thebes
+  type: city
+  title: Thebes
+  lane: egypt
+  start: { year: -2125, approx: true }
+  location: { lon: 32.631884, lat: 25.664781, confidence: high, pleiades: "786017" }
+  capitalOf:
+    - { lane: egypt, start: -2125, end: -1985 }
+  entry: egypt-mentuhotep-ii
+  source: "Pleiades 786017 (Diospolis Magna/Thebai). Seat of the 11th Dynasty, of the south only from c. 2125 BC and of all Egypt after Mentuhotep II's reunification, until the 12th Dynasty moved north (Shaw 2000)."
+  tags: [urbanization, politics]
+- id: city-kerma
+  type: city
+  title: "Kerma, capital of the first kingdom of Kush"
+  lane: nubia
+  start: { year: -2500, approx: true }
+  end: { year: -1500, approx: true }
+  location: { lon: 30.4099, lat: 19.6008, confidence: high, note: "Centre of the ancient town at the Western Deffufa (OpenStreetMap)." }
+  capitalOf:
+    - { lane: nubia, start: -2500, end: -1500 }
+  entry: nubia-kerma-culture
+  source: "OpenStreetMap (Western Deffufa, Kerma); phases after the Swiss mission (Bonnet): Early Kerma c. 2500–2050, Middle 2050–1750, Classic 1750–1500 BC."
+  tags: [urbanization, politics]
+
+# ---------- Monuments ----------
+- id: monument-step-pyramid
+  type: monument
+  title: "Step Pyramid of Djoser, Saqqara"
+  lane: egypt
+  start: { year: -2667, approx: true }
+  location: { lon: 31.216649, lat: 29.870768, confidence: high, pleiades: "922537087" }
+  entry: egypt-djoser
+  source: "Pleiades 922537087 (Pyramid of Djoser); the first pyramid, c. 2667–2648 BC."
+  tags: [building-architecture, religion]
+- id: monument-meidum-pyramid
+  type: monument
+  title: "Pyramid of Meidum"
+  lane: egypt
+  start: { year: -2613, approx: true }
+  location: { lon: 31.157602, lat: 29.388615, confidence: high, pleiades: "736958", note: "Pleiades point for the Meidum site; the pyramid stands at its centre." }
+  entry: egypt-sneferu
+  source: "Pleiades 736958 (Meidum). Step pyramid perhaps begun under Huni and converted to a true pyramid under Sneferu."
+  tags: [building-architecture, religion]
+- id: monument-bent-pyramid
+  type: monument
+  title: "Bent Pyramid of Sneferu, Dahshur"
+  lane: egypt
+  start: { year: -2600, approx: true }
+  location: { lon: 31.209468, lat: 29.790236, confidence: high, pleiades: "412852518" }
+  entry: egypt-sneferu
+  source: "Pleiades 412852518 (Bent Pyramid); built under Sneferu (c. 2613–2589 BC)."
+  tags: [building-architecture, religion]
+- id: monument-red-pyramid
+  type: monument
+  title: "Red Pyramid of Sneferu, Dahshur"
+  lane: egypt
+  start: { year: -2595, approx: true }
+  location: { lon: 31.206244, lat: 29.808551, confidence: high, pleiades: "412852520" }
+  entry: egypt-sneferu
+  source: "Pleiades 412852520 (Red Pyramid); the first successful true pyramid, late in Sneferu's reign."
+  tags: [building-architecture, religion]
+- id: monument-great-pyramid
+  type: monument
+  title: "Great Pyramid of Khufu, Giza"
+  lane: egypt
+  start: { year: -2570, approx: true }
+  location: { lon: 31.134216, lat: 29.979160, confidence: high, pleiades: "704360201" }
+  entry: egypt-khufu
+  source: "Pleiades 704360201 (The Great Pyramid); built for Khufu (c. 2589–2566 BC), with casing still being delivered late in his reign according to the Merer papyri."
+  tags: [building-architecture, religion, economy]
+- id: monument-pyramid-of-khafre
+  type: monument
+  title: "Pyramid of Khafre, Giza"
+  lane: egypt
+  start: { year: -2540, approx: true }
+  location: { lon: 31.129693, lat: 29.976910, confidence: high, pleiades: "866839043" }
+  entry: egypt-khafre
+  source: "Pleiades 866839043 (Pyramid of Khafre); reign c. 2558–2532 BC."
+  tags: [building-architecture, religion]
+- id: monument-great-sphinx
+  type: monument
+  title: "Great Sphinx of Giza"
+  lane: egypt
+  start: { year: -2540, approx: true }
+  location: { lon: 31.137638, lat: 29.975280, confidence: high, pleiades: "536839380" }
+  entry: egypt-khafre
+  source: "Pleiades 536839380 (The Great Sphinx); generally attributed to Khafre (c. 2558–2532 BC)."
+  tags: [building-architecture, religion, art-literature]
+- id: monument-pyramid-of-pepi-ii
+  type: monument
+  title: "Pyramid of Pepi II, South Saqqara"
+  lane: egypt
+  start: { year: -2250, approx: true }
+  location: { lon: 31.213515, lat: 29.840289, confidence: high, note: "OpenStreetMap (Pyramid of Pepi II)." }
+  entry: egypt-pepi-ii
+  source: "OpenStreetMap point; pyramid with Pyramid Texts, built for Pepi II (reign c. 2278–2184 BC in Shaw's dates)."
+  tags: [building-architecture, religion]
+- id: monument-temple-mentuhotep-ii
+  type: monument
+  title: "Temple-tomb of Mentuhotep II, Deir el-Bahari"
+  lane: egypt
+  start: { year: -2030, approx: true }
+  location: { lon: 32.606223, lat: 25.737391, confidence: high, pleiades: "32160613" }
+  entry: egypt-mentuhotep-ii
+  source: "Pleiades 32160613 (Mortuary temple of Mentuhotep II); built during his reign (c. 2055–2004 BC)."
+  tags: [building-architecture, religion]
+- id: monument-western-deffufa
+  type: monument
+  title: "Western Deffufa, Kerma"
+  lane: nubia
+  start: { year: -1750, approx: true }
+  location: { lon: 30.4099, lat: 19.6008, confidence: high, note: "OpenStreetMap (Western Deffufa)." }
+  entry: nubia-kerma-culture
+  source: "OpenStreetMap point; the great mud-brick temple of Kerma in its Classic phase, c. 1750–1500 BC, on earlier foundations."
+  tags: [building-architecture, religion]
+
+# ---------- Sites ----------
+- id: site-naqada
+  type: site
+  title: "Naqada: town and cemeteries of the Naqada culture"
+  lane: egypt
+  start: { year: -4000, approx: true }
+  end: { year: -3000, approx: true }
+  location: { lon: 32.70917, lat: 25.94056, confidence: high, pleiades: "948303834" }
+  entry: egypt-predynastic
+  source: "Pleiades 948303834 (Nubt); excavated by Petrie and Quibell in 1894–1895."
+  tags: [archaeology, urbanization]
+- id: site-umm-el-qaab-royal-tombs
+  type: site
+  title: "Abydos, Umm el-Qa'ab: tombs of the first kings"
+  lane: egypt
+  start: { year: -3100, approx: true }
+  end: { year: -2686, approx: true }
+  location: { lon: 31.907992, lat: 26.174912, confidence: high, pleiades: "438681814" }
+  entry: egypt-early-dynastic
+  source: "Pleiades 438681814 (Umm el-Qa'ab); tombs of Narmer, the First Dynasty and two kings of the Second (Peribsen, Khasekhemwy)."
+  tags: [archaeology, religion]
+- id: site-wadi-al-jarf
+  type: site
+  title: "Wadi al-Jarf: harbour and the papyri of Merer"
+  lane: egypt
+  start: { year: -2600, approx: true }
+  end: { year: -2560, approx: true }
+  location: { lon: 32.658253, lat: 28.891719, confidence: high, pleiades: "420811320" }
+  entry: egypt-khufu
+  source: "Pleiades 420811320 (Wadi al-Jarf); papyri found in 2013 by the mission of Pierre Tallet."
+  tags: [archaeology, administration, trade]
+- id: site-heit-el-ghurab
+  type: site
+  title: "Heit el-Ghurab: the pyramid builders' town at Giza"
+  lane: egypt
+  start: { year: -2560, approx: true }
+  end: { year: -2500, approx: true }
+  location: { lon: 31.1395, lat: 29.9705, confidence: medium, note: "Just south of the Wall of the Crow (OpenStreetMap), where the town lies." }
+  entry: egypt-khufu
+  source: "AERA (Ancient Egypt Research Associates), Lost City of the Pyramids project; town of the 4th Dynasty, chiefly of the reigns of Khafre and Menkaure."
+  tags: [archaeology, urbanization, economy]
+- id: site-qustul-cemetery-l
+  type: site
+  title: "Qustul, Cemetery L: tombs of A-Group rulers"
+  lane: nubia
+  start: { year: -3250, approx: true }
+  end: { year: -3000, approx: true }
+  location: { lon: 31.623893, lat: 22.255737, confidence: medium, pleiades: "795849", note: "Pleiades point for Qustul; the cemetery is now under Lake Nubia." }
+  entry: nubia-a-group
+  source: "Pleiades 795849 (Qustul); excavated by the Oriental Institute (Chicago) in the UNESCO salvage campaign, 1962–1964."
+  tags: [archaeology, politics]

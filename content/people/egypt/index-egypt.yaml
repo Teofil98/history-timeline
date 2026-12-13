@@ -1,0 +1,352 @@
+description: Tier D records for Egypt from the late Predynastic period to the start of the Middle Kingdom (c. 3200–2000 BC), with a few later figures named in the first-pass entries. Reign dates follow Shaw (2000) and are approximate.
+records:
+- id: egypt-p-scorpion
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Scorpion
+  altNames:
+  - King Scorpion
+  - Scorpion II
+  gender: male
+  roles:
+  - ruler
+  summary: Late Predynastic ("Dynasty 0") king of Upper Egypt, shortly before Narmer, known from a limestone mace-head found at Hierakonpolis that shows him wearing the White Crown and holding a hoe at a ritual, perhaps the opening of a canal. His name is written only with a scorpion sign, and how he relates to other "scorpion" rulers is uncertain.
+  confidence: low
+- id: egypt-p-menes
+  lane: egypt
+  tier: D
+  importance: 3
+  name: Menes
+  altNames:
+  - Meni
+  - Min
+  gender: male
+  roles:
+  - ruler
+  - legendary
+  summary: The first king of united Egypt in later tradition, named in the New Kingdom king lists, by Herodotus (who says he founded Memphis) and by Manetho. He is usually identified with Narmer or with his successor Aha, as no contemporary record uses the name as a king's name with certainty.
+  confidence: legendary
+- id: egypt-p-aha
+  lane: egypt
+  tier: D
+  importance: 3
+  name: Aha
+  altNames:
+  - Hor-Aha
+  gender: male
+  roles:
+  - ruler
+  summary: King of the First Dynasty, Narmer's successor, buried at Abydos. Radiocarbon dating places his accession between about 3111 and 3045 BC (Shaw's chronology puts it about 3000 BC); some scholars identify him with Menes.
+  confidence: medium
+- id: egypt-p-djer
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Djer
+  gender: male
+  roles:
+  - ruler
+  summary: King of the First Dynasty, successor of Aha. His tomb at Abydos was surrounded by several hundred subsidiary burials; in the Middle Kingdom it was venerated as the tomb of the god Osiris.
+  confidence: medium
+- id: egypt-p-merneith
+  lane: egypt
+  tier: D
+  importance: 3
+  name: Merneith
+  altNames:
+  - Meritneith
+  gender: female
+  roles:
+  - empress-queen
+  - co-ruler
+  family:
+    children:
+    - egypt-p-den
+  summary: Queen of the First Dynasty, called "king's mother" on a seal of her son Den, for whom she probably ruled as regent. She was buried at Abydos in a tomb like those of the kings, with its own subsidiary graves and funerary enclosure.
+  confidence: medium
+- id: egypt-p-den
+  lane: egypt
+  tier: D
+  importance: 3
+  name: Den
+  altNames:
+  - Dewen
+  gender: male
+  roles:
+  - ruler
+  family:
+    mother: egypt-p-merneith
+  summary: King of the First Dynasty with one of the longest reigns of the period; the first king shown wearing the Double Crown and the first to use the title "king of Upper and Lower Egypt". Labels from his reign record campaigns and rituals.
+  confidence: medium
+- id: egypt-p-qaa
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Qa'a
+  gender: male
+  roles:
+  - ruler
+  summary: Last king of the First Dynasty, buried at Abydos; seal impressions from his tomb list the kings of the dynasty from Narmer onwards.
+  confidence: medium
+- id: egypt-p-peribsen
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Peribsen
+  gender: male
+  roles:
+  - ruler
+  summary: King of the late Second Dynasty who placed the animal of the god Seth, rather than the falcon of Horus, above his name, perhaps a sign of political or religious division; he was buried at Abydos.
+  confidence: medium
+- id: egypt-p-khasekhemwy
+  lane: egypt
+  tier: D
+  importance: 3
+  name: Khasekhemwy
+  gender: male
+  roles:
+  - ruler
+  - builder
+  summary: Last king of the Second Dynasty, whose name combines Horus and Seth, perhaps after reuniting the country. He built a huge mud-brick enclosure at Abydos (the Shunet ez-Zebib) and a stone-lined tomb chamber; seals of Djoser found in his tomb suggest Djoser buried him.
+  confidence: medium
+- id: egypt-p-huni
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Huni
+  gender: male
+  roles:
+  - ruler
+  floruit: { start: -2637, end: -2613 }
+  summary: Last king of the 3rd Dynasty, perhaps the father of Sneferu; the pyramid at Meidum may have been begun for him.
+  confidence: low
+- id: egypt-p-hetepheres-i
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Hetepheres I
+  gender: female
+  roles:
+  - empress-queen
+  family:
+    spouses:
+    - egypt-p-sneferu
+    children:
+    - egypt-p-khufu
+  summary: Wife of Sneferu and mother of Khufu. A sealed burial shaft near the Great Pyramid, found by George Reisner's expedition in 1925, held her gilded furniture and canopic chest, but her coffin was empty.
+  confidence: medium
+- id: egypt-p-djedefre
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Djedefre
+  altNames:
+  - Radjedef
+  gender: male
+  roles:
+  - ruler
+  floruit: { start: -2566, end: -2558 }
+  family:
+    father: egypt-p-khufu
+    siblings:
+    - egypt-p-khafre
+  summary: Son and successor of Khufu, the first king to take the title "son of Ra"; he began a pyramid at Abu Rawash, north of Giza, and was followed by his brother Khafre.
+  confidence: medium
+- id: egypt-p-menkaure
+  lane: egypt
+  tier: D
+  importance: 3
+  name: Menkaure
+  altNames:
+  - Mycerinus
+  gender: male
+  roles:
+  - ruler
+  - builder
+  floruit: { start: -2532, end: -2503 }
+  summary: King of the 4th Dynasty, successor of Khafre, who built the third and smallest of the main pyramids at Giza; statues from his valley temple, including the pair statue with his queen and the triads with the goddess Hathor, are masterpieces of Old Kingdom sculpture.
+  confidence: medium
+- id: egypt-p-ankhhaf
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Ankhhaf
+  gender: male
+  roles:
+  - official
+  family:
+    father: egypt-p-sneferu
+    siblings:
+    - egypt-p-khufu
+  summary: Son of Sneferu and half-brother of Khufu, a leading official; the Wadi al-Jarf papyri call him "overseer of Ra-shi-Khufu", the harbour at Giza, and show him in charge of work on the Great Pyramid late in Khufu's reign. His painted limestone bust is in the Museum of Fine Arts, Boston.
+  confidence: medium
+- id: egypt-p-merer
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Merer
+  gender: male
+  roles:
+  - official
+  summary: Inspector in charge of a crew of about 40 men under Khufu, whose logbook, found at Wadi al-Jarf in 2013 and among the oldest inscribed papyri known, records months of shipping limestone from the Tura quarries to the Great Pyramid at Giza.
+  confidence: high
+- id: egypt-p-unas
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Unas
+  altNames:
+  - Wenis
+  gender: male
+  roles:
+  - ruler
+  floruit: { start: -2375, end: -2345 }
+  summary: Last king of the 5th Dynasty; his pyramid at Saqqara is the first whose burial chambers are inscribed with the Pyramid Texts.
+  confidence: medium
+- id: egypt-p-merenre
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Merenre
+  altNames:
+  - Nemtyemsaf I
+  gender: male
+  roles:
+  - ruler
+  floruit: { start: -2287, end: -2278 }
+  summary: King of the 6th Dynasty, son of Pepi I and predecessor of Pepi II; his reign saw Harkhuf's first journeys to the land of Yam in Nubia.
+  confidence: medium
+- id: egypt-p-ankhesenpepi-ii
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Ankhesenpepi II
+  gender: female
+  roles:
+  - empress-queen
+  family:
+    children:
+    - egypt-p-pepi-ii
+  summary: Queen of Pepi I, and perhaps also of Merenre, and mother of Pepi II, for whom she probably acted as regent in his childhood; she was buried in her own pyramid at Saqqara.
+  confidence: medium
+- id: egypt-p-harkhuf
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Harkhuf
+  gender: male
+  roles:
+  - official
+  - governor
+  summary: Governor of Elephantine under Merenre and Pepi II who led four caravan journeys to the land of Yam in Nubia. His tomb at Aswan records them, together with the letter in which the young Pepi II asked him to bring a dancing pygmy safely to court.
+  confidence: high
+- id: egypt-p-ankhtifi
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Ankhtifi
+  gender: male
+  roles:
+  - local-lord
+  - general
+  summary: Nomarch of Hierakonpolis in the First Intermediate Period who annexed the province of Edfu and fought the Thebans as an ally of the Herakleopolitan kings. His tomb autobiography, south of Thebes, boasts that he fed his people during a great famine.
+  confidence: medium
+- id: egypt-p-intef-i
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Intef I
+  altNames:
+  - Antef I
+  - Sehertawy
+  gender: male
+  roles:
+  - ruler
+  floruit: { start: -2125, end: -2112 }
+  summary: Theban ruler who was the first of the 11th Dynasty to claim the title of king, in rivalry with Herakleopolis.
+  confidence: medium
+- id: egypt-p-intef-ii
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Intef II
+  altNames:
+  - Antef II
+  - Wahankh
+  gender: male
+  roles:
+  - ruler
+  floruit: { start: -2112, end: -2063 }
+  summary: Theban king of the 11th Dynasty who reigned about 49 years, fought the Herakleopolitan kings and extended Theban rule north to Abydos.
+  confidence: medium
+- id: egypt-p-intef-iii
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Intef III
+  altNames:
+  - Antef III
+  - Nakhtnebtepnefer
+  gender: male
+  roles:
+  - ruler
+  floruit: { start: -2063, end: -2055 }
+  family:
+    children:
+    - egypt-p-mentuhotep-ii
+  summary: Theban king of the 11th Dynasty, son of Intef II and father of Mentuhotep II, the reunifier of Egypt.
+  confidence: medium
+- id: egypt-p-mentuhotep-iii
+  lane: egypt
+  tier: D
+  importance: 2
+  name: Mentuhotep III
+  altNames:
+  - Sankhkare
+  gender: male
+  roles:
+  - ruler
+  floruit: { start: -2004, end: -1992 }
+  family:
+    father: egypt-p-mentuhotep-ii
+  summary: Son and successor of Mentuhotep II; his reign saw building across Upper Egypt and an expedition through the Eastern Desert to the Red Sea, bound for the land of Punt.
+  confidence: medium
+- id: egypt-p-hatshepsut
+  lane: egypt
+  tier: D
+  importance: 4
+  name: Hatshepsut
+  gender: female
+  roles:
+  - ruler
+  - empress-queen
+  - builder
+  floruit: { start: -1473, end: -1458 }
+  summary: Queen of the 18th Dynasty who ruled as king (c. 1473–1458 BC), first as regent for Thutmose III; her terraced temple at Deir el-Bahari was modelled in part on that of Mentuhotep II beside it.
+  confidence: high
+- id: egypt-p-thutmose-i
+  lane: egypt
+  tier: D
+  importance: 3
+  name: Thutmose I
+  altNames:
+  - Tuthmosis I
+  gender: male
+  roles:
+  - ruler
+  - general
+  floruit: { start: -1504, end: -1492 }
+  summary: King of the 18th Dynasty (c. 1504–1492 BC) who campaigned deep into Nubia, defeating the kingdom of Kerma, and as far as the Euphrates in Syria.
+  confidence: high
+- id: egypt-p-manetho
+  lane: egypt
+  tier: D
+  importance: 3
+  name: Manetho
+  gender: male
+  roles:
+  - priest
+  - historian
+  summary: Egyptian priest from Sebennytos who wrote a history of Egypt in Greek (the *Aegyptiaca*) in the early 3rd century BC, under the first Ptolemies. His division of the kings into 30 dynasties is still used; the work survives only in excerpts and epitomes by later writers.
+  confidence: high

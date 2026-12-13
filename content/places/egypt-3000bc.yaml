@@ -1,0 +1,310 @@
+# Places for the Egypt and Nubia lanes, c. 4000–2000 BC (world frame, first pass).
+# Coordinates from Pleiades (reprPoint, checked 2026-12-13) where Pleiades has the place,
+# otherwise OpenStreetMap.
+
+# ---------- Egypt: regions and river ----------
+- id: nile
+  name: Nile
+  kind: river
+  location: { lon: 31.25, lat: 29.0, confidence: low }
+  zoom: 5
+  pleiades: "727172"
+  description: "The river whose valley and delta were Egypt and Nubia; its yearly summer flood watered and fertilised the fields, and its course between the cataracts was the main road of both countries."
+  source: "Pleiades 727172 (Nilus); the point is a representative spot on the river in Middle Egypt."
+- id: upper-egypt
+  name: Upper Egypt
+  kind: region
+  lane: egypt
+  location: { lon: 32.4, lat: 26.0, confidence: low }
+  zoom: 6
+  description: "The long, narrow southern part of the Egyptian Nile valley, from around Memphis to the First Cataract at Aswan; the Naqada culture and the first kings came from here."
+  source: "Conventional extent of the region; point placed in the Qena bend near Naqada and Abydos."
+- id: nile-delta
+  name: Nile Delta
+  altNames: ["Lower Egypt"]
+  kind: region
+  lane: egypt
+  location: { lon: 31.0, lat: 30.8, confidence: low }
+  zoom: 7
+  description: "The broad, marshy fan of river branches north of Memphis where the Nile reaches the Mediterranean; with the valley just south of it, it formed Lower Egypt."
+  source: "Conventional extent of the region; point placed in the central Delta."
+
+# ---------- Egypt: towns and cemeteries ----------
+- id: naqada
+  name: Naqada
+  altNames: ["Nubt", "Ombos"]
+  kind: site
+  lane: egypt
+  location: { lon: 32.70917, lat: 25.94056, confidence: high }
+  zoom: 20
+  pleiades: "948303834"
+  description: "Town and cemeteries on the west bank of the Nile north of Thebes, excavated by Petrie in 1894–1895, which gave its name to the Naqada culture of Predynastic Egypt."
+  source: "Pleiades 948303834 (Nubt)."
+- id: hierakonpolis
+  name: Hierakonpolis
+  altNames: ["Nekhen", "Kom el-Ahmar"]
+  kind: site
+  lane: egypt
+  location: { lon: 32.779728, lat: 25.097743, confidence: high }
+  zoom: 20
+  pleiades: "786037"
+  description: "One of the great centres of Predynastic Upper Egypt, with an elite cemetery including the Painted Tomb and a temple deposit that held the Narmer Palette and the Scorpion Macehead."
+  source: "Pleiades 786037 (Nekhen/Hierakonpolis)."
+- id: maadi
+  name: Maadi
+  kind: site
+  lane: egypt
+  location: { lon: 31.276221, lat: 29.966796, confidence: high }
+  zoom: 20
+  pleiades: "718296310"
+  description: "Predynastic settlement on the outskirts of modern Cairo, type site of the Lower Egyptian (Maadi–Buto) culture that traded with the southern Levant before Naqada culture spread north."
+  source: "Pleiades 718296310 (Maadi)."
+- id: buto
+  name: Buto
+  altNames: ["Tell el-Fara'in", "Pe and Dep"]
+  kind: site
+  lane: egypt
+  location: { lon: 30.743146, lat: 31.195743, confidence: high }
+  zoom: 18
+  pleiades: "727094"
+  description: "Mound in the northern Delta whose lowest layers show the local Lower Egyptian culture being replaced by Naqada-style pottery late in the 4th millennium BC; later a royal cult centre of Lower Egypt."
+  source: "Pleiades 727094 (Bouto)."
+- id: thinis
+  name: Thinis
+  altNames: ["This", "Tjeni"]
+  kind: town
+  lane: egypt
+  location: { lon: 31.841893, lat: 26.341487, confidence: low }
+  zoom: 14
+  pleiades: "756659"
+  description: "Capital of the nome that included Abydos and, according to Manetho, home of the First and Second Dynasties; the town itself has never been located, and is placed near modern Girga."
+  source: "Pleiades 756659 (This); the exact site is unknown."
+- id: memphis
+  name: Memphis
+  altNames: ["Ineb-hedj", "Men-nefer", "Mit Rahina"]
+  kind: city
+  lane: egypt
+  location: { lon: 31.255061, lat: 29.849491, confidence: high }
+  zoom: 16
+  pleiades: "736963"
+  description: "The capital of united Egypt from the beginning of the First Dynasty, at the junction of the Nile valley and the Delta; tradition credits its founding to Menes. Its cemeteries stretch from Giza to Dahshur."
+  source: "Pleiades 736963 (Memphis)."
+- id: saqqara
+  name: Saqqara
+  kind: site
+  lane: egypt
+  location: { lon: 31.219354, lat: 29.862381, confidence: high }
+  zoom: 20
+  pleiades: "796289136"
+  description: "The main cemetery of Memphis on the desert edge west of the city, with the great mastabas of First Dynasty officials, Djoser's Step Pyramid and the pyramids of the 5th and 6th Dynasties."
+  source: "Pleiades 796289136 (Saqqarah)."
+- id: giza
+  name: Giza
+  kind: site
+  lane: egypt
+  location: { lon: 31.129748, lat: 29.973088, confidence: high }
+  zoom: 20
+  pleiades: "979282842"
+  description: "Plateau on the desert edge west of modern Cairo where Khufu, Khafre and Menkaure built their pyramids, with the Great Sphinx, the officials' cemeteries and the pyramid builders' town."
+  source: "Pleiades 979282842 (The Giza Necropolis)."
+- id: abu-rawash
+  name: Abu Rawash
+  kind: site
+  lane: egypt
+  location: { lon: 31.07945, lat: 30.034197, confidence: high }
+  zoom: 18
+  pleiades: "243245493"
+  description: "Desert site about 8 km north of Giza where Djedefre, Khufu's successor, began his pyramid on a high ridge."
+  source: "Pleiades 243245493 (Abu Rawash)."
+- id: sinai
+  name: Sinai
+  kind: region
+  lane: egypt
+  location: { lon: 33.4, lat: 28.95, confidence: low }
+  zoom: 7
+  description: "The peninsula between Egypt and the Levant; Old Kingdom expeditions mined turquoise and copper in its south-west, at Wadi Maghara and later Serabit el-Khadim, and left royal rock reliefs there."
+  source: "Point in the south-western Sinai mining district, between Wadi Maghara and Serabit el-Khadim (Pleiades 746811 is the Serabit mines)."
+- id: abusir
+  name: Abusir
+  kind: site
+  lane: egypt
+  location: { lon: 31.20404, lat: 29.896115, confidence: high }
+  zoom: 20
+  pleiades: "195443086"
+  description: "Royal cemetery between Giza and Saqqara with the pyramids and sun temples of several 5th-Dynasty kings, and the temple archive known as the Abusir papyri."
+  source: "Pleiades 195443086 (Abu Sir)."
+- id: dahshur
+  name: Dahshur
+  kind: site
+  lane: egypt
+  location: { lon: 31.2078, lat: 29.7993, confidence: high }
+  zoom: 18
+  description: "Royal cemetery south of Saqqara where Sneferu built the Bent and Red Pyramids; Middle Kingdom kings later built here too."
+  source: "Point between Pleiades 412852518 (Bent Pyramid) and 412852520 (Red Pyramid)."
+- id: meidum
+  name: Meidum
+  kind: site
+  lane: egypt
+  location: { lon: 31.157602, lat: 29.388615, confidence: high }
+  zoom: 18
+  pleiades: "736958"
+  description: "Desert site near the entrance to the Faiyum with the collapsed pyramid begun as a step pyramid and converted to a true pyramid under Sneferu, and the mastabas of his court."
+  source: "Pleiades 736958 (Meidum)."
+- id: tura
+  name: Tura
+  altNames: ["Tora"]
+  kind: site
+  lane: egypt
+  location: { lon: 31.2808, lat: 29.9346, confidence: medium }
+  zoom: 14
+  description: "Limestone quarries on the east bank of the Nile south of Cairo, source of the fine white stone used to case the pyramids of Giza."
+  source: "OpenStreetMap (Tura/Tora, Cairo); the ancient quarries lie in the hills just east of the village."
+- id: heliopolis
+  name: Heliopolis
+  altNames: ["Iunu", "On"]
+  kind: city
+  lane: egypt
+  location: { lon: 31.307481, lat: 30.129404, confidence: high }
+  zoom: 16
+  pleiades: "727117"
+  description: "City north-east of modern Cairo, the chief centre of the sun god Ra; its high priesthood was held by Imhotep."
+  source: "Pleiades 727117 (Heliopolis)."
+- id: wadi-al-jarf
+  name: Wadi al-Jarf
+  kind: site
+  lane: egypt
+  location: { lon: 32.658253, lat: 28.891719, confidence: high }
+  zoom: 16
+  pleiades: "420811320"
+  description: "Harbour on the Red Sea coast used under Sneferu and Khufu for expeditions to Sinai, where the oldest inscribed papyri, including the logbook of Merer, were found in 2013."
+  source: "Pleiades 420811320 (Wadi al-Jarf)."
+- id: herakleopolis
+  name: Herakleopolis
+  altNames: ["Herakleopolis Magna", "Nen-nesut", "Ihnasya el-Medina"]
+  kind: city
+  lane: egypt
+  location: { lon: 30.934575, lat: 29.085505, confidence: high }
+  zoom: 16
+  pleiades: "736920"
+  description: "City south of the Faiyum entrance, seat of the 9th and 10th Dynasties that ruled northern Egypt during the First Intermediate Period."
+  source: "Pleiades 736920 (Herakleopolis)."
+- id: thebes
+  name: Thebes
+  altNames: ["Waset", "Luxor"]
+  kind: city
+  lane: egypt
+  location: { lon: 32.631884, lat: 25.664781, confidence: high }
+  zoom: 14
+  pleiades: "786017"
+  description: "A provincial town of Upper Egypt whose rulers founded the 11th Dynasty and reunited the country under Mentuhotep II; later the religious capital of the New Kingdom."
+  source: "Pleiades 786017 (Diospolis Magna/Thebai)."
+- id: deir-el-bahari
+  name: Deir el-Bahari
+  kind: site
+  lane: egypt
+  location: { lon: 32.607503, lat: 25.73755, confidence: high }
+  zoom: 20
+  pleiades: "512504673"
+  description: "Bay in the cliffs on the west bank at Thebes where Mentuhotep II built his terraced mortuary temple, later the model for Hatshepsut's temple beside it."
+  source: "Pleiades 512504673 (Deir el-Bahari)."
+- id: edfu
+  name: Edfu
+  altNames: ["Apollonopolis Magna", "Djeba"]
+  kind: town
+  lane: egypt
+  location: { lon: 32.872446, lat: 24.977888, confidence: high }
+  zoom: 16
+  pleiades: "785974"
+  description: "Provincial capital in southern Upper Egypt; in the First Intermediate Period the nomarch Ankhtifi took it over and added it to his own province."
+  source: "Pleiades 785974 (Apollonopolis Magna)."
+- id: elephantine
+  name: Elephantine
+  altNames: ["Abu", "Aswan"]
+  kind: town
+  lane: egypt
+  location: { lon: 32.889, lat: 24.09, confidence: high }
+  zoom: 16
+  pleiades: "786021"
+  description: "Island town at the First Cataract, Egypt's southern frontier and base for trade and expeditions into Nubia; its Old Kingdom governors, such as Harkhuf, led caravans far to the south."
+  source: "Pleiades 786021 (Elephantine)."
+
+# ---------- Nubia ----------
+- id: nubia
+  name: Nubia
+  altNames: ["Ta-Seti", "Kush"]
+  kind: region
+  lane: nubia
+  location: { lon: 31.5, lat: 20.5, confidence: low }
+  zoom: 5
+  pleiades: "953201624"
+  description: "The Nile valley south of Egypt, from the First Cataract at Aswan to the area of Khartoum: Lower Nubia between the First and Second Cataracts, Upper Nubia beyond."
+  source: "Pleiades 953201624 (Nubia), which has no single point; this one is placed in the Dongola reach."
+- id: first-cataract
+  name: First Cataract
+  kind: site
+  location: { lon: 32.877716, lat: 24.078336, confidence: high }
+  zoom: 12
+  pleiades: "786004"
+  description: "The rapids at Aswan, where granite outcrops break the Nile; the traditional border between Egypt and Nubia."
+  source: "Pleiades 786004 (Cataracta Prima)."
+- id: second-cataract
+  name: Second Cataract
+  kind: site
+  location: { lon: 30.962562, lat: 21.4724, confidence: medium }
+  zoom: 11
+  pleiades: "795794"
+  description: "The long rapids south of Wadi Halfa, now under Lake Nubia; the southern end of Lower Nubia and of the A-Group's territory."
+  source: "Pleiades 795794 (Cataracta Secunda)."
+- id: third-cataract
+  name: Third Cataract
+  kind: site
+  location: { lon: 30.346651, lat: 19.779789, confidence: medium }
+  zoom: 11
+  pleiades: "805602"
+  description: "Rapids in northern Sudan just downstream of the Kerma basin, the fertile reach that was the heartland of the first kingdom of Kush."
+  source: "Pleiades 805602 (Cataracta Tertia)."
+- id: qustul
+  name: Qustul
+  kind: site
+  lane: nubia
+  location: { lon: 31.623893, lat: 22.255737, confidence: medium }
+  zoom: 16
+  pleiades: "795849"
+  description: "Site on the east bank of the Nile near the modern Egypt–Sudan border, now flooded, whose Cemetery L held the richest A-Group burials, including the much-debated Qustul incense burner."
+  source: "Pleiades 795849 (Qustul)."
+- id: buhen
+  name: Buhen
+  kind: town
+  lane: nubia
+  location: { lon: 31.218456, lat: 21.838256, confidence: high }
+  zoom: 16
+  pleiades: "795791"
+  description: "Egyptian settlement just north of the Second Cataract, a copper-working outpost in the Old Kingdom and later a great Middle Kingdom fortress; now under Lake Nubia."
+  source: "Pleiades 795791 (Boon)."
+- id: kerma
+  name: Kerma
+  kind: city
+  lane: nubia
+  location: { lon: 30.4099, lat: 19.6008, confidence: high }
+  zoom: 16
+  description: "Town south of the Third Cataract in northern Sudan, capital of the Kerma culture and the first kingdom of Kush from about 2500 to 1500 BC; its Western Deffufa temple still stands."
+  source: "OpenStreetMap point for the Western Deffufa, Kerma (Pleiades has no entry for the Kerma town)."
+- id: napata
+  name: Napata
+  altNames: ["Jebel Barkal"]
+  kind: city
+  lane: nubia
+  location: { lon: 31.853738, lat: 18.565952, confidence: high }
+  zoom: 14
+  pleiades: "805634"
+  description: "Religious centre at the holy mountain of Jebel Barkal near the Fourth Cataract, seat of the kings of Kush who ruled Egypt as its 25th Dynasty."
+  source: "Pleiades 805634 (Napata)."
+- id: meroe
+  name: Meroë
+  kind: city
+  lane: nubia
+  location: { lon: 33.71192, lat: 16.936858, confidence: high }
+  zoom: 14
+  pleiades: "805630"
+  description: "City on the east bank of the Nile north of Khartoum, capital of the kingdom of Kush from about the 3rd century BC to its end in the 4th century AD, with royal pyramids and iron-working."
+  source: "Pleiades 805630 (Meroe)."

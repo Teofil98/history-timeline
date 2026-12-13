@@ -1,0 +1,103 @@
+description: "Tier D records for the China lane in the first pass of the world frame (c. 3300–1600 BC): the sage kings and Xia rulers of tradition, and the historian who recorded them."
+records:
+- id: china-p-yao
+  lane: china
+  tier: D
+  importance: 2
+  name: Yao
+  altNames: ["Emperor Yao", "Tang Yao"]
+  gender: male
+  roles: [ruler, legendary]
+  silhouette: { culture: east-asian }
+  summary: "A sage king of Chinese legend, one of the Five Emperors of the Shiji, in whose reign the great flood began; he passed over his own son and chose Shun as his successor. Some archaeologists link Taosi with his traditional capital."
+  completeness: brief
+  confidence: legendary
+- id: china-p-shun
+  lane: china
+  tier: D
+  importance: 2
+  name: Shun
+  altNames: ["Emperor Shun", "Yu Shun"]
+  gender: male
+  roles: [ruler, legendary]
+  silhouette: { culture: east-asian }
+  summary: "A sage king of Chinese legend, chosen by Yao for his virtue; he punished Gun for failing to control the flood and chose Yu as his own successor."
+  completeness: brief
+  confidence: legendary
+- id: china-p-gun
+  lane: china
+  tier: D
+  importance: 1
+  name: Gun
+  gender: male
+  roles: [legendary]
+  family: { children: [china-p-yu-the-great] }
+  silhouette: { culture: east-asian }
+  summary: "In Chinese legend the father of Yu the Great, appointed under Yao to control the flood; he tried for nine years to hold back the waters with dykes, failed, and was executed or banished."
+  completeness: brief
+  confidence: legendary
+- id: china-p-qi-of-xia
+  lane: china
+  tier: D
+  importance: 2
+  name: Qi of Xia
+  displayName: Qi
+  gender: male
+  family: { father: china-p-yu-the-great }
+  roles: [ruler, legendary]
+  silhouette: { culture: east-asian }
+  summary: "In tradition the son of Yu the Great and second king of the Xia; his succession to his father, in place of Yu's chosen minister Yi, is presented as the beginning of hereditary rule in China."
+  completeness: brief
+  confidence: legendary
+- id: china-p-jie
+  lane: china
+  tier: D
+  importance: 2
+  name: Jie of Xia
+  displayName: Jie
+  gender: male
+  roles: [ruler, legendary]
+  silhouette: { culture: east-asian }
+  summary: "In tradition the last king of the Xia, a cruel and extravagant tyrant overthrown by Tang, the founder of the Shang dynasty (traditionally about 1600 BC)."
+  completeness: brief
+  confidence: legendary
+- id: china-p-tang-of-shang
+  lane: china
+  tier: D
+  importance: 2
+  name: Tang of Shang
+  displayName: Tang
+  altNames: ["Cheng Tang", "Da Yi"]
+  gender: male
+  roles: [ruler]
+  silhouette: { culture: east-asian }
+  summary: "Founder of the Shang dynasty, who in tradition overthrew Jie, the last Xia king, about 1600 BC; the Shang oracle-bone inscriptions honour him (as Da Yi) as the dynasty's founding ancestor."
+  completeness: brief
+  confidence: low
+- id: china-p-sima-qian
+  lane: china
+  tier: D
+  importance: 3
+  name: Sima Qian
+  born: { year: -145, approx: true }
+  died: { year: -86, approx: true }
+  gender: male
+  roles: [historian, writer, official]
+  silhouette: { culture: east-asian }
+  summary: "Han dynasty court astrologer and historian (about 145 – about 86 BC) whose Shiji (Records of the Grand Historian) is the first general history of China, from the legendary Yellow Emperor to his own time, and the fullest source on the Xia."
+  completeness: brief
+  confidence: high
+- id: china-p-mencius
+  lane: china
+  tier: D
+  importance: 3
+  name: Mencius
+  altNames: ["Mengzi", "Meng Ke"]
+  born: { year: -372, approx: true }
+  died: { year: -289, approx: true }
+  gender: male
+  roles: [philosopher, writer]
+  silhouette: { culture: east-asian }
+  summary: "Confucian philosopher of the 4th century BC whose sayings, collected in the book Mencius, include the story of Yu passing his own door three times without going in."
+  completeness: brief
+  confidence: high

@@ -126,7 +126,7 @@
   });
 
   /** Lane height grows with stacked bars (rulers never overlap, so Rome keeps 34 px). */
-  const barTop = $derived(items.bandRows > 1 ? 6 + items.bandRows * 10 : 9);
+  const barTop = $derived(items.bandRows > 1 ? 6 + items.bandRows * 12 : 9);
   const mainH = $derived(Math.max(34, barTop + items.barRows * 17 + 9));
   const yearX = $derived(tToX(app.t, width));
   const clampL = (x: number) => Math.max(-2, x);
@@ -263,7 +263,7 @@
     position: absolute;
     left: 0;
     right: 0;
-    top: calc(3px + var(--row, 0) * 10px);
+    top: calc(3px + var(--row, 0) * 12px);
   }
   .bar {
     top: 9px;

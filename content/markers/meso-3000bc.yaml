@@ -1,0 +1,189 @@
+# Markers for the Mesopotamia lane, c. 4000–2000 BC (writer "meso", world-frame first pass).
+# Coordinates are Pleiades representative points. Agade, the capital of the Akkadian Empire, has no
+# marker: its site is unknown. The Lagash–Umma border war has no battle marker: the Gu-edena fields
+# between the two states cannot be located precisely.
+
+# ---------- Cities ----------
+- id: city-ur
+  type: city
+  title: Ur
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -500, approx: true }
+  location: { lon: 46.1054, lat: 30.9613, confidence: high, pleiades: "912985", note: "Tell al-Muqayyar, Dhi Qar, Iraq." }
+  capitalOf:
+    - { lane: mesopotamia, start: -2112, end: -2004 }
+  entry: mesopotamia-ur-iii
+  source: "Pleiades 912985 (Ur(i)); capital of the Third Dynasty of Ur, 2112–2004 BC (Middle Chronology)."
+  tags: [urbanization, religion]
+- id: city-uruk
+  type: city
+  title: Uruk
+  lane: mesopotamia
+  start: { year: -3000, approx: true }
+  end: { year: -300, approx: true }
+  location: { lon: 45.6390, lat: 31.3234, confidence: high, pleiades: "912986", note: "Warka, Muthanna, Iraq. The prehistory lane's Eanna marker covers the Uruk period." }
+  entry: mesopotamia-early-dynastic-period
+  source: "Pleiades 912986 (Uruk); city of Gilgamesh in tradition and of Lugalzagesi and Utu-hegal."
+  tags: [urbanization]
+- id: city-kish
+  type: city
+  title: Kish
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -539, approx: true }
+  location: { lon: 44.5932, lat: 32.5461, confidence: high, pleiades: "894028" }
+  entry: mesopotamia-early-dynastic-period
+  source: "Pleiades 894028 (Kish)."
+  tags: [urbanization]
+- id: city-nippur
+  type: city
+  title: Nippur
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -539, approx: true }
+  location: { lon: 45.2306, lat: 32.1268, confidence: high, pleiades: "912910" }
+  entry: mesopotamia-early-dynastic-period
+  source: "Pleiades 912910 (Nippur); city of the god Enlil."
+  tags: [religion, urbanization]
+- id: city-lagash
+  type: city
+  title: Lagash (al-Hiba)
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -1800, approx: true }
+  location: { lon: 46.4097, lat: 31.4193, confidence: high, pleiades: "959120263" }
+  entry: mesopotamia-lagash-umma-war
+  source: "Pleiades 959120263 (Lagash)."
+  tags: [urbanization]
+- id: city-girsu
+  type: city
+  title: Girsu (Tello)
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -1800, approx: true }
+  location: { lon: 46.1776, lat: 31.5604, confidence: high, pleiades: "912855" }
+  entry: mesopotamia-gudea
+  source: "Pleiades 912855 (Girsu/Tello); seat of Uruinimgina and Gudea and of the temple Eninnu."
+  tags: [urbanization, religion]
+- id: city-umma
+  type: city
+  title: Umma
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -1800, approx: true }
+  location: { lon: 45.8868, lat: 31.6680, confidence: high, pleiades: "44626252" }
+  entry: mesopotamia-lugalzagesi
+  source: "Pleiades 44626252 (Umma)."
+  tags: [urbanization]
+- id: city-mari
+  type: city
+  title: Mari
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -1759 }
+  location: { lon: 40.8886, lat: 34.5503, confidence: high, pleiades: "286681704", note: "Tell Hariri, Deir ez-Zor, Syria." }
+  entry: mesopotamia-early-dynastic-period
+  source: "Pleiades 286681704 (Māri); destroyed by Hammurabi of Babylon in 1759 BC (Middle Chronology)."
+  tags: [urbanization, trade]
+- id: city-isin
+  type: city
+  title: Isin
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -1000, approx: true }
+  location: { lon: 45.2693, lat: 31.8853, confidence: high, pleiades: "912868" }
+  entry: mesopotamia-fall-of-ur
+  source: "Pleiades 912868 (Isin); a town since the Early Dynastic period, seat of Ishbi-Erra from c. 2017 BC."
+  tags: [urbanization]
+- id: city-anshan
+  type: city
+  title: Anshan (Tal-i Malyan)
+  lane: mesopotamia
+  start: { year: -3100, approx: true }
+  end: { year: -1000, approx: true }
+  location: { lon: 52.4104, lat: 30.0032, confidence: high, pleiades: "922729" }
+  entry: mesopotamia-early-elam
+  source: "Pleiades 922729 (Tal-i Malyan/Anzan)."
+  tags: [urbanization]
+- id: city-susa-elam
+  type: city
+  title: Susa
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -539, approx: true }
+  location: { lon: 48.2535, lat: 32.1899, confidence: high, pleiades: "912936", note: "Shush, Khuzestan, Iran. The prehistory lane's marker covers Susa before 2900 BC." }
+  entry: mesopotamia-early-elam
+  source: "Pleiades 912936 (Susa)."
+  tags: [urbanization]
+
+# ---------- Monuments and sites ----------
+- id: site-habuba-kabira
+  type: site
+  title: Habuba Kabira, a Late Uruk town in Syria
+  lane: mesopotamia
+  start: { year: -3400, approx: true }
+  end: { year: -3100, approx: true }
+  location: { lon: 38.0609, lat: 36.1502, confidence: high, pleiades: "923122730", note: "Now under Lake Assad. The dates are those of the Late Uruk period; the town itself seems to have lasted only about 120–150 years within them." }
+  entry: mesopotamia-uruk-period
+  source: "Pleiades 923122730 (Tell Habuba Kabira); Late Uruk period (Algaze 2008)."
+  tags: [urbanization, trade, archaeology]
+- id: site-royal-cemetery-of-ur
+  type: site
+  title: The Royal Cemetery of Ur
+  lane: mesopotamia
+  start: { year: -2600, approx: true }
+  end: { year: -2450, approx: true }
+  location: { lon: 46.1048, lat: 30.9615, confidence: low, note: "Within the ruins of Ur, south-east of the ziggurat terrace; point near the city centre." }
+  entry: mesopotamia-royal-tombs-of-ur
+  source: "Pleiades 912985 (Ur); Woolley's excavations of the cemetery from 1926 into the early 1930s."
+  tags: [archaeology, religion]
+- id: monument-ziggurat-of-ur
+  type: monument
+  title: The ziggurat of Ur
+  lane: mesopotamia
+  start: { year: -2100, approx: true }
+  location: { lon: 46.1032, lat: 30.9628, confidence: high, pleiades: "284453587" }
+  entry: mesopotamia-ur-nammu
+  source: "Pleiades 284453587 (Elugalgalgasisa, the ziggurat of Sîn at Ur); built by Ur-Nammu and Shulgi."
+  tags: [building-architecture, religion]
+- id: site-gipar-of-ur
+  type: site
+  title: The Gipar of Ur, residence of the en-priestesses
+  lane: mesopotamia
+  start: { year: -2300, approx: true }
+  end: { year: -1700, approx: true }
+  location: { lon: 46.1038, lat: 30.9619, confidence: high, pleiades: "100593150" }
+  entry: mesopotamia-enheduanna
+  source: "Pleiades 100593150 (Egipar); the disk of Enheduanna (Penn Museum B16665, 1926 season) was found here."
+  tags: [religion, women, archaeology]
+- id: site-abu-salabikh
+  type: site
+  title: Abu Salabikh, early Sumerian literature
+  lane: mesopotamia
+  start: { year: -2600, approx: true }
+  end: { year: -2450, approx: true }
+  location: { lon: 45.0544, lat: 32.2526, confidence: high, pleiades: "912950" }
+  entry: mesopotamia-early-dynastic-period
+  source: "Pleiades 912950 (Tell Abu Salabikh)."
+  tags: [art-literature, archaeology]
+- id: monument-naram-sin-tell-brak
+  type: monument
+  title: Naram-Sin's fortress-storehouse at Tell Brak
+  lane: mesopotamia
+  start: { year: -2250, approx: true }
+  end: { year: -2150, approx: true }
+  location: { lon: 41.0585, lat: 36.6672, confidence: high, pleiades: "874735" }
+  entry: mesopotamia-naram-sin
+  source: "Pleiades 874735 (Tell Brak); bricks stamped with the name of Naram-Sin (Mallowan's excavations)."
+  tags: [building-architecture, administration]
+- id: site-puzrish-dagan
+  type: site
+  title: Puzrish-Dagan (Drehem), the livestock centre of Ur III
+  lane: mesopotamia
+  start: { year: -2056, approx: true }
+  end: { year: -2026, approx: true }
+  location: { lon: 45.2921, lat: 32.0594, confidence: high, pleiades: "359215729" }
+  entry: mesopotamia-shulgi
+  source: "Pleiades 359215729 (Puzriš-Dagan); founded in Shulgi's 39th year, its records end early in the reign of Ibbi-Sin."
+  tags: [administration, economy, archaeology]

@@ -26,7 +26,7 @@ lanes:
   - { id: anatolia-levant, name: "Anatolia & Levant", group: mediterranean-near-east, color: "#8C6D3F", order: 30, start: { year: -3300, approx: true }, end: { year: -546 }, overviewEntry: anatolia-levant-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
   - { id: carthage, name: "Carthage", group: mediterranean-near-east, color: "#7E3F98", order: 40, start: { year: -814, dating: traditional }, end: { year: -146 }, stub: true, completeness: planned, completenessNote: "Stub lane in Drop 1 so crossovers from Rome resolve." }
   - { id: persia, name: "Persia / Iran", group: mediterranean-near-east, color: "#2E8B57", order: 50, start: { year: -550 }, stub: true, completeness: planned, completenessNote: "Stub lane in Drop 1 so crossovers to Parthia resolve." }
-  - { id: greece, name: "Greece", group: mediterranean-near-east, color: "#3A6EA5", order: 60, start: { year: -3000, approx: true }, overviewEntry: greece-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
+  - { id: greece, name: "Greece", group: mediterranean-near-east, color: "#3A6EA5", order: 60, start: { year: -3200, approx: true }, overviewEntry: greece-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
   - { id: rome, name: "Rome", group: mediterranean-near-east, color: "#B22222", order: 70, start: { year: -753, dating: traditional }, end: { year: 476 }, overviewEntry: rome-overview, successors: [byzantium, italy, france, iberia], completeness: partial, completenessNote: "Full depth for the Kingdom and the Republic to 264 BC; 264 BC – AD 476 still to be written (paused while the timeline is taken from the beginning)." }
   - { id: byzantium, name: "Byzantium", group: mediterranean-near-east, color: "#6A1B9A", order: 80, start: { year: 330 }, end: { year: 1453 }, successors: [ottomans], completeness: planned }
   - { id: islamic-world, name: "Islamic world", group: mediterranean-near-east, color: "#1B7F4C", order: 90, start: { year: 610, approx: true }, end: { year: 1517 }, completeness: planned }
@@ -43,7 +43,7 @@ lanes:
   - { id: eastern-europe, name: "Eastern Europe / Balkans", group: europe, color: "#A0522D", order: 80, start: { year: 681 }, completeness: planned }
 
   # Steppe & Central Asia
-  - { id: steppe, name: "Steppe & Central Asia", group: steppe-central-asia, color: "#9C7A3C", order: 10, start: { year: -3300, approx: true }, overviewEntry: steppe-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
+  - { id: steppe, name: "Steppe & Central Asia", group: steppe-central-asia, color: "#9C7A3C", order: 10, start: { year: -3100, approx: true }, overviewEntry: steppe-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
 
   # South Asia
   - { id: india, name: "South Asia", group: south-asia, color: "#E07B39", order: 10, start: { year: -3300, approx: true }, overviewEntry: india-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
@@ -70,4 +70,4 @@ lanes:
   - { id: latin-america, name: "Latin America (modern)", group: americas, color: "#7CB342", order: 40, start: { year: 1492 }, completeness: planned }
 
   # Oceania
-  - { id: oceania, name: "Oceania", group: oceania, color: "#0277BD", order: 10, start: { year: -60000, approx: true }, completeness: planned }
+  - { id: oceania, name: "Oceania", group: oceania, color: "#0277BD", order: 10, start: { year: -60000, approx: true }, overviewEntry: oceania-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }

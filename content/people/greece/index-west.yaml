@@ -1,0 +1,13 @@
+description: Tier D records for the Aegean Early Bronze Age (c. 3200–2000 BC) and for legendary figures whose names were given to its cultures.
+records:
+- id: greece-p-minos
+  lane: greece
+  tier: D
+  importance: 2
+  name: Minos
+  gender: male
+  roles:
+  - legendary
+  - ruler
+  summary: Legendary king of Crete in Greek myth, son of Zeus and Europa, who ruled from Knossos and kept the Minotaur in the Labyrinth. Arthur Evans named the Bronze Age civilisation of Crete "Minoan" after him.
+  confidence: legendary

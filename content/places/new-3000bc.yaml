@@ -1,0 +1,257 @@
+# Places for the Andes, North America and Oceania lanes, c. 3500–2000 BC (writer "new", world-frame
+# first pass). None of these places is in Pleiades. Coordinates are from Wikidata (P625) or
+# OpenStreetMap (Nominatim), as each source line says; regions, rivers and island groups get a
+# representative point. Checked 2026-12-13.
+
+# ---------- the Andes ----------
+- id: atacama
+  name: Atacama Desert
+  altNames: [Desierto de Atacama]
+  kind: region
+  lane: andes
+  location: { lon: -69.42, lat: -24.56, confidence: medium }
+  zoom: 5
+  description: "The coastal desert of northern Chile and southern Peru, one of the driest places on earth; the cold Humboldt Current offshore makes its sea very rich in fish."
+  source: "OpenStreetMap (Desierto de Atacama), representative point."
+- id: arica
+  name: Arica
+  kind: city
+  lane: andes
+  location: { lon: -70.3211, lat: -18.4785, confidence: high }
+  description: "A port city on the coast of far northern Chile, at the foot of the headland of the Morro de Arica, where many Chinchorro cemeteries have been found."
+  marker: site-chinchorro-morro-de-arica
+  entry: andes-chinchorro
+  source: "OpenStreetMap (Arica); the Morro de Arica headland at 18.480°S 70.324°W."
+- id: camarones
+  name: Camarones
+  altNames: [Camarones valley, Río Camarones]
+  kind: river
+  lane: andes
+  location: { lon: -70.2622, lat: -19.1922, confidence: medium }
+  description: "A river valley about 100 km south of Arica in northern Chile, whose mouth holds the oldest known artificially made Chinchorro mummy, a child of about 5050 BC; its water is naturally high in arsenic."
+  marker: site-chinchorro-camarones
+  entry: andes-chinchorro
+  source: "OpenStreetMap (Caleta Camarones, at the river mouth)."
+- id: supe-river
+  name: Supe
+  altNames: [Supe valley, Río Supe]
+  kind: river
+  lane: andes
+  location: { lon: -77.55, lat: -10.86, confidence: medium }
+  description: "A small river of the central Peruvian coast, about 180 km north of Lima, whose valley holds eighteen large Late Preceramic centres, among them Caral and Áspero."
+  entry: andes-caral-supe
+  source: "Representative point in the lower valley near Caral; OpenStreetMap (Río Supe) and Wikidata Q219279 (Caral)."
+- id: aspero
+  name: Áspero
+  altNames: [Aspero]
+  kind: site
+  lane: andes
+  location: { lon: -77.7434, lat: -10.8152, confidence: medium }
+  description: "A Late Preceramic site with platform mounds at the mouth of the Supe river, on the coast of Peru; Michael Moseley's work there underlay his \"maritime foundations\" thesis."
+  marker: site-aspero
+  entry: andes-caral-supe
+  source: "OpenStreetMap (Aspero, Supe district); location of the mounds near Puerto Supe after the published descriptions."
+- id: santa-elena-peninsula
+  name: Santa Elena peninsula
+  altNames: [Península de Santa Elena]
+  kind: region
+  lane: andes
+  location: { lon: -80.83, lat: -2.25, confidence: medium }
+  zoom: 8
+  description: "The westernmost point of the Ecuadorian coast, a dry peninsula on the Pacific where the Valdivia culture made some of the earliest pottery of the Americas."
+  source: "OpenStreetMap (Península de Santa Elena), representative point."
+- id: loma-alta
+  name: Loma Alta
+  kind: site
+  lane: andes
+  description: "An early Valdivia village in the Valdivia river valley of coastal Ecuador, about 12 km inland, where starch on cooking pots shows that maize was eaten by about 3300 BC. Its exact position was not checked, so it is not mapped."
+  entry: andes-valdivia
+  source: "Zarrillo et al. 2008 (PNAS); Norton 1982 on the excavations. No checked coordinates."
+- id: real-alto
+  name: Real Alto
+  kind: site
+  lane: andes
+  location: { lon: -80.6536, lat: -2.3653, confidence: medium }
+  description: "A Valdivia village in the Chanduy valley of coastal Ecuador, which grew from a U-shaped cluster of houses into a large oval town round a plaza with two ceremonial mounds."
+  marker: site-real-alto
+  entry: andes-valdivia
+  source: "Wikidata Q122746372 (P625)."
+
+# ---------- North America ----------
+- id: mississippi-river
+  name: Mississippi
+  altNames: [Mississippi River]
+  kind: river
+  lane: north-america
+  location: { lon: -90.9, lat: 32.35, confidence: medium }
+  description: "The great river of central North America; in its lower valley, in present-day Louisiana and Mississippi, foragers raised some of the oldest earthen mounds of the Americas."
+  source: "Representative point on the river near Vicksburg (OpenStreetMap)."
+- id: great-lakes
+  name: Great Lakes
+  kind: region
+  lane: north-america
+  location: { lon: -84.5, lat: 45.5, confidence: medium }
+  zoom: 5
+  description: "The five linked freshwater lakes between Canada and the United States; around Lake Superior, Archaic peoples hammered native copper into tools from about 6500 BC."
+  source: "Representative point (Straits of Mackinac), OpenStreetMap."
+- id: alaska
+  name: Alaska
+  kind: region
+  lane: north-america
+  location: { lon: -149.68, lat: 64.45, confidence: medium }
+  zoom: 4
+  description: "The north-western corner of North America, facing Siberia across the Bering Strait; the first Paleo-Inuit appear here about 2500 BC."
+  source: "OpenStreetMap (Alaska), representative point."
+- id: greenland
+  name: Greenland
+  altNames: [Kalaallit Nunaat]
+  kind: island
+  lane: north-america
+  location: { lon: -40.0, lat: 72.0, confidence: medium }
+  zoom: 3
+  description: "The largest island in the world, mostly covered by ice; Paleo-Inuit hunters reached its coasts in the third millennium BC."
+  source: "Representative point in the centre of the island."
+- id: ouachita-river
+  name: Ouachita River
+  kind: river
+  lane: north-america
+  location: { lon: -92.12, lat: 32.50, confidence: medium }
+  description: "A river of Arkansas and Louisiana, a tributary of the Red River and so of the Mississippi; Watson Brake lies at the edge of its floodplain near Monroe."
+  source: "Representative point at Monroe, Louisiana (OpenStreetMap)."
+- id: poverty-point
+  name: Poverty Point
+  kind: site
+  lane: north-america
+  location: { lon: -91.4114, lat: 32.6367, confidence: high }
+  description: "A complex of concentric earthen ridges and mounds in north-east Louisiana, built by hunter-fisher-gatherers between about 1700 and 1100 BC; a UNESCO World Heritage Site since 2014."
+  source: "Wikidata Q964745 (P625)."
+
+# ---------- Oceania ----------
+- id: new-guinea
+  name: New Guinea
+  kind: island
+  lane: oceania
+  location: { lon: 142.09, lat: -5.52, confidence: medium }
+  zoom: 4
+  description: "The great island north of Australia, joined to it as part of Sahul during the Ice Age; in its highlands people began to cultivate bananas and taro by about 5000 BC."
+  source: "OpenStreetMap (New Guinea), representative point."
+- id: bismarck-archipelago
+  name: Bismarck Archipelago
+  kind: island
+  lane: oceania
+  location: { lon: 150.0, lat: -5.0, confidence: medium }
+  zoom: 6
+  description: "The islands of New Britain, New Ireland, Manus and their neighbours, north-east of New Guinea; settled during the Ice Age, and the place where the Lapita culture appears about 1350 BC."
+  source: "OpenStreetMap (Bismarck Archipelago), representative point."
+- id: taiwan
+  name: Taiwan
+  kind: island
+  lane: oceania
+  location: { lon: 120.98, lat: 23.97, confidence: high }
+  zoom: 6
+  description: "A large island off the coast of south-eastern China, where nine of the ten main branches of the Austronesian languages are spoken and farming villages appeared by about 3000 BC; most scholars place the Austronesian homeland here."
+  source: "OpenStreetMap (Taiwan), representative point."
+- id: batanes
+  name: Batanes Islands
+  altNames: [Batan Islands, Batanes]
+  kind: island
+  lane: oceania
+  location: { lon: 121.9, lat: 20.58, confidence: high }
+  zoom: 8
+  description: "Small islands in the Luzon Strait between Taiwan and the Philippines, a stepping stone for the first Austronesian seafarers who sailed south from Taiwan."
+  source: "Wikidata Q14396901 (P625)."
+- id: cagayan-valley
+  name: Cagayan valley
+  kind: region
+  lane: oceania
+  location: { lon: 121.7, lat: 17.8, confidence: medium }
+  zoom: 7
+  description: "The valley of the Cagayan, the largest river of the Philippines, in northern Luzon; its shell middens hold the earliest red-slipped pottery of the Philippines."
+  source: "Representative point on the Cagayan river (OpenStreetMap)."
+- id: nagsabaran
+  name: Nagsabaran
+  kind: site
+  lane: oceania
+  location: { lon: 121.66, lat: 18.20, confidence: low }
+  description: "A large shell midden near Lal-lo in the lower Cagayan valley of northern Luzon, with red-slipped pottery like that of Taiwan; among the earliest Neolithic sites of the Philippines."
+  marker: site-nagsabaran
+  entry: oceania-austronesian-expansion
+  source: "Approximate: the town of Lal-lo (OpenStreetMap), near which the site lies (Hung et al. 2011, Antiquity). Not the village of the same name in Claveria."
+- id: borneo
+  name: Borneo
+  kind: island
+  lane: oceania
+  location: { lon: 113.71, lat: 1.43, confidence: medium }
+  zoom: 5
+  description: "The third-largest island in the world, shared today by Indonesia, Malaysia and Brunei; Austronesian speakers reached its north and east from the Philippines in the second millennium BC."
+  source: "OpenStreetMap (Borneo), representative point."
+- id: moluccas
+  name: Moluccas
+  altNames: [Maluku Islands, Spice Islands]
+  kind: island
+  lane: oceania
+  location: { lon: 127.48, lat: -2.58, confidence: medium }
+  zoom: 6
+  description: "The islands of eastern Indonesia between Sulawesi and New Guinea, later famous as the Spice Islands."
+  source: "OpenStreetMap (Kepulauan Maluku), representative point."
+- id: mariana-islands
+  name: Mariana Islands
+  altNames: [Marianas]
+  kind: island
+  lane: oceania
+  location: { lon: 145.0, lat: 15.0, confidence: medium }
+  zoom: 6
+  description: "A chain of islands in the western Pacific, from Guam northwards; settled about 1500 BC, or a few centuries later, by voyagers from the Philippines after a crossing of more than 2,000 km of open sea."
+  source: "Representative point in the middle of the chain, between Guam and Saipan (OpenStreetMap)."
+- id: gulf-of-carpentaria
+  name: Gulf of Carpentaria
+  kind: region
+  lane: oceania
+  location: { lon: 138.98, lat: -14.03, confidence: medium }
+  zoom: 5
+  description: "The large shallow sea between Arnhem Land and Cape York in northern Australia, dry land in the Ice Age; the Pama–Nyungan languages seem to have spread from the plains to its south."
+  source: "OpenStreetMap (Gulf of Carpentaria), representative point."
+- id: arnhem-land
+  name: Arnhem Land
+  kind: region
+  lane: oceania
+  location: { lon: 134.59, lat: -12.73, confidence: medium }
+  zoom: 6
+  description: "The north-eastern part of the Northern Territory of Australia, Aboriginal land with one of the world's great bodies of rock painting, made over tens of thousands of years."
+  source: "OpenStreetMap (Arnhem Land), representative point."
+- id: budj-bim
+  name: Budj Bim
+  altNames: [Mount Eccles, Budj Bim Cultural Landscape]
+  kind: site
+  lane: oceania
+  location: { lon: 141.917, lat: -38.0667, confidence: high }
+  description: "A volcano in western Victoria, Australia, whose lava flows the Gunditjmara shaped into channels, weirs and ponds to trap and keep eels, parts of them at least 6,600 years old; a UNESCO World Heritage Site since 2019."
+  marker: site-budj-bim
+  entry: oceania-mid-holocene-australia
+  source: "Wikidata Q260465 (P625), the volcano; the aquaculture systems lie on its lava flows to the south and west."
+- id: murujuga
+  name: Murujuga
+  altNames: [Burrup Peninsula, Dampier Archipelago]
+  kind: region
+  lane: oceania
+  location: { lon: 116.808, lat: -20.581, confidence: high }
+  zoom: 9
+  description: "A peninsula and islands on the Pilbara coast of Western Australia, Country of the Ngarda-Ngarli, with one to two million rock engravings; a UNESCO World Heritage Site since 2025."
+  source: "Wikidata Q269163 (P625)."
+- id: nullarbor-plain
+  name: Nullarbor Plain
+  kind: region
+  lane: oceania
+  location: { lon: 128.9, lat: -31.35, confidence: medium }
+  zoom: 6
+  description: "A vast, treeless limestone plain along the Great Australian Bight in southern Australia, riddled with caves."
+  source: "OpenStreetMap (Nullarbor Plain), representative point."
+- id: madura-cave
+  name: Madura Cave
+  kind: site
+  lane: oceania
+  location: { lon: 127.0406, lat: -31.9837, confidence: medium }
+  description: "A cave on the Nullarbor Plain in Western Australia whose dingo bones, dated directly to about 3,300–3,100 years ago, are the oldest firmly dated evidence of the dingo in Australia."
+  marker: site-madura-cave
+  entry: oceania-mid-holocene-australia
+  source: "Wikidata Q21963194 (P625)."

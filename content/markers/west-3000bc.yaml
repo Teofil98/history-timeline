@@ -1,0 +1,212 @@
+# Markers for the first pass of the world frame, c. 3300–1700 BC (writer "west"): Anatolia and the Levant,
+# the Aegean, and the steppe and Central Asia. Coordinates are Pleiades representative points (see
+# content/places/west-3000bc.yaml). Markers are shown for the span of the occupation described in the
+# entries, rounded; all dates are approximate (calibrated radiocarbon; Middle Chronology for Ebla).
+
+# ---------- Anatolia and the Levant ----------
+- id: city-ebla
+  type: city
+  title: Ebla
+  lane: anatolia-levant
+  start: { year: -3000, approx: true }
+  end: { year: -1600, approx: true }
+  location: { lon: 36.7983, lat: 35.7990, confidence: high, pleiades: "869702586", note: "Tell Mardikh, Idlib governorate, Syria." }
+  capitalOf:
+    - { lane: anatolia-levant, start: -2400, end: -2300 }
+  entry: anatolia-levant-ebla
+  source: "Pleiades 869702586 (Ebla). Capital of the kingdom of the Palace G archive, 24th century BC (Middle Chronology); destroyed c. 2300 and c. 1600 BC."
+  tags: [urbanization, administration]
+- id: site-arslantepe
+  type: site
+  title: "Arslantepe: early palace and the oldest swords"
+  lane: anatolia-levant
+  start: { year: -3350, approx: true }
+  end: { year: -2900, approx: true }
+  location: { lon: 38.3612, lat: 38.3821, confidence: high, pleiades: "25078867", note: "Near Malatya, Turkey." }
+  entry: anatolia-levant-early-bronze-age-anatolia
+  source: "Pleiades 25078867. Period VI A palace complex c. 3350–3100 BC; 'royal tomb' c. 3000 BC (Frangipane's excavations; UNESCO World Heritage 2021)."
+  tags: [building-architecture, administration, archaeology]
+- id: site-troy-ii
+  type: site
+  title: "Troy I–II: Early Bronze Age citadel"
+  lane: anatolia-levant
+  start: { year: -2900, approx: true }
+  end: { year: -2250, approx: true }
+  location: { lon: 26.2385, lat: 39.9574, confidence: high, pleiades: "550595", note: "Hisarlık, Çanakkale, Turkey." }
+  entry: anatolia-levant-early-bronze-age-anatolia
+  source: "Pleiades 550595. Troy I c. 2900–2550 BC, Troy II c. 2550–2250 BC (Korfmann's chronology); find-place of 'Priam's Treasure' (1873)."
+  tags: [urbanization, archaeology]
+- id: site-alaca-hoyuk-tombs
+  type: site
+  title: "Alaca Höyük: Early Bronze Age princely graves"
+  lane: anatolia-levant
+  start: { year: -2750, approx: true }
+  end: { year: -2150, approx: true }
+  location: { lon: 34.6952, lat: 40.2345, confidence: high, pleiades: "991964195", note: "Alacahöyük, Çorum, Turkey." }
+  entry: anatolia-levant-early-bronze-age-anatolia
+  source: "Pleiades 991964195. Thirteen or fourteen graves excavated 1935–1939 by Hamit Koşay and Remzi Oğuz Arık; date disputed, traditionally c. 2350–2150 BC, earlier (second quarter of the third millennium) on radiocarbon dates published by Ü. and H. G. Yalçın; the marker spans both."
+  tags: [archaeology, art-literature]
+- id: city-byblos-eba
+  type: city
+  title: "Byblos: Early Bronze Age port"
+  lane: anatolia-levant
+  start: { year: -3000, approx: true }
+  end: { year: -2000, approx: true }
+  location: { lon: 35.6461, lat: 34.1192, confidence: high, pleiades: "668216", note: "Jbeil, Lebanon." }
+  entry: anatolia-levant-early-bronze-age-levant
+  source: "Pleiades 668216. Egyptian royal objects from the Second Dynasty onwards found in its temples."
+  tags: [trade, urbanization]
+- id: site-megiddo-eba
+  type: site
+  title: "Megiddo: Early Bronze Age temple and town"
+  lane: anatolia-levant
+  start: { year: -3100, approx: true }
+  end: { year: -2500, approx: true }
+  location: { lon: 35.1837, lat: 32.5838, confidence: high, pleiades: "26356565", note: "Tel Megiddo, Israel." }
+  entry: anatolia-levant-early-bronze-age-levant
+  source: "Pleiades 26356565. Early Bronze IB monumental temple c. 3000 BC; Early Bronze II–III town."
+  tags: [religion, urbanization, archaeology]
+- id: site-arad-eba
+  type: site
+  title: "Arad: Early Bronze Age walled town"
+  lane: anatolia-levant
+  start: { year: -3000, approx: true }
+  end: { year: -2650, approx: true }
+  location: { lon: 35.1255, lat: 31.2799, confidence: high, pleiades: "87764825", note: "Tel Arad, Israel." }
+  entry: anatolia-levant-early-bronze-age-levant
+  source: "Pleiades 87764825. Walled town of Early Bronze II, about 10 ha (Amiran's excavations); dates approximate."
+  tags: [urbanization, archaeology]
+- id: site-tel-yarmuth
+  type: site
+  title: "Tel Yarmuth: Early Bronze Age walled town"
+  lane: anatolia-levant
+  start: { year: -3000, approx: true }
+  end: { year: -2500, approx: true }
+  location: { lon: 34.9751, lat: 31.7086, confidence: high, pleiades: "841214212", note: "Tel Yarmut, Israel." }
+  entry: anatolia-levant-early-bronze-age-levant
+  source: "Pleiades 841214212. Early Bronze II–III town (de Miroschedji's excavations; radiocarbon chronology of Regev et al., Radiocarbon 54, 2012)."
+  tags: [urbanization, archaeology]
+- id: site-bet-yerah
+  type: site
+  title: "Bet Yerah (Khirbet Kerak): Early Bronze Age town"
+  lane: anatolia-levant
+  start: { year: -3000, approx: true }
+  end: { year: -2500, approx: true }
+  location: { lon: 35.5734, lat: 32.7139, confidence: high, pleiades: "678333", note: "Tel Bet Yerah, Sea of Galilee, Israel." }
+  entry: anatolia-levant-early-bronze-age-levant
+  source: "Pleiades 678333. Walled town of Early Bronze II–III with a large granary and Khirbet Kerak ware."
+  tags: [urbanization, archaeology, migration]
+- id: site-bab-edh-dhra
+  type: site
+  title: "Bab edh-Dhra: Early Bronze Age town and cemetery"
+  lane: anatolia-levant
+  start: { year: -3100, approx: true }
+  end: { year: -2500, approx: true }
+  location: { lon: 35.5354, lat: 31.2539, confidence: high, pleiades: "772038890", note: "Lisan peninsula, Jordan." }
+  entry: anatolia-levant-early-bronze-age-levant
+  source: "Pleiades 772038890. Walled town of Early Bronze II–III and a large cemetery used from Early Bronze I."
+  tags: [urbanization, archaeology]
+
+# ---------- The Aegean ----------
+- id: site-chalandriani
+  type: site
+  title: "Chalandriani: Early Cycladic cemetery"
+  lane: greece
+  start: { year: -2700, approx: true }
+  end: { year: -2300, approx: true }
+  location: { lon: 24.9357, lat: 37.4848, confidence: high, pleiades: "30347988", note: "Northern Syros, Greece." }
+  entry: greece-cycladic-culture
+  source: "Pleiades 30347988. Early Cycladic II (Keros–Syros) cemetery; 'frying pans' with longboats."
+  tags: [archaeology, art-literature]
+- id: site-keros-dhaskalio
+  type: site
+  title: "Keros and Dhaskalio: deposit of broken figurines and marble-built islet"
+  lane: greece
+  start: { year: -2750, approx: true }
+  end: { year: -2300, approx: true }
+  location: { lon: 25.6042, lat: 36.8881, confidence: high, pleiades: "734000266", note: "Dhaskalio islet off western Keros; the Kavos deposits are on the facing shore." }
+  entry: greece-cycladic-culture
+  source: "Pleiades 734000266. Early Cycladic II; Cambridge Keros Project excavations (Renfrew, Boyd and colleagues)."
+  tags: [religion, art-literature, archaeology]
+- id: site-knossos-eba
+  type: site
+  title: "Knossos: Early Minoan settlement"
+  lane: greece
+  start: { year: -3100, approx: true }
+  end: { year: -2000, approx: true }
+  location: { lon: 25.1614, lat: 35.2987, confidence: high, pleiades: "781961476", note: "South of Heraklion, Crete." }
+  entry: greece-early-minoan
+  source: "Pleiades 781961476. Early Minoan levels beneath the later palace."
+  tags: [urbanization, archaeology]
+- id: site-myrtos-fournou-korifi
+  type: site
+  title: "Myrtos Fournou Korifi: Early Minoan settlement"
+  lane: greece
+  start: { year: -2650, approx: true }
+  end: { year: -2200, approx: true }
+  location: { lon: 25.6093, lat: 35.0068, confidence: high, pleiades: "27461581", note: "Near Myrtos, south coast of Crete." }
+  entry: greece-early-minoan
+  source: "Pleiades 27461581. Early Minoan II settlement excavated by Peter Warren in 1967–1968; burned at the end of EM IIB."
+  tags: [archaeology]
+- id: site-vasiliki-eba
+  type: site
+  title: "Vasiliki: Early Minoan 'House on the Hill'"
+  lane: greece
+  start: { year: -2650, approx: true }
+  end: { year: -2200, approx: true }
+  location: { lon: 25.8114, lat: 35.0822, confidence: high, pleiades: "590086", note: "Isthmus of Ierapetra, eastern Crete." }
+  entry: greece-early-minoan
+  source: "Pleiades 590086. Early Minoan II settlement; type site of Vasiliki ware."
+  tags: [building-architecture, archaeology]
+- id: site-lerna-house-of-the-tiles
+  type: site
+  title: "Lerna: the House of the Tiles"
+  lane: greece
+  start: { year: -2500, approx: true }
+  end: { year: -2200, approx: true }
+  location: { lon: 22.7183, lat: 37.5512, confidence: high, pleiades: "230446791", note: "Myloi, Argolid, Greece." }
+  entry: greece-early-helladic
+  source: "Pleiades 230446791 (House of the Tiles). Early Helladic II corridor house excavated by J. L. Caskey, 1952–1958; burned at the end of EH II."
+  tags: [building-architecture, administration, archaeology]
+- id: site-tiryns-rundbau
+  type: site
+  title: "Tiryns: Early Helladic round building"
+  lane: greece
+  start: { year: -2500, approx: true }
+  end: { year: -2200, approx: true }
+  location: { lon: 22.8000, lat: 37.5993, confidence: high, pleiades: "570740", note: "Beneath the Mycenaean citadel of Tiryns." }
+  entry: greece-early-helladic
+  source: "Pleiades 570740. Early Helladic II round building ('Rundbau'), about 28 m across."
+  tags: [building-architecture, archaeology]
+
+# ---------- The steppe and Central Asia ----------
+- id: site-gonur-depe
+  type: site
+  title: "Gonur Depe: palace compound and royal cemetery"
+  lane: steppe
+  start: { year: -2300, approx: true }
+  end: { year: -1600, approx: true }
+  location: { lon: 62.0373, lat: 38.2128, confidence: high, pleiades: "391537222", note: "Murghab delta, Mary region, Turkmenistan." }
+  entry: steppe-oxus-civilization
+  source: "Pleiades 391537222. Excavated by V. I. Sarianidi 1974–2013; dates approximate (Lyonnet and Dubova 2020)."
+  tags: [urbanization, archaeology, trade]
+- id: site-sintashta
+  type: site
+  title: "Sintashta: fortified settlement and chariot graves"
+  lane: steppe
+  start: { year: -2100, approx: true }
+  end: { year: -1800, approx: true }
+  location: { lon: 60.1883, lat: 52.4864, confidence: high, pleiades: "101126540", note: "Sintashta river, Chelyabinsk region, Russia." }
+  entry: steppe-sintashta
+  source: "Pleiades 101126540. Eponymous site of the Sintashta culture, excavated from 1972; chariot burials c. 2000 BC."
+  tags: [warfare, science-technology, archaeology]
+- id: site-arkaim
+  type: site
+  title: "Arkaim: Sintashta fortified settlement"
+  lane: steppe
+  start: { year: -2100, approx: true }
+  end: { year: -1800, approx: true }
+  location: { lon: 59.5714, lat: 52.6492, confidence: high, pleiades: "565915542", note: "Arkaim reserve, Chelyabinsk region, Russia." }
+  entry: steppe-sintashta
+  source: "Pleiades 565915542. Discovered 1987; dates approximate."
+  tags: [urbanization, science-technology, archaeology]

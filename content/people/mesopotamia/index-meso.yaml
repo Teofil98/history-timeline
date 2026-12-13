@@ -1,0 +1,500 @@
+description: Tier D records for Mesopotamia and early Elam, c. 2700–2000 BC, and a few later figures named in those
+  entries.
+records:
+- id: mesopotamia-p-lugalbanda
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Lugalbanda
+  gender: male
+  roles:
+  - ruler
+  - legendary
+  silhouette:
+    culture: near-eastern
+  summary: Legendary king of Uruk, listed in the Sumerian King List before Gilgamesh, whom tradition makes Gilgamesh's
+    father; hero of two Sumerian poems and later worshipped as a god.
+  confidence: legendary
+- id: mesopotamia-p-enmebaragesi
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Enmebaragesi
+  altNames:
+  - Mebaragesi
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Kish in the Early Dynastic period, the earliest Mesopotamian ruler in the Sumerian King List
+    whose name (as Mebaragesi) also appears on objects of his own time; in legend the father of Akka, Gilgamesh's
+    opponent.
+  confidence: medium
+- id: mesopotamia-p-akka
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Akka
+  altNames:
+  - Aga
+  gender: male
+  roles:
+  - ruler
+  - legendary
+  silhouette:
+    culture: near-eastern
+  summary: King of Kish, son of Enmebaragesi in the Sumerian King List, who in the Sumerian poem Gilgamesh and Akka
+    besieges Uruk and is defeated and spared by Gilgamesh.
+  confidence: low
+- id: mesopotamia-p-puabi
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Puabi
+  altNames:
+  - Shubad
+  gender: female
+  roles:
+  - empress-queen
+  silhouette:
+    culture: near-eastern
+  summary: A woman buried about 2500 BC in tomb PG 800 of the Royal Cemetery of Ur, named on her cylinder seal with
+    the title 'queen' or 'lady'; her tomb, with its gold headdress and sacrificed attendants, is the best preserved
+    of the royal tombs.
+  confidence: medium
+- id: mesopotamia-p-meskalamdug
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Meskalamdug
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: A ruler of Ur in the Early Dynastic period, known from inscribed objects in the Royal Cemetery, including
+    a gold helmet and a gold bowl from grave PG 755.
+  confidence: medium
+- id: mesopotamia-p-mesilim
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Mesilim
+  gender: male
+  roles:
+  - ruler
+  - diplomat
+  silhouette:
+    culture: near-eastern
+  summary: King of Kish, about the 26th century BC, who according to the inscriptions of Lagash arbitrated the border
+    between Lagash and Umma and set up a stele to mark it.
+  confidence: medium
+- id: mesopotamia-p-ush
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ush
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Ruler of Umma who, according to the inscriptions of Lagash, tore out Mesilim's boundary stele and seized
+    the disputed Gu-edena.
+  confidence: medium
+- id: mesopotamia-p-eannatum
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Eannatum
+  gender: male
+  roles:
+  - ruler
+  - general
+  silhouette:
+    culture: near-eastern
+  summary: Ruler of Lagash around 2450 BC, grandson of Ur-Nanshe, who defeated Umma and imposed a new boundary,
+    commemorated on the Stele of the Vultures; he also claimed victories over Elam, Kish and Ur.
+  confidence: medium
+- id: mesopotamia-p-enakalle
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Enakalle
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Ruler of Umma who was forced to accept the boundary imposed by Eannatum of Lagash, sworn with an oath
+    by the gods.
+  confidence: medium
+- id: mesopotamia-p-urlumma
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Urlumma
+  altNames:
+  - Ur-Lumma
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Ruler of Umma, son of Enakalle, who broke the boundary with Lagash by draining its canal and smashing
+    the boundary stones, and was defeated by Enmetena.
+  confidence: medium
+- id: mesopotamia-p-enmetena
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Enmetena
+  altNames:
+  - Entemena
+  gender: male
+  roles:
+  - ruler
+  - general
+  silhouette:
+    culture: near-eastern
+  summary: Ruler of Lagash in the 25th century BC, nephew of Eannatum, who defeated Urlumma of Umma and left on
+    a clay cone the fullest account of the border war; he also made a 'brotherhood' agreement with Lugal-kinishe-dudu
+    of Uruk.
+  confidence: medium
+- id: mesopotamia-p-il
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Il
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: A temple official of Zabalam who became ruler of Umma and continued the border quarrel with Enmetena
+    of Lagash.
+  confidence: medium
+- id: mesopotamia-p-lugalanda
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lugalanda
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Ruler of Lagash immediately before Uruinimgina, about 2350 BC; administrative tablets show his family's
+    control over the temple estates.
+  confidence: medium
+- id: mesopotamia-p-ur-zababa
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-Zababa
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Kish whose cupbearer, according to the Sumerian King List and a Sumerian legend, was the young
+    Sargon.
+  confidence: low
+- id: mesopotamia-p-rimush
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Rimush
+  floruit:
+    start: -2278
+    end: -2270
+  gender: male
+  roles:
+  - ruler
+  - general
+  family:
+    father: mesopotamia-p-sargon
+  silhouette:
+    culture: near-eastern
+  summary: Son of Sargon and king of Akkad (c. 2278–2270 BC), who crushed revolts in Sumer with great slaughter
+    and campaigned in Elam; later tradition says he was killed by his courtiers.
+  confidence: medium
+- id: mesopotamia-p-manishtushu
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Manishtushu
+  floruit:
+    start: -2269
+    end: -2255
+  gender: male
+  roles:
+  - ruler
+  - general
+  family:
+    father: mesopotamia-p-sargon
+    children:
+    - mesopotamia-p-naram-sin
+  silhouette:
+    culture: near-eastern
+  summary: Son of Sargon and king of Akkad (c. 2269–2255 BC), who campaigned across the Gulf; his obelisk records
+    large purchases of land. Father of Naram-Sin.
+  confidence: medium
+- id: mesopotamia-p-lugal-ane
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lugal-Ane
+  gender: male
+  roles:
+  - rebel
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: A rebel at Ur during a revolt against the Akkadian kings who, in The Exaltation of Inanna, drove the
+    priestess Enheduanna from her temple.
+  confidence: low
+- id: mesopotamia-p-iphur-kish
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Iphur-Kish
+  gender: male
+  roles:
+  - rebel
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Leader of Kish in the Great Revolt against Naram-Sin, who was proclaimed king by the rebels and defeated
+    by Naram-Sin.
+  confidence: medium
+- id: mesopotamia-p-amar-girid
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Amar-girid
+  gender: male
+  roles:
+  - rebel
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Uruk who led the southern cities in the Great Revolt against Naram-Sin and was defeated.
+  confidence: medium
+- id: mesopotamia-p-shar-kali-sharri
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Shar-kali-sharri
+  floruit:
+    start: -2217
+    end: -2193
+  gender: male
+  roles:
+  - ruler
+  family:
+    father: mesopotamia-p-naram-sin
+  silhouette:
+    culture: near-eastern
+  summary: Son of Naram-Sin and last strong king of Akkad (c. 2217–2193 BC), whose reign saw the empire shrink under
+    pressure from the Gutians and Amorites; after his death the Sumerian King List asks 'Who was king? Who was not
+    king?'
+  confidence: medium
+- id: mesopotamia-p-shutruk-nahhunte
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Shutruk-Nahhunte
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: Elamite king of the 12th century BC who raided Babylonia and carried famous monuments, including Naram-Sin's
+    victory stele and the Code of Hammurabi, back to Susa as booty.
+  confidence: medium
+- id: mesopotamia-p-tirigan
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Tirigan
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: The last Gutian king in the Sumerian King List, defeated by Utu-hegal of Uruk; he fled, was seized by
+    the people of the town of Dubrum and handed over to Utu-hegal.
+  confidence: medium
+- id: mesopotamia-p-utu-hegal
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Utu-hegal
+  floruit:
+    start: -2119
+    end: -2113
+  gender: male
+  roles:
+  - ruler
+  - general
+  silhouette:
+    culture: near-eastern
+  summary: King of Uruk (c. 2119–2113 BC) who defeated the Gutian king Tirigan and claimed to have restored kingship
+    to Sumer; his governor at Ur, Ur-Nammu, succeeded him.
+  confidence: medium
+- id: mesopotamia-p-ur-baba
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-Baba
+  altNames:
+  - Ur-Bau
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Ruler of Lagash in its Second Dynasty in the 22nd century BC, whose daughter married Gudea.
+  confidence: medium
+- id: mesopotamia-p-amar-sin
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Amar-Sin
+  floruit:
+    start: -2046
+    end: -2038
+  gender: male
+  roles:
+  - ruler
+  family:
+    father: mesopotamia-p-shulgi
+  silhouette:
+    culture: near-eastern
+  summary: Third king of the Third Dynasty of Ur (c. 2046–2038 BC), probably Shulgi's son, who continued his father's
+    wars in the Zagros and building at Ur and Eridu.
+  confidence: medium
+- id: mesopotamia-p-shu-sin
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Shu-Sin
+  floruit:
+    start: -2037
+    end: -2029
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Fourth king of the Third Dynasty of Ur (c. 2037–2029 BC), who built a long wall to keep out the Amorites
+    and campaigned in the Zagros.
+  confidence: medium
+- id: mesopotamia-p-ibbi-sin
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Ibbi-Sin
+  floruit:
+    start: -2028
+    end: -2004
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Last king of the Third Dynasty of Ur (c. 2028–2004 BC), under whom the provinces broke away; in 2004
+    BC the Elamites sacked Ur and took him captive to Anshan.
+  confidence: medium
+- id: mesopotamia-p-ishbi-erra
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Ishbi-Erra
+  floruit:
+    start: -2017
+    end: -1985
+  gender: male
+  roles:
+  - ruler
+  - official
+  silhouette:
+    culture: near-eastern
+  summary: An official from Mari sent by Ibbi-Sin to buy grain, who made himself king at Isin about 2017 BC, founded
+    the First Dynasty of Isin and later expelled the Elamites from Ur.
+  confidence: medium
+- id: mesopotamia-p-kindattu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Kindattu
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Shimashki in highland Elam who sacked Ur in 2004 BC and carried Ibbi-Sin captive to Anshan.
+  confidence: medium
+- id: mesopotamia-p-puzur-inshushinak
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Puzur-Inshushinak
+  altNames:
+  - Kutik-Inshushinak
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: Governor of Susa and then king of Awan in the late 22nd century BC, who made himself master of Elam and
+    pushed into northern Babylonia until Ur-Nammu drove him back; his inscriptions use Akkadian and Linear Elamite.
+  confidence: medium
+- id: mesopotamia-p-hammurabi
+  lane: mesopotamia
+  tier: D
+  importance: 4
+  name: Hammurabi
+  altNames:
+  - Hammurapi
+  floruit:
+    start: -1792
+    end: -1750
+  gender: male
+  roles:
+  - ruler
+  - jurist
+  silhouette:
+    culture: near-eastern
+  summary: King of Babylon (1792–1750 BC by the Middle Chronology) who united Mesopotamia and issued the most famous
+    of its law codes; his reign anchors the Middle Chronology. His entry is still to be written.
+  confidence: high
+- id: mesopotamia-p-sin-leqi-unninni
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Sin-leqi-unninni
+  gender: male
+  roles:
+  - writer
+  - priest
+  silhouette:
+    culture: near-eastern
+  summary: A Babylonian scholar, probably of the late second millennium BC, to whom later tradition attributed the
+    standard twelve-tablet version of the Epic of Gilgamesh.
+  confidence: low
+- id: mesopotamia-p-ashurbanipal
+  lane: mesopotamia
+  tier: D
+  importance: 4
+  name: Ashurbanipal
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Assyria (669–c. 631 BC) whose library at Nineveh preserved thousands of tablets, including the
+    standard version of the Epic of Gilgamesh. His entry is still to be written.
+  confidence: high

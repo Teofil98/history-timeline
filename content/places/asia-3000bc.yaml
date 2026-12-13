@@ -1,0 +1,195 @@
+# Places for the world-frame entries of South and East Asia, c. 3500–2000 BC (india, china, japan, korea).
+# Coordinates from OpenStreetMap (checked 2026-12-13); Pleiades does not cover these regions.
+
+# ---------- South Asia ----------
+- id: indus
+  name: Indus
+  kind: river
+  lane: india
+  location: { lon: 68.87, lat: 27.70, confidence: low }
+  zoom: 6
+  description: "The great river of Pakistan, flowing from Tibet through the Himalaya and the plains of Punjab and Sindh to the Arabian Sea; the Bronze Age Indus civilization grew along it and its tributaries."
+  source: "Point on the lower Indus at Sukkur, Sindh (OpenStreetMap)."
+- id: ravi
+  name: Ravi
+  kind: river
+  lane: india
+  location: { lon: 74.27, lat: 31.60, confidence: low }
+  zoom: 7
+  description: "One of the five rivers of the Punjab, a tributary of the Indus; Harappa lay beside an old course of it."
+  source: "Point on the Ravi at Lahore (OpenStreetMap)."
+- id: ghaggar-hakra
+  name: Ghaggar-Hakra
+  altNames: [Ghaggar, Hakra]
+  kind: river
+  lane: india
+  location: { lon: 74.32, lat: 29.58, confidence: low }
+  zoom: 6
+  description: "A seasonal, monsoon-fed river that runs from the Siwalik hills through Haryana and Rajasthan into the Cholistan desert of Pakistan; hundreds of Harappan sites line its dry bed."
+  source: "Point on the Ghaggar near Hanumangarh, Rajasthan (OpenStreetMap)."
+- id: kot-diji
+  name: Kot Diji
+  kind: site
+  lane: india
+  location: { lon: 68.7094, lat: 27.3431, confidence: medium }
+  description: "A town in Khairpur district, Sindh, beside a walled settlement of the late fourth and early third millennium BC that gave its name to the Kot Diji phase of the Early Harappan period."
+  source: "OpenStreetMap, Kot Diji town (27.343° N, 68.709° E); the mound lies at the edge of the town."
+- id: mohenjo-daro
+  name: Mohenjo-daro
+  altNames: [Moenjodaro]
+  kind: site
+  lane: india
+  location: { lon: 68.1360, lat: 27.3248, confidence: high }
+  description: "The largest excavated city of the Indus civilization, on the right bank of the Indus in Larkana district, Sindh; a World Heritage Site since 1980."
+  source: "OpenStreetMap, Mohenjo Daro archaeological area (27.325° N, 68.136° E)."
+- id: harappa
+  name: Harappa
+  kind: site
+  lane: india
+  location: { lon: 72.8637, lat: 30.6291, confidence: high }
+  description: "The mounds of an Indus city in Sahiwal district, Punjab, Pakistan, occupied from about 3300 to 1300 BC; the first Indus site to be identified, it gave the civilization its other name, Harappan."
+  source: "OpenStreetMap, Harappa archaeological site (30.629° N, 72.864° E)."
+- id: dholavira
+  name: Dholavira
+  kind: site
+  lane: india
+  location: { lon: 70.2115, lat: 23.8889, confidence: high }
+  description: "An Indus city on Khadir island in the Rann of Kutch, Gujarat, with stone walls, rock-cut reservoirs and a large inscription of ten signs; a World Heritage Site since 2021."
+  source: "OpenStreetMap, Dholavira archaeological site (23.889° N, 70.211° E)."
+- id: rakhigarhi
+  name: Rakhigarhi
+  altNames: [Rakhi Garhi]
+  kind: site
+  lane: india
+  location: { lon: 76.1144, lat: 29.2937, confidence: high }
+  description: "A group of mounds in Hisar district, Haryana, India, one of the largest Indus cities, in the basin of the Ghaggar-Hakra; source of the first published ancient genome from the Indus civilization."
+  source: "OpenStreetMap, Rakhigarhi mound RGR-1 (29.294° N, 76.114° E)."
+- id: lothal
+  name: Lothal
+  kind: site
+  lane: india
+  location: { lon: 72.2493, lat: 22.5227, confidence: high }
+  description: "A small Indus town near the head of the Gulf of Khambhat, Gujarat, with a large brick basin that its excavator read as a dockyard and others as a reservoir, and workshops for carnelian beads."
+  source: "OpenStreetMap, Lothal archaeological site (22.523° N, 72.249° E)."
+
+# ---------- China ----------
+- id: yellow-river
+  name: Yellow River
+  altNames: [Huang He]
+  kind: river
+  lane: china
+  location: { lon: 113.65, lat: 34.92, confidence: low }
+  zoom: 5
+  description: "The great river of northern China, flowing from the Tibetan plateau through the loess lands to the Bohai Sea; its middle and lower basin, the 'Central Plain', was the heartland of millet farming and of the first dynasties of Chinese tradition. Its floods and changes of course are notorious."
+  source: "Point on the Yellow River north of Zhengzhou, Henan (OpenStreetMap)."
+- id: yangtze
+  name: Yangtze
+  altNames: [Chang Jiang]
+  kind: river
+  lane: china
+  location: { lon: 118.73, lat: 32.08, confidence: low }
+  zoom: 5
+  description: "China's longest river, flowing from Tibet to the East China Sea at Shanghai; rice was domesticated in its lower basin, home of the Liangzhu culture."
+  source: "Point on the lower Yangtze at Nanjing (OpenStreetMap)."
+- id: liangzhu
+  name: Liangzhu
+  kind: site
+  lane: china
+  location: { lon: 119.9870, lat: 30.3900, confidence: high }
+  description: "The walled city and water-management works of the Liangzhu culture, in Yuhang district, Hangzhou, Zhejiang, about 3300–2300 BC; a World Heritage Site since 2019."
+  source: "OpenStreetMap, Liangzhu ancient city walls (30.386–30.395° N, 119.977–119.994° E); the point is the centre of the walled city."
+- id: chengziya
+  name: Chengziya
+  kind: site
+  lane: china
+  location: { lon: 117.3525, lat: 36.7340, confidence: high }
+  description: "A walled Neolithic town at Longshan in Zhangqiu, Jinan, Shandong, excavated in 1930–31; it gave its name to the Longshan culture and its black pottery."
+  source: "OpenStreetMap, Chengziya site (36.734° N, 117.353° E)."
+- id: taosi
+  name: Taosi
+  kind: site
+  lane: china
+  location: { lon: 111.4947, lat: 35.8895, confidence: high }
+  description: "A large walled town of about 2300–1900 BC in Xiangfen county, Shanxi, in the valley of the Fen river; famous for its rich graves and a semicircular structure read as a solar observatory."
+  source: "OpenStreetMap, Taosi National Archaeological Park (35.889° N, 111.495° E)."
+- id: shimao
+  name: Shimao
+  kind: site
+  lane: china
+  location: { lon: 110.3254, lat: 38.5657, confidence: high }
+  description: "A huge stone-walled town of about 2300–1800 BC on the Loess Plateau near Shenmu, northern Shaanxi, with a stepped central platform and elaborate gates."
+  source: "OpenStreetMap, Shimao site (38.566° N, 110.325° E)."
+- id: erlitou
+  name: Erlitou
+  kind: site
+  lane: china
+  location: { lon: 112.6890, lat: 34.6930, confidence: medium }
+  description: "A large Bronze Age settlement near Yanshi, Luoyang, Henan, with palace foundations and the earliest Chinese bronze ritual vessels, about 1750–1530 BC; many Chinese archaeologists identify it with the Xia dynasty."
+  source: "OpenStreetMap, Erlitou Xia Capital Site Museum (34.683° N, 112.689° E), beside the site; the point is set a little north, on the excavated area."
+
+# ---------- Japan ----------
+- id: sannai-maruyama
+  name: Sannai-Maruyama
+  kind: site
+  lane: japan
+  location: { lon: 140.6976, lat: 40.8110, confidence: high }
+  description: "A large Jōmon village of about 3900–2200 BC on the south-western edge of Aomori city, northern Honshu, part of the World Heritage property of Jōmon sites in northern Japan."
+  source: "OpenStreetMap, Sannai-Maruyama archaeological site (40.811° N, 140.698° E)."
+
+# ---------- Korea ----------
+- id: han-river
+  name: Han River
+  kind: river
+  lane: korea
+  location: { lon: 127.00, lat: 37.53, confidence: low }
+  zoom: 7
+  description: "The river of central Korea that flows through Seoul to the Yellow Sea; Neolithic villages such as Amsa-dong lay on its banks."
+  source: "Point on the Han River in central Seoul (OpenStreetMap)."
+- id: amsa-dong
+  name: Amsa-dong
+  kind: site
+  lane: korea
+  location: { lon: 127.1312, lat: 37.5617, confidence: high }
+  description: "A Neolithic village of pit houses with comb-pattern pottery on the south bank of the Han River in eastern Seoul, now a site park and museum."
+  source: "OpenStreetMap, Amsa-dong Prehistoric Settlement Site museum (37.562° N, 127.131° E)."
+- id: osan-ri
+  name: Osan-ri
+  kind: site
+  lane: korea
+  location: { lon: 128.6605, lat: 38.0860, confidence: medium }
+  description: "A Neolithic settlement by a coastal lagoon at Yangyang on Korea's east coast, with some of the earliest pottery of the peninsula's mainland, from about 6000 BC."
+  source: "OpenStreetMap, Osan-ri Prehistory Museum (38.086° N, 128.660° E), beside the site."
+- id: gosan-ri
+  name: Gosan-ri
+  kind: site
+  lane: korea
+  location: { lon: 126.1692, lat: 33.2912, confidence: low }
+  description: "A site at the western tip of Jeju island with the oldest pottery known in Korea, plant-tempered vessels radiocarbon-dated to about 7600 BC (Kim and colleagues, Radiocarbon, 2020)."
+  source: "OpenStreetMap, village of Gosan-ri, Hangyeong-myeon, Jeju (33.291° N, 126.169° E); the site lies near the coast west of the village."
+- id: dongsam-dong
+  name: Dongsam-dong
+  kind: site
+  lane: korea
+  location: { lon: 129.0798, lat: 35.0712, confidence: medium }
+  description: "A large Neolithic shell midden on Yeongdo island in Busan, used over several thousand years by fishers and shellfish gatherers, with obsidian from Kyushu and some of Korea's earliest dated millet."
+  source: "OpenStreetMap, Dongsam-dong Shell Midden exhibition hall (35.071° N, 129.080° E), on the site."
+- id: pyongyang
+  name: Pyongyang
+  kind: city
+  lane: korea
+  location: { lon: 125.7381, lat: 39.0194, confidence: high }
+  description: "The capital of North Korea, on the Taedong River; the Samguk yusa names it as Dangun's first capital, and it was later the capital of Goguryeo."
+  source: "OpenStreetMap, Pyongyang city centre (39.019° N, 125.738° E)."
+- id: mount-taebaek-legendary
+  name: Mount Taebaek (of the Dangun myth)
+  altNames: [Taebaeksan]
+  kind: mountain
+  lane: korea
+  description: "The mountain on which, in the Dangun myth, Hwanung descended from heaven. Iryeon identified it with Myohyang-san in North Korea; others with Paektu-san. It is not the mountain called Taebaeksan in South Korea today, and it is not placed on the map."
+  source: "Samguk yusa, Gi-i 1 (Gojoseon), with Iryeon's gloss; location legendary."
+- id: asadal
+  name: Asadal
+  kind: city
+  lane: korea
+  description: "In the Samguk yusa, the place to which Dangun moved his capital from Pyongyang; its location is unknown and it is not placed on the map."
+  source: "Samguk yusa, Gi-i 1 (Gojoseon); location legendary."

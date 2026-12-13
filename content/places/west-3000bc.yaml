@@ -1,0 +1,372 @@
+# Places for the first pass of the world frame, c. 3300–1700 BC: Anatolia and the Levant, the Aegean, and the
+# steppe and Central Asia (writer "west"). Coordinates are Pleiades representative points where Pleiades has
+# the place (checked against each place's JSON); regions without a Pleiades point are approximate centres
+# taken from OpenStreetMap, with low confidence. Ebla, Mari, Kish, the Euphrates, the Levant, the Altai and
+# the Pontic–Caspian steppe are defined by other writers.
+
+# ---------- Anatolia and the Levant ----------
+- id: arslantepe
+  name: Arslantepe
+  altNames: ["Melid", "Malatya"]
+  kind: site
+  lane: anatolia-levant
+  location: { lon: 38.3612, lat: 38.3821, confidence: high }
+  zoom: 28
+  pleiades: "25078867"
+  marker: site-arslantepe
+  entry: anatolia-levant-early-bronze-age-anatolia
+  description: "A settlement mound near Malatya on the upper Euphrates in eastern Turkey, where a monumental palace complex of about 3350–3100 BC and the oldest known swords were found; later the Hittite and Neo-Hittite city of Melid."
+  source: "Pleiades 25078867 (Arslantepe (Melid))."
+- id: troy
+  name: Troy
+  altNames: ["Hisarlık", "Ilion", "Ilium", "Troia"]
+  kind: city
+  lane: anatolia-levant
+  location: { lon: 26.2385, lat: 39.9574, confidence: high }
+  zoom: 28
+  pleiades: "550595"
+  marker: site-troy-ii
+  description: "The mound of Hisarlık near the Dardanelles in north-western Turkey, a fortified citadel from about 2900 BC and, in Greek legend, the city of Priam besieged in the Trojan War."
+  source: "Pleiades 550595 (Ilium/Troia)."
+- id: alaca-hoyuk
+  name: Alaca Höyük
+  altNames: ["Alacahöyük"]
+  kind: site
+  lane: anatolia-levant
+  location: { lon: 34.6952, lat: 40.2345, confidence: high }
+  zoom: 28
+  pleiades: "991964195"
+  marker: site-alaca-hoyuk-tombs
+  description: "A settlement mound in central Turkey, north of the later Hittite capital Hattusa, famous for its Early Bronze Age princely graves with gold vessels and bronze standards."
+  source: "Pleiades 991964195 (Alaca Höyük)."
+- id: kultepe
+  name: Kültepe (Kanesh)
+  altNames: ["Kaneš", "Kanesh", "Nesa"]
+  kind: city
+  lane: anatolia-levant
+  location: { lon: 35.6367, lat: 38.8520, confidence: high }
+  zoom: 26
+  pleiades: "58129442"
+  description: "A large mound near Kayseri in central Turkey, ancient Kanesh, where Assyrian merchants kept a trading quarter in the 20th–18th centuries BC; their thousands of letters are Anatolia's oldest written records."
+  source: "Pleiades 58129442 (Kaneš)."
+- id: byblos
+  name: Byblos
+  altNames: ["Gubla", "Jbeil"]
+  kind: city
+  lane: anatolia-levant
+  location: { lon: 35.6461, lat: 34.1192, confidence: high }
+  zoom: 28
+  pleiades: "668216"
+  marker: city-byblos-eba
+  description: "A port on the coast of Lebanon, north of Beirut, which from the early third millennium BC traded cedar timber and resin with Egypt; later one of the Phoenician cities."
+  source: "Pleiades 668216 (Byblos)."
+- id: megiddo
+  name: Megiddo
+  altNames: ["Tel Megiddo", "Armageddon"]
+  kind: site
+  lane: anatolia-levant
+  location: { lon: 35.1837, lat: 32.5838, confidence: high }
+  zoom: 28
+  pleiades: "26356565"
+  marker: site-megiddo-eba
+  description: "A mound guarding a pass into the Jezreel Valley in northern Israel, inhabited for some five thousand years; its Early Bronze Age temple of about 3000 BC is one of the largest buildings of its time in the Levant."
+  source: "Pleiades 26356565 (Magidû)."
+- id: arad
+  name: Arad
+  altNames: ["Tel Arad"]
+  kind: site
+  lane: anatolia-levant
+  location: { lon: 35.1255, lat: 31.2799, confidence: high }
+  zoom: 28
+  pleiades: "87764825"
+  marker: site-arad-eba
+  description: "A mound in the northern Negev of Israel, where a walled town of the Early Bronze Age covered about 10 hectares; an Iron Age fortress was later built on its upper hill."
+  source: "Pleiades 87764825 (Tel Arad)."
+- id: tel-yarmuth
+  name: Tel Yarmuth
+  altNames: ["Tel Yarmut", "Khirbet Yarmuk"]
+  kind: site
+  lane: anatolia-levant
+  location: { lon: 34.9751, lat: 31.7086, confidence: high }
+  zoom: 28
+  pleiades: "841214212"
+  marker: site-tel-yarmuth
+  description: "A mound in the Judaean lowlands of Israel, south-west of Jerusalem, one of the largest fortified towns of the Early Bronze Age in the southern Levant."
+  source: "Pleiades 841214212 (Tel Yarmut)."
+- id: bet-yerah
+  name: Bet Yerah
+  altNames: ["Khirbet Kerak", "Tel Bet Yerah", "Philoteria"]
+  kind: site
+  lane: anatolia-levant
+  location: { lon: 35.5734, lat: 32.7139, confidence: high }
+  zoom: 28
+  pleiades: "678333"
+  marker: site-bet-yerah
+  description: "A large mound on the south-western shore of the Sea of Galilee, a walled town of the Early Bronze Age that gave its Arabic name, Khirbet Kerak, to a pottery brought by migrants from the Caucasus."
+  source: "Pleiades 678333 (Tel Bet Yerah/Khirbet el-Kerak)."
+- id: bab-edh-dhra
+  name: Bab edh-Dhra
+  altNames: ["Bab adh-Dhra'"]
+  kind: site
+  lane: anatolia-levant
+  location: { lon: 35.5354, lat: 31.2539, confidence: high }
+  zoom: 28
+  pleiades: "772038890"
+  marker: site-bab-edh-dhra
+  description: "An Early Bronze Age walled town on the Lisan peninsula east of the Dead Sea in Jordan, with one of the largest cemeteries of the period in the Levant."
+  source: "Pleiades 772038890 (Bab adh-Dhra')."
+
+# ---------- The Aegean ----------
+- id: cyclades
+  name: Cyclades
+  altNames: ["Kyklades"]
+  kind: region
+  lane: greece
+  location: { lon: 25.4268, lat: 36.9742, confidence: medium }
+  zoom: 8
+  pleiades: "560353"
+  description: "The group of small islands in the central Aegean, between the Greek mainland and Crete, home of the Early Cycladic culture and its marble figurines."
+  source: "Pleiades 560353 (Cyclades Islands)."
+- id: naxos
+  name: Naxos
+  kind: island
+  lane: greece
+  location: { lon: 25.4819, lat: 37.0582, confidence: high }
+  zoom: 10
+  pleiades: "599822"
+  description: "The largest of the Cyclades, a source of fine white marble and of emery, with many Early Cycladic cemeteries."
+  source: "Pleiades 599822 (Naxos (island))."
+- id: melos
+  name: Melos
+  altNames: ["Milos"]
+  kind: island
+  lane: greece
+  location: { lon: 24.4945, lat: 36.7338, confidence: high }
+  zoom: 10
+  pleiades: "570475"
+  description: "A volcanic island in the south-western Cyclades whose obsidian was carried across the Aegean from the Upper Palaeolithic and Mesolithic onwards."
+  source: "Pleiades 570475 (Melos (island))."
+- id: keros
+  name: Keros
+  kind: island
+  lane: greece
+  location: { lon: 25.6478, lat: 36.8885, confidence: high }
+  zoom: 14
+  pleiades: "599708"
+  marker: site-keros-dhaskalio
+  description: "A small uninhabited island south-east of Naxos, where deliberately broken Cycladic figurines and marble vessels were deposited at Kavos in the third millennium BC."
+  source: "Pleiades 599708 (Keria (island))."
+- id: dhaskalio
+  name: Dhaskalio
+  altNames: ["Daskalio"]
+  kind: site
+  lane: greece
+  location: { lon: 25.6042, lat: 36.8881, confidence: high }
+  zoom: 30
+  pleiades: "734000266"
+  marker: site-keros-dhaskalio
+  description: "An islet off the west coast of Keros, probably joined to it in the Bronze Age, terraced and built over in the third millennium BC with marble brought from Naxos."
+  source: "Pleiades 734000266 (Dhaskalio (settlement))."
+- id: chalandriani
+  name: Chalandriani
+  kind: site
+  lane: greece
+  location: { lon: 24.9357, lat: 37.4848, confidence: high }
+  zoom: 28
+  pleiades: "30347988"
+  marker: site-chalandriani
+  description: "A large Early Cycladic cemetery in the north of Syros, with the fortified settlement of Kastri nearby; its clay \"frying pans\" bear engravings of longboats."
+  source: "Pleiades 30347988 (Chalandriani)."
+- id: crete
+  name: Crete
+  altNames: ["Kriti", "Creta"]
+  kind: island
+  lane: greece
+  location: { lon: 25.1251, lat: 35.2061, confidence: high }
+  zoom: 7
+  pleiades: "589748"
+  description: "The largest island of the Aegean, home of the Minoan civilisation of the Bronze Age."
+  source: "Pleiades 589748 (Creta (island))."
+- id: knossos
+  name: Knossos
+  kind: site
+  lane: greece
+  location: { lon: 25.1614, lat: 35.2987, confidence: high }
+  zoom: 28
+  pleiades: "781961476"
+  marker: site-knossos-eba
+  description: "A site south of Heraklion in north-central Crete, settled from the early Neolithic, where the largest Minoan palace was built after 2000 BC."
+  source: "Pleiades 781961476 (Bronze Age Settlement at Knossos)."
+- id: phaistos
+  name: Phaistos
+  kind: site
+  lane: greece
+  location: { lon: 24.8144, lat: 35.0512, confidence: high }
+  zoom: 28
+  pleiades: "589987"
+  description: "A hill at the western end of the Mesara plain in southern Crete, site of an Early Minoan settlement and later of a Minoan palace."
+  source: "Pleiades 589987 (Phaistos)."
+- id: malia
+  name: Malia
+  altNames: ["Mallia"]
+  kind: site
+  lane: greece
+  location: { lon: 25.4925, lat: 35.2939, confidence: medium }
+  zoom: 28
+  description: "A site on the north coast of Crete, east of Heraklion, where a Minoan palace was built after 2000 BC."
+  source: "Pleiades 891801761 (Agora at Malia), a point beside the palace."
+- id: mesara
+  name: Mesara plain
+  altNames: ["Messara"]
+  kind: region
+  lane: greece
+  location: { lon: 24.95, lat: 35.03, confidence: low }
+  zoom: 10
+  description: "The largest plain of Crete, in the south of the island, known for the round communal tombs of the Early and Middle Minoan periods."
+  source: "Approximate centre of the plain between Phaistos and Gortyn (OpenStreetMap)."
+- id: myrtos-fournou-korifi
+  name: Myrtos Fournou Korifi
+  altNames: ["Fournou Korifi"]
+  kind: site
+  lane: greece
+  location: { lon: 25.6093, lat: 35.0068, confidence: high }
+  zoom: 30
+  pleiades: "27461581"
+  marker: site-myrtos-fournou-korifi
+  description: "A hilltop on the south coast of Crete near Myrtos, with an Early Minoan II settlement of about ninety rooms that burned about 2200 BC."
+  source: "Pleiades 27461581 (Fournou Korifi)."
+- id: vasiliki
+  name: Vasiliki
+  kind: site
+  lane: greece
+  location: { lon: 25.8114, lat: 35.0822, confidence: high }
+  zoom: 28
+  pleiades: "590086"
+  marker: site-vasiliki-eba
+  description: "An Early Minoan settlement on the isthmus of Ierapetra in eastern Crete, with the \"House on the Hill\" and the mottled Vasiliki ware named after it."
+  source: "Pleiades 590086 (Vasiliki)."
+- id: mochlos
+  name: Mochlos
+  kind: site
+  lane: greece
+  location: { lon: 25.9065, lat: 35.1866, confidence: high }
+  zoom: 28
+  pleiades: "484509128"
+  description: "A Minoan settlement and cemetery on what is now an islet off the north coast of eastern Crete; its Early Minoan tombs held gold diadems and jewellery."
+  source: "Pleiades 484509128 (Mochlos archaeological site)."
+- id: lerna
+  name: Lerna
+  altNames: ["Myloi"]
+  kind: site
+  lane: greece
+  location: { lon: 22.7183, lat: 37.5512, confidence: high }
+  zoom: 28
+  marker: site-lerna-house-of-the-tiles
+  description: "A mound by springs on the coast of the Argolid, south of Argos, whose Early Helladic II \"House of the Tiles\" is the best-known corridor house of the Greek mainland; in myth, the lair of the Hydra."
+  source: "Pleiades 230446791 (House of the Tiles, at Lerna)."
+- id: tiryns
+  name: Tiryns
+  kind: site
+  lane: greece
+  location: { lon: 22.8000, lat: 37.5993, confidence: high }
+  zoom: 28
+  pleiades: "570740"
+  marker: site-tiryns-rundbau
+  description: "A rocky hill in the Argolid near Nafplio, with an Early Helladic round building about 28 m across and, later, a Mycenaean citadel with massive walls."
+  source: "Pleiades 570740 (Tiryns)."
+- id: aegina
+  name: Aegina
+  kind: island
+  lane: greece
+  location: { lon: 23.4893, lat: 37.7346, confidence: high }
+  zoom: 10
+  pleiades: "579844"
+  description: "An island in the Saronic Gulf, between Attica and the Argolid; at Kolonna on its north-west coast stood an Early Helladic corridor house and later a fortified Bronze Age town."
+  source: "Pleiades 579844 (Aegina (island))."
+
+# ---------- The steppe and Central Asia ----------
+- id: minusinsk-basin
+  name: Minusinsk Basin
+  altNames: ["Minusinsk Hollow"]
+  kind: region
+  lane: steppe
+  location: { lon: 92.31, lat: 53.36, confidence: low }
+  zoom: 6
+  description: "A steppe basin on the upper Yenisei in southern Siberia, enclosed by mountains, home to a long series of Bronze Age cultures from the Afanasievo onwards."
+  source: "OpenStreetMap (Nominatim) region point for Минусинская котловина."
+- id: tarim-basin
+  name: Tarim Basin
+  kind: region
+  lane: steppe
+  location: { lon: 83.95, lat: 39.53, confidence: low }
+  zoom: 5
+  description: "The great desert basin of Xinjiang in north-western China, ringed by oasis towns, where Tocharian languages were written in the first millennium AD."
+  source: "OpenStreetMap (Nominatim) point for the Tarim Basin."
+- id: margiana
+  name: Margiana
+  altNames: ["Murghab delta"]
+  kind: region
+  lane: steppe
+  location: { lon: 62.0, lat: 37.9, confidence: low }
+  zoom: 7
+  description: "The inland delta of the Murghab river in south-eastern Turkmenistan, around Merv, one of the two heartlands of the Oxus civilization."
+  source: "Approximate centre of the ancient Murghab delta between Mary and Gonur Depe (OpenStreetMap)."
+- id: bactria
+  name: Bactria
+  kind: region
+  lane: steppe
+  location: { lon: 67.1537, lat: 37.4105, confidence: medium }
+  zoom: 6
+  pleiades: "971705"
+  description: "The land along the upper Amu Darya (Oxus) between the Hindu Kush and the Hissar range, in northern Afghanistan, southern Uzbekistan and Tajikistan."
+  source: "Pleiades 971705 (Bactria (region))."
+- id: oxus
+  name: Amu Darya
+  altNames: ["Oxus"]
+  kind: river
+  lane: steppe
+  location: { lon: 62.9320, lat: 40.0330, confidence: medium }
+  zoom: 5
+  pleiades: "59969"
+  description: "Central Asia's longest river, called the Oxus by the Greeks, flowing from the Pamirs to the Aral Sea."
+  source: "Pleiades 59969 (Oxus (river))."
+- id: gonur-depe
+  name: Gonur Depe
+  altNames: ["Gonur Tepe"]
+  kind: site
+  lane: steppe
+  location: { lon: 62.0373, lat: 38.2128, confidence: high }
+  zoom: 26
+  pleiades: "391537222"
+  marker: site-gonur-depe
+  description: "The largest known site of the Oxus civilization, in the desert north of Mary in Turkmenistan, with a walled palace compound and a large cemetery of about 2300–1600 BC."
+  source: "Pleiades 391537222 (Gonur Tepe)."
+- id: southern-urals
+  name: Southern Urals
+  altNames: ["Trans-Urals", "Southern Trans-Ural steppe"]
+  kind: region
+  lane: steppe
+  location: { lon: 60.0, lat: 52.5, confidence: low }
+  zoom: 6
+  description: "The southern end of the Ural Mountains and the steppe to their east, in Russia's Chelyabinsk and Orenburg regions and northern Kazakhstan, home of the Sintashta culture."
+  source: "Approximate centre of the Sintashta settlement area (between Arkaim and Sintashta)."
+- id: sintashta
+  name: Sintashta
+  kind: site
+  lane: steppe
+  location: { lon: 60.1883, lat: 52.4864, confidence: high }
+  zoom: 28
+  pleiades: "101126540"
+  marker: site-sintashta
+  description: "A fortified settlement and cemetery on the Sintashta river in Chelyabinsk region, Russia, eponymous site of the Sintashta culture and of some of the earliest chariot burials."
+  source: "Pleiades 101126540 (Sintashta)."
+- id: arkaim
+  name: Arkaim
+  kind: site
+  lane: steppe
+  location: { lon: 59.5714, lat: 52.6492, confidence: high }
+  zoom: 28
+  pleiades: "565915542"
+  marker: site-arkaim
+  description: "A round fortified settlement of the Sintashta culture in Chelyabinsk region, Russia, discovered in 1987 and now the centre of a protected reserve."
+  source: "Pleiades 565915542 (Arkaim)."

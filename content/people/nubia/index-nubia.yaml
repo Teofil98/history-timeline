@@ -1,0 +1,27 @@
+description: Tier D records for Nubia and Kush named in the first-pass entries (later kings mentioned in the lane overview). Dates follow Shaw (2000) and are approximate.
+records:
+- id: nubia-p-piye
+  lane: nubia
+  tier: D
+  importance: 3
+  name: Piye
+  altNames:
+  - Piankhi
+  gender: male
+  roles:
+  - ruler
+  floruit: { start: -747, end: -716 }
+  summary: King of Kush, ruling from Napata, who conquered Egypt in a campaign of about 728 BC and recorded it on a great victory stela at Jebel Barkal; he is counted as the first king of Egypt's 25th Dynasty.
+  confidence: medium
+- id: nubia-p-taharqa
+  lane: nubia
+  tier: D
+  importance: 3
+  name: Taharqa
+  gender: male
+  roles:
+  - ruler
+  - builder
+  floruit: { start: -690, end: -664 }
+  summary: King of Kush and Egypt of the 25th Dynasty (690–664 BC), a great builder in both countries, who was driven out of Egypt by the Assyrians and buried in a pyramid at Nuri.
+  confidence: high

@@ -1,0 +1,161 @@
+# Markers for the world-frame entries of South and East Asia, c. 3500–2000 BC (india, china, japan, korea).
+# Coordinates from OpenStreetMap (checked 2026-12-13). Dates are calibrated radiocarbon ranges, all approximate.
+# None of these places was the capital of a lane's state in this period, so no capitalOf is given.
+
+# ---------- South Asia ----------
+- id: site-kot-diji
+  type: site
+  title: "Kot Diji: a walled town of the Early Harappan period"
+  lane: india
+  start: { year: -3200, approx: true }
+  end: { year: -2600, approx: true }
+  location: { lon: 68.7094, lat: 27.3431, confidence: medium, note: "The mound lies at the edge of the modern town of Kot Diji, Khairpur district, Sindh (OpenStreetMap)." }
+  entry: india-early-harappan
+  source: "Kot Diji phase dated about 3200–2600 BC (Possehl) or 2800–2600 BC (the Harappa sequence of Kenoyer and Meadow); the site was later occupied by Harappans."
+  tags: [archaeology, urbanization]
+- id: city-harappa
+  type: city
+  title: Harappa
+  lane: india
+  start: { year: -3300, approx: true }
+  end: { year: -1300, approx: true }
+  location: { lon: 72.8637, lat: 30.6291, confidence: high, note: "OpenStreetMap, Harappa archaeological site, Sahiwal district, Punjab." }
+  entry: india-harappa
+  source: "Harappa Archaeological Research Project: Ravi phase from about 3300 BC, Harappan phase 2600–1900 BC, Late Harappan to about 1300 BC."
+  tags: [urbanization, trade, archaeology]
+- id: city-mohenjo-daro
+  type: city
+  title: Mohenjo-daro
+  lane: india
+  start: { year: -2500, approx: true }
+  end: { year: -1900, approx: true }
+  location: { lon: 68.1360, lat: 27.3248, confidence: high, note: "OpenStreetMap, Mohenjo Daro archaeological area, Larkana district, Sindh." }
+  entry: india-mohenjo-daro
+  source: "Mature Harappan city, about 2500–1900 BC; its lowest levels lie below the water table and have not been reached, so it may be older."
+  tags: [urbanization, building-architecture, archaeology]
+- id: city-dholavira
+  type: city
+  title: Dholavira
+  lane: india
+  start: { year: -3000, approx: true }
+  end: { year: -1500, approx: true }
+  location: { lon: 70.2115, lat: 23.8889, confidence: high, note: "OpenStreetMap, Dholavira archaeological site, Khadir island, Kutch, Gujarat." }
+  entry: india-indus-valley-civilization
+  source: "Archaeological Survey of India and the World Heritage nomination (2021): occupied in stages from about 3000 to 1500 BC, largest in the Mature Harappan phase."
+  tags: [urbanization, building-architecture, archaeology]
+- id: city-rakhigarhi
+  type: city
+  title: Rakhigarhi
+  lane: india
+  start: { year: -2600, approx: true }
+  end: { year: -1900, approx: true }
+  location: { lon: 76.1144, lat: 29.2937, confidence: high, note: "OpenStreetMap, mound RGR-1, Hisar district, Haryana." }
+  entry: india-indus-valley-civilization
+  source: "Mature Harappan city, about 2600–1900 BC, with earlier Early Harappan levels; the dates of the earliest occupation are debated."
+  tags: [urbanization, archaeology]
+- id: site-lothal
+  type: site
+  title: "Lothal: an Indus port town"
+  lane: india
+  start: { year: -2400, approx: true }
+  end: { year: -1900, approx: true }
+  location: { lon: 72.2493, lat: 22.5227, confidence: high, note: "OpenStreetMap, Lothal archaeological site, Ahmedabad district, Gujarat." }
+  entry: india-indus-valley-civilization
+  source: "Excavated by S. R. Rao, 1955–1960; Harappan occupation in the second half of the third millennium BC (dates approximate)."
+  tags: [trade, archaeology]
+
+# ---------- China ----------
+- id: city-liangzhu
+  type: city
+  title: "Liangzhu: the walled city and its dams"
+  lane: china
+  start: { year: -3300, approx: true }
+  end: { year: -2300, approx: true }
+  location: { lon: 119.9870, lat: 30.3900, confidence: high, note: "Centre of the walled city, Yuhang district, Hangzhou (OpenStreetMap); the dams lie 5–10 km to the north and north-west." }
+  entry: china-liangzhu
+  source: "UNESCO World Heritage List 1592 (Archaeological Ruins of Liangzhu City, 2019): about 3300–2300 BC; Liu et al. 2017 (PNAS) for the dams."
+  tags: [urbanization, building-architecture, archaeology]
+- id: site-chengziya
+  type: site
+  title: "Chengziya: the Longshan type site"
+  lane: china
+  start: { year: -2600, approx: true }
+  end: { year: -2000, approx: true }
+  location: { lon: 117.3525, lat: 36.7340, confidence: high, note: "OpenStreetMap, Chengziya site, Zhangqiu, Jinan, Shandong." }
+  entry: china-longshan
+  source: "Walled town of the Shandong Longshan culture (about 2600–2000 BC), excavated in 1930–31."
+  tags: [urbanization, archaeology]
+- id: city-taosi
+  type: city
+  title: Taosi
+  lane: china
+  start: { year: -2300, approx: true }
+  end: { year: -1900, approx: true }
+  location: { lon: 111.4947, lat: 35.8895, confidence: high, note: "OpenStreetMap, Taosi National Archaeological Park, Xiangfen county, Shanxi." }
+  entry: china-taosi
+  source: "Taosi culture about 2300–1900 BC (4300–3900 BP; Pankenier, Liu and De Meis 2008)."
+  tags: [urbanization, science-technology, archaeology]
+- id: city-shimao
+  type: city
+  title: Shimao
+  lane: china
+  start: { year: -2300, approx: true }
+  end: { year: -1800, approx: true }
+  location: { lon: 110.3254, lat: 38.5657, confidence: high, note: "OpenStreetMap, Shimao site, Shenmu, Yulin, Shaanxi." }
+  entry: china-longshan
+  source: "Stone-walled town of the late Longshan era, about 2300–1800 BC (dates approximate)."
+  tags: [urbanization, warfare, archaeology]
+- id: city-erlitou
+  type: city
+  title: Erlitou
+  lane: china
+  start: { year: -1750, approx: true }
+  end: { year: -1530, approx: true }
+  location: { lon: 112.6890, lat: 34.6930, confidence: medium, note: "Beside the Erlitou Xia Capital Site Museum, Yanshi, Luoyang, Henan (OpenStreetMap)." }
+  entry: china-xia
+  source: "Radiocarbon dating of 2007 (Zhang Xuelian and colleagues): about 1750–1530 BC; earlier estimates began about 1900 BC."
+  tags: [urbanization, archaeology, politics]
+
+# ---------- Japan ----------
+- id: site-sannai-maruyama
+  type: site
+  title: "Sannai-Maruyama: a great Jōmon village"
+  lane: japan
+  start: { year: -3900, approx: true }
+  end: { year: -2200, approx: true }
+  location: { lon: 140.6976, lat: 40.8110, confidence: high, note: "OpenStreetMap, Sannai-Maruyama archaeological site, Aomori." }
+  entry: japan-sannai-maruyama
+  source: "Jōmon Prehistoric Sites in Northern Japan (official site): about 3900–2200 BC."
+  tags: [archaeology, urbanization]
+
+# ---------- Korea ----------
+- id: site-osan-ri
+  type: site
+  title: "Osan-ri: early Neolithic pottery on the east coast"
+  lane: korea
+  start: { year: -6000, approx: true }
+  end: { year: -3500, approx: true }
+  location: { lon: 128.6605, lat: 38.0860, confidence: medium, note: "Beside the Osan-ri Prehistory Museum, Yangyang, Gangwon (OpenStreetMap)." }
+  entry: korea-jeulmun
+  source: "Early Jeulmun settlement; earliest levels about 6000 BC (dates approximate)."
+  tags: [archaeology]
+- id: site-amsa-dong
+  type: site
+  title: "Amsa-dong: a comb-pattern pottery village"
+  lane: korea
+  start: { year: -4000, approx: true }
+  end: { year: -3000, approx: true }
+  location: { lon: 127.1312, lat: 37.5617, confidence: high, note: "OpenStreetMap, Amsa-dong Prehistoric Settlement Site, Gangdong-gu, Seoul." }
+  entry: korea-jeulmun
+  source: "Jeulmun village of pit houses on the Han River, fourth millennium BC (dates approximate)."
+  tags: [archaeology]
+- id: site-dongsam-dong
+  type: site
+  title: "Dongsam-dong shell midden"
+  lane: korea
+  start: { year: -6000, approx: true }
+  end: { year: -2000, approx: true }
+  location: { lon: 129.0798, lat: 35.0712, confidence: medium, note: "OpenStreetMap, Dongsam-dong Shell Midden exhibition hall, Yeongdo, Busan." }
+  entry: korea-jeulmun
+  source: "Shell midden used through most of the Jeulmun period; foxtail millet AMS-dated to the Middle Jeulmun (Crawford and Lee 2003)."
+  tags: [archaeology, agriculture]

@@ -1,0 +1,27 @@
+description: "Tier D records for the South Asia lane in the first pass of the world frame (people named in the lane overview ahead of their own entries)."
+records:
+- id: india-p-buddha
+  lane: india
+  tier: D
+  importance: 4
+  name: Siddhartha Gautama, the Buddha
+  displayName: the Buddha
+  altNames: ["Gautama Buddha", "Siddhartha Gautama", "Shakyamuni"]
+  gender: male
+  roles: [religious-leader, philosopher]
+  silhouette: { culture: south-asian }
+  summary: "Teacher from the Shakya clan of the Ganges plain and founder of Buddhism; he lived in the 6th or 5th century BC, his dates being much debated."
+  completeness: brief
+  confidence: medium
+- id: india-p-ashoka
+  lane: india
+  tier: D
+  importance: 4
+  name: Ashoka
+  altNames: ["Asoka", "Devanampiya Piyadasi"]
+  gender: male
+  roles: [ruler]
+  silhouette: { culture: south-asian }
+  summary: "Maurya emperor of the 3rd century BC (reigned about 268–232 BC) who, after the bloody conquest of Kalinga, promoted Buddhism and a policy of dhamma in edicts carved on rocks and pillars across his empire, the earliest deciphered inscriptions of South Asia."
+  completeness: brief
+  confidence: high

@@ -1,0 +1,272 @@
+# Places for the Mesopotamia lane, c. 4000–2000 BC (writer "meso", world-frame first pass).
+# Coordinates are Pleiades representative points (Pleiades places dump, checked 2026-12-13).
+# Uruk, Eridu, Jemdet Nasr, Susa, Godin Tepe, the Zagros, the Tigris and the Euphrates are defined
+# in the prehistory files and are reused here.
+
+# ---------- Regions ----------
+- id: sumer
+  name: Sumer
+  altNames: ["Kiengir", "Šumeru"]
+  kind: region
+  lane: mesopotamia
+  location: { lon: 45.974, lat: 31.435, confidence: low }
+  zoom: 8
+  pleiades: "202833934"
+  description: "The southern part of the Mesopotamian alluvial plain, from about Nippur to the Gulf, home of the Sumerian city-states of the third millennium BC."
+  source: "Pleiades 202833934 (Sumer); schematic point for a region."
+- id: akkad-region
+  name: Akkad (region)
+  altNames: ["Māt Akkadî", "northern Babylonia"]
+  kind: region
+  lane: mesopotamia
+  location: { lon: 44.5, lat: 32.5, confidence: low }
+  zoom: 8
+  pleiades: "56567730"
+  description: "The northern part of the Mesopotamian alluvial plain, around Kish and Sippar, named after the city of Agade; with Sumer it formed the 'land of Sumer and Akkad' of the later royal titles."
+  source: "Pleiades 56567730 (Akkad); schematic point for a region."
+- id: elam
+  name: Elam
+  altNames: ["Haltamti", "Elamtu"]
+  kind: region
+  lane: mesopotamia
+  location: { lon: 49.618, lat: 31.700, confidence: low }
+  zoom: 6
+  pleiades: "912842"
+  description: "The lands of south-western Iran, from the lowland plain of Susa (Khuzestan) to the highlands of Anshan (Fars), Mesopotamia's eastern neighbour and frequent enemy."
+  source: "Pleiades 912842 (Elam); schematic point for a region."
+- id: gutium
+  name: Gutium
+  kind: region
+  lane: mesopotamia
+  pleiades: "201713583"
+  description: "The homeland of the Gutians, somewhere in the Zagros mountains east of the Tigris; its exact location is unknown."
+  source: "Pleiades 201713583 (Gutium, unlocated)."
+- id: persian-gulf
+  name: Persian Gulf
+  altNames: ["the Lower Sea", "the Gulf"]
+  kind: region
+  lane: mesopotamia
+  location: { lon: 51.0, lat: 27.0, confidence: low }
+  zoom: 5
+  pleiades: "29713"
+  description: "The sea into which the Tigris and Euphrates flow, the 'Lower Sea' of Mesopotamian inscriptions, and the route of the sea trade with Dilmun, Magan and Meluhha."
+  source: "Pleiades 29713 (Persicus Sinus); schematic point."
+- id: dilmun
+  name: Dilmun
+  kind: region
+  lane: mesopotamia
+  location: { lon: 50.55, lat: 26.1, confidence: low }
+  zoom: 8
+  pleiades: "912837"
+  description: "A trading land in the Gulf, centred on Bahrain, through which copper and other goods reached Mesopotamia in the third and second millennia BC."
+  source: "Pleiades 912837 (Dilmun, region also taking in parts of the Arabian coast); point placed on Bahrain."
+- id: amanus
+  name: Amanus Mountains
+  altNames: ["Nur Dağları", "the Cedar Mountain"]
+  kind: mountain
+  lane: mesopotamia
+  location: { lon: 36.333, lat: 36.75, confidence: medium }
+  zoom: 8
+  pleiades: "658376"
+  description: "A mountain range on the border of Turkey and Syria, near the Mediterranean, from which Mesopotamian rulers brought cedar timber."
+  source: "Pleiades 658376 (Amanus)."
+
+# ---------- Cities of Sumer and Akkad ----------
+- id: ur
+  name: Ur
+  altNames: ["Urim", "Tell al-Muqayyar"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 46.1054, lat: 30.9613, confidence: high }
+  zoom: 28
+  pleiades: "912985"
+  description: "A Sumerian city near the old course of the Euphrates in southern Iraq, city of the moon god Nanna, famous for its Royal Cemetery and capital of the Third Dynasty of Ur (2112–2004 BC)."
+  source: "Pleiades 912985 (Ur(i))."
+- id: lagash
+  name: Lagash
+  altNames: ["al-Hiba"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 46.4097, lat: 31.4193, confidence: high }
+  zoom: 28
+  pleiades: "959120263"
+  description: "A large Sumerian city at al-Hiba in south-eastern Iraq, which gave its name to a state that also included Girsu and Nigin."
+  source: "Pleiades 959120263 (Lagash)."
+- id: girsu
+  name: Girsu
+  altNames: ["Tello", "Telloh"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 46.1776, lat: 31.5604, confidence: high }
+  zoom: 28
+  pleiades: "912855"
+  description: "The religious and often the political centre of the state of Lagash, city of the god Ningirsu, where French excavations from 1877 found the inscriptions of Eannatum, Uruinimgina and Gudea."
+  source: "Pleiades 912855 ([Girsu]/Tello(h))."
+- id: umma
+  name: Umma
+  altNames: ["Tell Jokha"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 45.8868, lat: 31.6680, confidence: high }
+  zoom: 28
+  pleiades: "44626252"
+  description: "A Sumerian city north-west of Lagash, its rival for generations over the fields of the Gu-edena, and the home city of Lugalzagesi."
+  source: "Pleiades 44626252 (Umma)."
+- id: kish
+  name: Kish
+  altNames: ["Tell al-Uhaymir", "Tell Ingharra"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 44.5932, lat: 32.5461, confidence: high }
+  zoom: 26
+  pleiades: "894028"
+  description: "The leading city of northern Babylonia in the Early Dynastic period, east of later Babylon; the title 'king of Kish' came to mean overlordship of the land."
+  source: "Pleiades 894028 (Kish)."
+- id: nippur
+  name: Nippur
+  altNames: ["Nuffar"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 45.2306, lat: 32.1268, confidence: high }
+  zoom: 28
+  pleiades: "912910"
+  description: "The holy city of Enlil, chief god of the Sumerians, in central Iraq; rulers sought recognition at its temple, the Ekur, though it was rarely a political capital."
+  source: "Pleiades 912910 (Nippur)."
+- id: shuruppak
+  name: Shuruppak
+  altNames: ["Šuruppak", "Fara"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 45.5105, lat: 31.7775, confidence: high }
+  zoom: 28
+  pleiades: "326150788"
+  description: "A Sumerian city at Fara in central Iraq, whose archives of about 2600 BC are among the largest of the Early Dynastic period; in legend, the home of the hero of the Flood."
+  source: "Pleiades 326150788 (Šuruppak)."
+- id: abu-salabikh
+  name: Abu Salabikh
+  kind: site
+  lane: mesopotamia
+  location: { lon: 45.0544, lat: 32.2526, confidence: high }
+  zoom: 28
+  pleiades: "912950"
+  description: "A small Sumerian city north-west of Nippur where tablets of about 2600 BC include the earliest known copies of Sumerian literary works."
+  source: "Pleiades 912950 (Tell Abu Salabikh)."
+- id: agade
+  name: Agade
+  altNames: ["Akkad", "Akkade"]
+  kind: city
+  lane: mesopotamia
+  pleiades: "63806066"
+  description: "The capital of Sargon and his successors. Its site has never been found; it probably lay in northern Babylonia, perhaps on the Tigris or near the mouth of the Diyala."
+  source: "Pleiades 63806066 (Agade): location unknown."
+- id: isin
+  name: Isin
+  altNames: ["Ishan al-Bahriyat"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 45.2693, lat: 31.8853, confidence: high }
+  zoom: 28
+  pleiades: "912868"
+  description: "A city south of Nippur, where Ishbi-Erra founded the dynasty that took over the leadership of Sumer and Akkad after the fall of Ur."
+  source: "Pleiades 912868 (Isin)."
+- id: puzrish-dagan
+  name: Puzrish-Dagan
+  altNames: ["Puzriš-Dagan", "Drehem"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 45.2921, lat: 32.0594, confidence: high }
+  zoom: 28
+  pleiades: "359215729"
+  description: "A collection centre for livestock founded by Shulgi near Nippur; thousands of its tablets record the animals that came in as taxes and went out to temples and the court."
+  source: "Pleiades 359215729 (Puzriš-Dagan)."
+
+# ---------- Syria and Upper Mesopotamia ----------
+- id: mari
+  name: Mari
+  altNames: ["Tell Hariri"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 40.8886, lat: 34.5503, confidence: high }
+  zoom: 28
+  pleiades: "286681704"
+  description: "A city on the middle Euphrates in eastern Syria, founded about 2900 BC, which controlled the river traffic between Babylonia and Syria."
+  source: "Pleiades 286681704 (Māri)."
+- id: ebla
+  name: Ebla
+  altNames: ["Tell Mardikh"]
+  kind: city
+  lane: anatolia-levant
+  location: { lon: 36.7983, lat: 35.7990, confidence: high }
+  zoom: 28
+  pleiades: "869702586"
+  description: "A city south of Aleppo in north-western Syria, whose palace archive of the 24th century BC, written in cuneiform, is one of the largest archives of the third millennium BC."
+  source: "Pleiades 869702586 (Ebla)."
+  marker: city-ebla
+  entry: anatolia-levant-ebla
+- id: tell-brak
+  name: Tell Brak
+  altNames: ["Nagar"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 41.0585, lat: 36.6672, confidence: high }
+  zoom: 28
+  pleiades: "874735"
+  description: "A great mound in the Khabur basin of north-eastern Syria, ancient Nagar, where the kings of Akkad built a massive fortified storehouse with bricks stamped with the name of Naram-Sin."
+  source: "Pleiades 874735 (Tell Brak)."
+- id: tell-leilan
+  name: Tell Leilan
+  altNames: ["Shekhna", "Shubat-Enlil"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 41.5067, lat: 36.9567, confidence: high }
+  zoom: 28
+  pleiades: "223856813"
+  description: "A city mound in the Khabur basin of north-eastern Syria, whose abandonment around 2200 BC was linked by its excavator to a sudden drought."
+  source: "Pleiades 223856813 (Tell Leilan)."
+- id: habuba-kabira
+  name: Habuba Kabira
+  kind: site
+  lane: mesopotamia
+  location: { lon: 38.0609, lat: 36.1502, confidence: high }
+  zoom: 28
+  pleiades: "923122730"
+  description: "A walled town of the Late Uruk period on the Euphrates in northern Syria, laid out in southern Mesopotamian style, now under the waters of Lake Assad."
+  source: "Pleiades 923122730 (Tell Habuba Kabira) and 494566507 (Habuba Kabira South)."
+
+# ---------- Iran ----------
+- id: anshan
+  name: Anshan
+  altNames: ["Anšan", "Tal-i Malyan"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 52.4104, lat: 30.0032, confidence: high }
+  zoom: 26
+  pleiades: "922729"
+  description: "The highland capital of Elam, at Tal-i Malyan in Fars, Iran, a city of proto-Elamite times and later the seat of Elamite kings."
+  source: "Pleiades 922729 (Tal-i Malyan/[Anzan])."
+- id: magan
+  name: Magan
+  altNames: ["Makkan"]
+  kind: region
+  lane: mesopotamia
+  location: { lon: 56.5, lat: 23.5, confidence: low }
+  zoom: 6
+  description: "A land across the Gulf, generally identified with Oman and perhaps the facing Iranian coast, which supplied Mesopotamia with copper and hard stone such as diorite."
+  source: "Schematic point in northern Oman; the identification with Oman rests on its copper and on Gulf archaeology. Not in Pleiades."
+- id: meluhha
+  name: Meluhha
+  kind: region
+  lane: mesopotamia
+  pleiades: "99829822"
+  description: "A distant trading land of Mesopotamian texts, from which ships brought carnelian, ivory and fine woods; it is usually identified with the Indus valley civilization."
+  source: "Pleiades 99829822 (Meluhha, unlocated)."
+- id: eshnunna
+  name: Eshnunna
+  altNames: ["Tell Asmar"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 44.7281, lat: 33.4845, confidence: high }
+  zoom: 28
+  pleiades: "90720956"
+  description: "A city in the Diyala valley north-east of Baghdad, a provincial capital under the Third Dynasty of Ur and later the seat of an independent kingdom."
+  source: "Pleiades 90720956 (Eshnunna)."
