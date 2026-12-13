@@ -20,12 +20,14 @@
     return 'plain';
   });
   const src = $derived(person.image ? `${import.meta.env.BASE_URL}data/portraits/${person.image.file.split('/').pop()}` : null);
+  // If the image cannot be loaded, show the silhouette rather than the browser's broken-image alt text.
+  let failed = $state<string | null>(null);
 </script>
 
 <figure class="portrait {frame}" style="--size:{size}px">
   <div class="inner">
-    {#if src}
-      <img {src} alt="{person.image?.caption}" width={size} height={size} loading="lazy" />
+    {#if src && failed !== src}
+      <img {src} alt={person.image?.caption} width={size} height={size} loading="lazy" onerror={() => (failed = src)} />
     {:else}
       <Silhouette {person} {size} />
     {/if}
@@ -54,12 +56,15 @@
 <style>
   .portrait {
     margin: 0;
-    width: calc(var(--size) + 12px);
+    width: max-content;
+    max-width: calc(var(--size) + 12px);
     flex: none;
   }
   .inner {
-    width: calc(var(--size) + 12px);
-    height: calc(var(--size) + 12px);
+    /* The frame is the padding, so callers can make it thinner without leaving a gap. */
+    box-sizing: content-box;
+    width: var(--size);
+    height: var(--size);
     padding: 5px;
     border-radius: 4px;
     background: #2a241c;
