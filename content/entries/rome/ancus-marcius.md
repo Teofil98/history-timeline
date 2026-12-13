@@ -37,7 +37,7 @@ confidence: legendary
 
 ## Overview
 
-Ancus Marcius is the fourth traditional king of Rome, said to have reigned for 24 years (642–617 BC). A grandson of [[p:rome-p-numa-pompilius|Numa]], he was remembered as combining his grandfather's piety with the warlike energy of [[p:rome-p-tullus-hostilius|Tullus Hostilius]]. Tradition credits him with the [[t:fetiales|fetial]] ritual for declaring a just war, the conquest of several Latin towns south of Rome, the settlement of their people on the [[l:aventine|Aventine]], the fortification of the [[l:janiculum|Janiculum]], the first bridge over the [[l:tiber|Tiber]], the first prison, and the founding of [[l:ostia|Ostia]] at the river mouth with its salt works. The historical core may be Rome's early push down the Tiber valley towards the sea and the salt beds.
+Ancus Marcius is the fourth traditional king of Rome, said to have reigned for 24 years ([[d:-642|642]]–[[d:-617|617 BC]]). A grandson of [[p:rome-p-numa-pompilius|Numa]], he was remembered as combining his grandfather's piety with the warlike energy of [[p:rome-p-tullus-hostilius|Tullus Hostilius]]. Tradition credits him with the [[t:fetiales|fetial]] ritual for declaring a just war, the conquest of several Latin towns south of Rome, the settlement of their people on the [[l:aventine|Aventine]], the fortification of the [[l:janiculum|Janiculum]], the first bridge over the [[l:tiber|Tiber]], the first prison, and the founding of [[l:ostia|Ostia]] at the river mouth with its salt works. The historical core may be Rome's early push down the Tiber valley towards the sea and the salt beds.
 
 ## Background and rise to power
 
@@ -65,7 +65,7 @@ The growing city, Livy says, brought more crime, so Ancus built the first prison
 
 Salt is the key. The salt beds at the [[l:tiber|Tiber]] mouth fed a trade route inland along the river (the Via Salaria, "salt road", ran from Rome into the [[l:sabine-country|Sabine country]]). Salt was needed to preserve food and for livestock, and controlling its supply brought wealth and leverage over inland peoples. If the [[l:ostia|Ostia]] tradition preserves anything, it is that Rome early secured this resource.
 
-The Tiber crossing itself was the other source of wealth. The **Pons Sublicius**, the wooden bridge credited to Ancus, crossed the river just below the island, at the river harbour beside the cattle market ([[l:forum-boarium|Forum Boarium]]). Imported Greek pottery found at the Forum Boarium shows that it was a trading place by the 8th century BC. Rome had no coins until about 300 BC; trade and payments used weighed bronze ([[t:aes-rude|aes rude]]) and barter.
+The Tiber crossing itself was the other source of wealth. The **Pons Sublicius**, the wooden bridge credited to Ancus, crossed the river just below the island, at the river harbour beside the cattle market ([[l:forum-boarium|Forum Boarium]]). Imported Greek pottery found at the Forum Boarium shows that it was a trading place by the 8th century BC. Rome had no coins until about [[d:-300|300 BC]]; trade and payments used weighed bronze ([[t:aes-rude|aes rude]]) and barter.
 
 ## Law and administration
 
@@ -85,7 +85,7 @@ None of these can be dated archaeologically to his time.
 
 ## Religion
 
-Ancus' restoration of [[p:rome-p-numa-pompilius|Numa]]'s rites and his fetial procedure make him a religious king in the tradition. The fetials' role in declaring war remained part of Roman religion: in the 3rd century BC, when enemies were too far away for the spear to be thrown on their border, the ritual was adapted by throwing it into a small plot near the temple of Bellona in Rome that was treated as enemy land. Octavian, the future [[p:rome-p-augustus|Augustus]], used it to declare war on [[p:egypt-p-cleopatra-vii|Cleopatra]] in 32 BC.
+Ancus' restoration of [[p:rome-p-numa-pompilius|Numa]]'s rites and his fetial procedure make him a religious king in the tradition. The fetials' role in declaring war remained part of Roman religion: in the 3rd century BC, when enemies were too far away for the spear to be thrown on their border, the ritual was adapted by throwing it into a small plot near the temple of Bellona in Rome that was treated as enemy land. Octavian, the future [[p:rome-p-augustus|Augustus]], used it to declare war on [[p:egypt-p-cleopatra-vii|Cleopatra]] in [[d:-32|32 BC]].
 
 ## Family and succession
 
@@ -93,7 +93,7 @@ Ancus had two sons. When he died, they were not yet adult, and their guardian, a
 
 ## Death
 
-Ancus died of natural causes after a reign of 24 years. Nothing more is recorded.
+Ancus died of natural causes after a reign of 24 years, in [[d:-617|617 BC]] by the traditional dates. Nothing more is recorded.
 
 ## Legacy and historiography
 

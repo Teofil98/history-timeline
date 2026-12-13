@@ -37,7 +37,7 @@ confidence: legendary
 
 ## Overview
 
-Numa Pompilius is the second of Rome's seven traditional kings, said to have reigned for 43 years (715–673 BC) without a single war. Where [[p:rome-p-romulus|Romulus]] founded the city by arms, Numa was remembered as the one who gave it laws, gods and rituals: the major priesthoods, the Vestal Virgins, the shields of the Salii, the calendar and the temple of Janus. He was said to have taken advice from the nymph [[p:rome-p-egeria|Egeria]]. Numa's historicity cannot be established; Roman writers built him as the founder's opposite, the king of peace and piety. The institutions credited to him, however, are real and very old, and his story is the Romans' own account of where their religion came from.
+Numa Pompilius is the second of Rome's seven traditional kings, said to have reigned for 43 years ([[d:-715|715]]–[[d:-673|673 BC]]) without a single war. Where [[p:rome-p-romulus|Romulus]] founded the city by arms, Numa was remembered as the one who gave it laws, gods and rituals: the major priesthoods, the Vestal Virgins, the shields of the Salii, the calendar and the temple of Janus. He was said to have taken advice from the nymph [[p:rome-p-egeria|Egeria]]. Numa's historicity cannot be established; Roman writers built him as the founder's opposite, the king of peace and piety. The institutions credited to him, however, are real and very old, and his story is the Romans' own account of where their religion came from.
 
 ## Background and rise to power
 
@@ -45,7 +45,7 @@ After [[p:rome-p-romulus|Romulus]] vanished the Senate governed for a year by [[
 
 Numa at first refused. When he accepted, [[p:rome-p-livy|Livy]] says, he insisted that the gods confirm the choice: an augur placed his hand on Numa's head on the citadel and asked Jupiter for a sign, and the birds appeared. This became the model for the inauguration of later priests and kings. The people then confirmed him in the [[t:comitia-curiata|comitia curiata]]. The procedure (choice by an *interrex*, approval of the people, approval of the gods) is probably a back-projection of later practice, but the elective character of Roman kingship may be real.
 
-Ancient writers liked to make Numa a pupil of the Greek philosopher Pythagoras. Livy and [[p:rome-p-cicero|Cicero]] already pointed out that this is impossible: Pythagoras was active in southern Italy around 530 BC, more than 150 years later.
+Ancient writers liked to make Numa a pupil of the Greek philosopher Pythagoras. Livy and [[p:rome-p-cicero|Cicero]] already pointed out that this is impossible: Pythagoras was active in southern Italy around [[d:-530|530 BC]], more than 150 years later.
 
 ## Reign and domestic politics
 
@@ -55,15 +55,15 @@ The Senate and the people play no recorded part in his reign, which is telling: 
 
 ## Wars and foreign policy
 
-There were none. The defining symbol of Numa's reign was the shrine of **Janus** at the north end of the [[l:forum-romanum|Forum]], whose doors were open in wartime and closed in peace. Numa closed them, and they stayed shut throughout his 43 years. Later Romans counted only two other closures before the Empire: in 235 BC, after the First Punic War, and by [[p:rome-p-augustus|Augustus]], who closed them three times and made the fact a centrepiece of his propaganda of peace.
+There were none. The defining symbol of Numa's reign was the shrine of **Janus** at the north end of the [[l:forum-romanum|Forum]], whose doors were open in wartime and closed in peace. Numa closed them, and they stayed shut throughout his 43 years. Later Romans counted only two other closures before the Empire: in [[d:-235|235 BC]], after the First Punic War, and by [[p:rome-p-augustus|Augustus]], who closed them three times and made the fact a centrepiece of his propaganda of peace.
 
 ## Economy, finance and coinage
 
-Little is known. Rome had no coinage until about 300 BC: exchange used weighed bronze ([[t:aes-rude|aes rude]]) and livestock. The tradition credits Numa with distributing the land that [[p:rome-p-romulus|Romulus]] had won among the citizens and with protecting boundaries: he was said to have founded the cult of **Terminus**, the god of boundary stones, making the moving of a boundary marker a crime against the gods. Whatever the date of that cult, it reflects the importance of private land and boundaries in archaic Roman law. The craft *collegia* attributed to him show that later Romans thought of early Rome as a community with specialist artisans, which archaeology supports: Latin graves of the 8th–7th centuries contain fine metalwork, pottery and textile equipment.
+Little is known. Rome had no coinage until about [[d:-300|300 BC]]: exchange used weighed bronze ([[t:aes-rude|aes rude]]) and livestock. The tradition credits Numa with distributing the land that [[p:rome-p-romulus|Romulus]] had won among the citizens and with protecting boundaries: he was said to have founded the cult of **Terminus**, the god of boundary stones, making the moving of a boundary marker a crime against the gods. Whatever the date of that cult, it reflects the importance of private land and boundaries in archaic Roman law. The craft *collegia* attributed to him show that later Romans thought of early Rome as a community with specialist artisans, which archaeology supports: Latin graves of the 8th–7th centuries contain fine metalwork, pottery and textile equipment.
 
 ## Law and administration
 
-**The calendar.** Numa was said to have reformed the year. [[p:rome-p-romulus|Romulus]]' calendar supposedly had only ten months, beginning in March (hence September, "seventh month", to December, "tenth"), with a winter gap. Numa added January and February to make a lunar year of twelve months, with an extra intercalary month inserted from time to time to keep it in line with the seasons. He also marked days as *fasti* (when legal business was allowed) and *nefasti* (when it was not). The ten-month year may itself be an antiquarian construction, but the pre-Julian Roman calendar of 355 days with intercalation, used until [[p:rome-p-julius-caesar|Julius Caesar]]'s reform of 46 BC, really was archaic.
+**The calendar.** Numa was said to have reformed the year. [[p:rome-p-romulus|Romulus]]' calendar supposedly had only ten months, beginning in March (hence September, "seventh month", to December, "tenth"), with a winter gap. Numa added January and February to make a lunar year of twelve months, with an extra intercalary month inserted from time to time to keep it in line with the seasons. He also marked days as *fasti* (when legal business was allowed) and *nefasti* (when it was not). The ten-month year may itself be an antiquarian construction, but the pre-Julian Roman calendar of 355 days with intercalation, used until [[p:rome-p-julius-caesar|Julius Caesar]]'s reform of [[d:-46|46 BC]], really was archaic.
 
 **Sacred law.** Numa was believed to have written down the rules of ritual, which he entrusted to the pontiffs. These were the basis of the *ius sacrum*, the religious law that governed sacrifices, festivals, burials and much of early civil procedure.
 
@@ -88,7 +88,7 @@ Numa married [[p:rome-p-tatia|Tatia]], daughter of [[p:rome-p-titus-tatius|Titus
 
 ## Death
 
-Numa died of old age, in his eighties according to [[p:rome-p-plutarch|Plutarch]], and was buried on the [[l:janiculum|Janiculum]] hill. Plutarch says that at his request his sacred books were buried with him. In 181 BC, according to [[p:rome-p-livy|Livy]] (40.29), two stone chests were found on the Janiculum during ploughing: one empty, said to be Numa's coffin, and one containing books in Latin and Greek on religious law and philosophy. The urban praetor judged them dangerous to religion, and the Senate had them burned. The episode is real Republican history, whatever the books actually were, and shows that Numa's reputation as a philosopher-king was already established by the early 2nd century BC.
+Numa died of old age in [[d:-673|673 BC]], in his eighties according to [[p:rome-p-plutarch|Plutarch]], and was buried on the [[l:janiculum|Janiculum]] hill. Plutarch says that at his request his sacred books were buried with him. In [[d:-181|181 BC]], according to [[p:rome-p-livy|Livy]] (40.29), two stone chests were found on the Janiculum during ploughing: one empty, said to be Numa's coffin, and one containing books in Latin and Greek on religious law and philosophy. The urban praetor judged them dangerous to religion, and the Senate had them burned. The episode is real Republican history, whatever the books actually were, and shows that Numa's reputation as a philosopher-king was already established by the early 2nd century BC.
 
 ## Legacy and historiography
 

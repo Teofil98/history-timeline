@@ -8,6 +8,8 @@ import type { MarkdownIt as MarkdownItInstance, StateInline } from 'markdown-it'
  *   [[e:entry-id]] / [[e:entry-id|text]]   another entry
  *   [[t:term-id]] / [[t:term-id|text]]     a glossary term (content/glossary.yaml), shown as a tooltip
  *   [[l:place-id]] / [[l:place-id|text]]   a place (content/places/*.yaml): tooltip, click shows it on the map
+ *   [[d:-716]] / [[d:-716-07-07]] / [[d:-716|text]]   a date (year in historical numbering, BC negative;
+ *                              month and day optional): click moves the timeline there
  */
 export const LINK_RE = /\[\[(p|e|t|l):([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]\n]+))?\]\]/g;
 
@@ -17,6 +19,27 @@ export interface LinkRef {
   kind: LinkKind;
   id: string;
   text?: string;
+}
+
+/** Date links: [[d:YEAR]], [[d:YEAR-MM]], [[d:YEAR-MM-DD]], each with an optional |text. */
+export const DATE_LINK_RE = /\[\[d:(-?\d+)(?:-(\d{1,2})(?:-(\d{1,2}))?)?(?:\|([^\]\n]+))?\]\]/g;
+
+export interface DateLink {
+  year: number;
+  month?: number;
+  day?: number;
+  text?: string;
+  raw: string;
+}
+
+export function extractDateLinks(md: string): DateLink[] {
+  return [...md.matchAll(DATE_LINK_RE)].map((m) => ({
+    year: Number(m[1]),
+    month: m[2] ? Number(m[2]) : undefined,
+    day: m[3] ? Number(m[3]) : undefined,
+    text: m[4],
+    raw: m[0],
+  }));
 }
 
 export function extractLinks(md: string): LinkRef[] {
@@ -29,13 +52,28 @@ export function extractLinks(md: string): LinkRef[] {
 
 export type NameResolver = (kind: LinkKind, id: string) => string | undefined;
 
-export function createRenderer(resolve: NameResolver): MarkdownItInstance {
+export function createRenderer(resolve: NameResolver, formatDate?: (d: { year: number; month?: number; day?: number }) => string): MarkdownItInstance {
   // Raw HTML is disabled: content is Markdown only. The browser sanitizes again (DOMPurify).
   const md = new MarkdownIt({ html: false, linkify: false, typographer: true });
 
   md.inline.ruler.before('link', 'wiki_link', (state: StateInline, silent: boolean) => {
     const src = state.src.slice(state.pos);
     if (!src.startsWith('[[')) return false;
+    const d = /^\[\[d:(-?\d+)(?:-(\d{1,2})(?:-(\d{1,2}))?)?(?:\|([^\]\n]+))?\]\]/.exec(src);
+    if (d) {
+      if (!silent) {
+        const date = { year: Number(d[1]), month: d[2] ? Number(d[2]) : undefined, day: d[3] ? Number(d[3]) : undefined };
+        const open = state.push('link_open', 'a', 1);
+        open.attrSet('href', `#year=${date.year}`);
+        open.attrSet('class', 'date-link');
+        open.attrSet('data-date', [date.year, date.month, date.day].filter((x) => x !== undefined).join('/'));
+        const t = state.push('text', '', 0);
+        t.content = d[4] ?? formatDate?.(date) ?? String(date.year);
+        state.push('link_close', 'a', -1);
+      }
+      state.pos += d[0].length;
+      return true;
+    }
     const m = /^\[\[(p|e|t|l):([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]\n]+))?\]\]/.exec(src);
     if (!m) return false;
     if (!silent) {

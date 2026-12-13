@@ -5,6 +5,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { loadCorpus } from '../scripts/lib/content';
 import { REQUIRED_SECTIONS, validateCorpus } from '../scripts/lib/validate';
 import { createRenderer, splitSections } from '../scripts/lib/markdown';
+import { formatDate } from '../src/util/years';
 
 const tmpDirs: string[] = [];
 afterEach(() => {
@@ -186,6 +187,13 @@ describe('markdown', () => {
     expect(md.renderInline('[[e:rome-battle-actium|Actium]]')).toContain(
       'data-entry="rome-battle-actium"',
     );
+  });
+
+  it('renders date links with data-date and a formatted label', () => {
+    const md2 = createRenderer(() => undefined, formatDate);
+    const html = md2.renderInline('on [[d:-716-07-07]] and [[d:-509|that year]]');
+    expect(html).toContain('class="date-link" data-date="-716/7/7">7 July 716 BC</a>');
+    expect(html).toContain('href="#year=-509" class="date-link" data-date="-509">that year</a>');
   });
 
   it('escapes raw HTML', () => {

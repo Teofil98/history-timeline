@@ -462,6 +462,16 @@
     color: #3d5a2a;
     border-bottom: 1px dashed rgba(61, 90, 42, 0.55);
   }
+  .body :global(a.date-link) {
+    color: #7a4a12;
+    text-decoration: none;
+    border-bottom: 1px dotted currentColor;
+    font-variant-numeric: lining-nums;
+    white-space: nowrap;
+  }
+  .body :global(a.date-link:hover) {
+    background: rgba(201, 140, 40, 0.16);
+  }
   .body :global(a.term-link) {
     color: inherit;
     font-style: italic;

@@ -5,7 +5,15 @@
  *    while the cursor is on it, and anchors inside it open nested tooltips.
  *  - A tooltip stays while its anchor or (if locked) the tooltip itself or any child is hovered.
  */
-import { showPlace } from '../state/nav.svelte';
+import { showDate, showPlace } from '../state/nav.svelte';
+import type { HistDate } from '../util/years';
+
+/** Parse a rendered date link's data-date ("-716/7/7"). */
+export function parseDateAttr(v: string): HistDate | null {
+  const [y, m, d] = v.split('/').map(Number);
+  if (!Number.isInteger(y) || y === 0) return null;
+  return { year: y!, ...(m ? { month: m } : {}), ...(d ? { day: d } : {}) };
+}
 
 export type TipContent =
   | { kind: 'person'; id: string }
@@ -17,6 +25,7 @@ export type TipContent =
   | { kind: 'ref'; id: string }
   | { kind: 'marker'; id: string }
   | { kind: 'place'; id: string }
+  | { kind: 'date'; date: HistDate }
   | { kind: 'lane'; id: string }
   | { kind: 'text'; title?: string; body: string };
 
@@ -164,19 +173,24 @@ export function tip(node: HTMLElement, content: TipContent | null) {
 
 /**
  * Svelte action for rendered HTML (entry bodies, glossary definitions): links carrying
- * data-person / data-entry / data-term get tooltips, and clicks open them.
+ * data-person / data-entry / data-term / data-place / data-date get tooltips, and clicks open them
+ * (a date link moves the timeline to that date).
  */
 export function richLinks(
   node: HTMLElement,
   handlers: { person: (id: string, ev: MouseEvent) => void; entry: (id: string) => void },
 ) {
   let h = handlers;
-  const target = (ev: Event) => (ev.target as Element | null)?.closest?.('[data-person],[data-entry],[data-term],[data-place]') as HTMLElement | null;
+  const target = (ev: Event) => (ev.target as Element | null)?.closest?.('[data-person],[data-entry],[data-term],[data-place],[data-date]') as HTMLElement | null;
   const contentOf = (el: HTMLElement): TipContent | null => {
     if (el.dataset.person) return { kind: 'person', id: el.dataset.person };
     if (el.dataset.entry) return { kind: 'entry', id: el.dataset.entry };
     if (el.dataset.term) return { kind: 'term', id: el.dataset.term };
     if (el.dataset.place) return { kind: 'place', id: el.dataset.place };
+    if (el.dataset.date) {
+      const date = parseDateAttr(el.dataset.date);
+      return date ? { kind: 'date', date } : null;
+    }
     return null;
   };
   let current: HTMLElement | null = null;
@@ -209,6 +223,10 @@ export function richLinks(
     } else if (el.dataset.place) {
       ev.preventDefault();
       showPlace(el.dataset.place);
+    } else if (el.dataset.date) {
+      ev.preventDefault();
+      const date = parseDateAttr(el.dataset.date);
+      if (date) showDate(date);
     }
   };
   node.addEventListener('mouseover', over);

@@ -12,6 +12,7 @@ import { createRenderer, extractLinks, splitSections, wordCount } from './lib/ma
 import { hashPaths, walk, writeJson } from './lib/fsutil';
 import { GEO, OUT, ROOT } from './lib/paths';
 import type { CatalogItem, EntryFM, PersonFM } from './lib/types';
+import { formatDate } from '../src/util/years';
 
 export const CONTENT_INPUTS = [
   'content',
@@ -60,6 +61,7 @@ export function buildContent(): boolean {
         : kind === 't'
           ? termById.get(id)?.term
           : entryById.get(id)?.data.title,
+    formatDate,
   );
   const render = (body: string | undefined) =>
     splitSections(body ?? '').map((s) => ({

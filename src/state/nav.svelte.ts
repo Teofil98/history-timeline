@@ -2,7 +2,7 @@
 import { app } from './app.svelte';
 import { data, personSpan, spanOf } from '../data/store.svelte';
 import { tToU } from '../timeline/scale';
-import { datePoint, toAstro } from '../util/years';
+import { datePoint, toAstro, type HistDate } from '../util/years';
 import type { Crossover } from '../data/types';
 
 /**
@@ -70,6 +70,12 @@ export function showPlace(id: string): void {
   if (!p?.location) return;
   app.placePin = id;
   app.requestFlyTo([p.location.lon, p.location.lat], p.zoom ?? PLACE_ZOOM[p.kind] ?? 24);
+}
+
+/** Move the timeline to a date from a date link in the text, so the map shows the world then. */
+export function showDate(d: HistDate): void {
+  app.playing = false;
+  app.setDate(d);
 }
 
 // ---------- Story mode ----------

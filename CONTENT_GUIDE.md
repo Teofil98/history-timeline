@@ -97,6 +97,8 @@ Length targets are in `PLAN.md` §11.3.
 - When an entry names someone new, add them in the same commit: at least a Tier C card (50–250 words), or a Tier D record with a 1–3 sentence `summary` wherever anything is known about them.
 - Office holdings go on the person record (`offices:`), never in the office file.
 
+**Dates** are links too, so the reader can see the world at that moment: `[[d:-716]]`, `[[d:-509-09-13]]` or `[[d:-716-07-07|7 July 716 BC]]` (historical year, BC negative; month and day optional; optional text). Clicking one moves the timeline to that date. Link the dates of events in the narrative sections, including dates implied by the text ("in the 37th year of his reign ([[d:-716|716 BC]])"), so that a chapter shows the flow of time; leave dates in "Sources and reliability" and "Legacy and historiography" (dates of writers and scholarship) unlinked. Never add a date the sources do not give.
+
 ## People tiers
 
 | Tier | Who | What to write | Where |

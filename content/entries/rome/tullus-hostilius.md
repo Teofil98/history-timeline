@@ -37,7 +37,7 @@ confidence: legendary
 
 ## Overview
 
-Tullus Hostilius is the third of Rome's traditional kings, said to have reigned for 32 years (673–642 BC). After the peace of [[p:rome-p-numa-pompilius|Numa]] he is the warrior again: his reign is dominated by the war with [[l:alba-longa|Alba Longa]], decided by the duel of the Roman Horatii and Alban Curiatii triplets, and ending in the destruction of Alba and the transfer of its people to Rome. Tradition also gives him the first Senate house, the Curia Hostilia, and a famous trial that later Romans read as the origin of the citizen's right of appeal. He died, the story goes, struck by lightning for performing a rite wrongly. The tale of Alba's destruction may preserve a real memory of Rome taking over the leadership of the Latins; almost everything else is legend.
+Tullus Hostilius is the third of Rome's traditional kings, said to have reigned for 32 years ([[d:-673|673]]–[[d:-642|642 BC]]). After the peace of [[p:rome-p-numa-pompilius|Numa]] he is the warrior again: his reign is dominated by the war with [[l:alba-longa|Alba Longa]], decided by the duel of the Roman Horatii and Alban Curiatii triplets, and ending in the destruction of Alba and the transfer of its people to Rome. Tradition also gives him the first Senate house, the Curia Hostilia, and a famous trial that later Romans read as the origin of the citizen's right of appeal. He died, the story goes, struck by lightning for performing a rite wrongly. The tale of Alba's destruction may preserve a real memory of Rome taking over the leadership of the Latins; almost everything else is legend.
 
 ## Background and rise to power
 
@@ -47,7 +47,7 @@ Tullus was the grandson of [[p:rome-p-hostus-hostilius|Hostus Hostilius]], a Rom
 
 The most important domestic story is the **trial of Horatius**. Returning victorious from the duel with the Curiatii (see below), [[p:rome-p-publius-horatius|Publius Horatius]] met his sister, who had been engaged to one of the Curiatii and wept at the sight of her fiancé's cloak among the spoils. He killed her on the spot. Tullus, unwilling to condemn a hero himself, appointed two judges (*duumviri perduellionis*) for the crime of treason, and they condemned him. Horatius appealed to the people, who acquitted him after his father pleaded for him. He was made to pass under a beam set across the street, the *tigillum sororium* ("sister's beam"), which was still maintained in [[p:rome-p-livy|Livy]]'s day. Roman writers saw this as the first case of *provocatio*, the right of a citizen to appeal to the assembly against a capital sentence. In fact, the story looks like an explanation of an old ritual beam and an archaic court, adapted to late-Republican debates about appeal.
 
-After [[l:alba-longa|Alba]]'s destruction Tullus enrolled leading Alban families among the [[t:patricians|patricians]]: Livy names the Tullii, Servilii, Quinctii, Geganii, Curiatii and Cloelii. He doubled the citizen body and raised new cavalry from the Albans. To house the enlarged Senate he built the **Curia Hostilia**, the Senate house on the edge of the [[t:comitium|Comitium]] that kept his name until it burned in 52 BC.
+After [[l:alba-longa|Alba]]'s destruction Tullus enrolled leading Alban families among the [[t:patricians|patricians]]: Livy names the Tullii, Servilii, Quinctii, Geganii, Curiatii and Cloelii. He doubled the citizen body and raised new cavalry from the Albans. To house the enlarged Senate he built the **Curia Hostilia**, the Senate house on the edge of the [[t:comitium|Comitium]] that kept his name until it burned in [[d:-52|52 BC]].
 
 ## Wars and foreign policy
 
@@ -61,11 +61,11 @@ After [[l:alba-longa|Alba]]'s destruction Tullus enrolled leading Alban families
 
 ## Economy, finance and coinage
 
-Little is known. The war with [[l:alba-longa|Alba]] begins, in the story, with reciprocal cattle raiding, which is plausible for the period: wealth was largely in livestock and land, and Rome issued no coinage until about 300 BC. Tradition says Tullus distributed royal land to poor citizens. If Rome really absorbed a neighbouring community in the 7th century, its territory and manpower would have grown substantially; but no figures exist that are not later inventions.
+Little is known. The war with [[l:alba-longa|Alba]] begins, in the story, with reciprocal cattle raiding, which is plausible for the period: wealth was largely in livestock and land, and Rome issued no coinage until about [[d:-300|300 BC]]. Tradition says Tullus distributed royal land to poor citizens. If Rome really absorbed a neighbouring community in the 7th century, its territory and manpower would have grown substantially; but no figures exist that are not later inventions.
 
 ## Law and administration
 
-Little is known beyond the [[p:rome-p-publius-horatius|Horatius]] trial and the reorganization after [[l:alba-longa|Alba]]'s fall. The trial gave later Romans an archaic precedent for the court of *duumviri perduellionis*, which was revived for a political trial in 63 BC (the prosecution of the elderly senator [[p:rome-p-gaius-rabirius|Gaius Rabirius]], defended by [[p:rome-p-cicero|Cicero]]). [[p:rome-p-livy|Livy]] also credits Tullus with the military formalities borrowed from Alba. The legend of the Albans admitted as patricians shows that later Romans believed the patriciate had been open to newcomers under the kings.
+Little is known beyond the [[p:rome-p-publius-horatius|Horatius]] trial and the reorganization after [[l:alba-longa|Alba]]'s fall. The trial gave later Romans an archaic precedent for the court of *duumviri perduellionis*, which was revived for a political trial in [[d:-63|63 BC]] (the prosecution of the elderly senator [[p:rome-p-gaius-rabirius|Gaius Rabirius]], defended by [[p:rome-p-cicero|Cicero]]). [[p:rome-p-livy|Livy]] also credits Tullus with the military formalities borrowed from Alba. The legend of the Albans admitted as patricians shows that later Romans believed the patriciate had been open to newcomers under the kings.
 
 ## Building and culture
 
@@ -81,7 +81,7 @@ The sources record nothing reliable about his wife or children. On his death the
 
 ## Death
 
-[[p:rome-p-livy|Livy]] says Tullus and his house were burned by lightning in the 32nd year of his reign. [[p:rome-p-dionysius-of-halicarnassus|Dionysius]] knows the same story but adds that some said [[p:rome-p-ancus-marcius|Ancus Marcius]] had him murdered and burned his house to hide the crime: an early example of the ancient habit of explaining sudden royal deaths as conspiracies.
+[[p:rome-p-livy|Livy]] says Tullus and his house were burned by lightning in the 32nd year of his reign ([[d:-642|642 BC]]). [[p:rome-p-dionysius-of-halicarnassus|Dionysius]] knows the same story but adds that some said [[p:rome-p-ancus-marcius|Ancus Marcius]] had him murdered and burned his house to hide the crime: an early example of the ancient habit of explaining sudden royal deaths as conspiracies.
 
 ## Legacy and historiography
 

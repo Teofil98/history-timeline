@@ -6,7 +6,7 @@ import { ROOT, SCHEMAS } from './paths';
 import { walk } from './fsutil';
 import type { Corpus, Issue } from './content';
 import type { Completeness, EntryFM, PersonFM } from './types';
-import { extractLinks, splitSections, wordCount } from './markdown';
+import { DATE_LINK_RE, extractDateLinks, extractLinks, splitSections, wordCount } from './markdown';
 import { isHistYear, toAstro, type HistDate } from '../../src/util/years';
 
 /** Required "## " headings per entry type (PLAN.md 11.2), enforced for full/partial entries. */
@@ -260,6 +260,14 @@ export function validateCorpus(
       if (link.kind === 'l' && !places.has(link.id))
         err(file, `[[l:${link.id}]] does not resolve to a place`);
     }
+    for (const d of extractDateLinks(text)) {
+      const dim = d.month ? new Date(Date.UTC(2001, d.month, 0)).getUTCDate() : 31;
+      if (d.year === 0) err(file, `${d.raw}: there is no year 0 (use -1 for 1 BC)`);
+      else if (d.month !== undefined && (d.month < 1 || d.month > 12)) err(file, `${d.raw}: month must be 1–12`);
+      else if (d.day !== undefined && (d.day < 1 || d.day > dim)) err(file, `${d.raw}: invalid day`);
+    }
+    if (text && /\[\[d:/.test(text.replace(DATE_LINK_RE, '')))
+      err(file, 'Malformed date link: use [[d:YEAR]], [[d:YEAR-MM]] or [[d:YEAR-MM-DD]], with an optional |text');
   };
 
   const checkSections = (file: string, body: string | undefined, required: string[]) => {

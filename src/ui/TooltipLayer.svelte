@@ -3,7 +3,7 @@
   import { tooltips, richLinks, LOCK_MS, type Tip } from './tooltip.svelte';
   import { data, personName } from '../data/store.svelte';
   import { app } from '../state/app.svelte';
-  import { openEntry, openPerson, showPlace } from '../state/nav.svelte';
+  import { openEntry, openPerson, showDate, showPlace } from '../state/nav.svelte';
   import { formatRange, personDates, typeLabel, COMPLETENESS_LABEL } from '../util/format';
   import { formatDate } from '../util/years';
   import Portrait from '../people/Portrait.svelte';
@@ -128,6 +128,15 @@
         {#if pl.location}
           {#if t.locked}<button class="maplink" onclick={() => showPlace(pl.id)}>Show on the map</button>{:else}<div class="dim small hint">Click to show on the map</div>{/if}
         {/if}
+      {/if}
+    {:else if t.content.kind === 'date'}
+      {@const d = t.content.date}
+      <div class="kicker">Date</div>
+      <div class="name">{formatDate(d)}</div>
+      {#if t.locked}
+        <button class="maplink" onclick={() => showDate(d)}>Go to this date</button>
+      {:else}
+        <div class="dim small hint">Click to move the timeline here and see the world at this date</div>
       {/if}
     {:else if t.content.kind === 'lane'}
       {@const lane = data.laneById.get(t.content.id)}
