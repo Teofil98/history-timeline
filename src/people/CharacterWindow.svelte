@@ -299,7 +299,7 @@
         {#if entry || p.hasBody}<button onclick={openFull}><Icon name="story" size={14} /> Open full entry</button>{/if}
         <button onclick={() => showPersonOnTimeline(p.id)}><Icon name="timeline" size={14} /> Show on timeline</button>
         <button onclick={() => showPersonOnMap(p.id)}><Icon name="map" size={14} /> Show on map</button>
-        {#if storyHasEntry && story}<button onclick={() => startStory(story.id)}><Icon name="play" size={12} /> Follow their story</button>{/if}
+        {#if storyHasEntry && story}<button onclick={() => startStory(story.id, { entry: entry?.id })}><Icon name="play" size={12} /> Follow their story</button>{/if}
         <button class:on={app.pinnedPeople.includes(p.id)} onclick={() => app.togglePinPerson(p.id)}><Icon name="pin" size={14} /> {app.pinnedPeople.includes(p.id) ? 'Unpin' : 'Pin'}</button>
       </div>
     </div>

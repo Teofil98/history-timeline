@@ -116,18 +116,17 @@ export function goToChapter(storyId: string, index: number, opts: { showEvent?: 
   app.storyEventOpen = opts.showEvent ?? true;
 }
 
-export function startStory(storyId: string): void {
-  // Resume where the reader is: the chapter whose span contains the current year, else 0.
+/**
+ * Start following a story: at a given entry's chapter if asked (e.g. "Follow their story" from a
+ * character window), else where the reader left this story, else at chapter 1.
+ */
+export function startStory(storyId: string, opts: { entry?: string } = {}): void {
   const s = data.storyById.get(storyId);
   if (!s) return;
   let idx = 0;
-  s.chapters.forEach((ch, i) => {
-    const e = data.entryById.get(ch.entry);
-    if (e && e.type !== 'overview') {
-      const [a, b] = spanOf(e);
-      if (a <= app.t && app.t < b) idx = i;
-    }
-  });
+  const at = opts.entry ? s.chapters.findIndex((c) => c.entry === opts.entry) : -1;
+  if (at >= 0) idx = at;
+  else if (app.storyId === storyId) idx = app.chapter;
   app.returnStack = [];
   goToChapter(storyId, idx);
 }
