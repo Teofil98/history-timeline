@@ -1,0 +1,10 @@
+id: india
+title: "South Asia, from the Indus cities"
+lane: india
+chapters:
+  - entry: india-overview
+  - entry: india-early-harappan
+  - entry: india-indus-valley-civilization
+  - entry: india-mohenjo-daro
+  - entry: india-harappa
+  - entry: india-indus-script

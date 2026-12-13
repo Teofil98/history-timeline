@@ -1,0 +1,16 @@
+id: egypt
+title: "Egypt, from the first kings"
+lane: egypt
+chapters:
+  - entry: egypt-overview
+  - entry: egypt-predynastic
+  - entry: egypt-narmer
+  - entry: egypt-early-dynastic
+  - entry: egypt-old-kingdom
+  - entry: egypt-djoser
+  - entry: egypt-sneferu
+  - entry: egypt-khufu
+  - entry: egypt-khafre
+  - entry: egypt-pepi-ii
+  - entry: egypt-first-intermediate-period
+  - entry: egypt-mentuhotep-ii

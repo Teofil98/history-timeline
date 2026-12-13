@@ -1,0 +1,7 @@
+id: north-america
+title: "North America"
+lane: north-america
+chapters:
+  - entry: north-america-overview
+  - entry: north-america-archaic-period
+  - entry: north-america-watson-brake

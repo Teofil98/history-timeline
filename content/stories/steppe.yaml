@@ -1,0 +1,8 @@
+id: steppe
+title: "The steppe and Central Asia"
+lane: steppe
+chapters:
+  - entry: steppe-overview
+  - entry: steppe-afanasievo
+  - entry: steppe-oxus-civilization
+  - entry: steppe-sintashta

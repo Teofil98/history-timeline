@@ -1,0 +1,9 @@
+id: andes
+title: "The Andes, from Caral"
+lane: andes
+chapters:
+  - entry: andes-overview
+  - entry: andes-chinchorro
+  - entry: andes-valdivia
+  - entry: andes-caral-supe
+  - entry: andes-caral

@@ -1,0 +1,10 @@
+id: china
+title: "China, from Liangzhu"
+lane: china
+chapters:
+  - entry: china-overview
+  - entry: china-liangzhu
+  - entry: china-longshan
+  - entry: china-taosi
+  - entry: china-xia
+  - entry: china-yu-the-great
