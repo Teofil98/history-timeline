@@ -33,6 +33,7 @@ lanes:
   - { id: ottomans, name: "Ottoman Empire / Turkey", group: mediterranean-near-east, color: "#2F6F4F", order: 100, start: { year: 1299, approx: true }, completeness: planned }
 
   # Europe
+  - { id: prehistoric-europe, name: "Bronze & Iron Age Europe", group: europe, color: "#6D8B74", order: 5, start: { year: -3500, approx: true }, end: { year: 500, approx: true }, completeness: planned, completenessNote: "Added for slice 1 (c. 3500–2000 BC), to be written at full depth: Corded Ware, Bell Beakers, Stonehenge, Únětice. Later the Urnfield, Hallstatt and La Tène peoples, the Gauls, Iberians and Germanic peoples. End date to be fixed when the Iron Age slices are planned." }
   - { id: france, name: "Franks / France", group: europe, color: "#2B4C9B", order: 10, start: { year: 481 }, completeness: planned }
   - { id: britain, name: "Britain / England", group: europe, color: "#C0392B", order: 20, start: { year: 450, approx: true }, completeness: planned }
   - { id: germany, name: "Holy Roman Empire / Germany / Central Europe", group: europe, color: "#5D5D5D", order: 30, start: { year: 936 }, completeness: planned }
@@ -54,7 +55,7 @@ lanes:
   - { id: korea, name: "Korea", group: east-asia, color: "#3F51B5", order: 30, start: { year: -2333, dating: traditional }, overviewEntry: korea-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
 
   # Southeast Asia
-  - { id: southeast-asia, name: "Southeast Asia", group: southeast-asia, color: "#00897B", order: 10, start: { year: 100, approx: true }, completeness: planned }
+  - { id: southeast-asia, name: "Southeast Asia", group: southeast-asia, color: "#00897B", order: 10, start: { year: -3000, approx: true }, completeness: planned, completenessNote: "Frame moved back for slice 1 (c. 3500–2000 BC), to be written at full depth: late Hoabinhian foragers and the first rice and millet farmers." }
 
   # Africa
   - { id: nubia, name: "Nubia / Kush", group: africa, color: "#8D6E63", order: 10, start: { year: -3800, approx: true }, end: { year: 350, approx: true }, overviewEntry: nubia-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
@@ -64,7 +65,7 @@ lanes:
   - { id: africa-modern, name: "Modern Africa", group: africa, color: "#5D8A3A", order: 50, start: { year: 1500, approx: true }, completeness: planned }
 
   # Americas
-  - { id: mesoamerica, name: "Mesoamerica", group: americas, color: "#00838F", order: 10, start: { year: -1600, approx: true }, end: { year: 1521 }, completeness: planned }
+  - { id: mesoamerica, name: "Mesoamerica", group: americas, color: "#00838F", order: 10, start: { year: -7000, approx: true }, end: { year: 1521 }, completeness: planned, completenessNote: "Frame moved back for slice 1 (c. 3500–2000 BC), to be written at full depth: the Archaic period, maize farming and the first villages, before the Olmecs." }
   - { id: andes, name: "Andes", group: americas, color: "#B5651D", order: 20, start: { year: -7000, approx: true }, end: { year: 1572 }, overviewEntry: andes-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
   - { id: north-america, name: "North America", group: americas, color: "#455A64", order: 30, start: { year: -14000, approx: true }, overviewEntry: north-america-overview, completeness: brief, completenessNote: "Brief entries for c. 3500–2000 BC so far (first pass of the world frame); later periods still to come." }
   - { id: latin-america, name: "Latin America (modern)", group: americas, color: "#7CB342", order: 40, start: { year: 1492 }, completeness: planned }
