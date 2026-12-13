@@ -35,13 +35,13 @@ const REFRESH = process.argv.includes('--refresh');
 const NE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson';
 const HB = 'https://raw.githubusercontent.com/aourednik/historical-basemaps/master';
 
-async function download(url: string, dest: string): Promise<string> {
+async function download(url: string, dest: string, quiet = false): Promise<string> {
   if (!REFRESH && fs.existsSync(dest) && fs.statSync(dest).size > 0) return dest;
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   const res = await fetch(url);
   if (!res.ok) throw new Error(`Download failed (${res.status}): ${url}`);
   fs.writeFileSync(dest, Buffer.from(await res.arrayBuffer()));
-  console.log(`  downloaded ${path.basename(dest)}`);
+  if (!quiet) console.log(`  downloaded ${path.basename(dest)}`);
   return dest;
 }
 
@@ -253,11 +253,10 @@ async function loadDem(z: number, r: { west: number; east: number; south: number
   const elev = new Float32Array(w * h);
   const jobs: [number, number][] = [];
   for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) jobs.push([tx, ty]);
-  let done = 0;
   const worker = async () => {
     for (let j = jobs.shift(); j; j = jobs.shift()) {
       const [tx, ty] = j;
-      const file = await download(`${TERRAIN}/${z}/${tx}/${ty}.png`, path.join(CACHE, 'terrain', String(z), `${tx}_${ty}.png`));
+      const file = await download(`${TERRAIN}/${z}/${tx}/${ty}.png`, path.join(CACHE, 'terrain', String(z), `${tx}_${ty}.png`), true);
       const { data } = await sharp(file).removeAlpha().raw().toBuffer({ resolveWithObject: true });
       const ox = (tx - tx0) * 256, oy = (ty - ty0) * 256;
       for (let y = 0; y < 256; y++)
@@ -265,7 +264,6 @@ async function loadDem(z: number, r: { west: number; east: number; south: number
           const i = (y * 256 + x) * 3;
           elev[(oy + y) * w + ox + x] = data[i]! * 256 + data[i + 1]! + data[i + 2]! / 256 - 32768;
         }
-      if (++done % 100 === 0) console.log(`    ${done} terrain tiles`);
     }
   };
   await Promise.all(Array.from({ length: 8 }, worker));
@@ -339,11 +337,6 @@ async function reliefDetail(): Promise<void> {
   for (const spec of RELIEF_EXTRA_LEVELS) {
     const { level, dem: z, region: r } = spec;
     console.log(`  level ${level} (terrain zoom ${z})`);
-    const fine = await loadDem(z, r);
-    // Natural Earth's own shading is at ~1.85 km; match it with the shrunk DEM (zoom 6 ≈ 2.4 km at the equator, 1.8 km at 40°N).
-    const coarse = shrinkDem(fine, z - 6);
-    const hsF = hillshade(fine, 2.5);
-    const hsC = hillshade(coarse, 2.5);
     // Natural Earth crop for the region (with a margin).
     const left = Math.max(0, Math.floor(((r.west - 1 + 180) / 360) * NE_W));
     const top = Math.max(0, Math.floor(((90 - r.north - 1) / 180) * NE_H));
@@ -365,40 +358,77 @@ async function reliefDetail(): Promise<void> {
     fs.mkdirSync(dir, { recursive: true });
     const tiles: string[] = [];
     const span = RELIEF_TILE * unit;
-    for (let row = Math.floor(box.y0 / span); row <= Math.min(rows - 1, Math.floor(box.y1 / span)); row++) {
-      for (let col = Math.floor(box.x0 / span); col <= Math.min(cols - 1, Math.floor(box.x1 / span)); col++) {
-        const buf = Buffer.alloc(RELIEF_TILE * RELIEF_TILE * 3);
-        for (let y = 0; y < RELIEF_TILE; y++) {
-          for (let x = 0; x < RELIEF_TILE; x++) {
-            const ll = proj.invert!([(col * RELIEF_TILE + x + 0.5) * unit, (row * RELIEF_TILE + y + 0.5) * unit])!;
-            // Natural Earth colour.
-            const sx = ((ll[0] + 180) / 360) * NE_W - left - 0.5, sy = ((90 - ll[1]) / 180) * NE_H - top - 0.5;
-            const ix = Math.max(0, Math.min(cw - 2, Math.floor(sx))), iy = Math.max(0, Math.min(ch - 2, Math.floor(sy)));
-            const fx = Math.min(1, Math.max(0, sx - ix)), fy = Math.min(1, Math.max(0, sy - iy));
-            // Shade ratio on land only (the DEM has sea-floor depths; Natural Earth's water is flat).
-            const mx = lonToX(ll[0], z) * 256 - fine.ox - 0.5, my = latToY(ll[1], z) * 256 - fine.oy - 0.5;
-            const el = sampleGrid(fine.elev, fine.w, fine.h, mx, my);
-            let ratio = 1;
-            if (el > 1) {
-              const f = sampleGrid(hsF, fine.w, fine.h, mx, my);
-              const c = sampleGrid(hsC, coarse.w, coarse.h, (mx + 0.5) / 2 ** (z - 6) - 0.5, (my + 0.5) / 2 ** (z - 6) - 0.5);
-              ratio = Math.min(1.45, Math.max(0.55, (f + 0.3) / (c + 0.3)));
-              ratio = 1 + (ratio - 1) * Math.min(1, el / 40); // fade out at the coast
-            }
-            const o = (y * RELIEF_TILE + x) * 3;
-            for (let k = 0; k < 3; k++) {
-              const v =
-                ne[(iy * cw + ix) * 3 + k]! * (1 - fx) * (1 - fy) + ne[(iy * cw + ix + 1) * 3 + k]! * fx * (1 - fy) +
-                ne[((iy + 1) * cw + ix) * 3 + k]! * (1 - fx) * fy + ne[((iy + 1) * cw + ix + 1) * 3 + k]! * fx * fy;
-              buf[o + k] = Math.max(0, Math.min(255, Math.round(v * ratio)));
-            }
+    const col0 = Math.max(0, Math.floor(box.x0 / span)), col1 = Math.min(cols - 1, Math.floor(box.x1 / span));
+    const row0 = Math.max(0, Math.floor(box.y0 / span)), row1 = Math.min(rows - 1, Math.floor(box.y1 / span));
+    // Work in blocks of BLOCK × BLOCK tiles, so that one block's elevation mosaic fits in memory.
+    const BLOCK = 6;
+    for (let br = row0; br <= row1; br += BLOCK) {
+      for (let bc = col0; bc <= col1; bc += BLOCK) {
+        const bc1 = Math.min(col1, bc + BLOCK - 1), br1 = Math.min(row1, br + BLOCK - 1);
+        // Lon/lat box of the block, from points along its edges.
+        const edge: [number, number][] = [];
+        for (let i = 0; i <= 16; i++) {
+          const ex = (bc + ((bc1 + 1 - bc) * i) / 16) * span, ey = (br + ((br1 + 1 - br) * i) / 16) * span;
+          const ps: [number, number][] = [[ex, br * span], [ex, (br1 + 1) * span], [bc * span, ey], [(bc1 + 1) * span, ey]];
+          for (const p of ps) {
+            const ll = proj.invert!(p);
+            if (ll && Math.abs(ll[0]) <= 180 && Math.abs(ll[1]) <= 85) edge.push(ll);
           }
         }
-        await sharp(buf, { raw: { width: RELIEF_TILE, height: RELIEF_TILE, channels: 3 } })
-          .webp({ quality: 70, effort: 5 })
-          .toFile(path.join(dir, `${col}_${row}.webp`));
-        tiles.push(`${col}_${row}`);
+        if (!edge.length) continue;
+        const bb = {
+          west: Math.min(...edge.map((e) => e[0])), east: Math.max(...edge.map((e) => e[0])),
+          south: Math.min(...edge.map((e) => e[1])), north: Math.max(...edge.map((e) => e[1])),
+        };
+        // Skip all-sea blocks, checked on the coarse (zoom 5) elevation, which is cheap to fetch.
+        const probe = await loadDem(5, bb);
+        if (!probe.elev.some((v) => v > 1)) continue;
+        const fine = await loadDem(z, bb);
+        // Natural Earth's own shading is at ~1.85 km; match it with the shrunk DEM (zoom 6 ≈ 2.4 km at the equator, 1.8 km at 40°N).
+        const coarse = shrinkDem(fine, z - 6);
+        const hsF = hillshade(fine, 2.5);
+        const hsC = hillshade(coarse, 2.5);
+        for (let row = br; row <= br1; row++) {
+          for (let col = bc; col <= bc1; col++) {
+            const buf = Buffer.alloc(RELIEF_TILE * RELIEF_TILE * 3);
+            let land = false;
+            for (let y = 0; y < RELIEF_TILE; y++) {
+              for (let x = 0; x < RELIEF_TILE; x++) {
+                const ll = proj.invert!([(col * RELIEF_TILE + x + 0.5) * unit, (row * RELIEF_TILE + y + 0.5) * unit])!;
+                // Natural Earth colour.
+                const sx = ((ll[0] + 180) / 360) * NE_W - left - 0.5, sy = ((90 - ll[1]) / 180) * NE_H - top - 0.5;
+                const ix = Math.max(0, Math.min(cw - 2, Math.floor(sx))), iy = Math.max(0, Math.min(ch - 2, Math.floor(sy)));
+                const fx = Math.min(1, Math.max(0, sx - ix)), fy = Math.min(1, Math.max(0, sy - iy));
+                // Shade ratio on land only (the DEM has sea-floor depths; Natural Earth's water is flat).
+                const mx = lonToX(ll[0], z) * 256 - fine.ox - 0.5, my = latToY(ll[1], z) * 256 - fine.oy - 0.5;
+                const el = sampleGrid(fine.elev, fine.w, fine.h, mx, my);
+                let ratio = 1;
+                if (el > 1) {
+                  land = true;
+                  const f = sampleGrid(hsF, fine.w, fine.h, mx, my);
+                  const c = sampleGrid(hsC, coarse.w, coarse.h, (mx + 0.5) / 2 ** (z - 6) - 0.5, (my + 0.5) / 2 ** (z - 6) - 0.5);
+                  ratio = Math.min(1.45, Math.max(0.55, (f + 0.3) / (c + 0.3)));
+                  ratio = 1 + (ratio - 1) * Math.min(1, el / 40); // fade out at the coast
+                }
+                const o = (y * RELIEF_TILE + x) * 3;
+                for (let k = 0; k < 3; k++) {
+                  const v =
+                    ne[(iy * cw + ix) * 3 + k]! * (1 - fx) * (1 - fy) + ne[(iy * cw + ix + 1) * 3 + k]! * fx * (1 - fy) +
+                    ne[((iy + 1) * cw + ix) * 3 + k]! * (1 - fx) * fy + ne[((iy + 1) * cw + ix + 1) * 3 + k]! * fx * fy;
+                  buf[o + k] = Math.max(0, Math.min(255, Math.round(v * ratio)));
+                }
+              }
+            }
+            // All-sea tiles are left out: the map draws the coarser level there, which looks the same.
+            if (!land) continue;
+            await sharp(buf, { raw: { width: RELIEF_TILE, height: RELIEF_TILE, channels: 3 } })
+              .webp({ quality: 70, effort: 5 })
+              .toFile(path.join(dir, `${col}_${row}.webp`));
+            tiles.push(`${col}_${row}`);
+          }
+        }
       }
+      console.log(`    rows ${br}–${Math.min(row1, br + BLOCK - 1)} of ${row0}–${row1}: ${tiles.length} tiles`);
     }
     index.levels.push({ level, width, height, cols, rows, tiles } as { level: number });
     console.log(`    ${tiles.length} tiles`);

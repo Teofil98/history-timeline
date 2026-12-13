@@ -36,9 +36,9 @@ export const RELIEF_DETAIL_REGION = { west: -25, east: 95, south: 0, north: 66 }
  * elevation data (see scripts/prepare-geo.ts). `dem` is the terrain-tile zoom sampled for the level.
  */
 export const RELIEF_EXTRA_LEVELS = [
-  { level: 5, dem: 7, region: { west: -12, east: 50, south: 22, north: 57 } }, // Rome's world
-  { level: 6, dem: 8, region: { west: -10, east: 42, south: 28, north: 52 } }, // Mediterranean core
-  { level: 7, dem: 9, region: { west: 7, east: 19, south: 36, north: 47 } }, // Italy
+  { level: 5, dem: 7, region: { west: -25, east: 95, south: 0, north: 66 } }, // same as level 4
+  { level: 6, dem: 8, region: { west: -15, east: 75, south: 5, north: 60 } }, // Europe, North Africa, the Near East and Persia
+  { level: 7, dem: 9, region: { west: -10, east: 50, south: 14, north: 52 } }, // Mediterranean, Nile to Meroe, Mesopotamia
 ] as const;
 
 export function reliefLevelSize(level: number): { width: number; height: number; cols: number; rows: number } {
