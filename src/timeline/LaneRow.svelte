@@ -126,7 +126,7 @@
   });
 
   /** Lane height grows with stacked bars (rulers never overlap, so Rome keeps 34 px). */
-  const barTop = $derived(items.bandRows > 1 ? 3 + items.bandRows * 10 : 9);
+  const barTop = $derived(items.bandRows > 1 ? 6 + items.bandRows * 10 : 9);
   const mainH = $derived(Math.max(34, barTop + items.barRows * 17 + 9));
   const yearX = $derived(tToX(app.t, width));
   const clampL = (x: number) => Math.max(-2, x);
@@ -164,6 +164,7 @@
     {#each items.wars as it (it.e.id)}
       <button
         class="war"
+        class:peace={!['war', 'battle', 'siege'].includes(it.e.type)}
         class:planned={it.e.completeness === 'planned'}
         class:dim={it.dim}
         class:active={app.entryId === it.e.id}
@@ -279,6 +280,10 @@
     background: color-mix(in srgb, #b5503c 70%, transparent);
     border-radius: 1px;
     font-size: 0;
+  }
+  /* Events, concepts and other non-military spans take the lane's colour, not war red. */
+  .war.peace {
+    background: color-mix(in srgb, var(--lane) 75%, #e8dcc0);
   }
   .point {
     top: 24px;

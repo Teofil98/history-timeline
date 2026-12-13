@@ -53,6 +53,8 @@ export const ROLE_ICONS: Record<string, IconDef> = {
   'foreign-ruler': { d: `${ring}M7 15l-1-6 3.5 2.5L12 7l2.5 4.5L18 9l-1 6z` },
   'foreign-general': { d: `${ring}M7 7l10 10M17 7 7 17` },
   legendary: { d: 'M12 3v4M12 17v4M3 12h4M17 12h4M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3' },
+  // A long bone with knobbed ends: a person known from skeletal remains.
+  'known-from-remains': { d: 'M7.5 7.5l9 9M3 8a2 2 0 1 0 4 0a2 2 0 1 0-4 0M6 5a2 2 0 1 0 4 0a2 2 0 1 0-4 0M14 19a2 2 0 1 0 4 0a2 2 0 1 0-4 0M17 16a2 2 0 1 0 4 0a2 2 0 1 0-4 0' },
 };
 
 export const UI_ICONS: Record<string, IconDef> = {
