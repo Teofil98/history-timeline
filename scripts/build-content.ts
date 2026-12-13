@@ -214,7 +214,7 @@ export function buildContent(): boolean {
   );
 
   // Geodata: copy the prepared (committed) files next to the JSON.
-  for (const sub of ['base', 'historical-basemaps', 'keyframes', 'relief', 'threads']) {
+  for (const sub of ['base', 'historical-basemaps', 'keyframes', 'relief', 'threads', 'palaeo']) {
     const src = path.join(GEO, sub);
     for (const f of walk(src)) {
       const dest = path.join(OUT, 'geo', sub, path.relative(src, f));

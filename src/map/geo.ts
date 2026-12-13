@@ -148,14 +148,106 @@ export function loadBase(): Promise<BaseLayers> {
   return basePromise;
 }
 
+// ---------- Ice Age sea level and coastlines ----------
+
+interface PalaeoIndex {
+  steps: { depth: number; file: string }[];
+  source: string;
+}
+interface SeaLevelCurve {
+  /** [historical year, metres relative to today], oldest first. */
+  points: [number, number][];
+  source: string;
+}
+
+interface IceIndex {
+  /** Ages in years before AD 1950, every 2,500 years. */
+  steps: { age: number; file: string }[];
+  source: string;
+}
+export interface Palaeo {
+  index: PalaeoIndex;
+  curve: SeaLevelCurve;
+  ice: IceIndex | null;
+}
+
+let palaeoPromise: Promise<Palaeo | null> | null = null;
+export function loadPalaeo(): Promise<Palaeo | null> {
+  palaeoPromise ??= Promise.all([
+    loadJson<PalaeoIndex>('geo/palaeo/index.json'),
+    loadJson<SeaLevelCurve>('geo/palaeo/sea-level.json'),
+    loadJson<IceIndex>('geo/palaeo/ice-index.json').catch(() => null),
+  ])
+    .then(([index, curve, ice]) => ({ index, curve, ice }))
+    .catch(() => null);
+  return palaeoPromise;
+}
+
+/** The ice-sheet step (age BP) nearest to time t, or null after 1,250 BP or before the record. */
+export function iceStep(ice: IceIndex, t: number): number | null {
+  const bp = 1950 - t;
+  if (bp < 1250) return null;
+  let best: number | null = null;
+  for (const s of ice.steps) if (best === null || Math.abs(s.age - bp) < Math.abs(best - bp)) best = s.age;
+  return best !== null && Math.abs(best - bp) <= 1250 ? best : null;
+}
+
+const iceCache = new Map<number, Promise<Path2D>>();
+export function loadIce(ice: IceIndex, age: number): Promise<Path2D> {
+  let p = iceCache.get(age);
+  if (!p) {
+    const file = ice.steps.find((s) => s.age === age)!.file;
+    p = loadJson<Topology>(`geo/palaeo/${file}`).then((topo) => new Path2D(pathString(topoFeatures(topo)) ?? ''));
+    iceCache.set(age, p);
+  }
+  return p;
+}
+
+/** Global mean sea level at time t (metres relative to today), or null outside the curve. */
+export function seaLevelAt(curve: SeaLevelCurve, t: number): number | null {
+  const pts = curve.points;
+  if (!pts.length || t < toAstro(pts[0]![0])) return null;
+  for (let i = 1; i < pts.length; i++) {
+    const a = toAstro(pts[i - 1]![0]), b = toAstro(pts[i]![0]);
+    if (t <= b) return pts[i - 1]![1] + ((t - a) / (b - a)) * (pts[i]![1] - pts[i - 1]![1]);
+  }
+  return null;
+}
+
+/** The shelf outline to draw for a sea level: the nearest prepared step, none above −5 m. */
+export function shelfStep(index: PalaeoIndex, level: number): number | null {
+  if (level > -5) return null;
+  let best: number | null = null;
+  for (const s of index.steps) if (best === null || Math.abs(s.depth + level) < Math.abs(best + level)) best = s.depth;
+  return best;
+}
+
+const shelfCache = new Map<number, Promise<Path2D>>();
+export function loadShelf(index: PalaeoIndex, depth: number): Promise<Path2D> {
+  let p = shelfCache.get(depth);
+  if (!p) {
+    const file = index.steps.find((s) => s.depth === depth)!.file;
+    p = loadJson<Topology>(`geo/palaeo/${file}`).then((topo) => new Path2D(pathString(topoFeatures(topo)) ?? ''));
+    shelfCache.set(depth, p);
+  }
+  return p;
+}
+
 // ---------- border snapshots (historical-basemaps) ----------
 
 const snapshotCache = new Map<number, Promise<MapFeature[]>>();
 
 /** The latest snapshot not after t (or the earliest one), with its year. */
+/**
+ * Snapshots older than this are not shown: the dataset's 123,000 BC map is a rough sketch of
+ * hominin species that would otherwise stand for everything from 7 million to 10,000 BC.
+ * Deep prehistory is mapped with sites, routes, coastlines and ice sheets instead.
+ */
+const OLDEST_SNAPSHOT = -10000;
+
 export function snapshotFor(t: number): number | null {
-  const years = data.basemaps?.years ?? [];
-  if (!years.length) return null;
+  const years = (data.basemaps?.years ?? []).filter((y) => y.year >= OLDEST_SNAPSHOT);
+  if (!years.length || t < toAstro(years[0]!.year)) return null;
   let best = years[0]!.year;
   for (const y of years) if (toAstro(y.year) <= t) best = y.year;
   return best;

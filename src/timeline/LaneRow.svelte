@@ -14,7 +14,9 @@
   let { lane, width }: Props = $props();
 
   const BAND_TYPES = ['overview', 'period', 'dynasty'];
-  const BAR_TYPES = ['ruler'];
+  // Rulers, and in prehistory human species and archaeological cultures, which overlap in time.
+  const BAR_TYPES = ['ruler', 'species', 'culture'];
+  const POINT_TYPES = ['battle', 'siege', 'event', 'site'];
   // Statesmen ('person' entries) appear in the People sub-lane, not as bars (they would overlap).
   const WAR_TYPES = ['war', 'concept', 'economy', 'institution', 'city', 'work'];
 
@@ -41,10 +43,27 @@
     x0: number;
     x1: number;
     dim: boolean;
+    /** Stacking row for overlapping bars, or label line for overlapping bands. */
+    row: number;
+  }
+
+  /** Greedy packing of overlapping items into rows; `labelW` is the room a label needs. */
+  function pack(list: Item[], labelW: (it: Item) => number): number {
+    const ends: number[] = [];
+    for (const it of [...list].sort((a, b) => a.x0 - b.x0)) {
+      const end = Math.max(it.x1, it.x0 + labelW(it));
+      let r = ends.findIndex((e) => e + 2 <= it.x0);
+      if (r < 0) {
+        ends.push(end);
+        r = ends.length - 1;
+      } else ends[r] = end;
+      it.row = r;
+    }
+    return ends.length;
   }
 
   const items = $derived.by(() => {
-    const out: { bands: Item[]; bars: Item[]; wars: Item[]; points: Item[] } = { bands: [], bars: [], wars: [], points: [] };
+    const out = { bands: [] as Item[], bars: [] as Item[], wars: [] as Item[], points: [] as Item[], barRows: 1, bandRows: 1 };
     const t0 = uToT(app.viewU0);
     const t1 = uToT(app.viewU1);
     for (const e of data.entriesByLane.get(lane.id) ?? []) {
@@ -55,13 +74,16 @@
       if (e.importance < (isBand ? minImportance - 1 : minImportance)) continue;
       const x0 = tToX(a, width);
       const x1 = tToX(b, width);
-      const it = { e, x0, x1, dim: !matchesFilters(e) };
-      const point = ['battle', 'siege', 'event'].includes(e.type) && x1 - x0 < 10;
+      const it = { e, x0, x1, dim: !matchesFilters(e), row: 0 };
+      const point = POINT_TYPES.includes(e.type) && x1 - x0 < 10;
       if (isBand) out.bands.push(it);
       else if (BAR_TYPES.includes(e.type)) out.bars.push(it);
       else if (point) out.points.push(it);
-      else if (WAR_TYPES.includes(e.type) || ['battle', 'siege', 'event'].includes(e.type)) out.wars.push(it);
+      else if (WAR_TYPES.includes(e.type) || POINT_TYPES.includes(e.type)) out.wars.push(it);
     }
+    // Band labels are small capitals (about 7 px a letter) and are clipped at the band's end.
+    out.bandRows = Math.max(1, pack(out.bands, (it) => Math.min(it.x1 - it.x0, it.e.title.length * 7 + 10)));
+    out.barRows = Math.max(1, Math.min(4, pack(out.bars, () => 40)));
     return out;
   });
 
@@ -103,20 +125,23 @@
     return { rows, more };
   });
 
+  /** Lane height grows with stacked bars (rulers never overlap, so Rome keeps 34 px). */
+  const barTop = $derived(items.bandRows > 1 ? 3 + items.bandRows * 10 : 9);
+  const mainH = $derived(Math.max(34, barTop + items.barRows * 17 + 9));
   const yearX = $derived(tToX(app.t, width));
   const clampL = (x: number) => Math.max(-2, x);
   const clampW = (x0: number, x1: number) => Math.max(2, Math.min(width + 2, x1) - clampL(x0));
 </script>
 
 <div class="track" style="--lane:{lane.color}">
-  <div class="main">
+  <div class="main" style="height:{mainH}px">
     {#each items.bands as it (it.e.id)}
       <button
         class="band"
         class:planned={it.e.completeness === 'planned'}
         class:dim={it.dim}
         class:active={app.entryId === it.e.id}
-        style="left:{clampL(it.x0)}px; width:{clampW(it.x0, it.x1)}px"
+        style="left:{clampL(it.x0)}px; width:{clampW(it.x0, it.x1)}px; height:{mainH - 2}px; --row:{it.row}"
         use:tip={{ kind: 'entry', id: it.e.id }}
         onclick={() => openEntry(it.e.id)}
       >
@@ -129,7 +154,7 @@
         class:planned={it.e.completeness === 'planned'}
         class:dim={it.dim}
         class:active={app.entryId === it.e.id}
-        style="left:{clampL(it.x0)}px; width:{clampW(it.x0, it.x1)}px"
+        style="left:{clampL(it.x0)}px; width:{clampW(it.x0, it.x1)}px; top:{barTop + Math.min(it.row, 3) * 17}px"
         use:tip={{ kind: 'entry', id: it.e.id }}
         onclick={() => openEntry(it.e.id)}
       >
@@ -142,7 +167,7 @@
         class:planned={it.e.completeness === 'planned'}
         class:dim={it.dim}
         class:active={app.entryId === it.e.id}
-        style="left:{clampL(it.x0)}px; width:{clampW(it.x0, it.x1)}px"
+        style="left:{clampL(it.x0)}px; width:{clampW(it.x0, it.x1)}px; top:{mainH - 9}px"
         use:tip={{ kind: 'entry', id: it.e.id }}
         onclick={() => openEntry(it.e.id)}
         aria-label={it.e.title}
@@ -156,7 +181,7 @@
         class:planned={it.e.completeness === 'planned'}
         class:dim={it.dim}
         class:active={app.entryId === it.e.id}
-        style="left:{it.x0}px"
+        style="left:{it.x0}px; top:{mainH - 10}px"
         use:tip={{ kind: 'entry', id: it.e.id }}
         onclick={() => openEntry(it.e.id)}
         aria-label={it.e.title}
@@ -234,7 +259,10 @@
     line-height: 1;
   }
   .band span {
-    padding-top: 2px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(3px + var(--row, 0) * 10px);
   }
   .bar {
     top: 9px;

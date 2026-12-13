@@ -7,10 +7,14 @@
  *                                              into the map's world space (src/map/projection.ts)
  *   + Terrain Tiles (AWS Open Data; SRTM,    → extra-detail relief levels 5–7 over the Mediterranean
  *     GMTED, ETOPO1, EU-DEM…)                  and Italy (Natural Earth colours, finer hill shading)
+ *   Terrain Tiles bathymetry (zoom 5)        → geo/palaeo/shelf-<depth>.topo.json: sea floor exposed
+ *                                              when the sea stood <depth> m lower (Ice Age coastlines)
+ *   Spratt & Lisiecki 2016 sea-level stack   → geo/palaeo/sea-level.json (0–798 ka)
+ *   PaleoMIST 1.0 ice margins (CC BY 4.0)    → geo/palaeo/ice-<age>.topo.json (0–80 ka, 2.5 ka steps)
  *
  * Raw downloads are cached in geo/.cache (gitignored). Flags:
  *   --refresh        download again
- *   --only=<part>    run one part: vectors | basemaps | relief | relief-detail
+ *   --only=<part>    run one part: vectors | basemaps | relief | relief-detail | palaeo-coast | sea-level | palaeo-ice
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,6 +22,8 @@ import path from 'node:path';
 import mapshaper from 'mapshaper';
 import AdmZip from 'adm-zip';
 import sharp from 'sharp';
+import { contours } from 'd3-contour';
+import zlib from 'node:zlib';
 import { GEO } from './lib/paths';
 import {
   RELIEF_BASE,
@@ -247,8 +253,9 @@ interface Dem {
 }
 
 async function loadDem(z: number, r: { west: number; east: number; south: number; north: number }): Promise<Dem> {
-  const tx0 = Math.floor(lonToX(r.west, z)) - 1, tx1 = Math.floor(lonToX(r.east, z)) + 1;
-  const ty0 = Math.floor(latToY(r.north, z)) - 1, ty1 = Math.floor(latToY(r.south, z)) + 1;
+  const n = 2 ** z;
+  const tx0 = Math.max(0, Math.floor(lonToX(r.west, z)) - 1), tx1 = Math.min(n - 1, Math.floor(lonToX(r.east, z)) + 1);
+  const ty0 = Math.max(0, Math.floor(latToY(r.north, z)) - 1), ty1 = Math.min(n - 1, Math.floor(latToY(r.south, z)) + 1);
   const w = (tx1 - tx0 + 1) * 256, h = (ty1 - ty0 + 1) * 256;
   const elev = new Float32Array(w * h);
   const jobs: [number, number][] = [];
@@ -438,9 +445,246 @@ async function reliefDetail(): Promise<void> {
   fs.writeFileSync(indexFile, JSON.stringify(index));
 }
 
+// ---------- Ice Age coastlines ----------
+
+/** Sea-level steps (metres below today) for which exposed-shelf outlines are made. */
+export const SHELF_STEPS = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130];
+
+/**
+ * Sea floor that was dry land when the sea stood lower: for each step, the present-day sea area
+ * (cells below 0 m connected to the open ocean) whose depth is less than the step. Present-day
+ * bathymetry only: no isostatic or tectonic correction, no sediment change (see geo/README.md).
+ */
+async function palaeoCoast(): Promise<void> {
+  console.log('Ice Age coastlines (exposed shelves)');
+  const dem = await loadDem(5, { west: -180, east: 179.99, south: -80, north: 84 });
+  const RES = 0.05; // degrees per cell
+  const LAT0 = 84, LAT1 = -80;
+  const W = Math.round(360 / RES), H = Math.round((LAT0 - LAT1) / RES);
+  const g = new Float32Array(W * H);
+  const world = 256 * 2 ** dem.z;
+  for (let j = 0; j < H; j++) {
+    const lat = LAT0 - (j + 0.5) * RES;
+    const py = latToY(lat, dem.z) * 256 - dem.oy;
+    for (let i = 0; i < W; i++) {
+      const lon = -180 + (i + 0.5) * RES;
+      let px = ((lon + 180) / 360) * world - dem.ox;
+      if (px < 0) px += world;
+      g[j * W + i] = sampleGrid(dem.elev, dem.w, dem.h, px, py);
+    }
+  }
+  // Present-day sea: cells below 0 m flood-filled from the open oceans (and the Black Sea, whose
+  // narrow straits the grid cannot resolve). Inland basins below sea level (the Caspian, the Dead
+  // Sea, Qattara) are not sea and so never turn into "exposed shelf".
+  const sea = new Uint8Array(W * H);
+  const seeds: [number, number][] = [[-150, 0], [-30, 30], [-30, -30], [80, -20], [0, 85 - 2], [35, 43.2], [-150, -60]];
+  const stack: number[] = [];
+  for (const [lon, lat] of seeds) {
+    const i = Math.floor((lon + 180) / RES), j = Math.floor((LAT0 - lat) / RES);
+    if (j >= 0 && j < H && g[j * W + i]! < 0) stack.push(j * W + i);
+  }
+  while (stack.length) {
+    const k = stack.pop()!;
+    if (sea[k] || g[k]! >= 0) continue;
+    sea[k] = 1;
+    const i = k % W, j = (k - i) / W;
+    stack.push(j * W + ((i + 1) % W), j * W + ((i - 1 + W) % W));
+    if (j > 0) stack.push(k - W);
+    if (j < H - 1) stack.push(k + W);
+  }
+  const out = path.join(GEO, 'palaeo');
+  fs.mkdirSync(out, { recursive: true });
+  const toLonLat = (ring: number[][]) => ring.map(([x, y]) => [Math.max(-180, Math.min(180, -180 + x! * RES)), Math.max(LAT1, Math.min(LAT0, LAT0 - y! * RES))]);
+  const mask = new Float64Array(W * H);
+  const files: { depth: number; file: string }[] = [];
+  for (const depth of SHELF_STEPS) {
+    for (let k = 0; k < W * H; k++) mask[k] = sea[k] && g[k]! >= -depth ? 1 : 0;
+    const [mp] = contours().size([W, H]).smooth(true).thresholds([0.5])(mask as unknown as number[]);
+    const feature = {
+      type: 'Feature',
+      properties: { depth },
+      geometry: { type: 'MultiPolygon', coordinates: mp!.coordinates.map((poly) => poly.map(toLonLat)) },
+    };
+    const tmp = path.join(CACHE, 'palaeo', `shelf-${depth}.geojson`);
+    fs.mkdirSync(path.dirname(tmp), { recursive: true });
+    fs.writeFileSync(tmp, JSON.stringify({ type: 'FeatureCollection', features: [feature] }));
+    const name = `shelf-${depth}.topo.json`;
+    await shape(`-i ${q(tmp)} -filter-slivers min-area=30km2 -simplify 8% keep-shapes -clean -rename-layers shelf -o ${q(path.join(out, name))} format=topojson quantization=1e5 force`);
+    files.push({ depth, file: name });
+    console.log(`  ${depth} m: ${(fs.statSync(path.join(out, name)).size / 1024).toFixed(0)} KB`);
+  }
+  fs.writeFileSync(
+    path.join(out, 'index.json'),
+    JSON.stringify({
+      steps: files,
+      source: 'Present-day bathymetry from Terrain Tiles (AWS Open Data; ETOPO1 / GEBCO-derived in the oceans), zoom 5, resampled to 0.05°; no isostatic or tectonic correction.',
+    }),
+  );
+}
+
+// ---------- sea-level curve ----------
+
+/**
+ * Global mean sea level for the map, from the Spratt & Lisiecki (2016) sea-level stack (NOAA NCEI):
+ * the "short" stack of seven records for 0–430 ka, the "long" stack of five records for 431–798 ka.
+ * The stack reads +2 to +8 m for the last 4,000 years, an artefact of its scaling, so the curve is
+ * set to 0 from 5 ka on. Before 798 ka there is no curve and the map shows today's coastline.
+ */
+async function seaLevel(): Promise<void> {
+  console.log('Sea-level curve');
+  const raw = await download(
+    'https://www.ncei.noaa.gov/pub/data/paleo/contributions_by_author/spratt2016/spratt2016-noaa.txt',
+    path.join(CACHE, 'sealevel', 'spratt2016-noaa.txt'),
+  );
+  const rows = fs
+    .readFileSync(raw, 'utf8')
+    .split('\n')
+    .filter((l) => /^\d/.test(l))
+    .map((l) => l.split('\t').map(Number));
+  const pts: [number, number][] = [];
+  for (const r of rows) {
+    const ka = r[0]!, short = r[1]!, long = r[5]!;
+    const m = ka <= 5 ? 0 : ka <= 430 && Number.isFinite(short) ? short : long;
+    if (!Number.isFinite(m)) continue;
+    // Ages are before AD 1950; astronomical year 1950 − 1000·ka → historical numbering (no year 0).
+    const astro = 1950 - ka * 1000;
+    pts.push([astro <= 0 ? astro - 1 : astro, Math.round(m * 10) / 10]);
+  }
+  pts.sort((a, b) => a[0] - b[0]);
+  pts.push([2030, 0]);
+  const out = path.join(GEO, 'palaeo');
+  fs.mkdirSync(out, { recursive: true });
+  fs.writeFileSync(
+    path.join(out, 'sea-level.json'),
+    JSON.stringify({
+      points: pts,
+      source:
+        'Spratt, R. M. & Lisiecki, L. E. (2016), A Late Pleistocene sea level stack, Climate of the Past 12: 1079–1092, doi:10.5194/cp-12-1079-2016; data NOAA NCEI doi:10.25921/rd66-5820 (accessed 2026-12-13). Short stack 0–430 ka, long stack 431–798 ka, 1,000-year steps; set to 0 m after 5 ka.',
+    }),
+  );
+  console.log(`  ${pts.length} points`);
+}
+
+// ---------- ice sheets ----------
+
+const PALEOMIST = 'https://hs.pangaea.de/Maps/Global_Ice_Sheets/Gowan_ice_reconstruction.zip';
+const ICE_REGIONS = ['North_America', 'Eurasia', 'Antarctica', 'Patagonia'];
+
+async function rangeGet(url: string, a: number, b: number): Promise<Buffer> {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers: { Range: `bytes=${a}-${b}` } });
+    if (res.status === 206) return Buffer.from(await res.arrayBuffer());
+    if (attempt >= 3) throw new Error(`Range request failed (${res.status}): ${url}`);
+    await new Promise((r) => setTimeout(r, 2000 * (attempt + 1)));
+  }
+}
+
+/** Members of a remote (zip64) archive, read from its central directory with range requests. */
+async function remoteZipEntries(url: string): Promise<Map<string, { method: number; csize: number; off: number }>> {
+  const size = Number((await fetch(url, { method: 'HEAD' })).headers.get('content-length'));
+  const tail = await rangeGet(url, size - 65536, size - 1);
+  const eocd = tail.lastIndexOf(Buffer.from([0x50, 0x4b, 0x05, 0x06]));
+  let cdOff = tail.readUInt32LE(eocd + 16), cdSize = tail.readUInt32LE(eocd + 12);
+  const loc = tail.lastIndexOf(Buffer.from([0x50, 0x4b, 0x06, 0x07]));
+  if (loc >= 0) {
+    const z64 = Number(tail.readBigUInt64LE(loc + 8));
+    const rec = await rangeGet(url, z64, z64 + 55);
+    cdSize = Number(rec.readBigUInt64LE(40));
+    cdOff = Number(rec.readBigUInt64LE(48));
+  }
+  const cd = await rangeGet(url, cdOff, cdOff + cdSize - 1);
+  const out = new Map<string, { method: number; csize: number; off: number }>();
+  for (let p = 0; p + 46 <= cd.length && cd.readUInt32LE(p) === 0x02014b50; ) {
+    const method = cd.readUInt16LE(p + 10);
+    let csize = cd.readUInt32LE(p + 20), usize = cd.readUInt32LE(p + 24), off = cd.readUInt32LE(p + 42);
+    const nlen = cd.readUInt16LE(p + 28), xlen = cd.readUInt16LE(p + 30), clen = cd.readUInt16LE(p + 32);
+    const name = cd.toString('utf8', p + 46, p + 46 + nlen);
+    for (let x = p + 46 + nlen; x < p + 46 + nlen + xlen; ) {
+      const id = cd.readUInt16LE(x), l = cd.readUInt16LE(x + 2);
+      let q = x + 4;
+      if (id === 1) {
+        if (usize === 0xffffffff) { usize = Number(cd.readBigUInt64LE(q)); q += 8; }
+        if (csize === 0xffffffff) { csize = Number(cd.readBigUInt64LE(q)); q += 8; }
+        if (off === 0xffffffff) off = Number(cd.readBigUInt64LE(q));
+      }
+      x += 4 + l;
+    }
+    out.set(name, { method, csize, off });
+    p += 46 + nlen + xlen + clen;
+  }
+  return out;
+}
+
+/** OGR-GMT polygons (lon/lat): "# @P" starts an outer ring, "# @H" a hole, ">" a new feature. */
+function parseOgrGmt(text: string): number[][][][] {
+  const polys: number[][][][] = [];
+  let ring: number[][] | null = null;
+  for (const line of text.split('\n')) {
+    if (line.startsWith('# @P')) {
+      ring = [];
+      polys.push([ring]);
+    } else if (line.startsWith('# @H')) {
+      ring = [];
+      polys[polys.length - 1]?.push(ring);
+    } else if (line.startsWith('>') || line.startsWith('#')) {
+      continue;
+    } else if (ring) {
+      const [x, y] = line.trim().split(/\s+/).map(Number);
+      if (Number.isFinite(x) && Number.isFinite(y)) ring.push([x!, y!]);
+    }
+  }
+  return polys.map((p) => p.filter((r) => r.length >= 4)).filter((p) => p.length);
+}
+
+/** Ice-sheet outlines, 80 ka to today in 2.5 ka steps, from PaleoMIST 1.0 (Gowan et al. 2021). */
+async function palaeoIce(): Promise<void> {
+  console.log('Ice sheets (PaleoMIST 1.0)');
+  const entries = await remoteZipEntries(PALEOMIST);
+  const out = path.join(GEO, 'palaeo');
+  fs.mkdirSync(out, { recursive: true });
+  const steps: { age: number; file: string }[] = [];
+  for (let age = 2500; age <= 80000; age += 2500) {
+    const coords: number[][][][] = [];
+    for (const region of ICE_REGIONS) {
+      const name = `ice_reconstruction/margins/${region}/${age}.gmt`;
+      const cached = path.join(CACHE, 'paleomist', region, `${age}.gmt`);
+      if (!fs.existsSync(cached) || REFRESH) {
+        const e = entries.get(name);
+        if (!e) throw new Error(`Missing in archive: ${name}`);
+        const b = await rangeGet(PALEOMIST, e.off, e.off + 30 + 1024 + e.csize);
+        const start = 30 + b.readUInt16LE(26) + b.readUInt16LE(28);
+        const raw = b.subarray(start, start + e.csize);
+        fs.mkdirSync(path.dirname(cached), { recursive: true });
+        fs.writeFileSync(cached, e.method === 8 ? zlib.inflateRawSync(raw) : raw);
+      }
+      coords.push(...parseOgrGmt(fs.readFileSync(cached, 'utf8')));
+    }
+    const tmp = path.join(CACHE, 'paleomist', `ice-${age}.geojson`);
+    fs.writeFileSync(
+      tmp,
+      JSON.stringify({ type: 'FeatureCollection', features: [{ type: 'Feature', properties: { age }, geometry: { type: 'MultiPolygon', coordinates: coords } }] }),
+    );
+    const file = `ice-${age}.topo.json`;
+    await shape(`-i ${q(tmp)} -clean -dissolve2 -filter-slivers min-area=200km2 -simplify 4% keep-shapes -rename-layers ice -o ${q(path.join(out, file))} format=topojson quantization=1e5 force`);
+    steps.push({ age, file });
+    console.log(`  ${age} BP: ${(fs.statSync(path.join(out, file)).size / 1024).toFixed(0)} KB`);
+  }
+  fs.writeFileSync(
+    path.join(out, 'ice-index.json'),
+    JSON.stringify({
+      steps,
+      source:
+        'Ice sheets: PaleoMIST 1.0 (Gowan, E. J. et al. 2021, Nature Communications 12: 1199, doi:10.1038/s41467-021-21469-w; data doi:10.1594/PANGAEA.905800), CC BY 4.0; margins for North America, Eurasia, Antarctica and Patagonia, simplified (modified). Mountain glaciers are not included.',
+    }),
+  );
+}
+
 const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7);
 if (!only || only === 'vectors') await naturalEarth();
 if (!only || only === 'basemaps') await historicalBasemaps();
 if (!only || only === 'relief') await relief();
 if (!only || only === 'relief' || only === 'relief-detail') await reliefDetail();
+if (!only || only === 'palaeo-coast') await palaeoCoast();
+if (!only || only === 'sea-level') await seaLevel();
+if (!only || only === 'palaeo-ice') await palaeoIce();
 console.log('✓ Geodata prepared.');

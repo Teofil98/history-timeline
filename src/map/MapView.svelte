@@ -14,6 +14,12 @@
     lanesWithKeyframes,
     loadBase,
     loadKeyframe,
+    loadPalaeo,
+    loadShelf,
+    loadIce,
+    iceStep,
+    seaLevelAt,
+    shelfStep,
     loadSnapshot,
     projection,
     snapshotFor,
@@ -22,7 +28,7 @@
     type MapFeature,
   } from './geo';
   import { MARKER_ICONS } from '../ui/icons';
-  import { formatDate, formatYear, toAstro } from '../util/years';
+  import { formatDate, formatYear, fromAstro, toAstro } from '../util/years';
   import { formatRange } from '../util/format';
   import type { Marker } from '../data/types';
   import Icon from '../ui/Icon.svelte';
@@ -40,6 +46,10 @@
 
   let base: BaseLayers | null = null;
   let snapshotYear = $state<number | null>(null);
+  /** Ice Age sea level (m relative to today) and the exposed-shelf outline drawn for it. */
+  let seaLevel = $state<number | null>(null);
+  let shelf: { depth: number; path: Path2D } | null = null;
+  let ice = $state<{ age: number; path: Path2D } | null>(null);
   let snapshot: MapFeature[] = [];
   /** lane → { year, features } for lanes with hand-made keyframes in force. */
   let keyframes = new Map<string, { year: number; features: MapFeature[] }>();
@@ -77,12 +87,50 @@
     const y = snapshotFor(app.t);
     if (y === snapshotYear) return;
     const target = y;
-    if (target === null) return;
+    if (target === null) {
+      snapshot = [];
+      snapshotYear = null;
+      rebuildLabels();
+      baseDirty = true;
+      return;
+    }
     loadSnapshot(target).then((fs) => {
       if (snapshotFor(app.t) !== target) return;
       snapshot = fs;
       snapshotYear = target;
       rebuildLabels();
+    });
+  });
+
+  $effect(() => {
+    const t = app.t;
+    loadPalaeo().then((p) => {
+      if (!p || app.t !== t) return;
+      const age = p.ice ? iceStep(p.ice, t) : null;
+      if (age !== (ice?.age ?? null)) {
+        if (age === null) {
+          ice = null;
+          baseDirty = true;
+        } else
+          loadIce(p.ice!, age).then((path) => {
+            if (p.ice && iceStep(p.ice, app.t) !== age) return;
+            ice = { age, path };
+            baseDirty = true;
+          });
+      }
+      const level = seaLevelAt(p.curve, t);
+      seaLevel = level === null ? null : Math.round(level);
+      const depth = level === null ? null : shelfStep(p.index, level);
+      if (depth === (shelf?.depth ?? null)) return;
+      if (depth === null) {
+        shelf = null;
+        baseDirty = true;
+        return;
+      }
+      loadShelf(p.index, depth).then((path) => {
+        shelf = { depth, path };
+        baseDirty = true;
+      });
     });
   });
 
@@ -394,6 +442,28 @@
     return out;
   }
 
+  /** Sea floor that was dry land when the sea stood lower (Ice Age coastlines). */
+  function drawShelf(ctx: CanvasRenderingContext2D) {
+    const k = transform.k;
+    if (shelf) {
+      ctx.fillStyle = 'rgba(178, 172, 128, 0.94)';
+      ctx.fill(shelf.path);
+      ctx.strokeStyle = 'rgba(20, 16, 12, 0.55)';
+      ctx.lineWidth = 0.8 / k;
+      ctx.stroke(shelf.path);
+    }
+  }
+
+  /** Ice sheets, drawn over lakes and rivers that lay under the ice. */
+  function drawIce(ctx: CanvasRenderingContext2D) {
+    if (!ice) return;
+    ctx.fillStyle = 'rgba(238, 243, 247, 0.93)';
+    ctx.fill(ice.path, 'evenodd');
+    ctx.strokeStyle = 'rgba(120, 150, 175, 0.9)';
+    ctx.lineWidth = 1 / transform.k;
+    ctx.stroke(ice.path);
+  }
+
   function drawWater(ctx: CanvasRenderingContext2D) {
     if (!base) return;
     const k = transform.k;
@@ -406,9 +476,12 @@
       ctx.lineWidth = (r.rank <= 2 ? 1.4 : 0.9) / k;
       ctx.stroke(r.path);
     }
-    ctx.strokeStyle = 'rgba(20, 16, 12, 0.55)';
+    // With an Ice Age coastline drawn, today's coastline is a faint dashed guide.
+    ctx.strokeStyle = shelf ? 'rgba(40, 60, 80, 0.5)' : 'rgba(20, 16, 12, 0.55)';
     ctx.lineWidth = 0.8 / k;
+    if (shelf) ctx.setLineDash([3 / k, 3 / k]);
     ctx.stroke(z > 8 && base.landDetail ? base.landDetail : base.land);
+    ctx.setLineDash([]);
   }
 
   function bezier(l: LabelGeom, u: number): [number, number, number] {
@@ -512,7 +585,9 @@
     ctx.fillRect(0, 0, baseCanvas.width, baseCanvas.height);
     ctx.setTransform(dpr * transform.k, 0, 0, dpr * transform.k, dpr * transform.x, dpr * transform.y);
     drawRelief(ctx);
+    drawShelf(ctx);
     drawWater(ctx);
+    drawIce(ctx);
     drawTerritories(ctx);
     drawLabels(ctx);
   }
@@ -966,6 +1041,16 @@
   <div class="bordernote frame" style="left:{app.panelCollapsed || !app.entryId ? 16 : app.panelWidth + 24}px; top:62px">
     {#if snapshotYear !== null}
       Borders: snapshot of {formatYear(snapshotYear)} (nearest available)
+    {/if}
+    {#if seaLevel !== null && seaLevel <= -5}
+      <div title="Coastline from today's sea floor at this sea level (no correction for the land rising or sinking under the ice); dashed line: today's coast">
+        Sea level: about {-seaLevel} m lower than today
+      </div>
+    {/if}
+    {#if ice}
+      <div title="Ice sheets: PaleoMIST 1.0 (Gowan et al. 2021), CC BY 4.0; mountain glaciers not shown">
+        Ice sheets: reconstruction for {formatYear(Math.round(fromAstro(1950 - ice.age) / 50) * 50, { approx: true })}
+      </div>
     {/if}
     {#each keyframeInfo as k (k.lane)}
       <div>{data.laneById.get(k.lane)?.name}: hand-made map of {formatYear(k.year)}{k.confidence ? `, ${k.confidence} confidence` : ''}</div>
