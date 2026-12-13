@@ -5,10 +5,12 @@
  *   aourednik/historical-basemaps (GPL-3.0)  → geo/historical-basemaps/<year>.topo.json + index.json
  *   Natural Earth I shaded relief (PD)       → geo/relief/<level>/<col>_<row>.webp, pre-projected
  *                                              into the map's world space (src/map/projection.ts)
+ *   + Terrain Tiles (AWS Open Data; SRTM,    → extra-detail relief levels 5–7 over the Mediterranean
+ *     GMTED, ETOPO1, EU-DEM…)                  and Italy (Natural Earth colours, finer hill shading)
  *
  * Raw downloads are cached in geo/.cache (gitignored). Flags:
  *   --refresh        download again
- *   --only=<part>    run one part: vectors | basemaps | relief
+ *   --only=<part>    run one part: vectors | basemaps | relief | relief-detail
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -20,6 +22,7 @@ import { GEO } from './lib/paths';
 import {
   RELIEF_BASE,
   RELIEF_DETAIL_REGION,
+  RELIEF_EXTRA_LEVELS,
   RELIEF_MAX_LEVEL,
   RELIEF_TILE,
   WORLD_W,
@@ -222,8 +225,192 @@ async function relief(): Promise<void> {
   );
 }
 
+// ---------- extra-detail relief ----------
+
+const TERRAIN = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium';
+const R_EARTH = 6378137;
+
+const lonToX = (lon: number, z: number) => ((lon + 180) / 360) * 2 ** z;
+const latToY = (lat: number, z: number) => {
+  const r = (lat * Math.PI) / 180;
+  return ((1 - Math.log(Math.tan(Math.PI / 4 + r / 2)) / Math.PI) / 2) * 2 ** z;
+};
+
+/** A Web Mercator elevation mosaic (metres) at terrain-tile zoom z. */
+interface Dem {
+  z: number;
+  ox: number; // pixel origin of the mosaic at zoom z
+  oy: number;
+  w: number;
+  h: number;
+  elev: Float32Array;
+}
+
+async function loadDem(z: number, r: { west: number; east: number; south: number; north: number }): Promise<Dem> {
+  const tx0 = Math.floor(lonToX(r.west, z)) - 1, tx1 = Math.floor(lonToX(r.east, z)) + 1;
+  const ty0 = Math.floor(latToY(r.north, z)) - 1, ty1 = Math.floor(latToY(r.south, z)) + 1;
+  const w = (tx1 - tx0 + 1) * 256, h = (ty1 - ty0 + 1) * 256;
+  const elev = new Float32Array(w * h);
+  const jobs: [number, number][] = [];
+  for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) jobs.push([tx, ty]);
+  let done = 0;
+  const worker = async () => {
+    for (let j = jobs.shift(); j; j = jobs.shift()) {
+      const [tx, ty] = j;
+      const file = await download(`${TERRAIN}/${z}/${tx}/${ty}.png`, path.join(CACHE, 'terrain', String(z), `${tx}_${ty}.png`));
+      const { data } = await sharp(file).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+      const ox = (tx - tx0) * 256, oy = (ty - ty0) * 256;
+      for (let y = 0; y < 256; y++)
+        for (let x = 0; x < 256; x++) {
+          const i = (y * 256 + x) * 3;
+          elev[(oy + y) * w + ox + x] = data[i]! * 256 + data[i + 1]! + data[i + 2]! / 256 - 32768;
+        }
+      if (++done % 100 === 0) console.log(`    ${done} terrain tiles`);
+    }
+  };
+  await Promise.all(Array.from({ length: 8 }, worker));
+  return { z, ox: tx0 * 256, oy: ty0 * 256, w, h, elev };
+}
+
+/** Halve a DEM's resolution `times` times (box filter). */
+function shrinkDem(d: Dem, times: number): Dem {
+  let { w, h, elev } = d;
+  for (let k = 0; k < times; k++) {
+    const nw = w >> 1, nh = h >> 1;
+    const out = new Float32Array(nw * nh);
+    for (let y = 0; y < nh; y++)
+      for (let x = 0; x < nw; x++) {
+        const i = 2 * y * w + 2 * x;
+        out[y * nw + x] = (elev[i]! + elev[i + 1]! + elev[i + w]! + elev[i + w + 1]!) / 4;
+      }
+    w = nw; h = nh; elev = out;
+  }
+  return { z: d.z - times, ox: d.ox / 2 ** times, oy: d.oy / 2 ** times, w, h, elev };
+}
+
+/**
+ * Hill shading (Horn's method), light from the north-west at 45°, with vertical exaggeration.
+ * Returns values around sin(45°) ≈ 0.71 for flat ground.
+ */
+function hillshade(d: Dem, exaggeration: number): Float32Array {
+  const { w, h, elev, z, oy } = d;
+  const out = new Float32Array(w * h);
+  const az = (315 * Math.PI) / 180, alt = Math.PI / 4;
+  const E = (x: number, y: number) => elev[Math.min(h - 1, Math.max(0, y)) * w + Math.min(w - 1, Math.max(0, x))]!;
+  for (let y = 0; y < h; y++) {
+    const lat = Math.atan(Math.sinh(Math.PI * (1 - (2 * (oy + y + 0.5)) / (256 * 2 ** z))));
+    const cell = (2 * Math.PI * R_EARTH * Math.cos(lat)) / (256 * 2 ** z);
+    for (let x = 0; x < w; x++) {
+      const dzdx = ((E(x + 1, y - 1) + 2 * E(x + 1, y) + E(x + 1, y + 1)) - (E(x - 1, y - 1) + 2 * E(x - 1, y) + E(x - 1, y + 1))) / (8 * cell);
+      const dzdy = ((E(x - 1, y + 1) + 2 * E(x, y + 1) + E(x + 1, y + 1)) - (E(x - 1, y - 1) + 2 * E(x, y - 1) + E(x + 1, y - 1))) / (8 * cell);
+      const slope = Math.atan(exaggeration * Math.hypot(dzdx, dzdy));
+      const aspect = Math.atan2(dzdy, -dzdx);
+      out[y * w + x] = Math.max(0, Math.sin(alt) * Math.cos(slope) + Math.cos(alt) * Math.sin(slope) * Math.cos(az - Math.PI / 2 - aspect));
+    }
+  }
+  return out;
+}
+
+function sampleGrid(g: Float32Array, w: number, h: number, x: number, y: number): number {
+  const ix = Math.max(0, Math.min(w - 2, Math.floor(x))), iy = Math.max(0, Math.min(h - 2, Math.floor(y)));
+  const fx = Math.min(1, Math.max(0, x - ix)), fy = Math.min(1, Math.max(0, y - iy));
+  return (
+    g[iy * w + ix]! * (1 - fx) * (1 - fy) + g[iy * w + ix + 1]! * fx * (1 - fy) +
+    g[(iy + 1) * w + ix]! * (1 - fx) * fy + g[(iy + 1) * w + ix + 1]! * fx * fy
+  );
+}
+
+/**
+ * Levels 5–7: Natural Earth colours (with its own coarse shading) multiplied by the *detail* of a
+ * hill shade from real elevation data: fine shade ÷ shade at Natural Earth's resolution. Coarse
+ * relief therefore looks the same as on levels 0–4 and zooming in adds valleys and ridges.
+ */
+async function reliefDetail(): Promise<void> {
+  console.log('Extra-detail relief tiles');
+  const tif = path.join(CACHE, 'relief', 'NE1_HR_LC_SR_W.tif');
+  if (!fs.existsSync(tif)) throw new Error('Run --only=relief first (needs the Natural Earth raster)');
+  sharp.cache(false);
+  const proj = makeProjection();
+  const indexFile = path.join(GEO, 'relief', 'index.json');
+  const index = JSON.parse(fs.readFileSync(indexFile, 'utf8')) as { source: string; levels: { level: number }[] } & Record<string, unknown>;
+  index.levels = index.levels.filter((l) => l.level <= RELIEF_MAX_LEVEL);
+  const NE_W = 21600, NE_H = 10800; // Natural Earth I HR: 60 px per degree (about 1.85 km)
+
+  for (const spec of RELIEF_EXTRA_LEVELS) {
+    const { level, dem: z, region: r } = spec;
+    console.log(`  level ${level} (terrain zoom ${z})`);
+    const fine = await loadDem(z, r);
+    // Natural Earth's own shading is at ~1.85 km; match it with the shrunk DEM (zoom 6 ≈ 2.4 km at the equator, 1.8 km at 40°N).
+    const coarse = shrinkDem(fine, z - 6);
+    const hsF = hillshade(fine, 2.5);
+    const hsC = hillshade(coarse, 2.5);
+    // Natural Earth crop for the region (with a margin).
+    const left = Math.max(0, Math.floor(((r.west - 1 + 180) / 360) * NE_W));
+    const top = Math.max(0, Math.floor(((90 - r.north - 1) / 180) * NE_H));
+    const cw = Math.min(NE_W - left, Math.ceil(((r.east - r.west + 2) / 360) * NE_W));
+    const ch = Math.min(NE_H - top, Math.ceil(((r.north - r.south + 2) / 180) * NE_H));
+    const ne = await sharp(tif, { limitInputPixels: false }).extract({ left, top, width: cw, height: ch }).removeAlpha().raw().toBuffer();
+
+    const { width, height, cols, rows } = reliefLevelSize(level);
+    const unit = WORLD_W / width;
+    const corners: [number, number][] = [];
+    for (let i = 0; i <= 20; i++) {
+      const lon = r.west + ((r.east - r.west) * i) / 20, lat = r.south + ((r.north - r.south) * i) / 20;
+      corners.push([lon, r.south], [lon, r.north], [r.west, lat], [r.east, lat]);
+    }
+    const pts = corners.map((ll) => proj(ll)!);
+    const box = { x0: Math.min(...pts.map((p) => p[0])), x1: Math.max(...pts.map((p) => p[0])), y0: Math.min(...pts.map((p) => p[1])), y1: Math.max(...pts.map((p) => p[1])) };
+    const dir = path.join(GEO, 'relief', String(level));
+    fs.rmSync(dir, { recursive: true, force: true });
+    fs.mkdirSync(dir, { recursive: true });
+    const tiles: string[] = [];
+    const span = RELIEF_TILE * unit;
+    for (let row = Math.floor(box.y0 / span); row <= Math.min(rows - 1, Math.floor(box.y1 / span)); row++) {
+      for (let col = Math.floor(box.x0 / span); col <= Math.min(cols - 1, Math.floor(box.x1 / span)); col++) {
+        const buf = Buffer.alloc(RELIEF_TILE * RELIEF_TILE * 3);
+        for (let y = 0; y < RELIEF_TILE; y++) {
+          for (let x = 0; x < RELIEF_TILE; x++) {
+            const ll = proj.invert!([(col * RELIEF_TILE + x + 0.5) * unit, (row * RELIEF_TILE + y + 0.5) * unit])!;
+            // Natural Earth colour.
+            const sx = ((ll[0] + 180) / 360) * NE_W - left - 0.5, sy = ((90 - ll[1]) / 180) * NE_H - top - 0.5;
+            const ix = Math.max(0, Math.min(cw - 2, Math.floor(sx))), iy = Math.max(0, Math.min(ch - 2, Math.floor(sy)));
+            const fx = Math.min(1, Math.max(0, sx - ix)), fy = Math.min(1, Math.max(0, sy - iy));
+            // Shade ratio on land only (the DEM has sea-floor depths; Natural Earth's water is flat).
+            const mx = lonToX(ll[0], z) * 256 - fine.ox - 0.5, my = latToY(ll[1], z) * 256 - fine.oy - 0.5;
+            const el = sampleGrid(fine.elev, fine.w, fine.h, mx, my);
+            let ratio = 1;
+            if (el > 1) {
+              const f = sampleGrid(hsF, fine.w, fine.h, mx, my);
+              const c = sampleGrid(hsC, coarse.w, coarse.h, (mx + 0.5) / 2 ** (z - 6) - 0.5, (my + 0.5) / 2 ** (z - 6) - 0.5);
+              ratio = Math.min(1.45, Math.max(0.55, (f + 0.3) / (c + 0.3)));
+              ratio = 1 + (ratio - 1) * Math.min(1, el / 40); // fade out at the coast
+            }
+            const o = (y * RELIEF_TILE + x) * 3;
+            for (let k = 0; k < 3; k++) {
+              const v =
+                ne[(iy * cw + ix) * 3 + k]! * (1 - fx) * (1 - fy) + ne[(iy * cw + ix + 1) * 3 + k]! * fx * (1 - fy) +
+                ne[((iy + 1) * cw + ix) * 3 + k]! * (1 - fx) * fy + ne[((iy + 1) * cw + ix + 1) * 3 + k]! * fx * fy;
+              buf[o + k] = Math.max(0, Math.min(255, Math.round(v * ratio)));
+            }
+          }
+        }
+        await sharp(buf, { raw: { width: RELIEF_TILE, height: RELIEF_TILE, channels: 3 } })
+          .webp({ quality: 70, effort: 5 })
+          .toFile(path.join(dir, `${col}_${row}.webp`));
+        tiles.push(`${col}_${row}`);
+      }
+    }
+    index.levels.push({ level, width, height, cols, rows, tiles } as { level: number });
+    console.log(`    ${tiles.length} tiles`);
+  }
+  index.source =
+    'Natural Earth I with Shaded Relief, Land Cover and Water (10m), public domain; levels 5–7 add hill shading from Terrain Tiles (AWS Open Data: SRTM, GMTED2010, ETOPO1, EU-DEM and others; see geo/README.md)';
+  fs.writeFileSync(indexFile, JSON.stringify(index));
+}
+
 const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7);
 if (!only || only === 'vectors') await naturalEarth();
 if (!only || only === 'basemaps') await historicalBasemaps();
 if (!only || only === 'relief') await relief();
+if (!only || only === 'relief' || only === 'relief-detail') await reliefDetail();
 console.log('✓ Geodata prepared.');

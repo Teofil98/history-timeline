@@ -28,8 +28,18 @@ export const WORLD_H = Math.ceil(bounds.bottom);
 export const RELIEF_TILE = 512;
 export const RELIEF_BASE = 1024;
 export const RELIEF_MAX_LEVEL = 4;
-/** Region (lon/lat box) that gets the most detailed relief level. */
+/** Region (lon/lat box) that gets the most detailed Natural Earth relief level. */
 export const RELIEF_DETAIL_REGION = { west: -25, east: 95, south: 0, north: 66 };
+
+/**
+ * Extra-detail relief levels above RELIEF_MAX_LEVEL, each over a smaller region, built from
+ * elevation data (see scripts/prepare-geo.ts). `dem` is the terrain-tile zoom sampled for the level.
+ */
+export const RELIEF_EXTRA_LEVELS = [
+  { level: 5, dem: 7, region: { west: -12, east: 50, south: 22, north: 57 } }, // Rome's world
+  { level: 6, dem: 8, region: { west: -10, east: 42, south: 28, north: 52 } }, // Mediterranean core
+  { level: 7, dem: 9, region: { west: 7, east: 19, south: 36, north: 47 } }, // Italy
+] as const;
 
 export function reliefLevelSize(level: number): { width: number; height: number; cols: number; rows: number } {
   const width = RELIEF_BASE * 2 ** level;
