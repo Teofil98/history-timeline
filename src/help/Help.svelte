@@ -11,6 +11,7 @@
     ['Q W E R T', 'Map modes: Political, Terrain, Story, Markers, People'],
     ['P', 'People browser'],
     ['O', 'Offices view'],
+    ['C', 'Coverage: what is written in full depth'],
     ['L', 'Expand / collapse the lanes drawer'],
     ['Esc', 'Close the topmost window'],
     ['Shift (over a tooltip)', 'Lock the tooltip so you can hover inside it'],

@@ -312,3 +312,149 @@
   term: elogium
   language: latin
   definition: "An honorific inscription summarising a man's offices and deeds, placed on a tomb or under a statue; the elogia of the Scipios and of Appius Claudius Caecus are examples."
+
+# ---------- Prehistory and human evolution (2026-12-13) ----------
+- id: hominin
+  term: hominin
+  language: english
+  definition: "Humans and all extinct species more closely related to us than to chimpanzees and bonobos, such as the australopithecines and Homo erectus. The two lineages split roughly 7 to 6 million years ago."
+- id: bipedalism
+  term: bipedalism
+  language: english
+  definition: "Habitual walking on two legs. It is the earliest distinguishing trait of hominins, visible in the skeleton (the position of the hole for the spinal cord, the shape of the pelvis, knee and foot) long before large brains appear."
+- id: miocene
+  term: Miocene
+  language: english
+  definition: "The geological epoch from about 23 to 5.3 million years ago, when the ape lineages diversified and the first possible hominins appear at its very end."
+- id: pliocene
+  term: Pliocene
+  language: english
+  definition: "The geological epoch from about 5.3 to 2.6 million years ago: the age of the australopithecines and of the first stone tools."
+- id: pleistocene
+  term: Pleistocene
+  language: english
+  definition: "The geological epoch from about 2.58 million years ago to 11,700 years ago (c. 9700 BC), marked by repeated ice ages. Almost all of human evolution in the genus Homo falls within it."
+- id: holocene
+  term: Holocene
+  language: english
+  definition: "The present geological epoch, from 11,700 years ago (c. 9700 BC): the warm, relatively stable climate after the last ice age in which farming, cities and writing appeared."
+- id: ka-ma
+  term: ka, Ma
+  language: english
+  definition: "Scientific shorthand for \"thousand years ago\" (kilo-annum) and \"million years ago\" (mega-annum). This timeline converts them to years BC."
+- id: glacial-interglacial
+  term: glacial and interglacial
+  language: english
+  definition: "The cold phases (glacials, the ice ages proper) and warm phases (interglacials, like today) of the Pleistocene. For the last 800,000 years they have alternated roughly every 100,000 years, driven by changes in the Earth's orbit."
+- id: marine-isotope-stage
+  term: Marine Isotope Stage (MIS)
+  language: english
+  definition: "A numbered warm or cold phase of the Earth's climate, read from oxygen isotopes in deep-sea cores. Odd numbers are warm (MIS 5e, the last interglacial, about 130,000–115,000 years ago), even numbers cold (MIS 2, the Last Glacial Maximum)."
+- id: australopithecine
+  term: australopithecine
+  language: english
+  definition: "A member of the genus Australopithecus (\"southern ape\"), and loosely of related genera such as Paranthropus: bipedal hominins with ape-sized brains who lived in Africa from about 4.2 to 1.2 million years ago."
+- id: archaic-humans
+  term: archaic humans
+  language: english
+  definition: "Members of the genus Homo other than anatomically modern humans that lived in the last few hundred thousand years, such as the Neanderthals, the Denisovans and Homo heidelbergensis."
+- id: anatomically-modern-humans
+  term: anatomically modern humans
+  language: english
+  definition: "Homo sapiens with the skeletal form of people today: a high, rounded braincase, a small face tucked under it and a chin. Early Homo sapiens had modern faces but longer, lower braincases."
+- id: encephalization
+  term: encephalization
+  language: english
+  definition: "Brain size relative to body size. It rose steeply in the genus Homo, from about 500–600 cm³ in early Homo to about 1,300–1,500 cm³ in Neanderthals and modern humans."
+- id: oldowan
+  term: Oldowan
+  language: english
+  definition: "The oldest widespread stone-tool industry, named after Olduvai Gorge (Tanzania): sharp flakes struck from cobbles and the cores they came from, from about 2.6 million years ago."
+- id: acheulean
+  term: Acheulean
+  language: english
+  definition: "The stone-tool industry of large, deliberately shaped bifaces such as hand axes and cleavers, from about 1.76 million to roughly 200,000 years ago; named after Saint-Acheul in France."
+- id: levallois
+  term: Levallois technique
+  language: english
+  definition: "A way of knapping in which a stone core is carefully prepared so that a flake or point of predetermined shape can be struck off. It is typical of the Middle Palaeolithic and the Middle Stone Age."
+- id: mousterian
+  term: Mousterian
+  language: english
+  definition: "The Middle Palaeolithic stone-tool industry of Europe and western Asia (about 160,000–40,000 years ago), made above all by Neanderthals; named after Le Moustier in France."
+- id: biface
+  term: biface (hand axe)
+  language: english
+  definition: "A stone tool shaped on both faces into a symmetrical, pointed or oval form. The hand axe, an all-purpose cutting tool, is the classic Acheulean biface."
+- id: knapping
+  term: knapping
+  language: english
+  definition: "Shaping stone by striking flakes off it with a hammerstone, a bone or antler billet, or by pressure."
+- id: hafting
+  term: hafting
+  language: english
+  definition: "Fixing a stone point or blade to a handle or shaft with binding, resin or other adhesives: the step that made spears and composite tools possible."
+- id: ochre
+  term: ochre
+  language: english
+  definition: "Iron-rich earth pigment, red or yellow. Ground ochre was used for colouring, as part of adhesives and perhaps for hide treatment; its heavy use from about 300,000 years ago is often read as a sign of symbolic behaviour."
+- id: introgression
+  term: introgression
+  language: english
+  definition: "The flow of genes from one population into another through interbreeding, as from Neanderthals and Denisovans into modern humans."
+- id: ancient-dna
+  term: ancient DNA (aDNA)
+  language: english
+  definition: "DNA recovered from old bones, teeth or sediments. Since 2010 it has revealed the Denisovans, interbreeding between human species and the migrations of prehistoric populations."
+- id: mitochondrial-dna
+  term: mitochondrial DNA
+  language: english
+  definition: "The small separate genome of the cell's mitochondria, inherited only through the mother. Its high copy number made it the first ancient DNA to be studied."
+- id: radiocarbon-dating
+  term: radiocarbon dating
+  language: english
+  definition: "Dating organic material by the decay of carbon-14, which works back to about 50,000 years. Raw results must be calibrated against tree rings and other records to give calendar years (\"cal BC\")."
+- id: luminescence-dating
+  term: luminescence dating
+  language: english
+  definition: "Dating the last time sediment grains were exposed to light (optically stimulated luminescence, OSL) or the last time flint or pottery was heated (thermoluminescence, TL), from the radiation dose they have since absorbed."
+- id: uranium-series-dating
+  term: uranium-series dating
+  language: english
+  definition: "Dating calcite crusts, flowstones, corals or teeth by the decay of uranium into thorium. On cave walls it gives minimum ages for paintings beneath a crust."
+- id: argon-argon-dating
+  term: argon–argon dating
+  language: english
+  definition: "Dating volcanic rock and ash by the decay of potassium into argon. The volcanic layers of East Africa's Rift Valley give precise ages to the fossils between them."
+- id: palaeomagnetism
+  term: palaeomagnetism
+  language: english
+  definition: "The record of the Earth's magnetic field preserved in rocks. Because the field has flipped at known times (the last time about 780,000 years ago), sediments can be dated by their magnetic polarity."
+- id: tephra
+  term: tephra
+  language: english
+  definition: "Volcanic ash and fragments thrown out by an eruption. Layers of tephra can be chemically fingerprinted and dated, linking sites far apart."
+- id: stratigraphy
+  term: stratigraphy
+  language: english
+  definition: "The study of layers (strata) of sediment and their order. Lower layers are normally older, which is the basis of relative dating on every excavation."
+- id: taphonomy
+  term: taphonomy
+  language: english
+  definition: "The study of what happens to remains between death and discovery: scavenging, burial, decay, water transport. It tells, for example, whether bones were collected by humans, carnivores or floods."
+- id: palaeolithic
+  term: Palaeolithic
+  language: english
+  definition: "The Old Stone Age, from the first stone tools (about 3.3 million years ago) to the end of the last ice age (c. 9700 BC). It is divided into Lower, Middle and Upper Palaeolithic; in sub-Saharan Africa the terms Early, Middle and Later Stone Age are used."
+- id: middle-stone-age
+  term: Middle Stone Age
+  language: english
+  definition: "The African equivalent of the Middle Palaeolithic, from about 300,000 to roughly 40,000 years ago: prepared-core flakes and points, hafted tools, ochre use and the first beads and engravings."
+- id: hunter-gatherers
+  term: hunter-gatherers (foragers)
+  language: english
+  definition: "People who live by hunting, fishing and gathering wild foods rather than farming or herding. All humans lived this way until about 12,000 years ago."
+- id: savanna
+  term: savanna
+  language: english
+  definition: "Tropical grassland with scattered trees. Its spread in eastern and southern Africa during the Pliocene and Pleistocene is often linked to the evolution of walking and running hominins, though the early hominins lived in more wooded settings."

@@ -28,3 +28,5 @@
 - { id: exploration, label: Exploration, description: "Voyages and expeditions of discovery." }
 - { id: colonialism, label: Colonialism, description: "Colonies, colonial empires and their consequences." }
 - { id: revolution, label: Revolution, description: "Revolutions and the overthrow of regimes." }
+- { id: human-evolution, label: Human evolution, description: "Hominin species, their anatomy, genetics, interbreeding and dispersals." }
+- { id: archaeology, label: Archaeology, description: "Excavations, sites, finds and the methods (dating, genetics) used to read them." }

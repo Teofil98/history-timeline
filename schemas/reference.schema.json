@@ -1,12 +1,12 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://history-timeline.local/schemas/reference.schema.json",
-  "title": "Non-fiction catalog item (content/references/{books,documentaries,videos}/*.yaml)",
+  "title": "Non-fiction catalog item (content/references/{books,articles,documentaries,videos}/*.yaml)",
   "type": "object",
   "required": ["id", "kind", "title", "year", "note", "verified", "language"],
   "properties": {
     "id": { "$ref": "common.schema.json#/$defs/id" },
-    "kind": { "enum": ["book", "documentary", "video"] },
+    "kind": { "enum": ["book", "article", "documentary", "video"] },
     "title": { "type": "string" },
     "year": { "$ref": "common.schema.json#/$defs/histYear" },
     "link": { "type": "string", "format": "uri" },
@@ -29,6 +29,19 @@
         "id": true, "title": true, "year": true, "link": true, "note": true, "verified": true, "language": true, "tags": true, "periodCovered": true
       },
       "required": ["category", "authors"],
+      "additionalProperties": false
+    },
+    {
+      "properties": {
+        "kind": { "const": "article" },
+        "category": { "enum": ["research", "review"], "description": "research: a primary publication of finds or data (excavation report, dating study, genome paper); review: a synthesis article." },
+        "authors": { "type": "array", "items": { "type": "string" }, "minItems": 1, "description": "Lead authors; end with \"et al.\" for long author lists." },
+        "journal": { "type": "string" },
+        "doi": { "type": "string", "pattern": "^10\\.\\S+/\\S+$" },
+        "openAccess": { "type": "boolean" },
+        "id": true, "title": true, "year": true, "link": true, "note": true, "verified": true, "language": true, "tags": true, "periodCovered": true
+      },
+      "required": ["category", "authors", "journal"],
       "additionalProperties": false
     },
     {

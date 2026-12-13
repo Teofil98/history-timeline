@@ -4,7 +4,7 @@
   import { tip } from '../ui/tooltip.svelte';
   import Window from '../ui/Window.svelte';
 
-  const TYPES = ['ruler', 'period', 'dynasty', 'war', 'battle', 'siege', 'event', 'person', 'city', 'work', 'concept', 'economy', 'institution'];
+  const TYPES = ['ruler', 'period', 'dynasty', 'war', 'battle', 'siege', 'event', 'person', 'city', 'work', 'concept', 'economy', 'institution', 'species', 'culture', 'site'];
   const counts = $derived.by(() => {
     const c = new Map<string, number>();
     for (const e of data.entries) for (const t of e.tags) c.set(t, (c.get(t) ?? 0) + 1);

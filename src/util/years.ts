@@ -92,7 +92,9 @@ export function isWithin(y: HistYear, start: HistYear, end: HistYear): boolean {
 }
 
 function groupDigits(n: number): string {
-  // "3000" stays compact; from 10,000 upwards use a thousands separator.
+  // "3000" stays compact; from 10,000 upwards use a thousands separator; round millions
+  // (multiples of 100,000 from 1 million) read as "3.3 million".
+  if (n >= 1_000_000 && n % 100_000 === 0) return `${n / 1_000_000} million`;
   if (n < 10_000) return String(n);
   return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
 }

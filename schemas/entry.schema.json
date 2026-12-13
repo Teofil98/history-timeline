@@ -9,7 +9,7 @@
     "id": { "$ref": "common.schema.json#/$defs/id" },
     "lane": { "$ref": "common.schema.json#/$defs/id" },
     "type": {
-      "enum": ["overview", "ruler", "period", "dynasty", "war", "battle", "siege", "event", "person", "city", "work", "concept", "economy", "institution"]
+      "enum": ["overview", "ruler", "period", "dynasty", "war", "battle", "siege", "event", "person", "city", "work", "concept", "economy", "institution", "species", "culture", "site"]
     },
     "subtype": { "type": "string" },
     "title": { "type": "string", "minLength": 1 },

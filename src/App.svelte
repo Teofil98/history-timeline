@@ -17,6 +17,7 @@
   import CharacterWindow from './people/CharacterWindow.svelte';
   import PeopleBrowser from './people/PeopleBrowser.svelte';
   import OfficesView from './people/OfficesView.svelte';
+  import CoverageView from './progress/CoverageView.svelte';
   import StoryEvent from './story/StoryEvent.svelte';
   import Search from './search/Search.svelte';
   import Filters from './filters/Filters.svelte';
@@ -124,6 +125,10 @@
       case 'O':
         app.officesOpen = !app.officesOpen;
         break;
+      case 'c':
+      case 'C':
+        app.coverageOpen = !app.coverageOpen;
+        break;
       case 'l':
       case 'L':
         app.drawerOpen = !app.drawerOpen;
@@ -161,6 +166,7 @@
     {/each}
     <PeopleBrowser />
     <OfficesView />
+    <CoverageView />
     <Filters />
     <MarkerCard />
     <StoryEvent />

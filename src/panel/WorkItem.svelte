@@ -23,7 +23,7 @@
   });
 
   const icon = $derived(
-    item.kind === 'book' || item.kind === 'novel'
+    item.kind === 'book' || item.kind === 'novel' || item.kind === 'article'
       ? 'book'
       : item.kind === 'documentary'
         ? 'documentary'
@@ -38,6 +38,8 @@
 
   const byline = $derived.by(() => {
     switch (item.kind) {
+      case 'article':
+        return [(item.authors ?? []).join(', '), item.journal].filter(Boolean).join(' · ');
       case 'book':
       case 'novel':
         return (item.authors ?? []).join(', ') + (item.translator && item.kind === 'novel' ? `, trans. ${item.translator}` : '');
@@ -57,7 +59,7 @@
   });
 
   const years = $derived(item.endYear && item.endYear !== item.year ? `${item.year}–${item.endYear}` : String(item.year < 0 ? `c. ${-item.year} BC` : item.year));
-  const link = $derived(item.url ?? item.link);
+  const link = $derived(item.url ?? item.link ?? (item.doi ? `https://doi.org/${item.doi}` : undefined));
 </script>
 
 <li class="item" class:compact>
@@ -68,6 +70,8 @@
     {#if item.docudrama}<span class="badge docudrama">Docudrama</span>{/if}
     {#if item.kind === 'game'}<span class="badge trivia">Trivia</span>{/if}
     {#if item.academic}<span class="badge academic">University lecture</span>{/if}
+    {#if item.kind === 'article' && item.category === 'review'}<span class="badge academic">Review article</span>{/if}
+    {#if item.openAccess}<span class="badge academic">Open access</span>{/if}
     {#if item.accuracy}<span class="badge acc-{item.accuracy}" title={item.accuracyNote}>Accuracy: {item.accuracy}</span>{/if}
     {#if item.content?.rating}<span class="badge rating">{item.content.rating}</span>{/if}
   </div>
@@ -83,7 +87,8 @@
     {#if item.whereToWatch}<div class="meta">Where to watch: {item.whereToWatch}</div>{/if}
   {/if}
   <div class="links">
-    {#if link}<a href={link} target="_blank" rel="noopener noreferrer">Official page <Icon name="external" size={11} /></a>{/if}
+    {#if link}<a href={link} target="_blank" rel="noopener noreferrer">{item.kind === 'article' ? (item.openAccess ? 'Read the article' : 'Article page') : 'Official page'} <Icon name="external" size={11} /></a>{/if}
+    {#if item.doi && link !== `https://doi.org/${item.doi}`}<a href={`https://doi.org/${item.doi}`} target="_blank" rel="noopener noreferrer">DOI {item.doi} <Icon name="external" size={11} /></a>{/if}
     {#if item.freeOnline}<a href={item.freeOnline} target="_blank" rel="noopener noreferrer">Free legal text <Icon name="external" size={11} /></a>{/if}
     {#if youtube && !compact}
       <button class="embedbtn" onclick={() => (embedOpen = !embedOpen)}>{embedOpen ? 'Hide video' : 'Play here'}</button>

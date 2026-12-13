@@ -164,8 +164,11 @@ export interface CatalogItem {
   endYear?: number;
   link?: string;
   note: string;
-  category?: 'ancient' | 'scholarly' | 'popular';
+  category?: 'ancient' | 'scholarly' | 'popular' | 'research' | 'review';
   authors?: string[];
+  journal?: string;
+  doi?: string;
+  openAccess?: boolean;
   edition?: string;
   translator?: string | null;
   freeOnline?: string | null;
@@ -195,7 +198,7 @@ export interface CatalogItem {
 
 export interface Marker {
   id: string;
-  type: 'battle' | 'siege' | 'city' | 'route' | 'monument';
+  type: 'battle' | 'siege' | 'city' | 'route' | 'monument' | 'site';
   title: string;
   lane?: string;
   date?: HistDate;

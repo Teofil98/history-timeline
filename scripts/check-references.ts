@@ -22,9 +22,13 @@ const ROME_DEEP = new Set([
   'concept',
 ]);
 const BATTLE = new Set(['battle', 'siege']);
+// Prehistory: excavation reports and scientific papers take the place of ancient texts.
+const PREHISTORY_DEEP = new Set(['overview', 'period', 'species', 'culture', 'event', 'concept']);
+const PREHISTORY_SITE = new Set(['site']);
 
 interface Counts {
   ancient: number;
+  research: number;
   scholarly: number;
   popular: number;
   documentary: number;
@@ -36,6 +40,7 @@ interface Counts {
 function count(d: EntryFM): Counts {
   const c: Counts = {
     ancient: 0,
+    research: 0,
     scholarly: 0,
     popular: 0,
     documentary: 0,
@@ -48,6 +53,7 @@ function count(d: EntryFM): Counts {
     if (!r) continue;
     c.any++;
     if (r.kind === 'book') c[(r.category as 'ancient' | 'scholarly' | 'popular') ?? 'scholarly']++;
+    else if (r.kind === 'article') c[r.category === 'research' ? 'research' : 'scholarly']++;
     else if (r.kind === 'documentary') c.documentary++;
     else if (r.kind === 'video') c.video++;
   }
@@ -82,6 +88,16 @@ for (const e of corpus.entries) {
     if (!c.documentary) optional.push('documentary');
     if (!c.video) optional.push('video/lecture/podcast');
     if (!c.fiction) optional.push('fiction');
+  } else if (d.lane === 'prehistory' && PREHISTORY_DEEP.has(d.type)) {
+    if (!c.research) missing.push('research article (primary evidence)');
+    if (!c.scholarly) missing.push('scholarly book or review article');
+    if (!c.popular) missing.push('popular');
+    if (!c.documentary) optional.push('documentary');
+    if (!c.video) optional.push('video/lecture/podcast');
+    if (!c.fiction) optional.push('fiction');
+  } else if (d.lane === 'prehistory' && PREHISTORY_SITE.has(d.type)) {
+    if (!c.research) missing.push('research article (excavation or dating report)');
+    if (!c.scholarly) missing.push('scholarly book or review article');
   } else if (d.lane === 'rome' && BATTLE.has(d.type)) {
     if (!c.ancient) missing.push('ancient source');
     if (!c.scholarly) missing.push('scholarly');

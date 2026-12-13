@@ -185,7 +185,7 @@
         role="slider"
         tabindex="0"
         aria-label="Current year"
-        aria-valuemin={-300000}
+        aria-valuemin={-7000000}
         aria-valuemax={2030}
         aria-valuenow={app.year}
         aria-valuetext={formatYear(app.year)}

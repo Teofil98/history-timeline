@@ -10,7 +10,7 @@
  */
 import { fromAstro, toAstro, formatYear, monthShort, yearFraction } from '../util/years';
 
-export const T_MIN = toAstro(-300000); // c. 300,000 BC
+export const T_MIN = toAstro(-7000000); // c. 7 million BC: the earliest hominins (owner, 2026-12-13)
 export const T_MAX = 2031; // end of AD 2030
 export const B_LINEAR = toAstro(-3500); // start of the linear segment
 export const B_LOG = toAstro(-10000); // start of the ×10 segment
@@ -80,7 +80,7 @@ export function ticks(u0: number, u1: number, width: number, minSpacing = 80): T
 
   // Logarithmic segment: fixed round values.
   if (u0 < U_AT_B_LOG) {
-    for (const y of [300000, 200000, 100000, 50000, 30000, 20000]) push(-y, true);
+    for (const y of [7000000, 5000000, 3000000, 2000000, 1000000, 500000, 300000, 200000, 100000, 50000, 30000, 20000]) push(-y, true);
   }
   // Linear-ish segments: choose a step per segment from its pixels-per-year.
   const segments: [number, number, number][] = [

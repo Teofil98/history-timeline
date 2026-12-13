@@ -119,6 +119,7 @@ class AppState {
   /** Lane preselected in the Offices view. */
   officesLane = $state<string | null>(null);
   officesOpen = $state(false);
+  coverageOpen = $state(false);
   filtersOpen = $state(false);
   markerCard = $state<string | null>(null);
 
@@ -237,6 +238,7 @@ class AppState {
     }
     if (this.filtersOpen) return !(this.filtersOpen = false);
     if (this.officesOpen) return !(this.officesOpen = false);
+    if (this.coverageOpen) return !(this.coverageOpen = false);
     if (this.peopleOpen) return !(this.peopleOpen = false);
     if (this.readingMode) return !(this.readingMode = false);
     return false;

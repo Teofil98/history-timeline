@@ -17,7 +17,7 @@
 {#if m}
   <Window title={m.title} icon="marker" bind:x bind:y width={380} z={56} onclose={() => (app.markerCard = null)}>
     <div class="mc">
-      <div class="kicker">{m.type}{m.date ? ` · ${formatDate(m.date)}` : m.start ? ` · ${formatRange(m.start, m.end)}` : ''}</div>
+      <div class="kicker">{m.type === 'site' ? 'archaeological site' : m.type}{m.date ? ` · ${formatDate(m.date)}` : m.start ? ` · ${formatRange(m.start, m.end)}` : ''}</div>
       {#if m.sides}<p><b>Sides:</b> {m.sides.join(' vs. ')}</p>{/if}
       {#if m.commanders}
         {#each Object.entries(m.commanders) as [side, ids] (side)}

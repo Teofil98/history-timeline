@@ -45,6 +45,9 @@
   <button class="tb" class:on={app.officesOpen} onclick={() => (app.officesOpen = !app.officesOpen)} title="Offices (O)">
     <Icon name="offices" size={16} /> Offices
   </button>
+  <button class="tb" class:on={app.coverageOpen} onclick={() => (app.coverageOpen = !app.coverageOpen)} title="Coverage: what is written in full depth (C)">
+    <Icon name="coverage" size={16} /> Coverage
+  </button>
   <button class="tb" class:on={app.filtersOpen} onclick={() => (app.filtersOpen = !app.filtersOpen)} title="Filters">
     <Icon name="filter" size={16} /> Filters{#if activeFilters}<span class="badge">{activeFilters}</span>{/if}
   </button>

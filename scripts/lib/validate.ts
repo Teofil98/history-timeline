@@ -52,6 +52,50 @@ REQUIRED_SECTIONS.dynasty = REQUIRED_SECTIONS.period!;
 REQUIRED_SECTIONS.person = REQUIRED_SECTIONS.ruler!;
 REQUIRED_SECTIONS.overview = REQUIRED_SECTIONS.period!;
 
+// Prehistory (owner, 2026-12-13): no rulers or written sources, so its own section lists.
+REQUIRED_SECTIONS.species = [
+  'Overview',
+  'Discovery',
+  'Anatomy',
+  'Time and range',
+  'Way of life',
+  'Relations to other humans',
+  'Sources and reliability',
+];
+REQUIRED_SECTIONS.culture = [
+  'Overview',
+  'Time and place',
+  'The evidence',
+  'Way of life and economy',
+  'Technology',
+  'Art and belief',
+  'End and legacy',
+  'Sources and reliability',
+];
+REQUIRED_SECTIONS.site = ['Overview', 'Discovery and excavation', 'The finds', 'Dating', 'Interpretation', 'Sources and reliability'];
+
+/** Per-lane overrides of REQUIRED_SECTIONS (lane → type → headings). */
+export const LANE_SECTIONS: Record<string, Record<string, string[]>> = {
+  prehistory: {
+    period: [
+      'Overview',
+      'Climate and environment',
+      'Humans and their world',
+      'Way of life and economy',
+      'Technology',
+      'Art and belief',
+      'Key sites',
+      'End of the period',
+      'Sources and reliability',
+    ],
+  },
+};
+LANE_SECTIONS.prehistory!.overview = LANE_SECTIONS.prehistory!.period!;
+
+export function requiredSections(lane: string, type: string): string[] | undefined {
+  return LANE_SECTIONS[lane]?.[type] ?? REQUIRED_SECTIONS[type];
+}
+
 /** Tier B person entries (PLAN.md 20.2). */
 export const PERSON_B_SECTIONS = [
   'Overview',
@@ -360,7 +404,7 @@ export function validateCorpus(
     checkBodyText(f, e.body, d.completeness);
     if (d.summary && PLACEHOLDER_RE.test(d.summary)) err(f, 'Placeholder text in summary');
 
-    const required = REQUIRED_SECTIONS[d.type];
+    const required = requiredSections(d.lane, d.type);
     if (d.completeness === 'full' || d.completeness === 'partial') {
       if (required) checkSections(f, e.body, required);
       else checkSections(f, e.body, ['Overview', 'Sources and reliability']);

@@ -1,0 +1,47 @@
+id: prehistory
+title: "Human origins, from the first hominins to writing"
+lane: prehistory
+chapters:
+  - entry: prehistory-overview
+  - entry: prehistory-earliest-hominins
+  - entry: prehistory-australopithecines
+  - entry: prehistory-lower-palaeolithic
+  - entry: prehistory-first-stone-tools
+  - entry: prehistory-early-homo
+  - entry: prehistory-homo-erectus
+  - entry: prehistory-acheulean
+  - entry: prehistory-control-of-fire
+  - entry: prehistory-middle-pleistocene-humans
+  - entry: prehistory-homo-floresiensis
+  - entry: prehistory-homo-naledi
+  - entry: prehistory-neanderthals
+  - entry: prehistory-denisovans
+  - entry: prehistory-middle-palaeolithic
+  - entry: prehistory-homo-sapiens-origins
+  - entry: prehistory-jebel-irhoud
+  - entry: prehistory-middle-stone-age
+  - entry: prehistory-blombos-cave
+  - entry: prehistory-out-of-africa
+  - entry: prehistory-peopling-of-sahul
+  - entry: prehistory-upper-palaeolithic
+  - entry: prehistory-ice-age-art
+  - entry: prehistory-chauvet-cave
+  - entry: prehistory-lascaux
+  - entry: prehistory-last-glacial-maximum
+  - entry: prehistory-peopling-of-the-americas
+  - entry: prehistory-megafaunal-extinctions
+  - entry: prehistory-end-of-the-ice-age
+  - entry: prehistory-natufian-culture
+  - entry: prehistory-mesolithic
+  - entry: prehistory-doggerland
+  - entry: prehistory-neolithic
+  - entry: prehistory-gobekli-tepe
+  - entry: prehistory-neolithic-revolution
+  - entry: prehistory-other-centres-of-farming
+  - entry: prehistory-catalhoyuk
+  - entry: prehistory-spread-of-farming-into-europe
+  - entry: prehistory-megaliths
+  - entry: prehistory-copper-age
+  - entry: prehistory-otzi
+  - entry: prehistory-horse-and-wheel
+  - entry: prehistory-invention-of-writing

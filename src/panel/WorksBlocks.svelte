@@ -25,7 +25,8 @@
 
   const refGroups = $derived([
     { title: 'Ancient sources', items: refs.filter((p) => p.item.kind === 'book' && p.item.category === 'ancient') },
-    { title: 'Scholarly', items: refs.filter((p) => p.item.kind === 'book' && p.item.category === 'scholarly') },
+    { title: 'Research articles', items: refs.filter((p) => p.item.kind === 'article' && p.item.category === 'research') },
+    { title: 'Scholarly', items: refs.filter((p) => (p.item.kind === 'book' && p.item.category === 'scholarly') || (p.item.kind === 'article' && p.item.category === 'review')) },
     { title: 'Popular history', items: refs.filter((p) => p.item.kind === 'book' && p.item.category === 'popular') },
     { title: 'Documentaries', items: refs.filter((p) => p.item.kind === 'documentary') },
     { title: 'Videos, lectures and podcasts', items: refs.filter((p) => p.item.kind === 'video') },

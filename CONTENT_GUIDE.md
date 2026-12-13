@@ -69,6 +69,18 @@ Headings are `## ` level, spelled exactly as below. They are enforced for `parti
 - **Period / dynasty / lane overview:** Overview · Political developments · Society and economy · Culture and religion · Key figures · End of the period · Sources and reliability
 - **Tier B person:** Overview · Life and career · Role in events · Offices held · Death · Legacy · Sources and reliability
 
+Prehistory (lane `prehistory`; no rulers or written sources):
+
+- **Human species** (`species`): Overview · Discovery · Anatomy · Time and range · Way of life · Relations to other humans · Sources and reliability
+- **Archaeological culture** (`culture`): Overview · Time and place · The evidence · Way of life and economy · Technology · Art and belief · End and legacy · Sources and reliability
+- **Archaeological site** (`site`): Overview · Discovery and excavation · The finds · Dating · Interpretation · Sources and reliability
+- **Prehistoric period / lane overview** (`period`, `overview` in the prehistory lane): Overview · Climate and environment · Humans and their world · Way of life and economy · Technology · Art and belief · Key sites · End of the period · Sources and reliability
+- Events and concepts (`event`, `concept`: a migration, a technology, domestication) start with Overview, use headings that suit the subject and end with Sources and reliability.
+
+Prehistoric dates: BC throughout ("c. 45,000 BC", "c. 3.3 million BC"). Convert "years ago"/"ka" from the literature to BC (subtract about 2,000 years only where it matters: 12,000 years ago ≈ 10,000 BC; at 300,000 years the difference is lost in the error). Radiocarbon dates are always calibrated ("cal BC"); say so once in Sources and reliability. Give the dating method and error where it matters ("315,000 ± 34,000 years ago by thermoluminescence").
+
+References for prehistory: research articles (excavation reports, dating studies, genome papers; kind `article`) take the place of ancient sources. Coverage: at least one research article, one scholarly book or review article and one popular book; sites need a research article and a scholarly work.
+
 Length targets are in `PLAN.md` §11.3.
 
 ## Writing

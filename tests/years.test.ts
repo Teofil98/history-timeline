@@ -106,6 +106,11 @@ describe('formatYear', () => {
     expect(formatYear(-10000)).toBe('10,000 BC');
     expect(formatYear(-300000, { approx: true })).toBe('c. 300,000 BC');
   });
+  it('writes round millions in words', () => {
+    expect(formatYear(-7000000, { approx: true })).toBe('c. 7 million BC');
+    expect(formatYear(-3300000)).toBe('3.3 million BC');
+    expect(formatYear(-1760000)).toBe('1,760,000 BC');
+  });
 });
 
 describe('formatDate', () => {

@@ -65,6 +65,9 @@ const TYPE_LABELS: Record<string, string> = {
   concept: 'Concept',
   economy: 'Economy',
   institution: 'Institution',
+  species: 'Human species',
+  culture: 'Culture',
+  site: 'Site',
 };
 
 export function typeLabel(type: string, subtype?: string): string {

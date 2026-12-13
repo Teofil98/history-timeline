@@ -26,6 +26,7 @@
   import { formatRange } from '../util/format';
   import type { Marker } from '../data/types';
   import Icon from '../ui/Icon.svelte';
+  import { yearsPerUnit } from '../timeline/scale';
 
   let container: HTMLDivElement;
   let baseCanvas: HTMLCanvasElement;
@@ -521,13 +522,21 @@
   function markerVisible(m: Marker): boolean {
     if (emphasized.has(m.id)) return true;
     const t = app.t;
-    const w = app.filters.markerWindow;
+    // The window is in years on the linear part of the scale and widens with it in deep time.
+    const w = app.filters.markerWindow * yearsPerUnit(t);
     if (app.filters.tags.length && !m.tags.some((x) => app.filters.tags.includes(x))) return false;
     if (m.type === 'city' || m.type === 'monument') {
       const s = m.start ?? m.date;
       if (s && t < toAstro(s.year)) return false;
       if (m.end && t >= toAstro(m.end.year) + 1) return false;
       return true;
+    }
+    if (m.type === 'site') {
+      // Archaeological sites show while they were in use (start–end), or around their date.
+      const s = m.start ?? m.date;
+      const e = m.end ?? m.date ?? m.start;
+      if (!s || !e) return false;
+      return t >= toAstro(s.year) - w && t < toAstro(e.year) + 1 + w;
     }
     let a: number, b: number;
     if (m.type === 'route' && m.waypoints) {
@@ -713,7 +722,7 @@
         ctx.translate(s[0], s[1]);
         ctx.beginPath();
         ctx.arc(0, 0, 12 * scale, 0, Math.PI * 2);
-        ctx.fillStyle = m.type === 'battle' ? 'rgba(120, 28, 20, 0.88)' : m.type === 'siege' ? 'rgba(90, 60, 25, 0.9)' : 'rgba(40, 60, 80, 0.88)';
+        ctx.fillStyle = m.type === 'battle' ? 'rgba(120, 28, 20, 0.88)' : m.type === 'siege' ? 'rgba(90, 60, 25, 0.9)' : m.type === 'site' ? 'rgba(78, 84, 46, 0.9)' : 'rgba(40, 60, 80, 0.88)';
         ctx.fill();
         ctx.lineWidth = emph ? 2.5 : 1.5;
         ctx.strokeStyle = emph ? '#ffd877' : '#e9d6a6';

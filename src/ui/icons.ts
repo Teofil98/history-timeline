@@ -67,6 +67,7 @@ export const UI_ICONS: Record<string, IconDef> = {
   filter: { d: 'M3 4h18l-7 8v7l-4 2v-9z' },
   people: { d: 'M9 4a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM3 20c0-5 2.5-8 6-8s6 3 6 8M16 4.5a3 3 0 0 1 0 5.5M18 12.5c2 1 3 3.5 3 7.5' },
   offices: { d: 'M4 21h16M6 21V9M10 21V9M14 21V9M18 21V9M3 9h18L12 3z' },
+  coverage: { d: 'M4 20h16M6 20v-6M10 20V8M14 20v-9M18 20V4' },
   pin: { d: 'M9 3h6l-1 6 4 4H6l4-4zM12 13v8' },
   map: { d: 'M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14' },
   timeline: { d: 'M3 12h18M6 8v8M12 6v12M18 9v6' },
@@ -92,6 +93,7 @@ export const MARKER_ICONS: Record<string, string> = {
   battle: 'M-7-7 7 7M7-7-7 7M-7-7h3M-7-7v3M7-7H4M7-7v3M3 5l2 2M-3 5l-2 2',
   siege: 'M-6 8V-4h12V8M-6-4v-4h3v2h2v-2h2v2h2v-2h3v4M-2 8V3h4v5',
   monument: 'M-6 8h12M-4 8V-3M0 8V-3M4 8V-3M-7-3h14L0-8z',
+  site: 'M0-8C4-4 6 1 5 5 4 8 2 8 0 8S-4 8-5 5C-6 1-4-4 0-8zM-2-2 1 1M-3 3 0 5',
 };
 
 export function iconFor(role: string): IconDef {
