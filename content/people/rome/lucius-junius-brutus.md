@@ -55,6 +55,16 @@ tags:
 - politics
 completeness: full
 confidence: legendary
+image:
+  file: assets/portraits/rome-p-lucius-junius-brutus.webp
+  kind: bust
+  caption: "Bronze head (the “Capitoline Brutus”), 4th–3rd century BC, Capitoline Museums, Rome; traditionally identified as Brutus"
+  source: https://commons.wikimedia.org/wiki/File:Capitoline_Brutus_Musei_Capitolini_MC1183.jpg
+  author: "Photograph by Jastrow (Marie-Lan Nguyen)"
+  license: Public domain
+  verified:
+    date: '2026-12-13'
+    method: "Wikimedia Commons file page (license, author and description checked)"
 ---
 
 ## Overview

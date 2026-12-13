@@ -1,6 +1,16 @@
 description: Tier D records for the regal period (753–509 BC) and the first year of the Republic.
 records:
 - id: rome-p-latinus
+  image:
+    file: assets/portraits/rome-p-latinus.webp
+    kind: later-imaginary
+    caption: "Imaginary medallion portrait of Latinus and his wife Amata, woodcut, Promptuarii Iconum Insigniorum (Lyon, 1553)"
+    source: https://commons.wikimedia.org/wiki/File:Latinus.jpg
+    author: "Published by Guillaume Rouillé"
+    license: Public domain
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page (license, author and description checked)"
   lane: rome
   tier: D
   importance: 1
@@ -15,6 +25,16 @@ records:
   summary: Legendary king of the Latins (Laurentum) who received Aeneas and gave him his daughter Lavinia in marriage.
   confidence: legendary
 - id: rome-p-lavinia
+  image:
+    file: assets/portraits/rome-p-lavinia.webp
+    kind: later-imaginary
+    caption: "Imaginary medallion portrait, woodcut, Promptuarii Iconum Insigniorum (Lyon, 1553)"
+    source: https://commons.wikimedia.org/wiki/File:Lavinia.jpg
+    author: "Published by Guillaume Rouillé"
+    license: Public domain
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page (license, author and description checked)"
   lane: rome
   tier: D
   importance: 1
@@ -230,6 +250,16 @@ records:
   summary: Son of Lars Porsenna; killed when the Latins and Aristodemus of Cumae defeated his Etruscan army at Aricia, c. 504 BC.
   confidence: medium
 - id: rome-p-cloelia
+  image:
+    file: assets/portraits/rome-p-cloelia.webp
+    kind: later-imaginary
+    caption: "Imaginary medallion portrait, woodcut, Promptuarii Iconum Insigniorum (Lyon, 1553)"
+    source: https://commons.wikimedia.org/wiki/File:Cloelia.jpg
+    author: "Published by Guillaume Rouillé"
+    license: Public domain
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page (license, author and description checked)"
   lane: rome
   tier: D
   importance: 1

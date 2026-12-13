@@ -56,4 +56,14 @@ tags:
 - religion
 completeness: full
 confidence: legendary
+image:
+  file: assets/portraits/rome-p-romulus.webp
+  kind: later-imaginary
+  caption: "Marble medallion of Romulus and Remus on the façade of the Certosa di Pavia (late 15th century); photograph by Carlo Brogi"
+  source: https://commons.wikimedia.org/wiki/File:Brogi,_Carlo_(1850-1925)_-_n._8226_-_Certosa_di_Pavia_-_Medaglione_sullo_zoccolo_della_facciata.jpg
+  author: "Carlo Brogi (photograph)"
+  license: Public domain
+  verified:
+    date: '2026-12-13'
+    method: "Wikimedia Commons file page (license, author and description checked)"
 ---

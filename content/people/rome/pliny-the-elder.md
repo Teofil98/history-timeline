@@ -18,4 +18,14 @@ born:
 died:
   year: 79
   month: 8
+image:
+  file: assets/portraits/rome-p-pliny-the-elder.webp
+  kind: later-imaginary
+  caption: "Illustration from the Grande Illustrazione del Lombardo-Veneto (1859)"
+  source: https://commons.wikimedia.org/wiki/File:Grande_Illustrazione_del_Lombardo_Veneto_Vol_3_Plinio_Secondo_300dpi.jpg
+  author: "Grande Illustrazione del Lombardo-Veneto (1859)"
+  license: Public domain
+  verified:
+    date: '2026-12-13'
+    method: "Wikimedia Commons file page (license, author and description checked)"
 ---

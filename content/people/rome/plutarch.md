@@ -19,4 +19,14 @@ born:
 died:
   year: 120
   approx: true
+image:
+  file: assets/portraits/rome-p-plutarch.webp
+  kind: later-imaginary
+  caption: "17th-century engraving"
+  source: https://commons.wikimedia.org/wiki/File:Plutarchus.jpg
+  author: "Unknown engraver (17th century)"
+  license: Public domain
+  verified:
+    date: '2026-12-13'
+    method: "Wikimedia Commons file page (license, author and description checked)"
 ---

@@ -19,4 +19,14 @@ born:
   approx: true
 died:
   year: -133
+image:
+  file: assets/portraits/rome-p-tiberius-gracchus.webp
+  kind: later-imaginary
+  caption: "Imaginary medallion portrait, woodcut, Promptuarii Iconum Insigniorum (Lyon, 1553)"
+  source: https://commons.wikimedia.org/wiki/File:Tiberius_Gracchus.jpg
+  author: "Published by Guillaume Rouillé"
+  license: Public domain
+  verified:
+    date: '2026-12-13'
+    method: "Wikimedia Commons file page (license, author and description checked)"
 ---

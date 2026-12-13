@@ -21,4 +21,14 @@ died:
   year: -30
   month: 8
   day: 1
+image:
+  file: assets/portraits/rome-p-mark-antony.webp
+  kind: coin
+  caption: "Silver denarius, 42 BC (moneyer C. Vibius Varus)"
+  source: https://commons.wikimedia.org/wiki/File:MarcusAntoniusCVibiusVarus.jpg
+  author: "Tripp (Wikimedia Commons user)"
+  license: Public domain
+  verified:
+    date: '2026-12-13'
+    method: "Wikimedia Commons file page (license, author and description checked)"
 ---

@@ -20,4 +20,14 @@ died:
   year: -86
   month: 1
   day: 13
+image:
+  file: assets/portraits/rome-p-gaius-marius.webp
+  kind: bust
+  caption: "So-called “Marius”, marble bust, Glyptothek, Munich (identification uncertain)"
+  source: https://commons.wikimedia.org/wiki/File:Bust_of_Marius_(GL_319)_-_Glyptothek_-_Munich_-_Germany_2017.jpg
+  author: "Photograph by José Luiz"
+  license: CC BY-SA 4.0
+  verified:
+    date: '2026-12-13'
+    method: "Wikimedia Commons file page (license, author and description checked)"
 ---

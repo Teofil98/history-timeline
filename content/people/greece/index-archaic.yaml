@@ -14,6 +14,16 @@ records:
   summary: Athenian statesman whose reforms of 508/507 BC reorganized the citizens into ten territorial tribes and laid the foundations of Athenian democracy.
   confidence: medium
 - id: greece-p-herodotus
+  image:
+    file: assets/portraits/greece-p-herodotus.webp
+    kind: bust
+    caption: "Marble bust, Roman, 2nd century AD, Metropolitan Museum of Art, New York"
+    source: https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742_(cropped).jpg
+    author: "Metropolitan Museum of Art (Open Access)"
+    license: CC0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page (license, author and description checked)"
   lane: greece
   tier: D
   importance: 3

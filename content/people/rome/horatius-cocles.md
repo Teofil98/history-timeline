@@ -15,4 +15,14 @@ confidence: legendary
 floruit:
   start: -509
   end: -508
+image:
+  file: assets/portraits/rome-p-horatius-cocles.webp
+  kind: later-imaginary
+  caption: "Engraving by Hendrick Goltzius, from the series The Roman Heroes (1586)"
+  source: https://commons.wikimedia.org/wiki/File:Horatius_Cocles.jpg
+  author: "Hendrick Goltzius"
+  license: Public domain
+  verified:
+    date: '2026-12-13'
+    method: "Wikimedia Commons file page (license, author and description checked)"
 ---

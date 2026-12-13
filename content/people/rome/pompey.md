@@ -21,4 +21,14 @@ died:
   year: -48
   month: 9
   day: 28
+image:
+  file: assets/portraits/rome-p-pompey.webp
+  kind: bust
+  caption: "Marble portrait head, Louvre, Paris (Ma 6196)"
+  source: https://commons.wikimedia.org/wiki/File:Pompey_the_Great.jpg
+  author: "Photograph by Alphanidon"
+  license: CC BY-SA 4.0
+  verified:
+    date: '2026-12-13'
+    method: "Wikimedia Commons file page (license, author and description checked)"
 ---

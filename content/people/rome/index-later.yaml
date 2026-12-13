@@ -1,6 +1,16 @@
 description: Tier D placeholders for later figures mentioned in Drop 1 texts; they will be promoted (same id) when their entries are written.
 records:
 - id: rome-p-augustus
+  image:
+    file: assets/portraits/rome-p-augustus.webp
+    kind: bust
+    caption: "Marble bust with the civic crown (the “Augustus Bevilacqua”), Glyptothek, Munich"
+    source: https://commons.wikimedia.org/wiki/File:Augustus_Bevilacqua_Glyptothek_Munich_317.jpg
+    author: "Unknown photographer (released into the public domain)"
+    license: Public domain
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page (license, author and description checked)"
   lane: rome
   tier: D
   importance: 5
@@ -24,6 +34,16 @@ records:
   summary: First Roman emperor (27 BC – AD 14), Caesar's adopted heir. Full entry planned for Drop 2.
   confidence: high
 - id: rome-p-claudius
+  image:
+    file: assets/portraits/rome-p-claudius.webp
+    kind: bust
+    caption: "Marble bust, c. AD 50, reworked from a bust of Caligula; Vatican Museums"
+    source: https://commons.wikimedia.org/wiki/File:Claudius_Pio-Clementino_Inv243.jpg
+    author: "Unknown photographer (released into the public domain)"
+    license: Public domain
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page (license, author and description checked)"
   lane: rome
   tier: D
   importance: 4
@@ -44,6 +64,16 @@ records:
   summary: Emperor AD 41–54 and a learned historian of the Etruscans; his speech on the Lyon Tablet identifies Servius Tullius with the Etruscan Mastarna. Full entry planned for Drop 2.
   confidence: high
 - id: rome-p-caracalla
+  image:
+    file: assets/portraits/rome-p-caracalla.webp
+    kind: bust
+    caption: "Marble bust, c. AD 212, National Archaeological Museum, Naples"
+    source: https://commons.wikimedia.org/wiki/File:Caracalla_MAN_Napoli_Inv6033_n01.jpg
+    author: "Photograph by Marie-Lan Nguyen (2011)"
+    license: CC BY 2.5
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page (license, author and description checked)"
   lane: rome
   tier: D
   importance: 4
@@ -81,6 +111,16 @@ records:
   summary: Emperor AD 284–305 who ended the third-century crisis and reorganized the army, provinces and taxes. Full entry planned for Drop 2.
   confidence: high
 - id: rome-p-constantine
+  image:
+    file: assets/portraits/rome-p-constantine.webp
+    kind: statue
+    caption: "Colossal marble head from a statue of Constantine, Capitoline Museums, Rome"
+    source: https://commons.wikimedia.org/wiki/File:Rome-Capitole-StatueConstantin.jpg
+    author: "Photograph by Jean-Christophe Benoist"
+    license: CC BY 2.5
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page (license, author and description checked)"
   lane: rome
   tier: D
   importance: 5
@@ -104,6 +144,16 @@ records:
   summary: Emperor AD 306–337, the first Christian emperor and founder of Constantinople. Full entry planned for Drop 2.
   confidence: high
 - id: rome-p-theodosius-i
+  image:
+    file: assets/portraits/rome-p-theodosius-i.webp
+    kind: coin
+    caption: "Gold solidus, Aquileia mint, AD 379–381"
+    source: https://commons.wikimedia.org/wiki/File:Theodosius1cng11100822obverse.jpg
+    author: "Classical Numismatic Group"
+    license: CC BY-SA 2.5
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page (license, author and description checked)"
   lane: rome
   tier: D
   importance: 5
@@ -125,6 +175,16 @@ records:
   summary: Emperor AD 379–395, the last to rule both halves of the empire; made Nicene Christianity the state religion. Full entry planned for Drop 2.
   confidence: high
 - id: rome-p-romulus-augustulus
+  image:
+    file: assets/portraits/rome-p-romulus-augustulus.webp
+    kind: coin
+    caption: "Gold solidus, AD 475–476, American Numismatic Society"
+    source: https://commons.wikimedia.org/wiki/File:Gold_Solidus_of_Romulus_Augustulus.jpg
+    author: "American Numismatic Society"
+    license: CC0
+    verified:
+      date: '2026-12-13'
+      method: "Wikimedia Commons file page (license, author and description checked)"
   lane: rome
   tier: D
   importance: 4
