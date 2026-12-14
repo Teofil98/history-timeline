@@ -67,6 +67,15 @@
       .filter((x) => x.chapters.length);
   }
 
+  /**
+   * Where a story chosen for a period starts: its first chapter in the period, or chapter 1 when only
+   * overview chapters (which have no span of their own) come before that, so the introduction is read.
+   */
+  function firstChapter(story: Story, inPeriod: number): number {
+    const before = story.chapters.slice(0, inPeriod);
+    return before.every((c) => data.entryById.get(c.entry)?.type === 'overview') ? 0 : inPeriod;
+  }
+
   const laneOrder = (s: Story) => {
     const l = laneOf(s);
     const g = data.groups.find((x) => x.id === l?.group);
@@ -93,7 +102,7 @@
           const level = d?.level ?? 'planned';
           return {
             story,
-            startAt: chapters[0] ?? 0,
+            startAt: firstChapter(story, chapters[0] ?? 0),
             inPeriod: chapters.length,
             level,
             depthText: LEVEL_TEXT[level],
