@@ -4,10 +4,33 @@ lane: mesopotamia
 chapters:
   - entry: mesopotamia-overview
   - entry: mesopotamia-uruk-period
+  - entry: mesopotamia-uruk
+  - entry: mesopotamia-uruk-expansion
+  - entry: mesopotamia-tell-brak
+  - entry: mesopotamia-cuneiform-and-scribes
+  - entry: mesopotamia-irrigation-and-farming
+  - entry: mesopotamia-temple-economy
+  - entry: mesopotamia-sumerian-religion
+  - entry: mesopotamia-nippur
+  - entry: mesopotamia-susa
+  - entry: mesopotamia-early-elam
+  - entry: mesopotamia-jiroft-culture
+  - entry: mesopotamia-sumerians-and-akkadians
+  - entry: mesopotamia-the-flood
+  - entry: mesopotamia-sumerian-king-list
   - entry: mesopotamia-early-dynastic-period
+  - entry: mesopotamia-kish
   - entry: mesopotamia-gilgamesh
+  - entry: mesopotamia-mari
+  - entry: mesopotamia-first-dynasty-of-ur
   - entry: mesopotamia-royal-tombs-of-ur
+  - entry: mesopotamia-long-distance-trade
+  - entry: mesopotamia-sumerian-society
+  - entry: mesopotamia-early-warfare
+  - entry: mesopotamia-lagash
   - entry: mesopotamia-lagash-umma-war
+  - entry: mesopotamia-eannatum
+  - entry: mesopotamia-enmetena
   - entry: mesopotamia-urukagina
   - entry: mesopotamia-lugalzagesi
   - entry: mesopotamia-akkadian-empire
@@ -20,4 +43,3 @@ chapters:
   - entry: mesopotamia-ur-nammu
   - entry: mesopotamia-shulgi
   - entry: mesopotamia-fall-of-ur
-  - entry: mesopotamia-early-elam
