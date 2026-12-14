@@ -1,0 +1,256 @@
+description: Tier D records for the Early Dynastic states of Kish, Ur and Mari (Mesopotamia batch 1, writer D).
+records:
+- id: mesopotamia-p-a-annepada
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: A'annepada
+  altNames:
+  - Aanepada
+  - A-ane-pada
+  floruit: { start: -2480, end: -2460 }
+  gender: male
+  roles:
+  - ruler
+  - builder
+  family:
+    father: mesopotamia-p-mesannepada
+  silhouette:
+    culture: near-eastern
+  summary: King of Ur about 2480 BC, son of Mesannepada, who built the temple of Ninhursag at Tell al-Ubaid near Ur,
+    as its foundation tablet records. He is missing from the Sumerian King List.
+  confidence: medium
+- id: mesopotamia-p-meskiagnunna
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Meskiagnunna
+  altNames:
+  - Meskiagnun
+  - Mes-kiag-nuna
+  gender: male
+  roles:
+  - ruler
+  family:
+    father: mesopotamia-p-mesannepada
+    spouses:
+    - mesopotamia-p-gan-saman
+  silhouette:
+    culture: near-eastern
+  summary: King of Ur in the First Dynasty, son of Mesannepada according to the Sumerian King List (which gives him
+    36 years) and the History of the Tummal; a bowl dedicated for his life by his wife Gan-saman confirms him, and
+    the Tummal text says he made Ninlil's shrine at Nippur flourish.
+  confidence: medium
+- id: mesopotamia-p-gan-saman
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Gan-saman
+  gender: female
+  roles:
+  - empress-queen
+  family:
+    spouses:
+    - mesopotamia-p-meskiagnunna
+  silhouette:
+    culture: near-eastern
+  summary: Wife of Meskiagnunna, king of Ur, who dedicated a bowl for his life (RIME 1.13.8.1).
+  confidence: medium
+- id: mesopotamia-p-elulu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Elulu
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Third king of the First Dynasty of Ur in the Sumerian King List, with a reign of 25 years; not securely
+    known from inscriptions of his own time.
+  confidence: low
+- id: mesopotamia-p-balulu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Balulu
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Last king of the First Dynasty of Ur in the Sumerian King List, with a reign of 36 years; known only from
+    the list.
+  confidence: low
+- id: mesopotamia-p-ninbanda
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ninbanda
+  altNames:
+  - Nintur
+  gender: female
+  roles:
+  - empress-queen
+  family:
+    spouses:
+    - mesopotamia-p-mesannepada
+  silhouette:
+    culture: near-eastern
+  summary: Queen of Ur, wife of Mesannepada, named on a lapis lazuli cylinder seal found in the soil above the royal
+    tombs at Ur ("Ninbanda, queen, wife of Mesannepada"); the name can also be read Nintur.
+  confidence: medium
+- id: mesopotamia-p-akalamdug
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Akalamdug
+  altNames:
+  - A-kalam-dug
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: A king of Ur of the time of the Royal Cemetery (Early Dynastic IIIa), known from a lapis lazuli seal that
+    names him "king of Ur" together with his wife; he is not in the Sumerian King List.
+  confidence: medium
+- id: mesopotamia-p-enbi-ishtar
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Enbi-Ishtar
+  altNames:
+  - Enbi-Eshtar
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Kish in the late Early Dynastic period who, according to inscriptions of Enshakushana of Uruk,
+    was defeated and captured when Enshakushana conquered Kish.
+  confidence: medium
+- id: mesopotamia-p-puzur-suen-of-kish
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Puzur-Suen
+  disambiguation: king of Kish, son of Kubaba
+  altNames:
+  - Puzur-Sin
+  gender: male
+  roles:
+  - ruler
+  - legendary
+  family:
+    children:
+    - mesopotamia-p-ur-zababa
+  silhouette:
+    culture: near-eastern
+  summary: In the Sumerian King List, son of the tavern-keeper Kubaba and king of Kish for 25 years, father of Ur-Zababa;
+    not known from inscriptions of his own time.
+  confidence: low
+- id: mesopotamia-p-iku-shamagan
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Iku-Shamagan
+  altNames:
+  - Ikun-Shamagan
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Mari in the Early Dynastic III period, known from inscribed votive statues; the best known, in the
+    National Museum of Damascus, was dedicated to the goddess Ninni-zaza in his name by one of his officials (RIME 1.10.11).
+  confidence: medium
+- id: mesopotamia-p-iblul-il
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Iblul-Il
+  gender: male
+  roles:
+  - ruler
+  - general
+  silhouette:
+    culture: near-eastern
+  summary: King of Mari in the 24th century BC, named on statues from Mari and in the archives of Ebla, whose campaigns
+    against Ebla's allies on the Euphrates made Mari the leading power of the region; Ebla's king Igrish-Halam sent
+    him silver and gold, usually read as tribute.
+  confidence: medium
+- id: mesopotamia-p-enna-dagan
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Enna-Dagan
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Mari in the 24th century BC whose letter, found in the palace archive of Ebla, recounts the victories
+    of earlier kings of Mari over towns of the Euphrates; its purpose and reading are debated.
+  confidence: medium
+- id: mesopotamia-p-hidar
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Hidar
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Mari in the last years of the Ebla archive, about 2300 BC; in his reign Ebla, allied with Nagar
+    and Kish, defeated Mari near Terqa, shortly before Ebla's palace was destroyed.
+  confidence: medium
+- id: mesopotamia-p-ishqi-mari
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ishqi-Mari
+  altNames:
+  - Išgi-Mari
+  - Lamgi-Mari
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Mari, probably the last before the Akkadian conquest about 2300 BC, whose statue, inscribed "king
+    of Mari, great ensi of Enlil" and found by André Parrot in January 1934, identified Tell Hariri as Mari; the name
+    was formerly read Lamgi-Mari.
+  confidence: medium
+- id: mesopotamia-p-ur-nanshe-of-mari
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-Nanshe
+  disambiguation: singer at Mari
+  altNames:
+  - Ur-Nanše of Mari
+  gender: male
+  roles:
+  - official
+  silhouette:
+    culture: near-eastern
+  summary: Chief singer (nar-mah) at the court of Mari in the reign of Iblul-Il, 24th century BC, known from his seated
+    statue dedicated to Ninni-zaza and now in the National Museum of Damascus (RIME 1.10.12.3); not to be confused
+    with Ur-Nanshe of Lagash.
+  confidence: medium
+- id: mesopotamia-p-zimri-lim
+  lane: mesopotamia
+  tier: D
+  importance: 3
+  name: Zimri-Lim
+  floruit: { start: -1775, end: -1761 }
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Amorite king of Mari (c. 1775–1761 BC by the Middle Chronology), whose palace archive of letters is a main
+    source for the age of Hammurabi; Hammurabi of Babylon conquered Mari in 1761 BC. His entry is still to be written.
+  confidence: high

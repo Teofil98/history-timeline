@@ -4,7 +4,7 @@ lane: mesopotamia
 type: overview
 title: "Mesopotamia"
 altNames: ["The land between the rivers", "Sumer and Akkad"]
-start: { year: -4000, approx: true }
+start: { year: -4400, approx: true }
 end: { year: -539, approx: true }
 importance: 5
 tags: [politics, urbanization, administration, religion]
@@ -34,7 +34,7 @@ confidence: medium
 
 ## Overview
 
-Mesopotamia, Greek for "the land between the rivers", is the plain of the [[l:tigris|Tigris]] and [[l:euphrates|Euphrates]] in today's Iraq and north-eastern Syria. Its southern half, the flat alluvial land of [[l:sumer|Sumer]] and, upstream, [[l:akkad-region|Akkad]], had almost no rain, stone, timber or metal, but irrigation from the rivers made it the richest farmland of the ancient Near East, and the goods it lacked were brought by river and sea. Here the first cities and the first writing appeared in the [[e:mesopotamia-uruk-period|Uruk period]] (c. [[d:-4000|4000]]–[[d:-3100|3100 BC]]); the background is told in [[e:prehistory-copper-age|the Copper Age]] and [[e:prehistory-invention-of-writing|the invention of writing]].
+Mesopotamia, Greek for "the land between the rivers", is the plain of the [[l:tigris|Tigris]] and [[l:euphrates|Euphrates]] in today's Iraq and north-eastern Syria. Its southern half, the flat alluvial land of [[l:sumer|Sumer]] and, upstream, [[l:akkad-region|Akkad]], had almost no rain, stone, timber or metal, but irrigation from the rivers made it the richest farmland of the ancient Near East, and the goods it lacked were brought by river and sea. Here the first cities and the first writing appeared in the [[e:mesopotamia-uruk-period|Uruk period]] (c. [[d:-4000|4000]]–[[d:-2900|2900 BC]]); the background is told in [[e:prehistory-copper-age|the Copper Age]] and [[e:prehistory-invention-of-writing|the invention of writing]].
 
 In the [[e:mesopotamia-early-dynastic-period|Early Dynastic period]] (c. [[d:-2900|2900]]–[[d:-2350|2350 BC]]) the south was shared among rival city-states such as [[l:uruk|Uruk]], [[l:ur|Ur]], [[l:kish|Kish]], [[l:lagash|Lagash]] and [[l:umma|Umma]], each the property of its god. [[p:mesopotamia-p-lugalzagesi|Lugalzagesi]] of Umma united Sumer for a few years; [[p:mesopotamia-p-sargon|Sargon]] then conquered it and, from about [[d:-2334|2334 BC]], built the [[e:mesopotamia-akkadian-empire|Akkadian Empire]], which reached from the Gulf to Syria. After its collapse and the [[e:mesopotamia-gutian-period|Gutian period]], the [[e:mesopotamia-ur-iii|Third Dynasty of Ur]] ([[d:-2112|2112]]–[[d:-2004|2004 BC]]) ran the most closely administered state of its time, until an Elamite army sacked Ur. The lane also follows Mesopotamia's eastern neighbour, [[e:mesopotamia-early-elam|Elam]].
 

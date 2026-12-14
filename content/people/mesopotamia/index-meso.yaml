@@ -1,95 +1,6 @@
 description: Tier D records for Mesopotamia and early Elam, c. 2700–2000 BC, and a few later figures named in those
   entries.
 records:
-- id: mesopotamia-p-lugalbanda
-  lane: mesopotamia
-  tier: D
-  importance: 2
-  name: Lugalbanda
-  gender: male
-  roles:
-  - ruler
-  - legendary
-  silhouette:
-    culture: near-eastern
-  summary: Legendary king of Uruk, listed in the Sumerian King List before Gilgamesh, whom tradition makes Gilgamesh's
-    father; hero of two Sumerian poems and later worshipped as a god.
-  confidence: legendary
-- id: mesopotamia-p-enmebaragesi
-  lane: mesopotamia
-  tier: D
-  importance: 2
-  name: Enmebaragesi
-  altNames:
-  - Mebaragesi
-  gender: male
-  roles:
-  - ruler
-  silhouette:
-    culture: near-eastern
-  summary: King of Kish in the Early Dynastic period, the earliest Mesopotamian ruler in the Sumerian King List
-    whose name (as Mebaragesi) also appears on objects of his own time; in legend the father of Akka, Gilgamesh's
-    opponent.
-  confidence: medium
-- id: mesopotamia-p-akka
-  lane: mesopotamia
-  tier: D
-  importance: 1
-  name: Akka
-  altNames:
-  - Aga
-  gender: male
-  roles:
-  - ruler
-  - legendary
-  silhouette:
-    culture: near-eastern
-  summary: King of Kish, son of Enmebaragesi in the Sumerian King List, who in the Sumerian poem Gilgamesh and Akka
-    besieges Uruk and is defeated and spared by Gilgamesh.
-  confidence: low
-- id: mesopotamia-p-puabi
-  lane: mesopotamia
-  tier: D
-  importance: 2
-  name: Puabi
-  altNames:
-  - Shubad
-  gender: female
-  roles:
-  - empress-queen
-  silhouette:
-    culture: near-eastern
-  summary: A woman buried about 2500 BC in tomb PG 800 of the Royal Cemetery of Ur, named on her cylinder seal with
-    the title 'queen' or 'lady'; her tomb, with its gold headdress and sacrificed attendants, is the best preserved
-    of the royal tombs.
-  confidence: medium
-- id: mesopotamia-p-meskalamdug
-  lane: mesopotamia
-  tier: D
-  importance: 1
-  name: Meskalamdug
-  gender: male
-  roles:
-  - ruler
-  silhouette:
-    culture: near-eastern
-  summary: A ruler of Ur in the Early Dynastic period, known from inscribed objects in the Royal Cemetery, including
-    a gold helmet and a gold bowl from grave PG 755.
-  confidence: medium
-- id: mesopotamia-p-mesilim
-  lane: mesopotamia
-  tier: D
-  importance: 1
-  name: Mesilim
-  gender: male
-  roles:
-  - ruler
-  - diplomat
-  silhouette:
-    culture: near-eastern
-  summary: King of Kish, about the 26th century BC, who according to the inscriptions of Lagash arbitrated the border
-    between Lagash and Umma and set up a stele to mark it.
-  confidence: medium
 - id: mesopotamia-p-ush
   lane: mesopotamia
   tier: D
@@ -100,22 +11,9 @@ records:
   - ruler
   silhouette:
     culture: near-eastern
-  summary: Ruler of Umma who, according to the inscriptions of Lagash, tore out Mesilim's boundary stele and seized
-    the disputed Gu-edena.
-  confidence: medium
-- id: mesopotamia-p-eannatum
-  lane: mesopotamia
-  tier: D
-  importance: 2
-  name: Eannatum
-  gender: male
-  roles:
-  - ruler
-  - general
-  silhouette:
-    culture: near-eastern
-  summary: Ruler of Lagash around 2450 BC, grandson of Ur-Nanshe, who defeated Umma and imposed a new boundary,
-    commemorated on the Stele of the Vultures; he also claimed victories over Elam, Kish and Ur.
+  summary: Ruler of Umma about 2450 BC who, according to Enmetena's cone, tore out the boundary stele set up by
+    Mesilim of Kish and marched into the plain of Lagash, where Eannatum of Lagash defeated him; the broken text of
+    the Stele of the Vultures seems to say that he was then killed in Umma by his own people.
   confidence: medium
 - id: mesopotamia-p-enakalle
   lane: mesopotamia
@@ -127,8 +25,9 @@ records:
   - ruler
   silhouette:
     culture: near-eastern
-  summary: Ruler of Umma who was forced to accept the boundary imposed by Eannatum of Lagash, sworn with an oath
-    by the gods.
+  summary: Ruler of Umma about 2450 BC, successor of Ush, named in Enmetena's cone as the ruler with whom
+    Eannatum of Lagash fixed a new boundary after defeating Umma; the oaths of the Stele of the Vultures bound
+    Umma's ruler to respect it. Father of Urlumma.
   confidence: medium
 - id: mesopotamia-p-urlumma
   lane: mesopotamia
@@ -142,25 +41,9 @@ records:
   - ruler
   silhouette:
     culture: near-eastern
-  summary: Ruler of Umma, son of Enakalle, who broke the boundary with Lagash by draining its canal and smashing
-    the boundary stones, and was defeated by Enmetena.
-  confidence: medium
-- id: mesopotamia-p-enmetena
-  lane: mesopotamia
-  tier: D
-  importance: 2
-  name: Enmetena
-  altNames:
-  - Entemena
-  gender: male
-  roles:
-  - ruler
-  - general
-  silhouette:
-    culture: near-eastern
-  summary: Ruler of Lagash in the 25th century BC, nephew of Eannatum, who defeated Urlumma of Umma and left on
-    a clay cone the fullest account of the border war; he also made a 'brotherhood' agreement with Lugal-kinishe-dudu
-    of Uruk.
+  summary: Ruler of Umma about 2400 BC, son of Enakalle, who according to Enmetena's cone drained the boundary
+    channels, burned the steles, hired foreigners and invaded Lagash; Enmetena defeated him in the Ugiga field and
+    he was killed in Umma.
   confidence: medium
 - id: mesopotamia-p-il
   lane: mesopotamia
@@ -172,21 +55,9 @@ records:
   - ruler
   silhouette:
     culture: near-eastern
-  summary: A temple official of Zabalam who became ruler of Umma and continued the border quarrel with Enmetena
-    of Lagash.
-  confidence: medium
-- id: mesopotamia-p-lugalanda
-  lane: mesopotamia
-  tier: D
-  importance: 1
-  name: Lugalanda
-  gender: male
-  roles:
-  - ruler
-  silhouette:
-    culture: near-eastern
-  summary: Ruler of Lagash immediately before Uruinimgina, about 2350 BC; administrative tablets show his family's
-    control over the temple estates.
+  summary: Temple administrator (sanga) of Zabalam who, after Urlumma's death about 2400 BC, came 'from Girsu to
+    Umma' and seized its rulership; he diverted water from the boundary channel and claimed it, in a quarrel with
+    Enmetena of Lagash recorded on Enmetena's cone.
   confidence: medium
 - id: mesopotamia-p-ur-zababa
   lane: mesopotamia
@@ -312,7 +183,8 @@ records:
   silhouette:
     culture: near-eastern
   summary: Elamite king of the 12th century BC who raided Babylonia and carried famous monuments, including Naram-Sin's
-    victory stele and the Code of Hammurabi, back to Susa as booty.
+    victory stele and the Code of Hammurabi, back to Susa as booty, where Jacques de Morgan's French mission found
+    them (1898; 1901–1902).
   confidence: medium
 - id: mesopotamia-p-tirigan
   lane: mesopotamia
@@ -435,7 +307,10 @@ records:
   - foreign-ruler
   silhouette:
     culture: near-eastern
-  summary: King of Shimashki in highland Elam who sacked Ur in 2004 BC and carried Ibbi-Sin captive to Anshan.
+  summary: King of Shimashki in highland Elam, son of Ebarat according to an inscribed bowl of his son Idaddu, who led
+    the army that sacked Ur in 2004 BC and carried Ibbi-Sin captive to Anshan. Ishbi-Erra of Isin later drove the Elamite
+    garrison from Ur; a fragmentary Sumerian poem in Ishbi-Erra's praise tells of his war with Kindattu (ETCSL 2.5.1.2).
+  family: { father: mesopotamia-p-ebarat-i, children: [mesopotamia-p-idaddu-i] }
   confidence: medium
 - id: mesopotamia-p-puzur-inshushinak
   lane: mesopotamia
@@ -449,8 +324,10 @@ records:
   - foreign-ruler
   silhouette:
     culture: near-eastern
-  summary: Governor of Susa and then king of Awan in the late 22nd century BC, who made himself master of Elam and
-    pushed into northern Babylonia until Ur-Nammu drove him back; his inscriptions use Akkadian and Linear Elamite.
+  summary: Governor (ensi) of Susa and military governor (shakkanakku) of Elam, then the last king of Awan (c. 2110 BC),
+    who made himself master of Elam, received the submission of the king of Shimashki and pushed into the Diyala and
+    northern Babylonia until Ur-Nammu drove him back. His inscriptions at Susa, in Akkadian and Linear Elamite, are the
+    largest group of texts in that script from any excavated site.
   confidence: medium
 - id: mesopotamia-p-hammurabi
   lane: mesopotamia
@@ -471,20 +348,6 @@ records:
   summary: King of Babylon (1792–1750 BC by the Middle Chronology) who united Mesopotamia and issued the most famous
     of its law codes; his reign anchors the Middle Chronology. His entry is still to be written.
   confidence: high
-- id: mesopotamia-p-sin-leqi-unninni
-  lane: mesopotamia
-  tier: D
-  importance: 1
-  name: Sin-leqi-unninni
-  gender: male
-  roles:
-  - writer
-  - priest
-  silhouette:
-    culture: near-eastern
-  summary: A Babylonian scholar, probably of the late second millennium BC, to whom later tradition attributed the
-    standard twelve-tablet version of the Epic of Gilgamesh.
-  confidence: low
 - id: mesopotamia-p-ashurbanipal
   lane: mesopotamia
   tier: D

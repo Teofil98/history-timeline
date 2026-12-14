@@ -1,0 +1,67 @@
+description: Tier D records for the Uruk world, the city of Uruk, Tell Brak (Nagar) and early cuneiform (Mesopotamia batch 1, writer A).
+records:
+- id: mesopotamia-p-lugalkiginnedudu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lugalkiginnedudu
+  altNames:
+  - Lugal-kinishe-dudu
+  - Lugalkineshdudu
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Uruk around 2400 BC who also ruled Ur; an inscription of Enmetena of Lagash records a treaty of
+    brotherhood between the two rulers.
+  confidence: medium
+- id: mesopotamia-p-enshakushana
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Enshakushana
+  altNames:
+  - Enshakushanna
+  - En-šakuš-ana
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Uruk in the late Early Dynastic period, before Lugalzagesi; a stone bowl he dedicated to Enlil at
+    Nippur records that he destroyed Kish and captured its king Enbi-Ishtar. He called himself "lord of Sumer and king
+    of the land".
+  confidence: medium
+- id: mesopotamia-p-anam
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Anam
+  altNames:
+  - An-am
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Uruk in the nineteenth century BC, during a short period of independence before the city fell to
+    Larsa; a stone inscription records that he restored "the wall of Uruk, the ancient work of Gilgamesh".
+  confidence: medium
+- id: mesopotamia-p-talpush-atili
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Talpush-atili
+  altNames:
+  - Talpuš-atili
+  - Talpus-atal
+  - Talpuš-atali
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Hurrian ruler of Nagar (Tell Brak) at the end of the third millennium BC, after the fall of Akkad, known from
+    impressions of his seal found at Brak, which call him "sun of the land of Nagar"; the reading of his name varies.
+  confidence: medium

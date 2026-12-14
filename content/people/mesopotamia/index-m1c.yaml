@@ -1,0 +1,158 @@
+description: Tier D records for the Mesopotamia full-depth batch 1, group C (religion, texts and legend) — legendary kings
+  of the Sumerian King List, the Flood hero and later writers on Mesopotamian tradition.
+records:
+- id: mesopotamia-p-meskiaggasher
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Meskiaggasher
+  altNames:
+  - Mesh-ki-ang-gasher
+  gender: male
+  roles:
+  - ruler
+  - legendary
+  family:
+    children:
+    - mesopotamia-p-enmerkar
+  silhouette:
+    culture: near-eastern
+  summary: First king of the First Dynasty of Uruk in the Sumerian King List, 'son of Utu', credited with 324 years;
+    the list says he 'entered the sea and disappeared'. Father of Enmerkar in tradition.
+  confidence: legendary
+- id: mesopotamia-p-ur-nungal
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-Nungal
+  altNames:
+  - Ur-lugal
+  gender: male
+  roles:
+  - ruler
+  - legendary
+  family:
+    father: mesopotamia-p-gilgamesh
+  silhouette:
+    culture: near-eastern
+  summary: Son and successor of Gilgamesh as king of Uruk in the Sumerian King List (30 years); The History of the
+    Tummal, as Ur-lugal, says he made Ninlil's shrine at Nippur flourish.
+  confidence: legendary
+- id: mesopotamia-p-etana
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Etana
+  gender: male
+  roles:
+  - ruler
+  - legendary
+  silhouette:
+    culture: near-eastern
+  summary: Legendary king of the First Dynasty of Kish, 'the shepherd who ascended to heaven' in the Sumerian King
+    List; a later Akkadian poem tells how he flew to heaven on an eagle's back to find the plant of birth for an heir.
+  confidence: legendary
+- id: mesopotamia-p-alulim
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Alulim
+  gender: male
+  roles:
+  - ruler
+  - legendary
+  silhouette:
+    culture: near-eastern
+  summary: The first king before the Flood in the Sumerian King List, who ruled at Eridu 'after the kingship descended
+    from heaven', credited with 28,800 years.
+  confidence: legendary
+- id: mesopotamia-p-ubar-tutu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ubar-Tutu
+  altNames:
+  - Ubara-Tutu
+  gender: male
+  roles:
+  - ruler
+  - legendary
+  silhouette:
+    culture: near-eastern
+  summary: Last king before the Flood in the Sumerian King List, at Shuruppak; in other texts the father of Shuruppak
+    and grandfather (or father) of the Flood hero Ziusudra.
+  confidence: legendary
+- id: mesopotamia-p-ziusudra
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Ziusudra
+  altNames:
+  - Zi-ud-sura
+  - Atrahasis
+  - Utnapishtim
+  - Xisouthros
+  gender: male
+  roles:
+  - ruler
+  - priest
+  - legendary
+  silhouette:
+    culture: near-eastern
+  summary: Hero of the Mesopotamian Flood story, a king and priest of Shuruppak warned by the god Enki to build a
+    boat; called Ziusudra in Sumerian, Atrahasis and Utnapishtim in Akkadian, and Xisouthros by Berossus. The gods
+    granted him eternal life.
+  confidence: legendary
+- id: mesopotamia-p-berossus
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Berossus
+  altNames:
+  - Berossos
+  floruit:
+    start: -290
+    end: -270
+  gender: male
+  roles:
+  - priest
+  - historian
+  silhouette:
+    culture: near-eastern
+  summary: Babylonian priest of Bel who wrote a history of Babylonia in Greek, the Babyloniaca, for the Seleucid king
+    Antiochus I in the early 3rd century BC; it survives only in quotations, including his kings before the Flood
+    and his version of the Flood story.
+  confidence: medium
+- id: mesopotamia-p-dumuzid-the-fisherman
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Dumuzid the fisherman
+  altNames:
+  - Dumuzi the fisherman
+  gender: male
+  roles:
+  - ruler
+  - legendary
+  silhouette:
+    culture: near-eastern
+  summary: Fourth king of the First Dynasty of Uruk in the Sumerian King List, 'the fisherman, whose city was Kuara',
+    credited with 100 years; placed between Lugalbanda and Gilgamesh. Not to be confused with the god Dumuzi.
+  confidence: legendary
+- id: rome-p-aelian
+  lane: rome
+  tier: D
+  importance: 1
+  name: Claudius Aelianus
+  displayName: Aelian
+  floruit:
+    start: 200
+    end: 235
+  gender: male
+  roles:
+  - writer
+  silhouette:
+    culture: roman
+  summary: Roman author writing in Greek (c. AD 175–235) whose collection On the Nature of Animals preserves the only
+    Greek mention of Gilgamesh, as 'Gilgamos', in a story of a baby rescued by an eagle.
+  confidence: high

@@ -1,0 +1,44 @@
+# Markers for the Mesopotamia I full-depth pass, group E (Lagash and the end of the Early Dynastic period).
+# Coordinates are Pleiades representative points. Lagash, Girsu and Umma already have markers in
+# meso-3000bc.yaml. No battle markers: the Gu'edena, the Ugiga field and the Antasura cannot be located,
+# and the place of Sargon's victory over Lugalzagesi is not known.
+- id: city-nigin
+  type: city
+  title: Nigin (Tell Zurghul)
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -2000, approx: true }
+  location: { lon: 46.4951, lat: 31.3774, confidence: high, pleiades: "912909", note: "Tell Zurghul, Dhi Qar, Iraq; settled from the Ubaid period. Dates are those of the city as part of the state of Lagash." }
+  entry: mesopotamia-lagash
+  source: "Pleiades 912909 (Nina / Tell Zurghul); city of Nanshe in the state of Lagash."
+  tags: [urbanization, religion]
+- id: city-zabalam
+  type: city
+  title: Zabalam (Tell Ibzeikh)
+  lane: mesopotamia
+  start: { year: -2600, approx: true }
+  end: { year: -1700, approx: true }
+  location: { lon: 45.8769, lat: 31.7434, confidence: high, pleiades: "921099766" }
+  entry: mesopotamia-lagash-umma-war
+  source: "Pleiades 921099766 (Zabala / Zabalam); city of Inanna in the state of Umma, home of Il."
+  tags: [urbanization, religion]
+- id: city-bad-tibira
+  type: city
+  title: Bad-tibira (Pa-tibira)
+  lane: mesopotamia
+  start: { year: -2600, approx: true }
+  end: { year: -1700, approx: true }
+  location: { lon: 46.0041, lat: 31.3833, confidence: medium, pleiades: "771224406", note: "Tell al-Madain." }
+  entry: mesopotamia-enmetena
+  source: "Pleiades 771224406 (Patibīri / Bad-tibira); Enmetena of Lagash built the Emush here for Lugal-emush."
+  tags: [urbanization, religion]
+- id: city-larsa
+  type: city
+  title: Larsa (Tell as-Senkereh)
+  lane: mesopotamia
+  start: { year: -2600, approx: true }
+  end: { year: -500, approx: true }
+  location: { lon: 45.8525, lat: 31.2832, confidence: high, pleiades: "912897" }
+  entry: mesopotamia-lugalzagesi
+  source: "Pleiades 912897 (Larsa); city of the sun god Utu, named among the cities of Lugalzagesi's kingdom and in Enmetena's release decree."
+  tags: [urbanization, religion]

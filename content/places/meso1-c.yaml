@@ -1,0 +1,31 @@
+# Places for the Mesopotamia full-depth batch 1, group C (religion, texts and legend).
+# Coordinates are Pleiades representative points (checked 2026-12-14) unless stated otherwise.
+# Larak has no location: its site is unknown. Nineveh (meso1-a) and Aratta (meso1-f) are defined by other writers.
+
+- id: sippar
+  name: Sippar
+  altNames: ["Zimbir", "Tell Abu Habbah"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 44.2542, lat: 33.0597, confidence: high }
+  zoom: 28
+  pleiades: "894089"
+  description: "The city of the sun god Utu (Shamash) on the Euphrates in northern Babylonia, one of the five cities before the Flood in the Sumerian King List. The best copy of the Atrahasis epic was written there about 1635 BC."
+  source: "Pleiades 894089 (Sippar, Tall Abu Habbah)."
+- id: larak
+  name: Larak
+  altNames: ["Larag"]
+  kind: city
+  lane: mesopotamia
+  description: "One of the five cities that held kingship before the Flood in the Sumerian King List, the city of the god Pabilsag. It probably lay in central Babylonia, but its site has not been identified."
+  source: "ETCSL 2.1.1 and 1.7.4; site unidentified (the Pleiades 'Larak' in northern Iraq is a different place)."
+- id: me-turan
+  name: Me-Turan
+  altNames: ["Tell Haddad", "Me-Turnat"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 45.0563, lat: 34.1928, confidence: medium }
+  zoom: 26
+  pleiades: "894042"
+  description: "An ancient town on the Diyala river in the Hamrin basin of eastern Iraq. Excavations at Tell Haddad found Old Babylonian copies of Sumerian poems, including a version of The Death of Gilgamesh that tells of his burial in the bed of the Euphrates."
+  source: "Pleiades 894042 (Me-Turnat; Tell Haddad)."

@@ -1,0 +1,109 @@
+# Places for Mesopotamia I, group F (Iran and the peoples of the south): early Elam, Susa, Jiroft and
+# eastern Iran, Sumerians and Akkadians. Shahr-i Sokhta is in meso1-b.yaml.
+
+# ---------- Susiana and Elam ----------
+- id: chogha-mish
+  name: Chogha Mish
+  altNames: ["Tappeh-ye Choghā Mīsh"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 48.5555, lat: 32.2240, confidence: high }
+  zoom: 28
+  pleiades: "912829"
+  description: "A large mound on the Susiana plain some 25–30 km east of Susa, a regional centre in the fifth millennium BC, before Susa was founded, and resettled in the Uruk period."
+  source: "Pleiades 912829 (Chogha Mish); excavated by the Oriental Institute of Chicago (P. Delougaz and H. Kantor) from 1961."
+- id: awan
+  name: Awan
+  kind: region
+  lane: mesopotamia
+  description: "A highland land of Elam, the home of the dynasty of Puzur-Inshushinak in the Susa king list; it lay somewhere north of Susa, perhaps near Dezful or in Luristan, but its site is unknown."
+  source: "Unlocated; Potts, The Archaeology of Elam (1999); the Susa king list and the inscriptions of Rimush ('between Awan and Susa')."
+- id: shimashki
+  name: Shimashki
+  altNames: ["Šimaški", "Simash"]
+  kind: region
+  lane: mesopotamia
+  description: "A group of highland lands of Elam north and east of Anshan, perhaps reaching towards Isfahan, whose kings sacked Ur in 2004 BC; its extent and centre are debated."
+  source: "Unlocated; Steinkeller, 'New light on Šimaški and its rulers' (ZA 97, 2007), Potts (1999)."
+- id: tepe-sialk
+  name: Tepe Sialk
+  altNames: ["Sialk", "Tappeh Sialk"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 51.4043, lat: 33.9687, confidence: high }
+  zoom: 28
+  pleiades: "464208937"
+  description: "A pair of mounds on the edge of Kashan in central Iran, inhabited from about 6000 BC, where proto-Elamite tablets show the reach of the Susa script across the plateau around 3000 BC."
+  source: "Pleiades 464208937 (Sialk)."
+
+# ---------- South-eastern Iran ----------
+- id: halil-rud
+  name: Halil Rud
+  altNames: ["Halil River", "Halilrud"]
+  kind: river
+  lane: mesopotamia
+  location: { lon: 57.74, lat: 28.67, confidence: low }
+  zoom: 12
+  description: "The river of the Jiroft plain in Kerman province, south-eastern Iran, flowing south-east to the Jaz Murian basin; its valley holds Konar Sandal and the plundered Bronze Age cemeteries of the 'Jiroft culture'."
+  source: "Point on the river at Jiroft, from OpenStreetMap (approximate); no Pleiades record."
+- id: konar-sandal
+  name: Konar Sandal
+  altNames: ["Konār Sandal", "Jiroft"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 57.7788, lat: 28.4541, confidence: medium }
+  zoom: 26
+  pleiades: "122458792"
+  description: "Two Bronze Age mounds in the Halil Rud valley south of Jiroft, excavated 2002–2008, whose southern mound carried a walled upper town with a 'citadel' of about 2880–2200 BC."
+  source: "Pleiades 122458792 (Konār Sandal); Madjidzadeh and Pittman, Iran 46 (2008)."
+  entry: mesopotamia-jiroft-culture
+- id: mahtoutabad
+  name: Mahtoutabad
+  kind: site
+  lane: mesopotamia
+  location: { lon: 57.79, lat: 28.46, confidence: low }
+  zoom: 28
+  description: "A site about 1.3–1.4 km from the Konar Sandal mounds, exposed by a flood and looted in 2001, with levels of about 4100–3000 BC (the last with Uruk-type pottery) and a cemetery of about 2400 BC."
+  source: "Approximate point between the Konar Sandal mounds, after the distances given by Vidale and Desset (2013); no Pleiades record."
+- id: tepe-yahya
+  name: Tepe Yahya
+  kind: site
+  lane: mesopotamia
+  location: { lon: 56.8675, lat: 28.3309, confidence: medium }
+  zoom: 28
+  pleiades: "29783"
+  description: "A mound in the Soghun valley of Kerman province, excavated by Harvard from 1967 to 1975, with proto-Elamite tablets of about 3000 BC and a workshop for carved chlorite vessels of the mid-third millennium."
+  source: "Pleiades 29783 (Tepe Yahya, after the Barrington Atlas)."
+- id: shahdad
+  name: Shahdad
+  kind: site
+  lane: mesopotamia
+  location: { lon: 57.7214, lat: 30.4237, confidence: low }
+  zoom: 24
+  pleiades: "932138411"
+  description: "An oasis on the western edge of the Lut desert in Kerman province, whose Bronze Age cemeteries and metal workshops yielded clay statues, copper vessels and a metal standard of the third millennium BC."
+  source: "Pleiades 932138411 (Shahdād); the point may mark the modern oasis rather than the cemeteries."
+
+# ---------- Lands known from texts ----------
+- id: marhashi
+  name: Marhashi
+  altNames: ["Parahshum", "Marḫaši", "Barahshum"]
+  kind: region
+  lane: mesopotamia
+  description: "A powerful land east of Elam in Akkadian and Ur III texts, conquered by Sargon and Rimush and allied by marriage to Shulgi; usually placed in Kerman (the Halil Rud) or Baluchistan, by others in Central Asia."
+  source: "Unlocated; Steinkeller, 'The question of Marhaši' (ZA 72, 1982); not in Pleiades."
+- id: aratta
+  name: Aratta
+  kind: region
+  lane: mesopotamia
+  description: "A distant city 'beyond seven mountains', rich in gold, silver and lapis lazuli, in Sumerian poems about Enmerkar and Lugalbanda; it has been placed at Jiroft, in Sistan, in Afghanistan and near Lake Urmia, and may be purely literary."
+  source: "Unlocated; ETCSL 1.8.2.3 (Enmerkar and the Lord of Aratta); not in Pleiades."
+- id: mundigak
+  name: Mundigak
+  kind: site
+  lane: mesopotamia
+  location: { lon: 65.5, lat: 31.9167, confidence: medium }
+  zoom: 26
+  pleiades: "498033127"
+  description: "A Bronze Age town mound north-west of Kandahar in southern Afghanistan, with a monumental 'palace' and 'temple', closely linked with Shahr-i Sokhta in the third millennium BC."
+  source: "Pleiades 498033127 (Mundigak); excavated by J.-M. Casal in 1951–1958."

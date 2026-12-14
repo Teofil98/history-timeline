@@ -1,7 +1,7 @@
 ---
 id: mesopotamia-p-urukagina
 lane: mesopotamia
-tier: C
+tier: A
 importance: 3
 entry: mesopotamia-urukagina
 name: Uruinimgina
@@ -9,27 +9,35 @@ displayName: Uruinimgina (Urukagina)
 altNames:
 - Urukagina
 - Irikagina
+- Iri-KA-gina
 floruit:
-  start: -2350
-  end: -2340
+  start: -2358
+  end: -2350
 gender: male
 roles:
 - ruler
 - reformer
+family:
+  spouses:
+  - mesopotamia-p-shasha
 relations:
 - type: enemy
   person: mesopotamia-p-lugalzagesi
-  note: Lugalzagesi of Umma sacked the cities of Lagash in his reign
+  note: Lugalzagesi of Umma sacked the temples of Lagash in his reign
+- type: rival
+  person: mesopotamia-p-lugalanda
+  note: His predecessor, whose family he seems to have displaced
+deeds:
+- label: The "reforms" and the covenant for the orphan and the widow
+  entry: mesopotamia-urukagina
 silhouette:
   culture: near-eastern
   role: ruler
-summary: Last ruler of the first dynasty of Lagash (c. 2350 BC), known for inscriptions describing reforms against the abuses of officials and priests; his state was sacked by Lugalzagesi of Umma.
+summary: Last ruler of the First Dynasty of Lagash (c. 2358–2350 BC), first ensi and then king, known for inscriptions claiming that he ended the exactions of officials and priests, released debtors (amargi) and protected the orphan and the widow; Lugalzagesi of Umma sacked his temples.
 tags:
 - law
 - economy
 - taxation
-completeness: brief
+completeness: full
 confidence: medium
 ---
-
-Uruinimgina (the older reading is Urukagina) ruled [[l:lagash|Lagash]] from [[l:girsu|Girsu]] for about ten years around 2350 BC, succeeding [[p:mesopotamia-p-lugalanda|Lugalanda]]. In his first year he was *ensi*, afterwards *lugal*. His inscriptions claim that he ended the exactions of tax collectors and priests, returned the estates of the gods, protected the poor from the powerful and the widow and orphan from the strong, and proclaimed *amargi*, freedom from debts and obligations. Once hailed as the first social reformer, he is now usually seen as a new ruler presenting himself as the restorer of divine order. His reign ended when [[p:mesopotamia-p-lugalzagesi|Lugalzagesi]] of [[l:umma|Umma]] sacked Lagash.

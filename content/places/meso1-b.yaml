@@ -1,0 +1,138 @@
+# Places for Mesopotamia batch 1, group B (economy and society: irrigation, temple economy,
+# long-distance trade, society, warfare), c. 4000–1750 BC.
+# Coordinates are Pleiades representative points (checked 2026-12-14 via pleiades.stoa.org/places/<id>/json)
+# unless the source line says otherwise; OpenStreetMap (Nominatim) where Pleiades has no record.
+
+# ---------- Southern Mesopotamia ----------
+- id: larsa
+  name: Larsa
+  altNames: ["Tell as-Senkereh", "Senkere"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 45.8525, lat: 31.2832, confidence: high }
+  zoom: 30
+  pleiades: "912897"
+  description: "A Sumerian city about 21 km east of Uruk, centre of the cult of the sun god Utu; a minor town in the Early Dynastic period; from about 2025 BC the seat of a dynasty that became one of the great powers of Babylonia, until Hammurabi of Babylon took the city in 1763 BC."
+  source: "Pleiades 912897 (Larsa)."
+- id: bad-tibira
+  name: Bad-tibira
+  altNames: ["Pa-tibira", "Patibira", "Tell al-Madain"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 46.0041, lat: 31.3833, confidence: medium }
+  zoom: 30
+  pleiades: "771224406"
+  description: "A Sumerian city east of Uruk, listed in the Sumerian King List among the cities that held kingship before the Flood; around 2400 BC Enmetena of Lagash extended his remission of debts to its citizens."
+  source: "Pleiades 771224406 (Patibīri / Bad-tibira; modern Tell al-Madain)."
+- id: tell-al-ubaid
+  name: Tell al-Ubaid
+  altNames: ["al-'Ubaid", "Tell el-Obeid"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 46.0305, lat: 30.9723, confidence: high }
+  pleiades: "339709658"
+  zoom: 34
+  description: "A small mound about 6 km west of Ur that gave its name to the Ubaid culture; in the Early Dynastic period a king of Ur built a temple there for the goddess Ninhursag, decorated with a frieze of cattle and dairying."
+  source: "OpenStreetMap (Nominatim, archaeological site 'Tell al-`Ubaid'), checked 2026-12-14; matches Pleiades 339709658 (Tell al-Ubaid)."
+
+# ---------- Northern Mesopotamia and Syria ----------
+- id: assur
+  name: Assur
+  altNames: ["Ashur", "Aššur", "Qal'at Sherqat"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 43.2613, lat: 35.4556, confidence: high }
+  zoom: 30
+  pleiades: "893945"
+  description: "A city on the Tigris in northern Iraq, home of the god Assur; its merchants ran the caravan trade in tin and textiles to Kanesh in Anatolia c. 1950–1750 BC, and it later gave its name to Assyria."
+  source: "Pleiades 893945 (Ashur, Qal'at Sherqat)."
+- id: hamoukar
+  name: Hamoukar
+  altNames: ["Tell Hamoukar", "Tall Ḥamūkār"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 41.9569, lat: 36.8119, confidence: high }
+  zoom: 30
+  pleiades: "334217804"
+  description: "A large early town in the Jazira of north-eastern Syria, destroyed by fire around 3500 BC in an attack that left thousands of clay sling bullets in the ruins, one of the earliest known battles."
+  source: "Pleiades 334217804 (Tall Ḥamūkār); destruction c. 3500 BC after the Oriental Institute–Syrian excavations (Reichel)."
+- id: tell-agrab
+  name: Tell Agrab
+  altNames: ["Tall Ajrab"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 44.8741, lat: 33.3394, confidence: high }
+  zoom: 32
+  pleiades: "171585551"
+  description: "A mound in the Diyala region of central Iraq, excavated by the Oriental Institute in the 1930s; its Early Dynastic temple of the god Shara yielded a copper model of a car drawn by four equids."
+  source: "Pleiades 171585551 (Tall Ajrab)."
+- id: umm-el-marra
+  name: Umm el-Marra
+  kind: site
+  lane: mesopotamia
+  location: { lon: 37.6937, lat: 36.1340, confidence: high }
+  zoom: 32
+  pleiades: "655074659"
+  description: "A Bronze Age town about 50 km east of Aleppo in Syria, whose elite tombs of the mid-third millennium BC contained buried equids, shown by genetic study in 2022 to be kungas, donkey–wild ass hybrids."
+  source: "Pleiades 655074659 (Umm el-Marra); Bennett et al. 2022, Science Advances."
+
+# ---------- The Gulf ----------
+- id: qalaat-al-bahrain
+  name: Qala'at al-Bahrain
+  altNames: ["Bahrain Fort", "Qal'at al-Bahrain"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 50.5206, lat: 26.2329, confidence: high }
+  zoom: 32
+  pleiades: "932478"
+  description: "A large mound on the north coast of Bahrain, occupied from about 2300 BC; its walled town of about 2050 BC is thought to have been the capital of Dilmun, the trading partner of Ur and Babylonia."
+  source: "Pleiades 932478 (Qalat al-Bahrain)."
+- id: tarut
+  name: Tarut
+  altNames: ["Tarut Island"]
+  kind: island
+  lane: mesopotamia
+  location: { lon: 50.0589, lat: 26.5707, confidence: high }
+  zoom: 20
+  description: "An island off the coast of eastern Saudi Arabia, near Qatif, whose third-millennium finds (statuary, chlorite vessels) lead several archaeologists to think that it was an early centre of Dilmun before Bahrain."
+  source: "OpenStreetMap (Nominatim, Tarut Island), checked 2026-12-14."
+- id: umm-an-nar
+  name: Umm an-Nar
+  altNames: ["Umm al-Nar"]
+  kind: island
+  lane: mesopotamia
+  location: { lon: 54.5142, lat: 24.4386, confidence: high }
+  zoom: 30
+  description: "A small island off Abu Dhabi whose settlement and round stone tombs, excavated by a Danish team from 1959, gave their name to the Umm an-Nar culture of the Oman peninsula (c. 2600–2000 BC), the copper land of Magan."
+  source: "OpenStreetMap (Nominatim, 'Umm Al Nar Archeological Site'), checked 2026-12-14."
+
+# ---------- Iran and Central Asia ----------
+- id: badakhshan
+  name: Badakhshan
+  altNames: ["Sar-i Sang", "Sar-e Sang", "Kokcha valley"]
+  kind: region
+  lane: mesopotamia
+  location: { lon: 70.7949, lat: 36.2100, confidence: high }
+  zoom: 12
+  description: "The mountain province of north-eastern Afghanistan, whose lapis lazuli mines at Sar-i Sang in the Kokcha valley supplied almost all the lapis of the ancient Near East. The point marks the village of Sar-i Sang."
+  source: "OpenStreetMap (Nominatim, village of Sar-e Sang, Badakhshan), checked 2026-12-14."
+- id: shortugai
+  name: Shortugai
+  altNames: ["Shortughai"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 69.5256, lat: 37.3237, confidence: medium }
+  zoom: 30
+  pleiades: "717754049"
+  description: "A settlement of Indus (Harappan) character near the Amu Darya (Oxus) in northern Afghanistan, excavated by a French team in the 1970s, which shows that the Indus civilization reached the region of the lapis lazuli mines."
+  source: "Pleiades 717754049 (Shortugai)."
+- id: shahr-i-sokhta
+  name: Shahr-i Sokhta
+  altNames: ["Shahr-e Sukhteh", "the Burnt City"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 61.3271, lat: 30.5957, confidence: high }
+  zoom: 28
+  pleiades: "377547413"
+  description: "A large Bronze Age town in Sistan, south-eastern Iran, founded around 3500 BC and abandoned in the later third millennium, with workshops for lapis lazuli and other stones that linked the mines of Afghanistan with Elam and Mesopotamia."
+  source: "Pleiades 377547413 (Shahr-e Sukhteh)."

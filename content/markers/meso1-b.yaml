@@ -1,0 +1,115 @@
+# Markers for Mesopotamia batch 1, group B (economy and society, warfare, long-distance trade).
+# Coordinates as in content/places/meso1-b.yaml (Pleiades where available, else OpenStreetMap).
+# The two routes are schematic: they show the general direction of the trade, not attested itineraries.
+
+# ---------- Farming ----------
+- id: site-tell-al-ubaid
+  type: site
+  title: "Tell al-Ubaid: A'annepada's temple of Ninhursag and its dairy frieze"
+  lane: mesopotamia
+  start: { year: -2500, approx: true }
+  end: { year: -2400, approx: true }
+  location: { lon: 46.0306, lat: 30.9723, confidence: high, note: "About 6 km west of Ur (OpenStreetMap). Excavated by H. R. Hall and Leonard Woolley in 1919 and 1923–24. The mound also gave its name to the Ubaid culture of the 6th–5th millennia BC." }
+  entry: mesopotamia-first-dynasty-of-ur
+  source: "OpenStreetMap; temple built by A'annepada of Ur (RIME 1.13.6.3), Early Dynastic III; frieze in the Iraq Museum and the British Museum."
+  tags: [agriculture, religion, archaeology]
+
+# ---------- War ----------
+- id: site-hamoukar
+  type: site
+  title: "Hamoukar: a town destroyed in battle, c. 3500 BC"
+  lane: mesopotamia
+  start: { year: -3500, approx: true }
+  end: { year: -3500, approx: true }
+  location: { lon: 41.9569, lat: 36.8119, confidence: high, pleiades: "334217804" }
+  entry: mesopotamia-early-warfare
+  source: "Pleiades 334217804; destruction level with sling bullets, c. 3500 BC (Oriental Institute–Syrian excavations, C. Reichel, 2005–2010)."
+  tags: [warfare, archaeology]
+- id: site-tell-agrab
+  type: site
+  title: "Tell Agrab: the Shara temple and its copper model of a battle-car"
+  lane: mesopotamia
+  start: { year: -2700, approx: true }
+  end: { year: -2350, approx: true }
+  location: { lon: 44.8741, lat: 33.3394, confidence: high, pleiades: "171585551" }
+  entry: mesopotamia-early-warfare
+  source: "Pleiades 171585551; Early Dynastic Shara temple excavated by Seton Lloyd for the Oriental Institute's Diyala expedition (1930s)."
+  tags: [warfare, religion, archaeology]
+- id: site-umm-el-marra
+  type: site
+  title: "Umm el-Marra: tombs with buried kungas"
+  lane: mesopotamia
+  start: { year: -2500, approx: true }
+  end: { year: -2200, approx: true }
+  location: { lon: 37.6937, lat: 36.1340, confidence: high, pleiades: "655074659" }
+  entry: mesopotamia-early-warfare
+  source: "Pleiades 655074659; equid burials identified as donkey–wild ass hybrids by Bennett et al., Science Advances 8 (2022)."
+  tags: [warfare, science-technology, archaeology]
+
+# ---------- Trade ----------
+- id: site-qalaat-al-bahrain
+  type: site
+  title: "Qala'at al-Bahrain, capital of Dilmun"
+  lane: mesopotamia
+  start: { year: -2300, approx: true }
+  end: { year: -1700, approx: true }
+  location: { lon: 50.5206, lat: 26.2329, confidence: high, pleiades: "932478" }
+  entry: mesopotamia-long-distance-trade
+  source: "Pleiades 932478; walled town c. 2050 BC (Laursen and Steinkeller 2017); UNESCO World Heritage Site."
+  tags: [trade, urbanization, archaeology]
+- id: site-umm-an-nar
+  type: site
+  title: "Umm an-Nar: a settlement of copper-rich Magan"
+  lane: mesopotamia
+  start: { year: -2600, approx: true }
+  end: { year: -2000, approx: true }
+  location: { lon: 54.5142, lat: 24.4386, confidence: high, note: "Umm an-Nar island, Abu Dhabi (OpenStreetMap)." }
+  entry: mesopotamia-long-distance-trade
+  source: "OpenStreetMap; type site of the Umm an-Nar culture (Danish excavations from 1959)."
+  tags: [trade, archaeology]
+- id: site-shortugai
+  type: site
+  title: "Shortugai: an Indus outpost near the lapis mines"
+  lane: mesopotamia
+  start: { year: -2500, approx: true }
+  end: { year: -1800, approx: true }
+  location: { lon: 69.5256, lat: 37.3237, confidence: medium, pleiades: "717754049" }
+  entry: mesopotamia-long-distance-trade
+  source: "Pleiades 717754049; French excavations (H.-P. Francfort), 1970s. Dates approximate."
+  tags: [trade, archaeology]
+- id: site-sar-i-sang
+  type: site
+  title: "Sar-i Sang: the lapis lazuli mines of Badakhshan"
+  lane: mesopotamia
+  start: { year: -4000, approx: true }
+  end: { year: -1500, approx: true }
+  location: { lon: 70.7949, lat: 36.2100, confidence: medium, note: "The village of Sar-i Sang in the Kokcha valley (OpenStreetMap); the mines lie in the mountains nearby. The mines are still worked; the dates shown are those of this lane's story." }
+  entry: mesopotamia-long-distance-trade
+  source: "OpenStreetMap (Sar-e Sang, Badakhshan)."
+  tags: [trade, archaeology]
+- id: route-gulf-sea-trade
+  type: route
+  title: "The Gulf sea route: Meluhha, Magan, Dilmun and Ur (schematic)"
+  lane: mesopotamia
+  waypoints:
+    - { coord: [72.25, 22.52], date: { year: -2500, approx: true }, label: "Gujarat coast (Meluhha): carnelian" }
+    - { coord: [67.4, 24.4], date: { year: -2500, approx: true }, label: "Indus delta (Meluhha)" }
+    - { coord: [59.83, 22.42], date: { year: -2500, approx: true }, label: "Ras al-Jinz, Oman: a landfall on the way" }
+    - { coord: [54.51, 24.44], date: { year: -2500, approx: true }, label: "Umm an-Nar (Magan): copper" }
+    - { coord: [50.52, 26.23], date: { year: -2050, approx: true }, label: "Qala'at al-Bahrain (Dilmun): the market for copper" }
+    - { coord: [46.11, 30.96], date: { year: -2300, approx: true }, label: "Ur and the cities of Sumer" }
+  entry: mesopotamia-long-distance-trade
+  source: "Schematic, after the texts (Ur-Nanshe, Sargon, Gudea, Old Babylonian Ur) and the finds; waypoints are sites, not attested itineraries."
+  tags: [trade]
+- id: route-lapis-road
+  type: route
+  title: "The lapis lazuli road from Badakhshan to Sumer (schematic)"
+  lane: mesopotamia
+  waypoints:
+    - { coord: [70.79, 36.21], date: { year: -2600, approx: true }, label: "Sar-i Sang, Badakhshan: the mines" }
+    - { coord: [61.33, 30.60], date: { year: -2600, approx: true }, label: "Shahr-i Sokhta, Sistan: lapis workshops" }
+    - { coord: [48.25, 32.19], date: { year: -2600, approx: true }, label: "Susa, Elam" }
+    - { coord: [46.11, 30.96], date: { year: -2600, approx: true }, label: "Ur: lapis in the Royal Tombs" }
+  entry: mesopotamia-long-distance-trade
+  source: "Schematic; one of several possible routes (others crossed the northern Iranian plateau). After the finds summarised in Potts 1999 and Crawford 1991."
+  tags: [trade]

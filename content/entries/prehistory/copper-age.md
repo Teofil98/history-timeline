@@ -70,7 +70,7 @@ The main regions were these:
 - **The Cucuteni–Trypillia culture** (c. 4800–3000 BC) in Romania, Moldova and Ukraine, whose villages grew around 4100–3600 BC into [[t:mega-site|mega-sites]] of about 200–320 hectares.
 - **The Carpathian Basin and central Europe**, where copper axes and ornaments circulated from about 4500 BC, and the Alps, where copper came into use in the fourth millennium BC.
 - **The southern Levant**, with the Ghassulian culture (c. 4500–3800 BC), its copper industry in the Beersheba valley and the hoard of [[l:nahal-mishmar|Nahal Mishmar]].
-- **Mesopotamia and Iran**, where the Ubaid culture (c. 6500–3800 BC) and then the Uruk period (c. 4000–3100 BC) saw the growth of temple towns and, at the end, the first cities and writing. These belong to the story of the Mesopotamia lane; this entry points to them only.
+- **Mesopotamia and Iran**, where the Ubaid culture (c. 6500–4000 BC; some put its end nearer 3800) and then the Uruk period (c. 4000–3100 BC) saw the growth of temple towns and, at the end, the first cities and writing. These belong to the story of the Mesopotamia lane; this entry points to them only.
 - **Iberia**, where copper metallurgy and fortified towns such as [[l:los-millares|Los Millares]] appeared from about 3100 BC, and lasted until about 2200 BC.
 
 ## Way of life and economy

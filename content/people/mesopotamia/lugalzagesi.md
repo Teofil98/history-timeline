@@ -1,35 +1,39 @@
 ---
 id: mesopotamia-p-lugalzagesi
 lane: mesopotamia
-tier: C
+tier: A
 importance: 3
 entry: mesopotamia-lugalzagesi
 name: Lugalzagesi
 altNames:
 - Lugal-zage-si
+- Lugalzaggesi
 floruit:
-  start: -2350
+  start: -2360
   end: -2334
 gender: male
 roles:
 - ruler
 - general
+family:
+  father: mesopotamia-p-u-u
 relations:
 - type: enemy
   person: mesopotamia-p-urukagina
-  note: He sacked Lagash in Uruinimgina's reign
+  note: He sacked the temples of Lagash in Uruinimgina's reign
 - type: enemy
   person: mesopotamia-p-sargon
-  note: Sargon defeated and captured him
+  note: Sargon defeated and captured him and led him in a neck-stock to the gate of Enlil at Nippur
+deeds:
+- label: Sack of Lagash; king of Uruk and of 'the Land'
+  entry: mesopotamia-lugalzagesi
 silhouette:
   culture: near-eastern
   role: ruler
-summary: Ruler of Umma and king of Uruk who sacked Lagash and united Sumer around 2350 BC, until Sargon of Akkad defeated and captured him.
+summary: Ruler of Umma and then king of Uruk and of 'the Land' (c. 2360–2334 BC), who sacked the temples of Lagash and united most of Sumer, claiming rule from the Lower to the Upper Sea, until Sargon of Akkad defeated and captured him.
 tags:
 - politics
 - warfare
-completeness: brief
+completeness: full
 confidence: medium
 ---
-
-Lugalzagesi, son of a ruler of [[l:umma|Umma]], began as Umma's *ensi*, sacked the cities of [[l:lagash|Lagash]] under [[p:mesopotamia-p-urukagina|Uruinimgina]] around 2350 BC, and made himself king of [[l:uruk|Uruk]] and of all [[l:sumer|Sumer]]. His inscription at [[l:nippur|Nippur]] claims that Enlil gave him rule "from the Lower Sea to the Upper Sea". The *Sumerian King List* gives him 25 years. [[p:mesopotamia-p-sargon|Sargon of Akkad]] defeated him, took him prisoner and brought him in a neck-stock to the gate of Enlil at Nippur.

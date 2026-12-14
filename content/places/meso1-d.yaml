@@ -1,0 +1,61 @@
+# Places for Mesopotamia batch 1, group D (the Early Dynastic states: Kish, Ur, Mari).
+# Coordinates are Pleiades representative points (place JSON checked 2026-12-14) unless stated.
+
+- id: khafajah
+  name: Khafajah
+  altNames: ["Khafaje", "Tutub", "Tell Khafajah"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 44.5560, lat: 33.3557, confidence: high }
+  zoom: 30
+  pleiades: "490043590"
+  description: "Ancient Tutub, a town on the Diyala river east of Baghdad, whose temples, among them the Sin temple and the walled Temple Oval, gave archaeologists the building sequence on which the Early Dynastic sub-periods were first defined in the 1930s."
+  source: "Pleiades 490043590 (Ḫafāǧa / Tutub)."
+- id: adab
+  name: Adab
+  altNames: ["Bismaya", "Udab"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 45.6233, lat: 31.9509, confidence: high }
+  zoom: 28
+  pleiades: "787747618"
+  description: "A Sumerian city between Nippur and Shuruppak, famous for the temple of the mother goddess Ninhursag; in the Early Dynastic period it was one of the cities that worked with Shuruppak in the league documented by the Fara texts."
+  source: "Pleiades 787747618 (Adab, modern Bismaya)."
+- id: akshak
+  name: Akshak
+  altNames: ["Akšak"]
+  kind: city
+  lane: mesopotamia
+  pleiades: "156790694"
+  description: "A city of northern Babylonia near the border of Akkad, whose site has not been identified; the Sumerian King List gives it a dynasty, and Eannatum of Lagash claimed a victory over it."
+  source: "Pleiades 156790694 (Akshak): location unknown."
+- id: terqa
+  name: Terqa
+  altNames: ["Tell Ashara", "Sirqu"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 40.5682, lat: 34.9224, confidence: high }
+  zoom: 28
+  pleiades: "894158"
+  description: "A city on the Euphrates upstream of Mari, later the chief centre of the god Dagan; according to the Ebla texts, Ebla and its allies defeated Mari in a battle near Terqa a few years before Ebla's palace was destroyed."
+  source: "Pleiades 894158 (Terqa, modern Tell Ashara)."
+- id: tuttul
+  name: Tuttul
+  altNames: ["Tell Bi'a"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 39.0472, lat: 35.9581, confidence: high }
+  zoom: 28
+  pleiades: "582993625"
+  description: "A city at the confluence of the Balikh and the Euphrates in northern Syria, a centre of the god Dagan, where Sargon of Akkad said he bowed before Dagan, who gave him Mari, Yarmuti and Ebla."
+  source: "Pleiades 582993625 (Tuttul, modern Tell Bi'a)."
+- id: babylon
+  name: Babylon
+  altNames: ["Babil", "Bābili"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 44.4250, lat: 32.5373, confidence: high }
+  zoom: 26
+  pleiades: "893951"
+  description: "A city on the Euphrates in northern Babylonia, about 12 km west of Kish, a minor town in the third millennium BC that became the capital of Hammurabi in the 18th century BC and later of the Neo-Babylonian kings."
+  source: "Pleiades 893951 (Babylon)."

@@ -1,0 +1,23 @@
+# Places for the Mesopotamia I full-depth pass, group E (Lagash and the end of the Early Dynastic period).
+# Larsa, Bad-tibira, Adab and Akshak are in meso1-b / meso1-d. The Gu'edena, the Antasura, Gu'abba,
+# Uruaz, Mishime and Arua cannot be located and are named in plain text only.
+- id: nigin
+  name: Nigin
+  altNames: ["Nina", "Ninua", "Tell Zurghul", "Surghul"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 46.4951, lat: 31.3774, confidence: high }
+  zoom: 30
+  pleiades: "912909"
+  description: "The third city of the state of Lagash, about 10 km south-east of Lagash on the canal 'Going to Nigin', and home of the goddess Nanshe and her temple, the Sirara. The mound of Tell Zurghul covers about 70 hectares."
+  source: "Pleiades 912909 (Nina / Tell Zurghul); Italian excavations since 2015 (Nadali and Polcaro)."
+- id: zabalam
+  name: Zabalam
+  altNames: ["Zabala", "Tell Ibzeikh"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 45.8769, lat: 31.7434, confidence: high }
+  zoom: 30
+  pleiades: "921099766"
+  description: "A city of the goddess Inanna in the state of Umma, north of Umma itself. Il, its temple administrator, seized the rulership of Umma in the time of Enmetena of Lagash, and Lugalzagesi named it among the cities of his kingdom."
+  source: "Pleiades 921099766 (Zabala / Zabalam, modern Tell Ibzeikh)."

@@ -1,0 +1,75 @@
+description: Tier D records for the Mesopotamia full-depth batch 1, group B (economy and society) — merchants and
+  others named in the entries on long-distance trade, the temple economy and Sumerian society.
+records:
+- id: mesopotamia-p-ea-nasir
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Ea-nasir
+  altNames:
+  - Ea-nāṣir
+  floruit:
+    start: -1760
+    end: -1740
+  gender: male
+  roles:
+  - merchant
+  silhouette:
+    culture: near-eastern
+  summary: Copper merchant of Ur around 1750 BC who traded with Dilmun; his house, excavated by Leonard Woolley,
+    contained letters from dissatisfied customers, among them Nanni's complaint about poor-quality ingots
+    (British Museum, BM 131236).
+  confidence: high
+- id: mesopotamia-p-nanni
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Nanni
+  floruit:
+    start: -1760
+    end: -1740
+  gender: male
+  roles:
+  - merchant
+  silhouette:
+    culture: near-eastern
+  summary: Customer of the Ur copper merchant Ea-nasir around 1750 BC, known only from his angry letter
+    complaining that Ea-nasir had sold him poor copper ingots and insulted his messenger, and demanding his silver back.
+  confidence: high
+- id: mesopotamia-p-shu-ilishu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Shu-ilishu
+  altNames:
+  - Šu-ilišu
+  floruit:
+    start: -2300
+    end: -2150
+  gender: male
+  roles:
+  - official
+  silhouette:
+    culture: near-eastern
+  summary: Owner of an Akkadian-period cylinder seal in the Louvre (AO 22310) whose inscription describes him as
+    "interpreter of the language of Meluhha", evidence for contact with the Indus region.
+  confidence: medium
+- id: mesopotamia-p-dimtur
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Dimtur
+  floruit:
+    start: -2370
+    end: -2365
+  gender: female
+  roles:
+  - noblewoman
+  family:
+    spouses:
+    - mesopotamia-p-enentarzi
+  silhouette:
+    culture: near-eastern
+  summary: Wife of Enentarzi, ruler of Lagash around 2370 BC, and head of the household of the ruler's wife
+    (e2-mi2) at Girsu, whose archive begins in her time; her successors in that role were Baranamtara and Shasha.
+  confidence: medium

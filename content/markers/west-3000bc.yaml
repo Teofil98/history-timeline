@@ -21,7 +21,7 @@
   title: "Arslantepe: early palace and the oldest swords"
   lane: anatolia-levant
   start: { year: -3350, approx: true }
-  end: { year: -2900, approx: true }
+  end: { year: -3000, approx: true }
   location: { lon: 38.3612, lat: 38.3821, confidence: high, pleiades: "25078867", note: "Near Malatya, Turkey." }
   entry: anatolia-levant-early-bronze-age-anatolia
   source: "Pleiades 25078867. Period VI A palace complex c. 3350–3100 BC; 'royal tomb' c. 3000 BC (Frangipane's excavations; UNESCO World Heritage 2021)."

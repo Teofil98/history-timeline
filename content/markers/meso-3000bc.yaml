@@ -20,10 +20,10 @@
   type: city
   title: Uruk
   lane: mesopotamia
-  start: { year: -3000, approx: true }
+  start: { year: -4000, approx: true }
   end: { year: -300, approx: true }
   location: { lon: 45.6390, lat: 31.3234, confidence: high, pleiades: "912986", note: "Warka, Muthanna, Iraq. The prehistory lane's Eanna marker covers the Uruk period." }
-  entry: mesopotamia-early-dynastic-period
+  entry: mesopotamia-uruk
   source: "Pleiades 912986 (Uruk); city of Gilgamesh in tradition and of Lugalzagesi and Utu-hegal."
   tags: [urbanization]
 - id: city-kish
@@ -33,7 +33,7 @@
   start: { year: -2900, approx: true }
   end: { year: -539, approx: true }
   location: { lon: 44.5932, lat: 32.5461, confidence: high, pleiades: "894028" }
-  entry: mesopotamia-early-dynastic-period
+  entry: mesopotamia-kish
   source: "Pleiades 894028 (Kish)."
   tags: [urbanization]
 - id: city-nippur
@@ -43,7 +43,7 @@
   start: { year: -2900, approx: true }
   end: { year: -539, approx: true }
   location: { lon: 45.2306, lat: 32.1268, confidence: high, pleiades: "912910" }
-  entry: mesopotamia-early-dynastic-period
+  entry: mesopotamia-nippur
   source: "Pleiades 912910 (Nippur); city of the god Enlil."
   tags: [religion, urbanization]
 - id: city-lagash
@@ -53,7 +53,7 @@
   start: { year: -2900, approx: true }
   end: { year: -1800, approx: true }
   location: { lon: 46.4097, lat: 31.4193, confidence: high, pleiades: "959120263" }
-  entry: mesopotamia-lagash-umma-war
+  entry: mesopotamia-lagash
   source: "Pleiades 959120263 (Lagash)."
   tags: [urbanization]
 - id: city-girsu
@@ -83,7 +83,7 @@
   start: { year: -2900, approx: true }
   end: { year: -1759 }
   location: { lon: 40.8886, lat: 34.5503, confidence: high, pleiades: "286681704", note: "Tell Hariri, Deir ez-Zor, Syria." }
-  entry: mesopotamia-early-dynastic-period
+  entry: mesopotamia-mari
   source: "Pleiades 286681704 (Māri); destroyed by Hammurabi of Babylon in 1759 BC (Middle Chronology)."
   tags: [urbanization, trade]
 - id: city-isin
@@ -113,7 +113,7 @@
   start: { year: -2900, approx: true }
   end: { year: -539, approx: true }
   location: { lon: 48.2535, lat: 32.1899, confidence: high, pleiades: "912936", note: "Shush, Khuzestan, Iran. The prehistory lane's marker covers Susa before 2900 BC." }
-  entry: mesopotamia-early-elam
+  entry: mesopotamia-susa
   source: "Pleiades 912936 (Susa)."
   tags: [urbanization]
 

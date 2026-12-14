@@ -1,0 +1,388 @@
+description: Tier D records for the Mesopotamia full-depth batch 1, group F (Iran and the peoples of the south) — kings and
+  governors of Awan, Shimashki, Marhashi and Susa, Akkadian and Ur III figures named in the Elamite entries, and the
+  legendary lord of Aratta.
+records:
+- id: mesopotamia-p-peli
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Peli
+  altNames:
+  - Pieli
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: First of the twelve kings of Awan in the Old Babylonian king list from Susa; nothing else is known of him,
+    and the reading of his name is uncertain.
+  confidence: low
+- id: mesopotamia-p-luh-ishan
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Luh-ishan
+  altNames:
+  - Luhhishan
+  - Luh'ishan
+  floruit:
+    start: -2300
+    end: -2300
+  gender: male
+  roles:
+  - foreign-ruler
+  family:
+    father: mesopotamia-p-hishiprashini
+  silhouette:
+    culture: near-eastern
+  summary: King of Elam, the eighth king of Awan in the Susa king list, named in an inscription of Sargon of Akkad
+    (known from Old Babylonian copies) among the rulers he defeated, c. 2300 BC.
+  confidence: medium
+- id: mesopotamia-p-hishiprashini
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Hishiprashini
+  altNames:
+  - Hishep-ratep
+  - Hishibrasini
+  gender: male
+  roles:
+  - foreign-ruler
+  family:
+    children:
+    - mesopotamia-p-luh-ishan
+  silhouette:
+    culture: near-eastern
+  summary: Father of Luh-ishan, king of Elam, in Sargon's inscription; perhaps the same as Hishep-ratep, the ninth
+    name in the Susa list of the kings of Awan.
+  confidence: low
+- id: mesopotamia-p-sanam-shimut
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Sanam-Shimut
+  floruit:
+    start: -2300
+    end: -2300
+  gender: male
+  roles:
+  - foreign-general
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Elam, called general of Elam in a second text, named among the defeated in inscriptions
+    of Sargon of Akkad (RIME 2.1.1.8–9), c. 2300 BC.
+  confidence: medium
+- id: mesopotamia-p-emahsini
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Emahsini
+  floruit:
+    start: -2275
+    end: -2275
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Elam captured by Rimush of Akkad (c. 2278–2270 BC) in his war against a coalition of Marhashi,
+    Zahara and Elam.
+  confidence: medium
+- id: mesopotamia-p-abalgamash
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Abalgamash
+  floruit:
+    start: -2275
+    end: -2275
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Marhashi (Parahshum), defeated by Rimush of Akkad in a battle 'between Awan and Susa', according
+    to Rimush's own inscription.
+  confidence: medium
+- id: mesopotamia-p-sidgau
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Sidga'u
+  altNames:
+  - Sidgau
+  floruit:
+    start: -2275
+    end: -2275
+  gender: male
+  roles:
+  - foreign-general
+  silhouette:
+    culture: near-eastern
+  summary: General of Marhashi, captured by Rimush of Akkad between Awan and Susa; he is also named in an inscription
+    of Sargon.
+  confidence: medium
+- id: mesopotamia-p-eshpum
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Eshpum
+  floruit:
+    start: -2269
+    end: -2255
+  gender: male
+  roles:
+  - governor
+  silhouette:
+    culture: near-eastern
+  summary: Akkadian governor of Elam under Manishtushu, who rededicated an older Sumerian-style praying statue at Susa
+    to the goddess Narundi with an inscription naming his king (Louvre Sb 82).
+  confidence: medium
+- id: mesopotamia-p-epirmupi
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Epirmupi
+  floruit:
+    start: -2230
+    end: -2230
+  gender: male
+  roles:
+  - governor
+  silhouette:
+    culture: near-eastern
+  summary: Governor of Susa and Elam under Naram-Sin or Shar-kali-sharri, whose position became increasingly
+    independent as the Akkadian empire weakened; his exact dates are uncertain.
+  confidence: low
+- id: mesopotamia-p-hita
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Hita
+  altNames:
+  - Khita
+  floruit:
+    start: -2250
+    end: -2250
+  gender: male
+  roles:
+  - foreign-ruler
+  - diplomat
+  silhouette:
+    culture: near-eastern
+  summary: Eleventh king of Awan in the Susa king list, generally thought to be the Elamite ruler who swore the treaty
+    with Naram-Sin of Akkad found at Susa, although his name is not preserved on it.
+  confidence: low
+- id: mesopotamia-p-liwwir-mittashu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Liwwir-mittashu
+  altNames:
+  - Liwir-mittašu
+  floruit:
+    start: -2077
+    end: -2077
+  gender: female
+  roles:
+  - empress-queen
+  silhouette:
+    culture: near-eastern
+  summary: Daughter of Shulgi of Ur, raised to the queenship of Marhashi in Shulgi's 18th year (2077 BC), as his year
+    name records; a marriage that sealed the alliance between Ur and the great eastern kingdom.
+  confidence: high
+- id: mesopotamia-p-girnamme
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Girnamme
+  floruit:
+    start: -2040
+    end: -2040
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: First king of Shimashki in the Susa king list, known from Ur III accounts as a visitor receiving provisions
+    at the court of Ur under Amar-Sin and Shu-Sin.
+  confidence: medium
+- id: mesopotamia-p-tazitta
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Tazitta
+  floruit:
+    start: -2040
+    end: -2040
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: Second king of Shimashki in the Susa king list, attested in Ur III documents of the reign of Amar-Sin.
+  confidence: medium
+- id: mesopotamia-p-ebarat-i
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ebarat
+  altNames:
+  - Yabrat
+  - Ebarti
+  - Eparti I
+  floruit:
+    start: -2050
+    end: -2030
+  gender: male
+  roles:
+  - foreign-ruler
+  family:
+    children:
+    - mesopotamia-p-kindattu
+  silhouette:
+    culture: near-eastern
+  summary: King of Shimashki, third in the Susa king list, attested in Ur III documents from late in Shulgi's reign to
+    Shu-Sin's; an inscribed bowl makes him the father of Kindattu.
+  confidence: medium
+- id: mesopotamia-p-idaddu-i
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Idaddu
+  altNames:
+  - Indattu
+  - Idadu I
+  floruit:
+    start: -2000
+    end: -2000
+  gender: male
+  roles:
+  - foreign-ruler
+  family:
+    father: mesopotamia-p-kindattu
+  silhouette:
+    culture: near-eastern
+  summary: King of Shimashki after Kindattu, who built at Susa. An inscribed bronze bowl (Schøyen MS 4476, published by
+    Steinkeller in 2007) calls him son of Kindattu and grandson of Ebarat, and king of Anshan, Shimashki and Elam.
+  confidence: medium
+- id: mesopotamia-p-tan-ruhuratir
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Tan-Ruhuratir
+  altNames:
+  - Tan-Ruhurater
+  floruit:
+    start: -1990
+    end: -1990
+  gender: male
+  roles:
+  - foreign-ruler
+  family:
+    spouses:
+    - mesopotamia-p-mekubi
+  silhouette:
+    culture: near-eastern
+  summary: King of Shimashki in the generation after the fall of Ur, who married Mekubi, daughter of Bilalama of
+    Eshnunna, in a diplomatic marriage.
+  confidence: medium
+- id: mesopotamia-p-mekubi
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Mekubi
+  altNames:
+  - Me-Kubi
+  floruit:
+    start: -1990
+    end: -1990
+  gender: female
+  roles:
+  - empress-queen
+  family:
+    father: mesopotamia-p-bilalama
+    spouses:
+    - mesopotamia-p-tan-ruhuratir
+  silhouette:
+    culture: near-eastern
+  summary: Daughter of Bilalama, ruler of Eshnunna, married to Tan-Ruhuratir of Shimashki; an inscription of hers was
+    found at Susa.
+  confidence: medium
+- id: mesopotamia-p-bilalama
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Bilalama
+  floruit:
+    start: -1990
+    end: -1990
+  gender: male
+  roles:
+  - ruler
+  family:
+    children:
+    - mesopotamia-p-mekubi
+  silhouette:
+    culture: near-eastern
+  summary: Ruler of Eshnunna in the Diyala valley in the early second millennium BC, who married his daughter Mekubi
+    to Tan-Ruhuratir of Shimashki.
+  confidence: medium
+- id: mesopotamia-p-ebarat-ii
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ebarat
+  disambiguation: "the first sukkalmah"
+  altNames:
+  - Eparti
+  - Ebarat II
+  floruit:
+    start: -1970
+    end: -1970
+  gender: male
+  roles:
+  - foreign-ruler
+  family:
+    children:
+    - mesopotamia-p-shilhaha
+  silhouette:
+    culture: near-eastern
+  summary: Founder of the sukkalmah dynasty of Elam, about 1970 BC, perhaps the same as a late king of Shimashki of
+    the same name; father of Shilhaha.
+  confidence: low
+- id: mesopotamia-p-shilhaha
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Shilhaha
+  floruit:
+    start: -1960
+    end: -1960
+  gender: male
+  roles:
+  - foreign-ruler
+  family:
+    father: mesopotamia-p-ebarat-ii
+  silhouette:
+    culture: near-eastern
+  summary: Son of Ebarat and one of the first rulers to bear the title sukkalmah ('grand regent') of Elam; later
+    rulers traced their descent from him.
+  confidence: medium
+- id: mesopotamia-p-ensuhgirana
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ensuhgirana
+  altNames:
+  - En-suhgir-ana
+  gender: male
+  roles:
+  - foreign-ruler
+  - legendary
+  silhouette:
+    culture: near-eastern
+  summary: The lord of Aratta in the Sumerian poem 'Enmerkar and En-suhgir-ana', who challenges Enmerkar of Uruk and
+    is defeated by a contest of sorcerers; a literary figure.
+  confidence: legendary

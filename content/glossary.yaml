@@ -891,7 +891,7 @@
 - id: proto-elamite
   term: proto-Elamite
   language: english
-  definition: "An undeciphered script used in Iran from about 3100 to 2900 BC, mainly for accounts; it shares number systems and the tablet format with proto-cuneiform and was probably inspired by it."
+  definition: "An undeciphered script used in Iran from about 3100 (some say 3300) to 2900 BC, mainly for accounts; it shares number systems and the tablet format with proto-cuneiform and was probably inspired by it."
 - id: protohistory
   term: protohistory
   language: english
@@ -933,11 +933,11 @@
 - id: lugal
   term: lugal
   language: other
-  definition: "Sumerian for \"king\" (literally \"big man\"), the title of rulers who claimed more than one city or a higher rank."
+  definition: "Sumerian for \"king\" (literally \"big man\"). Some cities' rulers, as at Ur and Kish, used it routinely; elsewhere it marked a claim to more than one city or a higher rank than ensi."
 - id: en-priestess
-  term: en (high priest or priestess)
+  term: en (lord; high priest or priestess)
   language: other
-  definition: "A Sumerian high priest or priestess. At Ur the en-priestess of the moon god Nanna was counted his wife; Sargon's daughter Enheduanna is the earliest whose name is well known."
+  definition: "Sumerian \"lord\": the title of the ruler of Uruk, probably the \"priest-king\" of Late Uruk art, and of some high priests and priestesses. At Ur the en-priestess of the moon god Nanna was counted his wife; Sargon's daughter Enheduanna is the earliest whose name is well known."
 - id: ziggurat
   term: ziggurat
   language: other
@@ -957,7 +957,7 @@
 - id: sukkalmah
   term: sukkalmah
   language: other
-  definition: "\"Grand regent\": the title of the rulers of Elam from about 1970 BC."
+  definition: "Sumerian \"grand vizier\" or chief minister, the highest official under the ruler in Presargonic Lagash and Ur III; in Elam from about 1970 BC, the title of the supreme ruler (\"grand regent\")."
 - id: eblaite
   term: Eblaite
   language: english
@@ -1058,3 +1058,219 @@
   term: shicra
   language: other
   definition: "A bag of twisted reed fibre that Late Preceramic builders on the Peruvian coast filled with stones and laid into their platform mounds."
+- id: sila
+  term: "sila"
+  language: other
+  definition: "Sumerian unit of capacity, about one litre; grain rations were counted in it."
+- id: gur
+  term: "gur"
+  language: other
+  definition: "The large Sumerian measure of grain. Its size varied: 480 sila in Fara-period texts, 144 sila at Presargonic Girsu, 300 sila in the standard of the Akkadian and Ur III kings."
+- id: barig
+  term: "barig"
+  language: other
+  definition: "A Sumerian measure of capacity between the sila and the gur (60 sila in the Ur III system)."
+- id: guru7
+  term: "guru7"
+  language: other
+  definition: "Sumerian for a granary; in Early Dynastic texts also a very large count of grain, conventionally 3,600 gur."
+- id: iku
+  term: "iku"
+  language: other
+  definition: "Sumerian field measure of about 0.36 hectares (100 sar)."
+- id: bur
+  term: "bur"
+  language: other
+  definition: "Sumerian field measure of 18 iku, about 6.5 hectares."
+- id: nindan
+  term: "nindan"
+  language: other
+  definition: "Sumerian surveyor's measure of length, about 6 metres (12 cubits)."
+- id: shekel
+  term: "shekel (gin2)"
+  language: other
+  definition: "Unit of weight of about 8.3 g; silver was weighed out in shekels long before coins existed. Sixty shekels made a mina."
+- id: mina
+  term: "mina (ma-na)"
+  language: other
+  definition: "Unit of weight of 60 shekels, about half a kilogram."
+- id: sanga
+  term: "sanga"
+  language: other
+  definition: "The chief administrator of a Sumerian temple household, responsible for its land, people and stores; some, such as Enentarzi of Lagash, became rulers."
+- id: e-gal
+  term: "e-gal (palace)"
+  language: other
+  definition: "Sumerian \"big house\": the palace, meaning both the ruler's household and its building (Akkadian ekallum)."
+- id: e-mi
+  term: "e-mi (\"house of the woman\")"
+  language: other
+  definition: "The great estate run by the ruler's wife at Presargonic Girsu, known from about 1,800 tablets; Urukagina renamed it the e-Bau, the house of the goddess Bau."
+- id: nu-banda
+  term: "nu-banda"
+  language: other
+  definition: "Sumerian overseer or \"captain\": an official who managed part of a household's land or people, or led men in war."
+- id: she-ba
+  term: "še-ba (barley ration)"
+  language: other
+  definition: "The monthly barley ration that a Sumerian household issued to its dependent workers."
+- id: siki-ba
+  term: "siki-ba (wool ration)"
+  language: other
+  definition: "The yearly wool ration issued to a household's dependants, for clothing."
+- id: kur6-land
+  term: "kur6 (allotment land)"
+  language: other
+  definition: "Land a great household gave its dependants to farm for their own keep, in return for work or service."
+- id: apin-la
+  term: "apin-la (rented land)"
+  language: other
+  definition: "Household land rented out to tenants for a share of the crop."
+- id: shub-lugal
+  term: "šub-lugal"
+  language: other
+  definition: "\"Subordinate of the king\": at Presargonic Girsu a man who held an allotment and owed labour and military service."
+- id: arad
+  term: "arad"
+  language: other
+  definition: "Sumerian for a male slave or servant."
+- id: geme
+  term: "geme2"
+  language: other
+  definition: "Sumerian for a female worker or slave in a household's workforce; the sign combines \"woman\" and \"mountain (foreign land)\"."
+- id: damgar
+  term: "damgar (merchant)"
+  language: other
+  definition: "Sumerian merchant (Akkadian tamkārum), usually an agent who traded for a temple or palace household."
+- id: igi-nu-du8
+  term: "igi-nu-du8"
+  language: other
+  definition: "A class of unfree workers in Sumerian households; literally \"not seeing\", once read as \"blinded captives\", but the meaning is disputed."
+- id: dub-sar
+  term: "dub-sar (scribe)"
+  language: other
+  definition: "Sumerian \"tablet writer\", a scribe (Akkadian ṭupšarrum)."
+- id: edubba
+  term: "é-dub-ba-a (tablet house)"
+  language: other
+  definition: "The Sumerian scribal school, \"house of tablets\", described in texts from about 2000 BC on."
+- id: kunga
+  term: "kunga"
+  language: other
+  definition: "A prized hybrid of a female donkey and a male Syrian wild ass, bred in Syria (Nagar was famous for it) to draw royal and war wagons in the third millennium BC."
+- id: kaunakes
+  term: "kaunakes"
+  language: other
+  definition: "The long, tufted woollen skirt or cloak worn by Sumerian figures in statues and inlays (a Greek word)."
+- id: nin
+  term: "nin"
+  language: other
+  definition: "Sumerian \"lady\": the title of goddesses, queens and high-ranking women."
+- id: me
+  term: "me (divine powers)"
+  language: other
+  definition: "In Sumerian belief the divine powers and decrees on which civilisation rested (kingship, priestly offices, crafts, writing…), held by the gods; in myth Inanna carries them from Eridu to Uruk."
+- id: ekur
+  term: "Ekur"
+  language: other
+  definition: "\"Mountain House\": the temple of Enlil at Nippur, the most sacred shrine of Sumer."
+- id: duranki
+  term: "Duranki"
+  language: other
+  definition: "\"Bond of heaven and earth\": the cosmic centre, placed at Enlil's temple in Nippur."
+- id: gudu
+  term: "gudu"
+  language: other
+  definition: "A Sumerian priest who cared for the god's statue and offerings; the Flood hero Ziusudra is called one."
+- id: gala
+  term: "gala"
+  language: other
+  definition: "A Sumerian lamentation priest who sang to soothe the anger of the gods, in the Emesal register."
+- id: kur
+  term: "kur"
+  language: other
+  definition: "Sumerian for mountain and foreign land, and for the underworld, the \"land of no return\"."
+- id: ki-a-nag
+  term: "ki-a-nag"
+  language: other
+  definition: "\"Place where water is drunk\": where offerings were made to the dead, including dead rulers."
+- id: abzu
+  term: "abzu"
+  language: other
+  definition: "The fresh water beneath the earth, the realm of Enki, and the name of his temple at Eridu."
+- id: zame-hymns
+  term: "zame hymns"
+  language: other
+  definition: "About seventy short hymns to the gods of different cities, found at Abu Salabikh (c. 2600 BC) and named after their refrain \"praise\"."
+- id: kiengi
+  term: "Kiengi"
+  language: other
+  definition: "The Sumerian name for the land of Sumer (Kiengir); in the Fara texts perhaps a league of southern cities."
+- id: shar-kisshatim
+  term: "šar kiššatim"
+  language: other
+  definition: "Akkadian \"king of the world\", the later reading of the title \"king of Kish\" (lugal kiš)."
+- id: shakkanakku
+  term: "shakkanakku"
+  language: other
+  definition: "Akkadian title of a military governor, used by Akkadian governors, by Puzur-Inshushinak in Elam and by the rulers of Mari."
+- id: sukkal
+  term: "sukkal"
+  language: other
+  definition: "Sumerian and Akkadian for an envoy or minister; in Elam after c. 1970 BC the title of the junior co-ruler under the sukkalmah."
+- id: lumah
+  term: "lumah"
+  language: other
+  definition: "A high priestly office in Sumer; Lugalzagesi of Umma was lumah of the grain goddess Nisaba."
+- id: nam-shesh
+  term: "nam-šeš (brotherhood)"
+  language: other
+  definition: "Sumerian \"brotherhood\": an agreement between rulers who treated each other as equals."
+- id: plano-convex-brick
+  term: "plano-convex brick"
+  language: other
+  definition: "A mud brick flat on one face and rounded on the other, typical of Early Dynastic building."
+- id: riemchen
+  term: "Riemchen"
+  language: other
+  definition: "Small mud bricks of square section typical of Late Uruk buildings (German, \"little strips\")."
+- id: emegir
+  term: "eme-gir"
+  language: other
+  definition: "The Sumerians' own name for their language, perhaps \"native tongue\"."
+- id: emesal
+  term: "Emesal"
+  language: other
+  definition: "The register of Sumerian used for goddesses and women in literature and for laments sung by gala priests."
+- id: ergative
+  term: "ergative"
+  language: other
+  definition: "A grammar that marks the subject of a transitive verb differently from the subject of an intransitive one, as Sumerian does."
+- id: sprachbund
+  term: "Sprachbund"
+  language: other
+  definition: "A group of languages that grow alike through long contact, as Sumerian and Akkadian did."
+- id: haltamti
+  term: "Haltamti"
+  language: other
+  definition: "The Elamites' own name for their land, from which Akkadian Elamtu and English \"Elam\" come."
+- id: banesh
+  term: "Banesh"
+  language: other
+  definition: "The phase of the late fourth and early third millennium BC at Tal-i Malyan (Anshan) in Fars, contemporary with proto-Elamite Susa, named after its pottery."
+- id: kaftari
+  term: "Kaftari"
+  language: other
+  definition: "The phase at Tal-i Malyan c. 2200–1600 BC, when Anshan was again a large walled city."
+- id: high-terrace
+  term: "High Terrace"
+  language: other
+  definition: "The monumental mud-brick platform built at Susa in its first phase (Susa I, from c. 4200 BC), probably carrying temple buildings."
+- id: linear-elamite
+  term: "Linear Elamite"
+  language: other
+  definition: "The script of Elam c. 2300–1880 BC, known from a few dozen texts; a decipherment was proposed in 2022 and is still debated."
+- id: intercultural-style
+  term: "intercultural style"
+  language: other
+  definition: "Carved chlorite vessels of the mid-third millennium BC, made in south-eastern Iran and found from Mari and Sumer to the Gulf and the Indus (Philip Kohl's term)."

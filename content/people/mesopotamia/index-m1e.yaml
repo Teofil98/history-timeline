@@ -1,0 +1,194 @@
+description: Tier D records for the Mesopotamia I full-depth pass, group E (Lagash, Umma and the end of the Early
+  Dynastic period). Dates follow the Lagash chronology in the entry mesopotamia-lagash and are approximate.
+records:
+- id: mesopotamia-p-lugal-shaengur
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lugal-shaengur
+  altNames:
+  - Lugalshaengur
+  - Lugal-sha-engur
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: The earliest known ruler (ensi) of Lagash, in the 26th century BC, named on a mace-head that Mesilim,
+    king of Kish, dedicated to Ningirsu at Girsu (RIME 1.8.1.1).
+  confidence: medium
+- id: mesopotamia-p-gunidu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Gunidu
+  gender: male
+  roles: []
+  family:
+    children:
+    - mesopotamia-p-ur-nanshe
+  silhouette:
+    culture: near-eastern
+  summary: Father of Ur-Nanshe, the founder of the First Dynasty of Lagash, named in his son's inscriptions; he is
+    not known to have ruled.
+  confidence: medium
+- id: mesopotamia-p-akurgal
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Akurgal
+  floruit:
+    start: -2465
+    end: -2455
+  gender: male
+  roles:
+  - ruler
+  family:
+    father: mesopotamia-p-ur-nanshe
+    children:
+    - mesopotamia-p-eannatum
+    - mesopotamia-p-enannatum-i
+  silhouette:
+    culture: near-eastern
+  summary: Ruler (ensi) of Lagash about 2465–2455 BC, son of Ur-Nanshe and father of Eannatum and Enannatum I; he
+    left few inscriptions and probably ruled briefly.
+  confidence: medium
+- id: mesopotamia-p-enannatum-i
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Enannatum I
+  altNames:
+  - Enanatum I
+  floruit:
+    start: -2425
+    end: -2405
+  gender: male
+  roles:
+  - ruler
+  family:
+    father: mesopotamia-p-akurgal
+    siblings:
+    - mesopotamia-p-eannatum
+    children:
+    - mesopotamia-p-enmetena
+  silhouette:
+    culture: near-eastern
+  summary: Ruler (ensi) of Lagash about 2425–2405 BC, brother and successor of Eannatum and father of Enmetena; he
+    built at Girsu and at Lagash (al-Hiba), where his inscriptions record work on the Ibgal temple of Inanna, and
+    the war with Urlumma of Umma began in his reign.
+  confidence: medium
+- id: mesopotamia-p-enannatum-ii
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Enannatum II
+  altNames:
+  - Enanatum II
+  floruit:
+    start: -2375
+    end: -2370
+  gender: male
+  roles:
+  - ruler
+  family:
+    father: mesopotamia-p-enmetena
+  silhouette:
+    culture: near-eastern
+  summary: Ruler (ensi) of Lagash about 2375–2370 BC, son of Enmetena and the last of Ur-Nanshe's line; known from
+    very few inscriptions, he was followed by Enentarzi.
+  confidence: medium
+- id: mesopotamia-p-enentarzi
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Enentarzi
+  altNames:
+  - Enetarzi
+  floruit:
+    start: -2370
+    end: -2365
+  gender: male
+  roles:
+  - ruler
+  - priest
+  family:
+    spouses:
+    - mesopotamia-p-dimtur
+    children:
+    - mesopotamia-p-lugalanda
+  silhouette:
+    culture: near-eastern
+  summary: Temple administrator (sanga) of Ningirsu who became ruler (ensi) of Lagash about 2370–2365 BC after the
+    end of Ur-Nanshe's line, for about five years; father of Lugalanda. The Presargonic archive of Girsu begins in
+    his reign.
+  confidence: medium
+- id: mesopotamia-p-shasha
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Shasha
+  altNames:
+  - Sasa
+  - Shagshag
+  floruit:
+    start: -2358
+    end: -2350
+  gender: female
+  roles:
+  - empress-queen
+  - noblewoman
+  family:
+    spouses:
+    - mesopotamia-p-urukagina
+  silhouette:
+    culture: near-eastern
+  summary: Wife of Uruinimgina of Lagash (c. 2358–2350 BC), who ran the estate of the ruler's wife at Girsu after it
+    was renamed the house of the goddess Bau; its archive records her administration of land, herds and dependants.
+  confidence: medium
+- id: mesopotamia-p-dudu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Dudu
+  gender: male
+  roles:
+  - priest
+  - official
+  silhouette:
+    culture: near-eastern
+  summary: Temple administrator (sanga) of Ningirsu at Girsu in the reign of Enmetena (c. 2400 BC), named on
+    Enmetena's silver vase and on a perforated plaque he dedicated himself, both in the Louvre.
+  confidence: medium
+- id: mesopotamia-p-zuzu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Zuzu
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Akshak in northern Babylonia, who according to an inscription of Eannatum of Lagash (RIME 1.9.3.5)
+    'rose up' and was driven back to his city, about 2450 BC.
+  confidence: low
+- id: mesopotamia-p-u-u
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: U'u
+  altNames:
+  - Ukush
+  - U-U
+  gender: male
+  roles:
+  - ruler
+  family:
+    children:
+    - mesopotamia-p-lugalzagesi
+  silhouette:
+    culture: near-eastern
+  summary: Ruler (ensi) of Umma in the mid-24th century BC, father of Lugalzagesi, who names him in his titles; the
+    reading of the name (U'u or Ukush) is uncertain.
+  confidence: medium

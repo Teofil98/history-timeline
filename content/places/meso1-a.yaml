@@ -1,0 +1,74 @@
+# Places for Mesopotamia batch 1, group A (the Uruk world: the Uruk period, Uruk, the Uruk expansion,
+# Tell Brak, cuneiform and scribes), c. 4000–2350 BC.
+# Coordinates are Pleiades representative points (checked 2026-12-14 via pleiades.stoa.org/places/<id>/json)
+# unless the source line says otherwise. Uruk, Habuba Kabira, Tell Brak, Godin Tepe, Susa, Jemdet Nasr,
+# Hamoukar, Umm el-Marra and Chogha Mish are defined in other files and reused.
+
+- id: jebel-aruda
+  name: Jebel Aruda
+  altNames: ["Jabal 'Arudah", "Djebel Aruda"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 38.0986, lat: 36.2346, confidence: high }
+  zoom: 30
+  pleiades: "175519818"
+  description: "A hilltop settlement of the Late Uruk period above the Euphrates in northern Syria, about 8 km north of Habuba Kabira, with two successive temples and houses of southern Mesopotamian type; excavated by a Leiden team in 1972–82 before the valley was flooded."
+  source: "Pleiades 175519818 (Jabal 'Ārūdah); excavation dates after the Leiden/Sidestone final report (van Driel and van Driel-Murray 2023)."
+- id: sheikh-hassan
+  name: Tell Sheikh Hassan
+  altNames: ["Shaikh Hassan"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 38.2170, lat: 35.9888, confidence: medium }
+  zoom: 30
+  pleiades: "570059955"
+  description: "A mound on the Syrian Euphrates, now under Lake Assad, with a walled settlement of southern Mesopotamian type founded in the Middle Uruk period, earlier than the neighbouring colonies at Habuba Kabira and Jebel Aruda."
+  source: "Pleiades 570059955 (Tell Sheikh Hassan), an approximate point from satellite imagery after Müller-Neuhof 2015; the site is submerged."
+- id: hacinebi
+  name: Hacınebi
+  altNames: ["Hacınebi Tepe", "Hacinebi"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 37.976, lat: 37.060, confidence: medium }
+  zoom: 30
+  description: "A small mound on the Euphrates in south-eastern Turkey, about 3.5 km north of Birecik, where Gil Stein's excavations (1992–97) found a quarter of southern Uruk colonists living inside a local Anatolian town from about 3700 BC."
+  source: "No Pleiades record. Position about 3.5 km north of Birecik (Stein et al., American Journal of Archaeology 1996); approximate."
+- id: tepe-gawra
+  name: Tepe Gawra
+  kind: site
+  lane: mesopotamia
+  location: { lon: 43.2604, lat: 36.4958, confidence: high }
+  zoom: 30
+  pleiades: "944606650"
+  description: "A mound north-east of Mosul in northern Iraq whose levels of the late fifth and early fourth millennia BC show a northern centre with temples, rich graves and stamp seals before and during contact with the Uruk south."
+  source: "Pleiades 944606650 (Tepe Gawra)."
+- id: nineveh
+  name: Nineveh
+  altNames: ["Ninua", "Kuyunjik", "Ninos"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 43.1599, lat: 36.3608, confidence: high }
+  zoom: 28
+  pleiades: "874621"
+  description: "A great mound on the east bank of the Tigris opposite Mosul, settled from the Neolithic; in the fourth millennium BC it received southern Uruk pottery, and much later it became the capital of the Assyrian Empire."
+  source: "Pleiades 874621 (Nineveh/Ninos)."
+- id: tell-uqair
+  name: Tell Uqair
+  altNames: ["Tell 'Uqair"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 44.6644, lat: 32.7818, confidence: high }
+  zoom: 30
+  pleiades: "678637578"
+  description: "A site in northern Babylonia, south of Baghdad, with a painted temple of the Late Uruk period on a platform and proto-cuneiform tablets of the Uruk III phase; its ancient name is unknown."
+  source: "Pleiades 678637578 (Tell Uqair); excavated by Seton Lloyd and Fuad Safar for the Iraq Directorate of Antiquities, 1940–41."
+- id: khabur
+  name: Khabur
+  altNames: ["Habur", "Chaboras", "Aborras"]
+  kind: river
+  lane: mesopotamia
+  location: { lon: 40.9, lat: 36.6, confidence: low }
+  zoom: 9
+  pleiades: "893928"
+  description: "A tributary of the Euphrates in north-eastern Syria whose rain-fed upper plain, the 'Khabur triangle', held large early cities such as Tell Brak, Tell Leilan and Hamoukar."
+  source: "Pleiades 893928 (Aborras/Chaboras); schematic point in the upper Khabur plain, not the Pleiades representative point."

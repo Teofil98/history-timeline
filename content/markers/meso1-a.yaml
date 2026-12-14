@@ -1,0 +1,104 @@
+# Markers for Mesopotamia batch 1, group A (the Uruk world), c. 4400–2000 BC.
+# Coordinates are Pleiades representative points (checked 2026-12-14) unless the note says otherwise.
+# Existing markers reused: city-uruk, site-uruk-eanna, site-habuba-kabira, site-godin-tepe,
+# site-susa-early-writing, site-jemdet-nasr, site-arslantepe, site-hamoukar, site-abu-salabikh,
+# monument-naram-sin-tell-brak, site-chogha-mish (group F). site-shuruppak-fara is shared with group C.
+
+# ---------- Uruk ----------
+- id: monument-eanna-uruk
+  type: monument
+  title: "Eanna, the precinct of Inanna at Uruk"
+  lane: mesopotamia
+  start: { year: -3500, approx: true }
+  end: { year: -2000, approx: true }
+  location: { lon: 45.6402, lat: 31.3243, confidence: high, pleiades: "996877399", note: "Pleiades point for Eanna; the Late Uruk buildings lie around the later ziggurat built by Ur-Nammu." }
+  entry: mesopotamia-uruk
+  source: "Pleiades 996877399 (Eanna, 'House of Heaven'); Late Uruk levels V–IV after the German excavations (Lenzen, Eichmann); Ur III ziggurat of Ur-Nammu."
+  tags: [building-architecture, religion]
+- id: monument-white-temple-uruk
+  type: monument
+  title: "The Anu terrace and the White Temple, Uruk"
+  lane: mesopotamia
+  start: { year: -3500, approx: true }
+  end: { year: -3100, approx: true }
+  location: { lon: 45.6394, lat: 31.3234, confidence: low, pleiades: "912986", note: "Point for Uruk as a whole (Pleiades 912986); the Anu terrace lies in the western part of the city centre, a few hundred metres from Eanna." }
+  entry: mesopotamia-uruk
+  source: "White Temple radiocarbon-dated to c. 3517–3358 BC; terrace about 12 m high after at least ten enlargements (Uruk visualisation project, artefacts-berlin / DAI, 2012)."
+  tags: [building-architecture, religion]
+
+# ---------- The Uruk expansion ----------
+- id: site-jebel-aruda
+  type: site
+  title: "Jebel Aruda: Uruk temples above the Euphrates"
+  lane: mesopotamia
+  start: { year: -3300, approx: true }
+  end: { year: -3100, approx: true }
+  location: { lon: 38.0986, lat: 36.2346, confidence: high, pleiades: "175519818", note: "Hilltop above the flooded valley of Lake Assad, Syria." }
+  entry: mesopotamia-uruk-expansion
+  source: "Pleiades 175519818; Leiden excavations 1972–82; final report van Driel and van Driel-Murray 2023 (c. 3300–3100 BC)."
+  tags: [urbanization, religion, archaeology]
+- id: site-sheikh-hassan
+  type: site
+  title: "Tell Sheikh Hassan: an early Uruk settlement in Syria"
+  lane: mesopotamia
+  start: { year: -3700, approx: true }
+  end: { year: -3100, approx: true }
+  location: { lon: 38.2170, lat: 35.9888, confidence: medium, pleiades: "570059955", note: "Submerged under Lake Assad; approximate point from satellite imagery." }
+  entry: mesopotamia-uruk-expansion
+  source: "Pleiades 570059955; Middle and Late Uruk occupation (Tabqa dam rescue excavations)."
+  tags: [urbanization, trade, archaeology]
+- id: site-hacinebi
+  type: site
+  title: "Hacınebi: an Uruk enclave in an Anatolian town"
+  lane: mesopotamia
+  start: { year: -3700, approx: true }
+  end: { year: -3300, approx: true }
+  location: { lon: 37.976, lat: 37.060, confidence: medium, note: "About 3.5 km north of Birecik, Şanlıurfa, Turkey; no Pleiades record." }
+  entry: mesopotamia-uruk-expansion
+  source: "Excavations of G. Stein, 1992–97 (Stein et al., American Journal of Archaeology 1996); Uruk enclave of phase B2, at least two centuries."
+  tags: [trade, colonialism, archaeology]
+- id: site-tepe-gawra
+  type: site
+  title: "Tepe Gawra: a northern centre"
+  lane: mesopotamia
+  start: { year: -4500, approx: true }
+  end: { year: -3500, approx: true }
+  location: { lon: 43.2604, lat: 36.4958, confidence: high, pleiades: "944606650", note: "North-east of Mosul, Iraq. Dates of the relevant levels are approximate." }
+  entry: mesopotamia-uruk-expansion
+  source: "Pleiades 944606650; late Ubaid and Late Chalcolithic levels (University of Pennsylvania excavations of the 1930s)."
+  tags: [urbanization, archaeology]
+
+# ---------- The south ----------
+- id: site-tell-uqair
+  type: site
+  title: "Tell Uqair: the Painted Temple"
+  lane: mesopotamia
+  start: { year: -3400, approx: true }
+  end: { year: -2900, approx: true }
+  location: { lon: 44.6644, lat: 32.7818, confidence: high, pleiades: "678637578" }
+  entry: mesopotamia-uruk-period
+  source: "Pleiades 678637578; excavated by Seton Lloyd and Fuad Safar, 1940–41 (temple on a platform; Uruk III tablets)."
+  tags: [religion, building-architecture, archaeology]
+
+- id: site-shuruppak-fara
+  type: site
+  title: "Shuruppak (Fara): archives, the first literature and the city of the Flood hero"
+  lane: mesopotamia
+  start: { year: -3000, approx: true }
+  end: { year: -2000, approx: true }
+  location: { lon: 45.5105, lat: 31.7775, confidence: high, pleiades: "326150788", note: "Fara, Qadisiyah, Iraq." }
+  entry: mesopotamia-cuneiform-and-scribes
+  source: "Pleiades 326150788 (Shuruppak, Tell Fara). German excavations 1902–03 and Erich Schmidt's Pennsylvania excavation of 1931: about 1,000 tablets of c. 2600 BC (ED IIIa), and a flood deposit at the end of the Jemdet Nasr levels."
+  tags: [administration, art-literature, archaeology, religion]
+
+# ---------- The north ----------
+- id: site-tell-brak
+  type: site
+  title: "Tell Brak (Nagar): an early northern city"
+  lane: mesopotamia
+  start: { year: -4400, approx: true }
+  end: { year: -2000, approx: true }
+  location: { lon: 41.0585, lat: 36.6672, confidence: high, pleiades: "874735", note: "Upper Khabur plain, Hasakah, Syria." }
+  entry: mesopotamia-tell-brak
+  source: "Pleiades 874735; Tell Brak Project (McDonald Institute, Cambridge): Late Chalcolithic city, Eye Temple, Uruk colony, Nagar."
+  tags: [urbanization, archaeology, religion]

@@ -1,31 +1,45 @@
 ---
 id: mesopotamia-p-gilgamesh
 lane: mesopotamia
-tier: C
+tier: A
 importance: 4
 entry: mesopotamia-gilgamesh
 name: Gilgamesh
 altNames:
 - Bilgames
+- Gilgameš
+- Gilgamos
+- Izdubar
 gender: male
 roles:
 - ruler
+- builder
 - legendary
 family:
   father: mesopotamia-p-lugalbanda
+  children:
+  - mesopotamia-p-ur-nungal
 relations:
 - type: enemy
   person: mesopotamia-p-akka
-  note: King of Kish, his opponent in the Sumerian poem Gilgamesh and Akka
+  note: King of Kish, his opponent in the Sumerian poem Gilgamesh and Aga
+- type: rival
+  person: mesopotamia-p-enmebaragesi
+  note: Akka's father; the only contemporary anchor for Gilgamesh's date
+deeds:
+- label: Credited with the walls of Uruk
+  entry: mesopotamia-uruk
+- label: Hero of five Sumerian poems and the Babylonian epic
+- label: Judge of the dead in the underworld (deified)
+  entry: mesopotamia-sumerian-religion
 silhouette:
   culture: near-eastern
   role: ruler
-summary: Legendary king of Uruk, perhaps a real ruler of about 2700 BC, and the hero of Sumerian poems and of the Akkadian Epic of Gilgamesh.
+summary: King of Uruk in the Sumerian King List, perhaps a real ruler of the 27th century BC, a near-contemporary of Mebaragesi of Kish (c. 2600 BC, some put him earlier), deified by c. 2600 BC; hero of five Sumerian poems and of the Babylonian Epic of Gilgamesh.
 tags:
 - art-literature
 - religion
-completeness: brief
+- politics
+completeness: full
 confidence: legendary
 ---
-
-Gilgamesh appears in the *Sumerian King List* as the fifth king of the First Dynasty of [[l:uruk|Uruk]], with a reign of 126 years and a phantom for a father; the poems make him the son of [[p:mesopotamia-p-lugalbanda|Lugalbanda]] and the goddess Ninsun. If he was a real ruler, he lived in the Early Dynastic period, around 2700 BC; no inscription of his survives. Tradition made him the builder of Uruk's walls, and by about 2600 BC he was already counted among the gods. He is the hero of five Sumerian poems and of the Akkadian *Epic of Gilgamesh*, in which the death of his friend Enkidu drives him on a vain quest for immortality. The kings of the Third Dynasty of Ur, above all [[p:mesopotamia-p-shulgi|Shulgi]], claimed him as their brother.

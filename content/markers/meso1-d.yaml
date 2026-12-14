@@ -1,0 +1,34 @@
+# Markers for Mesopotamia batch 1, group D (the Early Dynastic states: Kish, Ur, Mari).
+# Coordinates are Pleiades representative points. The Early Dynastic buildings at Mari and Kish cannot be placed
+# precisely from published plans available to us, so the Mari palace marker sits on the site's point (low confidence).
+
+- id: site-khafajah
+  type: site
+  title: "Khafajah (Tutub): the Sin temple and the Temple Oval"
+  lane: mesopotamia
+  start: { year: -3000, approx: true }
+  end: { year: -2350, approx: true }
+  location: { lon: 44.5560, lat: 33.3557, confidence: high, pleiades: "490043590", note: "Diyala valley, east of Baghdad. Excavated by the Oriental Institute of Chicago in the 1930s." }
+  entry: mesopotamia-early-dynastic-period
+  source: "Pleiades 490043590 (Ḫafāǧa / Tutub); Oriental Institute Iraq Expedition (Frankfort, Delougaz), 1930s."
+  tags: [religion, archaeology, building-architecture]
+- id: monument-presargonic-palace-mari
+  type: monument
+  title: "Mari: the Early Dynastic palace and temples (City II)"
+  lane: mesopotamia
+  start: { year: -2550, approx: true }
+  end: { year: -2300, approx: true }
+  location: { lon: 40.8886, lat: 34.5503, confidence: low, note: "Point on the site of Tell Hariri; the palace and the temples of Ishtar, Ninni-zaza and Ishtarat lie within a few hundred metres of it." }
+  entry: mesopotamia-mari
+  source: "Pleiades 286681704 (Māri); excavations of André Parrot (1933–1974) and Jean-Claude Margueron (1979–2004)."
+  tags: [religion, building-architecture, archaeology]
+- id: city-terqa
+  type: city
+  title: Terqa
+  lane: mesopotamia
+  start: { year: -2500, approx: true }
+  end: { year: -1500, approx: true }
+  location: { lon: 40.5682, lat: 34.9224, confidence: high, pleiades: "894158", note: "Tell Ashara, Deir ez-Zor, Syria." }
+  entry: mesopotamia-mari
+  source: "Pleiades 894158 (Terqa); named in the Ebla texts of the 24th century BC and in the Mari archives of the 18th century BC."
+  tags: [urbanization, religion]

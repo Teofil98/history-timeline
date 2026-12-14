@@ -1,0 +1,24 @@
+# Markers for the Mesopotamia full-depth batch 1, group C (religion, texts and legend).
+# The existing city-nippur marker (meso-3000bc.yaml) is reused for Nippur itself; Shuruppak's site marker
+# (site-shuruppak-fara) is defined in meso1-a.yaml.
+
+- id: monument-ekur-nippur
+  type: monument
+  title: The Ekur, temple of Enlil, and the ziggurat of Nippur
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -600, approx: true }
+  location: { lon: 45.2329, lat: 32.1291, confidence: high, pleiades: "745146970", note: "The point is the ziggurat; Enlil's temple lay beside it in the religious quarter on the east mound." }
+  entry: mesopotamia-nippur
+  source: "Pleiades 745146970 (Ziggurat at Nippur); OpenStreetMap ways 'Ekur' and 'Temple of Enlil' at the same spot. Rebuilt by Naram-Sin; ziggurat built by Ur-Nammu c. 2100 BC; restored by Kassite and Assyrian kings."
+  tags: [religion, building-architecture]
+- id: site-library-of-ashurbanipal
+  type: site
+  title: The libraries of Ashurbanipal at Nineveh
+  lane: mesopotamia
+  start: { year: -668, approx: true }
+  end: { year: -612, approx: true }
+  location: { lon: 43.1523, lat: 36.3596, confidence: medium, note: "The mound of Kuyunjik; the tablets came from the South-West Palace and the North Palace on it." }
+  entry: mesopotamia-gilgamesh
+  source: "OpenStreetMap (Kuyunjik); Pleiades 874621 (Nineveh). Excavated by Layard (1849–51) and Rassam (1853); the tablets, now in the British Museum, include the Standard Babylonian Epic of Gilgamesh and the Flood tablet (K.3375)."
+  tags: [art-literature, archaeology]
