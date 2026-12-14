@@ -1,0 +1,14 @@
+id: pollock-1985-chronology-royal-cemetery-ur
+kind: article
+category: research
+title: "Chronology of the Royal Cemetery of Ur"
+authors: ["Susan Pollock"]
+journal: "Iraq 47: 129–158"
+year: 1985
+doi: "10.2307/4200236"
+link: "https://doi.org/10.2307/4200236"
+note: "Divides the more than 2,000 graves of the Royal Cemetery at Ur into phases from the grave goods and stratigraphy, placing the 'royal' tombs in the Early Dynastic IIIa period and other graves in the Akkadian period. The standard chronology of the cemetery. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (author, title, journal, volume, year); OpenAlex record (pages 129–158)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -2600, end: -2100 }

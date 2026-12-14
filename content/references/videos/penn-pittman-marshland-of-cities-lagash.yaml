@@ -1,0 +1,15 @@
+id: penn-pittman-marshland-of-cities-lagash
+kind: video
+format: youtube-video
+title: "Marshland of Cities: Lagash and its Neighbors ca. 2500 BCE"
+year: 2023
+creator: "Penn Museum (Holly Pittman et al.)"
+length: "55 min"
+url: "https://www.youtube.com/watch?v=iSMxi9wQwec"
+embed: true
+academic: true
+note: "Annual lecture on the new Penn–Pisa–Cambridge work at Lagash: remote sensing, coring and excavation reconstruct the marsh environment of the early cities. Academic but accessible."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official Penn Museum (Holly Pittman et al.) channel (title, channel, published 6 Jun 2023, length, description)" }
+language: en
+tags: [urbanization, climate-environment, archaeology]
+periodCovered: { start: -2900, end: -2300 }

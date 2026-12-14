@@ -1,0 +1,15 @@
+id: bm-girsu-cuneiform-tablets
+kind: video
+format: youtube-video
+title: "Excavating Cuneiform Tablets in Iraq with the Girsu Project (Curator's Corner S8 Ep3)"
+year: 2023
+creator: "The British Museum"
+length: "18 min"
+url: "https://www.youtube.com/watch?v=dwGmyy2Aabg"
+embed: true
+academic: false
+note: "The British Museum's Girsu Project at Tello sifts the spoil heaps left by French archaeologists over 80 years ago and recovers tablets and objects from the city of Lagash's state god Ningirsu. Accessible."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official The British Museum channel (title, channel, published 20 Apr 2023, length, description)" }
+language: en
+tags: [archaeology, administration]
+periodCovered: { start: -2500, end: -2000 }

@@ -1,0 +1,14 @@
+id: potts-mesopotamian-civilization
+kind: book
+category: scholarly
+title: "Mesopotamian Civilization: The Material Foundations"
+authors: ["D. T. Potts"]
+year: 1997
+edition: "Athlone Press / Cornell University Press, 1997"
+isbn: "9780801433399"
+link: "https://openlibrary.org/works/OL1967262W"
+note: "Thematic survey of the material basis of Mesopotamian life: rivers and irrigation, crops and animals, reeds, timber, stone and metals, and the trade that brought what the plain lacked. Academic reference."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Cornell University Press / Athlone 1996–97, ISBN 9780801433399)" }
+language: en
+tags: [agriculture, trade, science-technology]
+periodCovered: { start: -5000, end: -500 }

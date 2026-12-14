@@ -1,0 +1,14 @@
+id: kelley-proto-elamite
+kind: book
+category: scholarly
+title: "Proto-Elamite: Writing and Society in Early Iran"
+authors: ["Kathryn Kelley"]
+year: 2026
+edition: "Cambridge Elements, Cambridge University Press, 2026 (online 2026)"
+isbn: "9781009614559"
+link: "https://doi.org/10.1017/9781009614559"
+note: "A short, up-to-date introduction to proto-Elamite, the undeciphered script of Susa and the Iranian plateau around 3100–2900 BC: how it worked, what the tablets record and what they show about the society that used them. Academic."
+verified: { date: "2026-12-14", method: "Crossref record for DOI 10.1017/9781009614559 (author, title and subtitle, Cambridge University Press, Cambridge Elements, published online 18 July 2026)" }
+language: en
+tags: [administration, archaeology, art-literature]
+periodCovered: { start: -3300, end: -2800 }

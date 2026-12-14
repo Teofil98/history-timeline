@@ -1,0 +1,14 @@
+id: pollock-ancient-mesopotamia
+kind: book
+category: scholarly
+title: "Ancient Mesopotamia: The Eden That Never Was"
+authors: ["Susan Pollock"]
+year: 1999
+edition: "Cambridge University Press, Case Studies in Early Societies, 1999"
+isbn: "9780521575683"
+link: "https://openlibrary.org/works/OL7830476W"
+note: "An archaeologist's thematic study of southern Mesopotamia c. 5000–2100 BC: landscape, settlement, households and the temple and palace economies, labour, death and ideology. Academic but clear; good on ordinary people."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Cambridge University Press 1999, ISBN 9780521575683)" }
+language: en
+tags: [economy, urbanization, archaeology]
+periodCovered: { start: -5000, end: -2100 }

@@ -1,0 +1,14 @@
+id: laursen-steinkeller-babylonia-gulf-indus
+kind: book
+category: scholarly
+title: "Babylonia, the Gulf Region, and the Indus: Archaeological and Textual Evidence for Contact in the Third and Early Second Millennia B.C."
+authors: ["Steffen Laursen", "Piotr Steinkeller"]
+year: 2017
+edition: "Mesopotamian Civilizations, Eisenbrauns, 2017"
+isbn: "9781575067568"
+link: "https://openlibrary.org/works/OL19909888W"
+note: "An archaeologist and an Assyriologist combine finds and texts on Mesopotamia's trade with Dilmun, Magan and Meluhha, including Meluhhan settlers in Babylonia and the Dilmun merchants. Specialist; the current standard."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Eisenbrauns 2017, ISBN 9781575067568)" }
+language: en
+tags: [trade, diplomacy, migration]
+periodCovered: { start: -2600, end: -1700 }

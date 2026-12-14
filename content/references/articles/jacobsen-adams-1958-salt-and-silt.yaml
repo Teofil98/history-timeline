@@ -1,0 +1,14 @@
+id: jacobsen-adams-1958-salt-and-silt
+kind: article
+category: research
+title: "Salt and Silt in Ancient Mesopotamian Agriculture"
+authors: ["Thorkild Jacobsen", "Robert McC. Adams"]
+journal: "Science 128 (3334): 1251–1258"
+year: 1958
+doi: "10.1126/science.128.3334.1251"
+link: "https://doi.org/10.1126/science.128.3334.1251"
+note: "Classic paper arguing from field surveys and temple texts that irrigation salted the soils of southern Iraq, so that barley replaced wheat and yields fell in the late third millennium BC. Influential, though its salinisation thesis was later challenged."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [agriculture, climate-environment]
+periodCovered: { start: -3000, end: -1700 }

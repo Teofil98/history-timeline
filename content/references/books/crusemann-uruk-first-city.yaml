@@ -1,0 +1,14 @@
+id: crusemann-uruk-first-city
+kind: book
+category: popular
+title: "Uruk: First City of the Ancient World"
+authors: ["Nicola Crüsemann (ed.)", "Margarete van Ess (ed.)", "Markus Hilgert (ed.)", "Beate Salje (ed.)"]
+year: 2019
+edition: "J. Paul Getty Museum, 2019; English edition ed. Timothy Potts (German original, Berlin 2013)"
+isbn: "9781606064443"
+link: "https://openlibrary.org/books/OL28563021M"
+note: "Lavishly illustrated volume of more than sixty short essays by the German excavators and specialists on Uruk from its origins to the fourth century AD: the Eanna and Anu precincts, early writing, the city wall, Gilgamesh. Accessible and authoritative."
+verified: { date: "2026-12-14", method: "Open Library edition record (Getty Publications, ISBN 9781606064443); library catalogue records (Heidelberg, Texas A&M: Getty 2019, editors); Science review 2019 (Crossref 10.1126/science.aaz7969)" }
+language: en
+tags: [urbanization, archaeology, art-literature]
+periodCovered: { start: -4000, end: 300 }

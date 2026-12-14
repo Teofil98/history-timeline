@@ -1,0 +1,13 @@
+id: woolley-ur-excavations-royal-cemetery
+kind: book
+category: scholarly
+title: "Ur Excavations II: The Royal Cemetery"
+authors: ["C. Leonard Woolley"]
+year: 1934
+edition: "Published for the Trustees of the British Museum and the University of Pennsylvania Museum, Oxford University Press, 1934 (2 vols)"
+link: "https://openlibrary.org/works/OL1526133W"
+note: "Woolley's final excavation report on the Royal Cemetery of Ur: some 1,800 graves including the sixteen 'royal tombs', with the death pits, Puabi's tomb, plans and object catalogues. The primary record; specialist and dated in interpretation."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (The Royal Cemetery, Leonard Woolley, 1934, Oxford University Press for the Trustees of the two Museums)" }
+language: en
+tags: [archaeology, religion, art-literature]
+periodCovered: { start: -2600, end: -2100 }

@@ -1,0 +1,14 @@
+id: moorey-kish-excavations
+kind: book
+category: scholarly
+title: "Kish Excavations, 1923–1933"
+authors: ["P. R. S. Moorey"]
+year: 1978
+edition: "Clarendon Press, Oxford, 1978 (with microfiche catalogue of the objects in Oxford)"
+isbn: "9780198131915"
+link: "https://openlibrary.org/works/OL6623911W"
+note: "Moorey's reassessment of the Oxford–Field Museum excavations at Kish, including the Early Dynastic palace, cemeteries and temples. The basic archaeological account of the city; specialist."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Clarendon Press 1978, ISBN 9780198131915)" }
+language: en
+tags: [archaeology, building-architecture, warfare]
+periodCovered: { start: -3100, end: -500 }

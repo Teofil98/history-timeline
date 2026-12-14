@@ -1,0 +1,14 @@
+id: carter-stolper-elam
+kind: book
+category: scholarly
+title: "Elam: Surveys of Political History and Archaeology"
+authors: ["Elizabeth Carter", "Matthew W. Stolper"]
+year: 1984
+edition: "University of California Press, 1984"
+isbn: "9780520099500"
+link: "https://openlibrary.org/works/OL3464369W"
+note: "Two surveys in one: Stolper on Elamite political history from Awan and Shimashki to the Neo-Elamite kings, and Carter on the archaeology of Susiana and Fars. Dated but still useful; specialist."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (University of California Press 1984, ISBN 9780520099500)" }
+language: en
+tags: [politics, archaeology]
+periodCovered: { start: -3200, end: -540 }

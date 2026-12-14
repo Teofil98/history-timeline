@@ -1,0 +1,14 @@
+id: lamberg-karlovsky-1978-proto-elamites
+kind: article
+category: review
+title: "The Proto-Elamites on the Iranian Plateau"
+authors: ["C. C. Lamberg-Karlovsky"]
+journal: "Antiquity 52 (205): 114–120"
+year: 1978
+doi: "10.1017/S0003598X00071933"
+link: "https://doi.org/10.1017/S0003598X00071933"
+note: "Short article on the spread of proto-Elamite tablets and seals from Susa to Tepe Yahya and Shahr-i Sokhta around 3000 BC, and what it means for trade and state power on the plateau. Academic; dated in details."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [trade, administration, urbanization]
+periodCovered: { start: -3200, end: -2800 }

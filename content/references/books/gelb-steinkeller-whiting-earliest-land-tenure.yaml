@@ -1,0 +1,15 @@
+id: gelb-steinkeller-whiting-earliest-land-tenure
+kind: book
+category: scholarly
+title: "Earliest Land Tenure Systems in the Near East: Ancient Kudurrus"
+authors: ["Ignace J. Gelb", "Piotr Steinkeller", "Robert M. Whiting Jr."]
+year: 1991
+edition: "Oriental Institute Publications 104, Oriental Institute of the University of Chicago, 1989–1991 (2 vols, Text and Plates); free PDFs from ISAC"
+isbn: "0918986567"
+freeOnline: "https://isac.uchicago.edu/publications/earliest-land-tenure-systems-ancient-kudurrus"
+link: "https://isac.uchicago.edu/publications/earliest-land-tenure-systems-ancient-kudurrus"
+note: "Edition of the 57 earliest stone records of land sales and grants, from about 3000 BC to the Akkadian period, with the land-sale documents of the third millennium. The basic evidence for the sale and ownership of land outside the temple and palace estates. Highly specialist; free PDF from ISAC."
+verified: { date: "2026-12-14", method: "ISAC publication page opened (title, authors, OIP 104, 1989/1991, ISBN, free PDFs); Open Library edition record" }
+language: en
+tags: [land-reform, economy, law, agriculture]
+periodCovered: { start: -3000, end: -2100 }

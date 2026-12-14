@@ -1,0 +1,14 @@
+id: ur-2010-cycles-of-civilization
+kind: article
+category: review
+title: "Cycles of Civilization in Northern Mesopotamia, 4400–2000 BC"
+authors: ["Jason A. Ur"]
+journal: "Journal of Archaeological Research 18 (4): 387–431"
+year: 2010
+doi: "10.1007/s10814-010-9041-y"
+link: "https://doi.org/10.1007/s10814-010-9041-y"
+note: "Review of northern Mesopotamia from the first towns at Tell Brak and Hamoukar through the Uruk intrusion to the third-millennium cities and their collapse. Academic."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [urbanization, climate-environment, politics]
+periodCovered: { start: -4400, end: -2000 }

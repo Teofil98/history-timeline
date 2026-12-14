@@ -1,0 +1,14 @@
+id: moorey-ancient-mesopotamian-materials-industries
+kind: book
+category: scholarly
+title: "Ancient Mesopotamian Materials and Industries: The Archaeological Evidence"
+authors: ["P. R. S. Moorey"]
+year: 1994
+edition: "Clarendon Press, 1994; reprinted Eisenbrauns, 1999"
+isbn: "9781575060422"
+link: "https://openlibrary.org/works/OL3952289W"
+note: "Reference survey of stone, metals, wood, shell, ivory, glass and other materials used in Mesopotamia, where they came from and how they were worked. Essential for the lapis, carnelian, copper and tin trade; specialist."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Clarendon 1994; Eisenbrauns 1999, ISBN 9781575060422)" }
+language: en
+tags: [trade, science-technology, archaeology]
+periodCovered: { start: -8000, end: -300 }

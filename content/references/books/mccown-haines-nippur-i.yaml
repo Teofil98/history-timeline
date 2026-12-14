@@ -1,0 +1,14 @@
+id: mccown-haines-nippur-i
+kind: book
+category: scholarly
+title: "Nippur I: Temple of Enlil, Scribal Quarter, and Soundings"
+authors: ["Donald E. McCown", "Richard C. Haines"]
+year: 1967
+edition: "Oriental Institute Publications 78, University of Chicago Press, 1967 (assisted by Donald P. Hansen)"
+freeOnline: "https://isac.uchicago.edu/publications/nippur-i-temple-enlil-scribal-quarter-and-soundings"
+link: "https://isac.uchicago.edu/publications/nippur-i-temple-enlil-scribal-quarter-and-soundings"
+note: "Excavation report of the Chicago–Philadelphia work at Nippur in 1948–52: the temple of Enlil beside the ziggurat, the houses of the Scribal Quarter where many literary tablets were found, and deep soundings. Specialist; free PDF from ISAC."
+verified: { date: "2026-12-14", method: "ISAC (Oriental Institute) publication page (OIP 78, authors, free PDF); Open Library work record (1967)" }
+language: en
+tags: [archaeology, religion, building-architecture]
+periodCovered: { start: -2600, end: -500 }

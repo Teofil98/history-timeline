@@ -1,0 +1,14 @@
+id: majidzadeh-1976-land-of-aratta
+kind: article
+category: research
+title: "The Land of Aratta"
+authors: ["Yousef Majidzadeh"]
+journal: "Journal of Near Eastern Studies 35 (2): 105–113"
+year: 1976
+doi: "10.1086/372470"
+link: "https://doi.org/10.1086/372470"
+note: "Uses the Enmerkar epics and archaeology to propose a location for Aratta on the Iranian plateau; one of many proposals, by the later excavator of Jiroft. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [trade, art-literature]
+periodCovered: { start: -3000, end: -2500 }

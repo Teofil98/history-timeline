@@ -1,0 +1,15 @@
+id: etcsl-gilgamesh-and-aga
+kind: book
+category: ancient
+title: "Gilgamesh and Aga"
+authors: ["Anonymous Sumerian scribes"]
+year: -2050
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section1/tr1811.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section1/tr1811.htm"
+note: "Short Sumerian poem in which Aga (Akka) of Kish besieges Uruk and Gilgamesh, backed by the young men against the elders, faces him down. Often read as a memory of Kish's early hegemony and of city assemblies; a literary work, probably composed under the Third Dynasty of Ur. ETCSL composition 1.8.1.1."
+verified: { date: "2026-12-14", method: "ETCSL catalogue and translation page opened (c.1.8.1.1, page title checked)" }
+language: en
+tags: [art-literature, warfare, politics]
+periodCovered: { start: -2800, end: -2600 }

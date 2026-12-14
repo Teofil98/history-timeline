@@ -1,0 +1,14 @@
+id: nissen-early-history-ancient-near-east
+kind: book
+category: scholarly
+title: "The Early History of the Ancient Near East, 9000–2000 B.C."
+authors: ["Hans J. Nissen"]
+year: 1988
+edition: "University of Chicago Press, 1988 (trans. Elizabeth Lutzeier with Kenneth J. Northcott; German original 1983)"
+isbn: "9780226586564"
+link: "https://openlibrary.org/works/OL784383W"
+note: "A leading excavator of Uruk on the long road from the first villages to the Akkadian and Ur III states, strongest on the Uruk period, the rise of writing and the Early Dynastic city-states. Academic; dated in details."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (University of Chicago Press 1988, ISBN 9780226586564)" }
+language: en
+tags: [urbanization, politics, economy]
+periodCovered: { start: -9000, end: -2000 }

@@ -1,0 +1,14 @@
+id: cooper-reconstructing-history-lagash-umma
+kind: book
+category: scholarly
+title: "Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict"
+authors: ["Jerrold S. Cooper"]
+year: 1983
+edition: "Sources from the Ancient Near East, Undena Publications, 1983"
+isbn: "9780890030592"
+link: "https://openlibrary.org/works/OL3876905W"
+note: "Short book that reconstructs the century-long border war between Lagash and Umma from the inscriptions of Eannatum, Enmetena and their successors, with translations of the key texts. The standard account; academic but compact."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Undena Publications 1983, ISBN 9780890030592)" }
+language: en
+tags: [warfare, diplomacy, law]
+periodCovered: { start: -2500, end: -2340 }

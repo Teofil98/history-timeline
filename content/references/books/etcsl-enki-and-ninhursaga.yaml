@@ -1,0 +1,15 @@
+id: etcsl-enki-and-ninhursaga
+kind: book
+category: ancient
+title: "Enki and Ninhursanga"
+authors: ["Anonymous Sumerian scribes"]
+year: -1800
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section1/tr111.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section1/tr111.htm"
+note: "Sumerian myth set in Dilmun (Bahrain): Enki brings fresh water up from under the ground so that Dilmun can drink and become 'an emporium on the quay', then fathers a series of goddesses and is cursed and healed by Ninhursanga. A version from Ur adds a list of the goods that foreign lands send to Dilmun. ETCSL composition 1.1.1."
+verified: { date: "2026-12-14", method: "ETCSL translation page opened (c.1.1.1, page title checked)" }
+language: en
+tags: [religion, trade, art-literature]
+periodCovered: { start: -2500, end: -1800 }

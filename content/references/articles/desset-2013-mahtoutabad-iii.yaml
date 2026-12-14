@@ -1,0 +1,15 @@
+id: desset-2013-mahtoutabad-iii
+kind: article
+category: research
+title: "Mahtoutabad III (Province of Kerman, Iran): An \"Uruk-Related\" Material Assemblage in Eastern Iran"
+authors: ["François Desset", "Massimo Vidale", "Nasir Alidadi Soleimani"]
+journal: "Iran 51 (1): 17–54"
+year: 2013
+doi: "10.1080/05786967.2013.11834722"
+openAccess: true
+link: "https://doi.org/10.1080/05786967.2013.11834722"
+note: "Publishes a late fourth-millennium level at Mahtoutabad, near Konar Sandal, with pottery of Mesopotamian Uruk type, among it bevelled-rim bowls: evidence that the Jiroft valley was in touch with the Uruk world and proto-Elamite Susa long before the Jiroft culture. Academic."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, issue, pages, year); OpenAlex open-access status" }
+language: en
+tags: [archaeology, trade]
+periodCovered: { start: -3500, end: -3000 }

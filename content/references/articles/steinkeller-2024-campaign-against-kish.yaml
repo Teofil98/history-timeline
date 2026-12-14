@@ -1,0 +1,14 @@
+id: steinkeller-2024-campaign-against-kish
+kind: article
+category: research
+title: "A Campaign of Southern City-States against Kiš as Documented in the ED IIIa Sources from Šuruppak (Fara)"
+authors: ["Piotr Steinkeller"]
+journal: "Journal of Cuneiform Studies 76: 3–26"
+year: 2024
+doi: "10.1086/730479"
+link: "https://doi.org/10.1086/730479"
+note: "Reads administrative texts from Fara (c. 2600 BC) as records of a military campaign by an alliance of southern cities against Kish, evidence for early leagues and warfare. Highly specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [warfare, diplomacy, administration]
+periodCovered: { start: -2600, end: -2550 }

@@ -1,0 +1,14 @@
+id: hritz-wilkinson-2006-srtm-water-channels
+kind: article
+category: research
+title: "Using Shuttle Radar Topography to Map Ancient Water Channels in Mesopotamia"
+authors: ["Carrie Hritz", "T. J. Wilkinson"]
+journal: "Antiquity 80: 415–424"
+year: 2006
+doi: "10.1017/S0003598X00093728"
+link: "https://doi.org/10.1017/S0003598X00093728"
+note: "Shows how satellite elevation data reveal old river levees and canals across the southern plain, linking ancient cities to the watercourses that fed them. Academic."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [agriculture, climate-environment, archaeology]
+periodCovered: { start: -5000, end: 1000 }

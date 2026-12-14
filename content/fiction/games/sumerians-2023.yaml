@@ -1,0 +1,16 @@
+id: sumerians-2023
+kind: game
+title: "Sumerians"
+year: 2023
+developer: "Decumanus"
+publisher: "Decumanus Games"
+platforms: ["Windows"]
+accuracy: mixed
+accuracyNote: "A city-builder inspired by third-millennium Sumer: irrigation canals, fields, temples, ziggurats, walls and trade are real features of the period, but there is no warfare and the cities are generic."
+content: { rating: "USK 0 (Germany); ClassInd L (Brazil)", pornographic: false, checkedWith: "Steam store data (Germany and Brazil age ratings)" }
+link: "https://store.steampowered.com/app/1079510/"
+note: "Did you know? You can found a Sumerian city by a river, dig irrigation canals, pay workers in grain and raise a ziggurat in this city-building game."
+verified: { date: "2026-12-14", method: "Steam store app 1079510 (developer, publisher, release 17 Oct 2023, Windows, description: 'inspired by the history of the third millennium BC', ratings)" }
+language: en
+tags: [urbanization, agriculture, religion]
+periodCovered: { start: -3000, end: -2000 }

@@ -1,0 +1,14 @@
+id: michalowski-2020-sumerian
+kind: article
+category: review
+title: "Sumerian"
+authors: ["Piotr Michalowski"]
+journal: "A Companion to Ancient Near Eastern Languages (Wiley-Blackwell): 83–105"
+year: 2020
+doi: "10.1002/9781119193814.ch5"
+link: "https://doi.org/10.1002/9781119193814.ch5"
+note: "A leading Sumerologist's introduction to the Sumerian language: its structure, dialects, history of decipherment, contact with Akkadian and long life as a written language. Academic."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [art-literature, migration]
+periodCovered: { start: -3300, end: 100 }

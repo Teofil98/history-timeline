@@ -1,0 +1,14 @@
+id: evans-lives-of-sumerian-sculpture
+kind: book
+category: scholarly
+title: "The Lives of Sumerian Sculpture: An Archaeology of the Early Dynastic Temple"
+authors: ["Jean M. Evans"]
+year: 2012
+edition: "Cambridge University Press, 2012"
+isbn: "9781107017399"
+link: "https://doi.org/10.1017/CBO9781139084147"
+note: "Study of the Early Dynastic votive statues from the Diyala temples, Nippur and elsewhere: how they were excavated and classified, what they did in temples, and what they say about gender and identity. Academic."
+verified: { date: "2026-12-14", method: "Crossref book record (10.1017/CBO9781139084147, CUP 2012, chapter titles); Open Library edition record (ISBN 9781107017399)" }
+language: en
+tags: [religion, art-literature, archaeology]
+periodCovered: { start: -2900, end: -2350 }

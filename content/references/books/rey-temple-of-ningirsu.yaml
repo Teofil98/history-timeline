@@ -1,0 +1,14 @@
+id: rey-temple-of-ningirsu
+kind: book
+category: scholarly
+title: "The Temple of Ningirsu: The Culture of the Sacred in Mesopotamia"
+authors: ["Sébastien Rey"]
+year: 2024
+edition: "Eisenbrauns / Pennsylvania State University Press, University Park, 2024"
+isbn: "9781646022649"
+link: "https://openlibrary.org/works/OL37862135W"
+note: "The director of the British Museum's Girsu Project presents the project's excavation of the Eninnu, the temple of Ningirsu, god of Lagash, at Girsu (Tello), and what it shows about the cult and the sacred in Sumerian cities. Academic."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (author, title, subtitle, Pennsylvania State University Press 2024, ISBN 9781646022649)" }
+language: en
+tags: [religion, archaeology, building-architecture]
+periodCovered: { start: -2500, end: -2100 }

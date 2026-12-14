@@ -1,0 +1,14 @@
+id: oppenheim-1954-seafaring-merchants-ur
+kind: article
+category: research
+title: "The Seafaring Merchants of Ur"
+authors: ["A. Leo Oppenheim"]
+journal: "Journal of the American Oriental Society 74 (1): 6–17"
+year: 1954
+doi: "10.2307/595475"
+link: "https://doi.org/10.2307/595475"
+note: "A classic study of the Old Babylonian tablets of the merchants of Ur who sailed to Dilmun (Bahrain) for copper, and of the temple's share in their ventures. Later than the period of this lane's Early Dynastic entries, but the clearest picture of how the Gulf trade worked. Classic; dated in places."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (author, title, journal, volume, issue, first page, year)" }
+language: en
+tags: [trade, economy]
+periodCovered: { start: -2000, end: -1750 }

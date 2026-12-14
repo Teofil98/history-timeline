@@ -1,0 +1,15 @@
+id: jarrige-2011-shahr-i-sokhta-chronology
+kind: article
+category: research
+title: "Shahr-i Sokhta and the Chronology of the Indo-Iranian Regions"
+authors: ["Jean-François Jarrige", "Aurore Didier", "Gonzague Quivron"]
+journal: "Paléorient 37 (2): 7–34"
+year: 2011
+doi: "10.3406/paleo.2011.5420"
+openAccess: true
+link: "https://doi.org/10.3406/paleo.2011.5420"
+note: "Compares the sequence of Shahr-i Sokhta in Sistan with those of Mundigak, Mehrgarh and the Kachi plain in Pakistan and argues for a higher (earlier) chronology than the Italian excavators' revised one. One side of a debate in which dates differ by centuries. In English; specialist; free to read on Persée."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, issue, pages, year); Persée article page (main text in English); OpenAlex open-access status" }
+language: en
+tags: [archaeology, trade]
+periodCovered: { start: -3500, end: -2000 }

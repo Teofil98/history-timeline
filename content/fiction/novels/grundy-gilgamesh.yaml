@@ -1,0 +1,15 @@
+id: grundy-gilgamesh
+kind: novel
+title: "Gilgamesh"
+year: 2000
+authors: ["Stephan Grundy"]
+publisher: "William Morrow"
+accuracy: mixed
+accuracyNote: "Follows the Babylonian epic and the Sumerian poems and sets them in Early Dynastic Uruk; the historical king is almost unknown, so his life, family and court are invented."
+content: { pornographic: false, checkedWith: "Open Library work and edition records and publisher description; mainstream historical novel for adults (some sex and violence)" }
+link: "https://openlibrary.org/works/OL2981510W"
+note: "Long novel retelling the epic of Gilgamesh as the life story of the king of Uruk, from his youth and his friendship with Enkidu to his search for immortality."
+verified: { date: "2026-12-14", method: "Open Library work OL2981510W and edition record (William Morrow 2000, ISBN 9780380975747; description: retelling of the Gilgamesh story set c. 2700 BC)" }
+language: en
+tags: [art-literature, politics]
+periodCovered: { start: -2700, end: -2600 }

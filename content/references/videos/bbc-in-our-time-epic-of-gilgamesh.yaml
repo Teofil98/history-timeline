@@ -1,0 +1,14 @@
+id: bbc-in-our-time-epic-of-gilgamesh
+kind: video
+format: podcast
+title: "In Our Time: Epic of Gilgamesh"
+year: 2016
+creator: "BBC Radio 4 (Melvyn Bragg with Andrew George, Frances Reynolds and Martin Worthington)"
+length: "47 min"
+url: "https://www.bbc.co.uk/programmes/b080wbrq"
+academic: false
+note: "Three Assyriologists discuss the Gilgamesh epic: its origins, the tablets and their rediscovery, and its themes of friendship and death. Accessible conversation by specialists."
+verified: { date: "2026-12-14", method: "BBC programme page (In Our Time, 'Epic of Gilgamesh', first broadcast 3 Nov 2016, 47 min, guests listed)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -2700, end: -600 }

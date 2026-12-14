@@ -1,0 +1,14 @@
+id: marchesi-marchetti-royal-statuary
+kind: book
+category: scholarly
+title: "Royal Statuary of Early Dynastic Mesopotamia"
+authors: ["Gianni Marchesi", "Nicolò Marchetti"]
+year: 2011
+edition: "Eisenbrauns, Mesopotamian Civilizations, 2011 (trans. Penelope-Jane Watson)"
+isbn: "9781575061733"
+link: "https://openlibrary.org/works/OL16214822W"
+note: "Combines inscriptions and art to build a chronology of Early Dynastic rulers and their statues, with a long historical section on the dynasties of Kish, Ur, Lagash, Uruk and Mari. Specialist; essential for dating rulers before Sargon."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Eisenbrauns 2011, ISBN 9781575061733); Crossref chapter records (Penn State University Press reissue)" }
+language: en
+tags: [art-literature, politics, succession]
+periodCovered: { start: -2900, end: -2300 }

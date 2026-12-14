@@ -1,0 +1,14 @@
+id: radner-robson-oxford-handbook-cuneiform-culture
+kind: book
+category: scholarly
+title: "The Oxford Handbook of Cuneiform Culture"
+authors: ["Karen Radner (ed.)", "Eleanor Robson (ed.)"]
+year: 2011
+edition: "Oxford University Press, 2011"
+isbn: "9780199557301"
+link: "https://openlibrary.org/works/OL15951897W"
+note: "Chapters by many specialists on who wrote cuneiform, how scribes were trained, how tablets were made, stored and used, and what they record, from proto-cuneiform accounting to the last tablets. Academic reference."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (OUP 2011, eds. Radner and Robson, ISBN 9780199557301)" }
+language: en
+tags: [administration, art-literature, science-technology]
+periodCovered: { start: -3300, end: 75 }

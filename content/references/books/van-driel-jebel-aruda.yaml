@@ -1,0 +1,15 @@
+id: van-driel-jebel-aruda
+kind: book
+category: scholarly
+title: "Jebel Aruda: An Uruk Period Temple and Settlement in Syria"
+authors: ["Govert van Driel", "Carol van Driel-Murray"]
+year: 2023
+edition: "2 vols (I: Excavation and Material Culture; II: plates of the room contents), Papers on Archaeology of the Leiden Museum of Antiquities 28, Sidestone Press, Leiden, 2023"
+isbn: "9789464261707"
+freeOnline: "https://www.sidestone.com/bookviewer/9789464261707"
+link: "https://sidestone.com/books/jebel-aruda-volume-i"
+note: "The final report on the Dutch excavations of 1972–82 at Jebel Aruda on the Syrian Euphrates, a planned Uruk settlement of about 3300–3100 BC with temples on a high terrace and houses full of southern pottery, seals and tablets: a key site for the Uruk expansion. Specialist; free to read online from the publisher."
+verified: { date: "2026-12-14", method: "Sidestone Press book page opened (authors, title, 2023, ISBNs, DOI 10.59641/mch0f9df, free online reader); Open Library edition records" }
+language: en
+tags: [archaeology, urbanization, trade, religion]
+periodCovered: { start: -3300, end: -3100 }

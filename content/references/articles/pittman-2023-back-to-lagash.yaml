@@ -1,0 +1,14 @@
+id: pittman-2023-back-to-lagash
+kind: article
+category: review
+title: "Back to Lagash"
+authors: ["Holly Pittman"]
+journal: "Expedition 65 (1)"
+year: 2023
+openAccess: true
+link: "https://www.penn.museum/sites/expedition/back-to-lagash/"
+note: "The director of the Penn Museum's new excavations at Lagash (Tell al-Hiba) describes the return to the site in 2019, the drone and magnetometer survey of the city and the excavation of ordinary neighbourhoods and workshops. Written for general readers; free on the Penn Museum site."
+verified: { date: "2026-12-14", method: "Penn Museum Expedition page opened (author, volume 65 number 1, 2023, free text and PDF)" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -2900, end: -2200 }

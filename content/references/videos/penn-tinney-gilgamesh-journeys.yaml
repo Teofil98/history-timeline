@@ -1,0 +1,15 @@
+id: penn-tinney-gilgamesh-journeys
+kind: video
+format: youtube-video
+title: "Great Voyages: Gilgamesh: Journeys to the End of the World"
+year: 2014
+creator: "Penn Museum (Steve Tinney)"
+length: "60 min"
+url: "https://www.youtube.com/watch?v=46Xst2do8p4"
+embed: true
+academic: true
+note: "A Penn Sumerologist and editor of Sumerian literature retells Gilgamesh's journeys in the Sumerian poems and the epic and discusses what they meant. Academic but engaging."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official Penn Museum (Steve Tinney) channel (title, channel, published 10 Jan 2014, length, description)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -2700, end: -600 }

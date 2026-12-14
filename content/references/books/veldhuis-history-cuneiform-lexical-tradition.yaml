@@ -1,0 +1,14 @@
+id: veldhuis-history-cuneiform-lexical-tradition
+kind: book
+category: scholarly
+title: "History of the Cuneiform Lexical Tradition"
+authors: ["Niek Veldhuis"]
+year: 2014
+edition: "Guides to the Mesopotamian Textual Record 6, Ugarit-Verlag, 2014"
+isbn: "9783868351163"
+link: "https://openlibrary.org/works/OL25419762W"
+note: "History of the lexical lists, the word lists through which scribes learned to write, from the archaic lists of Uruk through the Fara and Abu Salabikh versions to the first millennium. Specialist; key for how scribal training began."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Ugarit-Verlag 2014, ISBN 9783868351163); BSOAS review (Crossref 10.1017/S0041977X15001044)" }
+language: en
+tags: [administration, art-literature, science-technology]
+periodCovered: { start: -3300, end: -500 }

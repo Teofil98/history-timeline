@@ -1,0 +1,14 @@
+id: matthews-cities-seals-and-writing
+kind: book
+category: scholarly
+title: "Cities, Seals and Writing: Archaic Seal Impressions from Jemdet Nasr and Ur"
+authors: ["Roger J. Matthews"]
+year: 1993
+edition: "Materialien zu den frühen Schriftzeugnissen des Vorderen Orients 2, Gebr. Mann, Berlin, 1993 (in English)"
+isbn: "3786116865"
+link: "https://openlibrary.org/works/OL2850539W"
+note: "Study of the seal impressions on the earliest tablets and sealings from Jemdet Nasr and Ur, including the 'city seals' whose signs name several Sumerian cities together, perhaps a league of cities around 3000 BC. Highly specialist."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (title, subtitle, Gebr. Mann 1993, MSVO 2, ISBN 3786116865, language English)" }
+language: en
+tags: [administration, art-literature, urbanization]
+periodCovered: { start: -3200, end: -2600 }

@@ -1,0 +1,15 @@
+id: etcsl-flood-story
+kind: book
+category: ancient
+title: "The Flood Story"
+authors: ["Anonymous Sumerian scribes"]
+year: -1700
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section1/tr174.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section1/tr174.htm"
+note: "The Sumerian Flood story: the gods create people and the first cities, then send a flood; Ziusudra, warned by a god, survives in a boat and is granted eternal life. Known mainly from a single, badly broken Old Babylonian tablet from Nippur. ETCSL composition 1.7.4."
+verified: { date: "2026-12-14", method: "ETCSL catalogue and translation page opened (c.1.7.4, page title checked)" }
+language: en
+tags: [religion, art-literature, climate-environment]
+periodCovered: { start: -2900, end: -1700 }

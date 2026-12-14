@@ -1,0 +1,14 @@
+id: zettler-ur-iii-temple-of-inanna-nippur
+kind: book
+category: scholarly
+title: "The Ur III Temple of Inanna at Nippur: The Operation and Organization of Urban Religious Institutions in Mesopotamia in the Late Third Millennium B.C."
+authors: ["Richard L. Zettler"]
+year: 1992
+edition: "Berliner Beiträge zum Vorderen Orient 11, Dietrich Reimer Verlag, Berlin, 1992 (in English)"
+isbn: "3496004223"
+link: "https://openlibrary.org/works/OL3977778W"
+note: "Combines the excavated plan and the archive of the Inanna temple at Nippur under the Third Dynasty of Ur to show how a temple household was staffed, supplied and run. Later than this lane's Early Dynastic entries, but the fullest study of how a Sumerian temple worked. Specialist."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (title, subtitle, Dietrich Reimer 1992, BBVO 11, ISBN 3496004223, language English)" }
+language: en
+tags: [religion, administration, economy]
+periodCovered: { start: -2112, end: -2004 }

@@ -1,0 +1,15 @@
+id: etcsl-gilgamesh-enkidu-and-the-netherworld
+kind: book
+category: ancient
+title: "Gilgamesh, Enkidu and the Nether World"
+authors: ["Anonymous Sumerian scribes"]
+year: -2050
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section1/tr1814.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section1/tr1814.htm"
+note: "Enkidu goes down to the underworld to fetch Gilgamesh's lost ball and stick and, returning as a ghost, tells him how the dead fare. Its second half was translated into Akkadian and appended to the Standard Babylonian epic as tablet XII. ETCSL composition 1.8.1.4."
+verified: { date: "2026-12-14", method: "ETCSL catalogue and translation page opened (c.1.8.1.4, page title checked)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -2800, end: -2600 }

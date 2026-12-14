@@ -1,0 +1,15 @@
+id: stein-1999-hacinebi-uruk-colony
+kind: article
+category: research
+title: "Material Culture and Social Identity: The Evidence for a 4th Millennium BC Mesopotamian Uruk Colony at Hacinebi, Turkey"
+authors: ["Gil J. Stein"]
+journal: "Paléorient 25 (1): 11–22"
+year: 1999
+doi: "10.3406/paleo.1999.983"
+openAccess: true
+link: "https://doi.org/10.3406/paleo.1999.983"
+note: "Excavation evidence that Uruk Mesopotamians lived as a small enclave inside a local Anatolian town, keeping their own pottery, food and seals. Academic; free to read on Persée."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [colonialism, trade, migration]
+periodCovered: { start: -3700, end: -3300 }

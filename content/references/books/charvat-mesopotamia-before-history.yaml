@@ -1,0 +1,14 @@
+id: charvat-mesopotamia-before-history
+kind: book
+category: scholarly
+title: "Mesopotamia Before History"
+authors: ["Petr Charvát"]
+year: 2002
+edition: "Routledge, 2002; paperback 2008"
+isbn: "9780415487245"
+link: "https://openlibrary.org/works/OL11542509W"
+note: "Survey of Mesopotamia from the first farmers to the Early Dynastic period, with much on the Uruk and Jemdet Nasr periods, seals and the beginnings of writing. Academic; idiosyncratic in places."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Routledge 2002; 2008 paperback, ISBN 9780415487245)" }
+language: en
+tags: [urbanization, religion, archaeology]
+periodCovered: { start: -10000, end: -2500 }

@@ -1,0 +1,15 @@
+id: etcsri-sumerian-royal-inscriptions
+kind: book
+category: ancient
+title: "Electronic Text Corpus of Sumerian Royal Inscriptions (ETCSRI)"
+authors: ["Rulers of Sumer (royal inscriptions)"]
+year: -2450
+edition: "Online edition on Oracc, ed. Gábor Zólyomi, Bálint Tanos and Szilvia Sövegjártó (ELTE Budapest), 2008–; Sumerian text with English translation"
+translator: "Gábor Zólyomi, Bálint Tanos and Szilvia Sövegjártó"
+freeOnline: "https://oracc.museum.upenn.edu/etcsri/"
+link: "https://oracc.museum.upenn.edu/etcsri/"
+note: "Free online corpus of Sumerian royal inscriptions from Early Dynastic III to the Old Babylonian period, with transliteration, grammatical analysis and English translations; it includes the Lagash inscriptions of Ur-Nanshe, Eannatum, Enmetena and Urukagina. Specialist; use RIME numbers to find texts."
+verified: { date: "2026-12-14", method: "Oracc project pages and AWOL (ISAW) index entry: project title, editors, Sumerian–English–Hungarian parallel corpus, ED III–Old Babylonian coverage, OTKA funding 2008–2013" }
+language: en
+tags: [politics, religion, building-architecture]
+periodCovered: { start: -2500, end: -1600 }

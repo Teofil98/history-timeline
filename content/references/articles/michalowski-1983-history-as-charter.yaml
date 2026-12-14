@@ -1,0 +1,14 @@
+id: michalowski-1983-history-as-charter
+kind: article
+category: research
+title: "History as Charter: Some Observations on the Sumerian King List"
+authors: ["Piotr Michalowski"]
+journal: "Journal of the American Oriental Society 103 (1): 237"
+year: 1983
+doi: "10.2307/601880"
+link: "https://doi.org/10.2307/601880"
+note: "Argues that the Sumerian King List is a political charter of the Ur III and Isin periods, built to show that kingship passed from city to city, not a neutral record. Specialist; changed how the list is read."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [politics, succession]
+periodCovered: { start: -2900, end: -1800 }

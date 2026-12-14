@@ -1,0 +1,15 @@
+id: etcsl-shulgi-b
+kind: book
+category: ancient
+title: "A praise poem of Shulgi (Shulgi B)"
+authors: ["Anonymous Sumerian scribes"]
+year: -2070
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr24202.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr24202.htm"
+note: "A long hymn in which Shulgi of Ur praises himself: his schooling 'from the tablets of Sumer and Akkad', his skill as a scribe, musician, warrior and judge, his wars in Elam, and his knowledge of the languages of Elam, the highlands and the Amorites. ETCSL composition 2.4.2.02."
+verified: { date: "2026-12-14", method: "ETCSL translation page opened (c.2.4.2.02, page title checked)" }
+language: en
+tags: [politics, art-literature, warfare]
+periodCovered: { start: -2094, end: -2047 }

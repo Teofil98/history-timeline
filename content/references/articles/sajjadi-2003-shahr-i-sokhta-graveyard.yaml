@@ -1,0 +1,14 @@
+id: sajjadi-2003-shahr-i-sokhta-graveyard
+kind: article
+category: research
+title: "Excavations at Shahr-i Sokhta: First Preliminary Report on the Excavations of the Graveyard, 1997–2000"
+authors: ["S. M. S. Sajjadi", "F. Foruzanfar", "R. Shirazi", "S. Baghestani"]
+journal: "Iran 41: 21"
+year: 2003
+doi: "10.2307/4300639"
+link: "https://doi.org/10.2307/4300639"
+note: "Report of the Iranian excavations in the great cemetery of Shahr-i Sokhta, the Bronze Age city in Sistan, with its burials and grave goods. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [archaeology, trade]
+periodCovered: { start: -3200, end: -2000 }

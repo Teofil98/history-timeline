@@ -1,0 +1,14 @@
+id: margueron-mari-capital-northern-mesopotamia
+kind: book
+category: scholarly
+title: "Mari: Capital of Northern Mesopotamia in the Third Millennium. The Archaeology of Tell Hariri on the Euphrates"
+authors: ["Jean-Claude Margueron"]
+year: 2014
+edition: "Oxbow Books, 2014 (English translation of the French original, 2004)"
+isbn: "9781782977315"
+link: "https://doi.org/10.2307/j.ctvh1dt7w"
+note: "The long-time excavator's account of Mari's three third-millennium cities: the planned round city of c. 2900 BC with its canal system, the Early Dynastic temples and palace with their statues, and the later rebuilding. Academic, richly illustrated."
+verified: { date: "2026-12-14", method: "Crossref record (10.2307/j.ctvh1dt7w, Oxbow 2014); Open Library edition record (ISBN 9781782977315, full subtitle)" }
+language: en
+tags: [urbanization, building-architecture, archaeology]
+periodCovered: { start: -2900, end: -1760 }

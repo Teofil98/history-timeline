@@ -1,0 +1,18 @@
+id: time-life-lost-civilizations-mesopotamia
+kind: documentary
+format: episode
+docudrama: false
+title: "Lost Civilizations: Mesopotamia – Return to Eden"
+year: 1995
+broadcaster: "NBC (Time-Life Video)"
+presenter: "Sam Waterston (host)"
+episodes:
+  - { n: 4, title: "Mesopotamia: Return to Eden", year: 1995 }
+runtime: "60 min"
+whereToWatch: "Availability varies by country; released on home video by Time-Life."
+link: "https://www.imdb.com/title/tt0112054/"
+note: "Episode of the Time-Life documentary series that follows the evidence for the world's oldest civilizations in ancient Iraq, the 'land of the Bible'. Dated and framed by the search for Eden; a period piece rather than current scholarship."
+verified: { date: "2026-12-14", method: "TVmaze show and episode pages (NBC, ep. 4 'Mesopotamia: Return to Eden', 16 Jul 1995, 60 min; host Sam Waterston); IMDb id tt0112054 from TVmaze" }
+language: en
+tags: [urbanization, religion, archaeology]
+periodCovered: { start: -5000, end: -539 }

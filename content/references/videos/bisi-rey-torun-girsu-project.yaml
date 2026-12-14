@@ -1,0 +1,15 @@
+id: bisi-rey-torun-girsu-project
+kind: video
+format: youtube-video
+title: "Dr Sébastien Rey and Dr Ebru Torun on The Girsu Project in Iraq"
+year: 2025
+creator: "The British Institute for the Study of Iraq (Sébastien Rey and Ebru Torun)"
+length: "59 min"
+url: "https://www.youtube.com/watch?v=lMnj4FAHZuc"
+embed: true
+academic: true
+note: "Lecture by the Girsu Project's leaders on ten years of excavation, training and conservation at Tello (ancient Girsu), the sacred centre of the state of Lagash. Academic but accessible."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official The British Institute for the Study of Iraq (Sébastien Rey and Ebru Torun) channel (title, channel, published 29 May 2025, length, description)" }
+language: en
+tags: [archaeology, religion, urbanization]
+periodCovered: { start: -2900, end: -1700 }

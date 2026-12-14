@@ -1,0 +1,14 @@
+id: christie-come-tell-me-how-you-live
+kind: book
+category: popular
+title: "Come, Tell Me How You Live"
+authors: ["Agatha Christie Mallowan"]
+year: 1946
+edition: "Collins, London, 1946; reprinted by HarperCollins"
+isbn: "9780006531142"
+link: "https://openlibrary.org/works/OL471679W"
+note: "Agatha Christie's light-hearted memoir of the seasons she spent with her husband Max Mallowan on his digs in the Khabur valley of Syria in the 1930s, including Tell Brak. About life on an excavation, not about the ancient city, but a vivid picture of how Brak was first dug."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Collins 1946 first edition; HarperCollins 1999 reprint, ISBN 9780006531142)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -4000, end: -2000 }

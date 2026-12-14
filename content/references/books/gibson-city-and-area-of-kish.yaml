@@ -1,0 +1,13 @@
+id: gibson-city-and-area-of-kish
+kind: book
+category: scholarly
+title: "The City and Area of Kish"
+authors: ["McGuire Gibson"]
+year: 1972
+edition: "Field Research Projects, Coconut Grove (Miami), 1972; edited by Henry Field and Edith M. Laird, with an appendix by Robert McC. Adams"
+link: "https://openlibrary.org/works/OL11195070W"
+note: "A survey of the mounds of Kish and the settlements and canals around it, with a review of the old excavations: how the city's centre shifted over time and how it fitted into the river system of northern Babylonia. Specialist; dated in places."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (author, title, Field Research Projects 1972, editors and appendix)" }
+language: en
+tags: [archaeology, urbanization]
+periodCovered: { start: -3000, end: -500 }

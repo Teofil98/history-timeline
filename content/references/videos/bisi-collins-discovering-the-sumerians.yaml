@@ -1,0 +1,15 @@
+id: bisi-collins-discovering-the-sumerians
+kind: video
+format: youtube-video
+title: "Discovering the Sumerians"
+year: 2021
+creator: "The British Institute for the Study of Iraq (Paul Collins)"
+length: "1 h 18 min"
+url: "https://www.youtube.com/watch?v=j8VIS75NpDs"
+embed: true
+academic: true
+note: "Lecture by the author of Sumerians (2021) on how the idea of a Sumerian people was assembled from excavations and texts over 150 years and reinvented by its discoverers. Academic but accessible."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official The British Institute for the Study of Iraq (Paul Collins) channel (title, channel, published 17 Dec 2021, length, description)" }
+language: en
+tags: [archaeology, migration, art-literature]
+periodCovered: { start: -3500, end: -2000 }

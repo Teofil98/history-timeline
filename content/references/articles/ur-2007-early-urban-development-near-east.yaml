@@ -1,0 +1,14 @@
+id: ur-2007-early-urban-development-near-east
+kind: article
+category: research
+title: "Early Urban Development in the Near East"
+authors: ["Jason A. Ur", "Philip Karsgaard", "Joan Oates"]
+journal: "Science 317 (5842): 1188"
+year: 2007
+doi: "10.1126/science.1138728"
+link: "https://doi.org/10.1126/science.1138728"
+note: "A short report of the surface survey of Tell Brak and its outer town: the early city did not grow outwards from one core, as the southern model assumed, but from a cluster of separate settlements around a central mound that merged as it grew to some 130 hectares in the fourth millennium BC. Evidence that northern Mesopotamia had cities as early as the south. Academic."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, issue, page, year)" }
+language: en
+tags: [urbanization, archaeology]
+periodCovered: { start: -4400, end: -3400 }

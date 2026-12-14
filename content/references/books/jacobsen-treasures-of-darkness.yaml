@@ -1,0 +1,14 @@
+id: jacobsen-treasures-of-darkness
+kind: book
+category: scholarly
+title: "The Treasures of Darkness: A History of Mesopotamian Religion"
+authors: ["Thorkild Jacobsen"]
+year: 1976
+edition: "Yale University Press, 1976"
+isbn: "9780300022919"
+link: "https://openlibrary.org/works/OL5146037W"
+note: "A great Sumerologist's interpretation of Mesopotamian religion in three stages, from gods as powers in nature (fourth millennium) to gods as rulers and then as personal protectors, with readings of the main myths. Classic; some of its schemes are now questioned."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Yale University Press 1976, ISBN 9780300022919)" }
+language: en
+tags: [religion, art-literature, philosophy-ideas]
+periodCovered: { start: -3500, end: -500 }

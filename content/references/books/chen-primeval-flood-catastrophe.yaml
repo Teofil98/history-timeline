@@ -1,0 +1,14 @@
+id: chen-primeval-flood-catastrophe
+kind: book
+category: scholarly
+title: "The Primeval Flood Catastrophe: Origins and Early Development in Mesopotamian Traditions"
+authors: ["Y. S. Chen"]
+year: 2013
+edition: "Oxford University Press, 2013; paperback 2019"
+isbn: "9780198843412"
+link: "https://openlibrary.org/works/OL21206075W"
+note: "Traces how the Flood became part of Mesopotamian tradition, arguing that the idea of a primeval Flood took shape in texts of the late third and early second millennium BC and was then added to the king list and other works. Specialist."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (OUP 2013; 2019 paperback, ISBN 9780198843412)" }
+language: en
+tags: [religion, art-literature]
+periodCovered: { start: -2600, end: -1600 }

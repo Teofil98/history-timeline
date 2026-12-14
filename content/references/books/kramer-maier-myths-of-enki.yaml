@@ -1,0 +1,15 @@
+id: kramer-maier-myths-of-enki
+kind: book
+category: ancient
+title: "Myths of Enki, the Crafty God"
+authors: ["Anonymous Sumerian scribes"]
+year: -1800
+edition: "Trans. Samuel Noah Kramer and John Maier, Oxford University Press, 1989"
+translator: "Samuel Noah Kramer and John Maier"
+isbn: "9780195055023"
+link: "https://openlibrary.org/works/OL18227838W"
+note: "Translations of the Sumerian myths of Enki, god of Eridu and of fresh water and wisdom (Enki and the World Order, Inana and Enki, Enki and Ninhursag and others), with commentary. Readable; translations older than ETCSL."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Oxford University Press 1989, ISBN 9780195055023)" }
+language: en
+tags: [religion, art-literature]
+periodCovered: { start: -2600, end: -1700 }

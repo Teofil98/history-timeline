@@ -1,0 +1,14 @@
+id: adams-nissen-uruk-countryside
+kind: book
+category: scholarly
+title: "The Uruk Countryside: The Natural Setting of Urban Societies"
+authors: ["Robert McC. Adams", "Hans J. Nissen"]
+year: 1972
+edition: "University of Chicago Press, 1972"
+isbn: "9780226005003"
+link: "https://openlibrary.org/works/OL3258513W"
+note: "Surface survey of the region around Uruk, mapping how settlement grew and was pulled into the city in the fourth and early third millennia BC. Specialist, a classic of settlement archaeology."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (University of Chicago Press 1972, ISBN 9780226005003)" }
+language: en
+tags: [urbanization, agriculture, archaeology]
+periodCovered: { start: -5000, end: -2000 }

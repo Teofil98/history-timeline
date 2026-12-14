@@ -1,0 +1,14 @@
+id: parpola-1977-meluhha-village
+kind: article
+category: research
+title: "The Meluhha Village: Evidence of Acculturation of Harappan Traders in Late Third Millennium Mesopotamia?"
+authors: ["Simo Parpola", "Asko Parpola", "Robert H. Brunswig"]
+journal: "Journal of the Economic and Social History of the Orient 20 (2): 129"
+year: 1977
+doi: "10.2307/3631775"
+link: "https://doi.org/10.2307/3631775"
+note: "Collects the cuneiform evidence for people of Meluhha (the Indus region) living in a 'Meluhha village' in Lagash under the Akkadian and Ur III kings. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [trade, migration]
+periodCovered: { start: -2350, end: -2000 }

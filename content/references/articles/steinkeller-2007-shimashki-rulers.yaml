@@ -1,0 +1,14 @@
+id: steinkeller-2007-shimashki-rulers
+kind: article
+category: research
+title: "New Light on Šimaški and Its Rulers"
+authors: ["Piotr Steinkeller"]
+journal: "Zeitschrift für Assyriologie und vorderasiatische Archäologie 97 (2): 215–232"
+year: 2007
+doi: "10.1515/za.2007.011"
+link: "https://doi.org/10.1515/za.2007.011"
+note: "Reconstructs from Ur III texts the career of Yabrat (Ebarat) of Shimashki, an ally of Ur who became its enemy under Ibbi-Sin, and the nature and geography of Shimashki as a highland state in central Iran; also discusses how far the later Shimashki king list can be trusted. In English. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (author, title, journal, volume, issue, year); OpenAlex record (pages 215–232)" }
+language: en
+tags: [politics, succession, warfare]
+periodCovered: { start: -2100, end: -1900 }

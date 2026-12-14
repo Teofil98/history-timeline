@@ -1,0 +1,15 @@
+id: etcsl-inanas-descent-to-the-nether-world
+kind: book
+category: ancient
+title: "Inana's Descent to the Nether World"
+authors: ["Anonymous Sumerian scribes"]
+year: -1800
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section1/tr141.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section1/tr141.htm"
+note: "Inana goes down to the underworld, dies there and is revived through Enki, but must send her husband Dumuzi in her place. The great Sumerian myth of death and the underworld; known from Old Babylonian copies. ETCSL composition 1.4.1."
+verified: { date: "2026-12-14", method: "ETCSL catalogue and translation page opened (c.1.4.1, page title checked)" }
+language: en
+tags: [religion, art-literature]
+periodCovered: { start: -2600, end: -1700 }

@@ -1,0 +1,15 @@
+id: lambert-millard-atra-hasis
+kind: book
+category: ancient
+title: "Atra-hasis: The Babylonian Story of the Flood"
+authors: ["Anonymous Babylonian scribes"]
+year: -1650
+edition: "Ed. and trans. W. G. Lambert and A. R. Millard, Clarendon Press, 1969; reprinted with M. Civil's 'The Sumerian Flood Story', Eisenbrauns, 1999"
+translator: "W. G. Lambert and A. R. Millard (Akkadian); Miguel Civil (Sumerian Flood story)"
+isbn: "9781575060392"
+link: "https://openlibrary.org/works/OL16610162W"
+note: "Standard edition and translation of the Old Babylonian Atra-hasis epic (creation of humans, plague, famine and the Flood), with the Sumerian Flood story. The main source for the Flood tradition before the Gilgamesh epic; specialist."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Clarendon 1969; Eisenbrauns 1999, ISBN 9781575060392)" }
+language: en
+tags: [religion, art-literature]
+periodCovered: { start: -2900, end: -1600 }

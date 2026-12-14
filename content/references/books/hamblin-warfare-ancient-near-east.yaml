@@ -1,0 +1,14 @@
+id: hamblin-warfare-ancient-near-east
+kind: book
+category: scholarly
+title: "Warfare in the Ancient Near East to 1600 BC: Holy Warriors at the Dawn of History"
+authors: ["William J. Hamblin"]
+year: 2006
+edition: "Routledge, Warfare and History, 2006"
+isbn: "9780415255899"
+link: "https://openlibrary.org/works/OL16920546W"
+note: "Military history of Mesopotamia, Syria and Egypt from prehistory to the Old Babylonian period: weapons, armies, the Stele of the Vultures and the Standard of Ur, siege warfare and royal ideology. Academic, accessible."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Routledge 2005/2006, ISBN 9780415255899)" }
+language: en
+tags: [warfare, military-reform]
+periodCovered: { start: -8000, end: -1600 }

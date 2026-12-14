@@ -1,0 +1,14 @@
+id: prentice-exchange-goods-services-lagash
+kind: book
+category: scholarly
+title: "The Exchange of Goods and Services in Pre-Sargonic Lagash"
+authors: ["Rosemary Prentice"]
+year: 2010
+edition: "Ugarit-Verlag, 2010"
+isbn: "9783868350333"
+link: "https://openlibrary.org/works/OL16662341W"
+note: "Analysis of the archive of the 'household of the woman' (later of the goddess Bau) at Girsu under Enentarzi, Lugalanda and Urukagina: rations, land allotments, gifts and exchange. Specialist; key for the temple economy debate."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Ugarit-Verlag 2010, ISBN 9783868350333)" }
+language: en
+tags: [economy, women, administration]
+periodCovered: { start: -2400, end: -2340 }

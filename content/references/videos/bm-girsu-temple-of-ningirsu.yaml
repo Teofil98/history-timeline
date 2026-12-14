@@ -1,0 +1,15 @@
+id: bm-girsu-temple-of-ningirsu
+kind: video
+format: youtube-video
+title: "We found a lost temple using maths sent by an ancient Sumerian god (Curator's Corner S9 Ep3)"
+year: 2024
+creator: "The British Museum (Sébastien Rey with Matt Parker)"
+length: "17 min"
+url: "https://www.youtube.com/watch?v=WctTJVdsISE"
+embed: true
+academic: false
+note: "Curator Sébastien Rey explains to mathematician Matt Parker how an ancient Sumerian mathematical puzzle helped the Girsu Project find the temple of Ningirsu, the god of Lagash. Light and accessible."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official The British Museum (Sébastien Rey with Matt Parker) channel (title, channel, published 13 Jun 2024, length, description)" }
+language: en
+tags: [archaeology, religion, building-architecture]
+periodCovered: { start: -2500, end: -2100 }

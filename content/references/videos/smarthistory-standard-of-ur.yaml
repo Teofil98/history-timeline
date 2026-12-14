@@ -1,0 +1,15 @@
+id: smarthistory-standard-of-ur
+kind: video
+format: youtube-video
+title: "War and peace on the Standard of Ur"
+year: 2023
+creator: "Smarthistory (Steven Zucker and Beth Harris)"
+length: "7 min"
+url: "https://www.youtube.com/watch?v=JWl6eolbQ2g"
+embed: true
+academic: false
+note: "Two art historians look closely at the Standard of Ur in the British Museum: the war side with its chariots and prisoners and the peace side with its banquet and procession of goods. Short and accessible."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official Smarthistory channel (title, channel, published 4 Feb 2023, length, description)" }
+language: en
+tags: [art-literature, warfare]
+periodCovered: { start: -2600, end: -2400 }

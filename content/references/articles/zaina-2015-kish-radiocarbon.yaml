@@ -1,0 +1,14 @@
+id: zaina-2015-kish-radiocarbon
+kind: article
+category: research
+title: "A Radiocarbon Date from Early Dynastic Kish and the Stratigraphy and Chronology of the YWN Sounding at Tell Ingharra"
+authors: ["Federico Zaina"]
+journal: "Iraq 77: 225–234"
+year: 2015
+doi: "10.1017/irq.2015.18"
+link: "https://doi.org/10.1017/irq.2015.18"
+note: "Re-dates an old sounding at Tell Ingharra (east Kish) with a radiocarbon date, helping to fix Kish's Early Dynastic sequence. Highly specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -3000, end: -2300 }

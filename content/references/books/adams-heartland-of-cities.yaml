@@ -1,0 +1,14 @@
+id: adams-heartland-of-cities
+kind: book
+category: scholarly
+title: "Heartland of Cities: Surveys of Ancient Settlement and Land Use on the Central Floodplain of the Euphrates"
+authors: ["Robert McC. Adams"]
+year: 1981
+edition: "University of Chicago Press, 1981"
+isbn: "9780226005447"
+link: "https://openlibrary.org/works/OL3258508W"
+note: "The great survey of ancient sites and canals on the central floodplain around Nippur, tracing settlement from the Ubaid period to Islamic times; it showed how Uruk-period villages were drawn into cities and how rivers and canals shaped them. Specialist, a classic."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (University of Chicago Press 1981, ISBN 9780226005447)" }
+language: en
+tags: [urbanization, agriculture, archaeology]
+periodCovered: { start: -5000, end: 1500 }

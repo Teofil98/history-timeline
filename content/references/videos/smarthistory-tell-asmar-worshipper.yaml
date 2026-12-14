@@ -1,0 +1,15 @@
+id: smarthistory-tell-asmar-worshipper
+kind: video
+format: youtube-video
+title: "Standing Male Worshipper from Tell Asmar"
+year: 2014
+creator: "Smarthistory (Steven Zucker and Beth Harris)"
+length: "5 min"
+url: "https://www.youtube.com/watch?v=DKMWS9qJ_1U"
+embed: true
+academic: false
+note: "Short discussion of one of the Early Dynastic votive statues from the Tell Asmar hoard (Metropolitan Museum), and what such statues did in a Sumerian temple. Accessible."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official Smarthistory channel (title, channel, published 18 Sep 2014, length, description)" }
+language: en
+tags: [religion, art-literature]
+periodCovered: { start: -2900, end: -2550 }

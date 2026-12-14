@@ -1,0 +1,14 @@
+id: petrie-ancient-iran-and-its-neighbours
+kind: book
+category: scholarly
+title: "Ancient Iran and Its Neighbours: Local Developments and Long-Range Interactions in the 4th Millennium BC"
+authors: ["Cameron A. Petrie (ed.)"]
+year: 2013
+edition: "Oxbow Books, 2013"
+isbn: "9781782972303"
+link: "https://openlibrary.org/works/OL28042258W"
+note: "Conference volume on fourth-millennium Iran: Susa and the Uruk phenomenon, the proto-Elamite horizon, Tepe Yahya, Konar Sandal near Jiroft and the chronology of proto-Elamite writing (Dahl, Petrie and Potts). Specialist."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Oxbow 2013, ISBN 9781782972303); Crossref chapter records (Dahl, Petrie & Potts; Vidale & Desset)" }
+language: en
+tags: [urbanization, trade, administration]
+periodCovered: { start: -4000, end: -2800 }

@@ -1,0 +1,14 @@
+id: aruz-art-of-the-first-cities
+kind: book
+category: scholarly
+title: "Art of the First Cities: The Third Millennium B.C. from the Mediterranean to the Indus"
+authors: ["Joan Aruz (ed.)", "Ronald Wallenfels (ed.)"]
+year: 2003
+edition: "Metropolitan Museum of Art / Yale University Press, 2003"
+isbn: "9781588390431"
+link: "https://www.metmuseum.org/met-publications/art-of-the-first-cities-the-third-millennium-bc-from-the-mediterranean-to-the-indus"
+note: "Catalogue of the Met's 2003 exhibition with essays by leading specialists: the Royal Tombs of Ur, Early Dynastic sculpture, Mari, Akkad, Susa and Iran, the Gulf and the Indus, and the intercultural style. Beautifully illustrated; academic but accessible."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Metropolitan Museum of Art 2003, ISBN 9781588390431); MetPublications catalogue page" }
+language: en
+tags: [art-literature, trade, archaeology]
+periodCovered: { start: -3000, end: -2000 }

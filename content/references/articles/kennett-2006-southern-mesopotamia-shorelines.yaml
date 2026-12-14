@@ -1,0 +1,14 @@
+id: kennett-2006-southern-mesopotamia-shorelines
+kind: article
+category: research
+title: "Early State Formation in Southern Mesopotamia: Sea Levels, Shorelines, and Climate Change"
+authors: ["Douglas J. Kennett", "James P. Kennett"]
+journal: "Journal of Island and Coastal Archaeology 1: 67–99"
+year: 2006
+doi: "10.1080/15564890600586283"
+link: "https://doi.org/10.1080/15564890600586283"
+note: "Reconstructs how sea level and the head of the Gulf changed after the Ice Age, placing early southern centres such as Eridu and Ur close to the shore and its marshes, and links the rise of cities to these changes and to climate. Academic."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [climate-environment, urbanization]
+periodCovered: { start: -8000, end: -2000 }

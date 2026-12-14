@@ -1,0 +1,14 @@
+id: stein-rethinking-world-systems
+kind: book
+category: scholarly
+title: "Rethinking World-Systems: Diasporas, Colonies, and Interaction in Uruk Mesopotamia"
+authors: ["Gil J. Stein"]
+year: 1999
+edition: "University of Arizona Press, 1999"
+isbn: "9780816520091"
+link: "https://openlibrary.org/works/OL8530574W"
+note: "Uses the excavations at Hacinebi in Turkey, where an Uruk enclave lived beside a local community, to argue against a Mesopotamian 'world-system' and for a model of trade diasporas. Academic."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (University of Arizona Press 1999, ISBN 9780816520091)" }
+language: en
+tags: [trade, colonialism, migration]
+periodCovered: { start: -3800, end: -3100 }

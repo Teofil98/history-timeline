@@ -1,0 +1,15 @@
+id: alster-wisdom-of-ancient-sumer
+kind: book
+category: ancient
+title: "Wisdom of Ancient Sumer"
+authors: ["Anonymous Sumerian scribes"]
+year: -2600
+edition: "Ed. and trans. Bendt Alster, CDL Press, 2005"
+translator: "Bendt Alster"
+isbn: "9781883053925"
+link: "https://openlibrary.org/works/OL2719877W"
+note: "Edition and translation of Sumerian wisdom literature, including the Instructions of Shuruppag in its Early Dynastic and Old Babylonian versions. Specialist."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (CDL Press 2005, ISBN 9781883053925)" }
+language: en
+tags: [art-literature, philosophy-ideas]
+periodCovered: { start: -2600, end: -1700 }

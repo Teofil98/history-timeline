@@ -1,0 +1,15 @@
+id: bennett-2022-kungas
+kind: article
+category: research
+title: "The Genetic Identity of the Earliest Human-Made Hybrid Animals, the Kungas of Syro-Mesopotamia"
+authors: ["E. Andrew Bennett", "Jill Weber", "Wejden Bendhafer", "et al."]
+journal: "Science Advances 8 (2): eabm0218"
+year: 2022
+doi: "10.1126/sciadv.abm0218"
+openAccess: true
+link: "https://doi.org/10.1126/sciadv.abm0218"
+note: "Ancient DNA from equid burials at Umm el-Marra (Syria, c. 2500 BC) shows that the kunga, the prized draught animal of the Early Dynastic texts (probably the animal shown pulling the war wagons on the Standard of Ur), was a hybrid of a donkey and a wild ass. Academic; free to read."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [warfare, science-technology, trade]
+periodCovered: { start: -2600, end: -2300 }

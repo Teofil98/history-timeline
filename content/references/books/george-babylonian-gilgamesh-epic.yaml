@@ -1,0 +1,15 @@
+id: george-babylonian-gilgamesh-epic
+kind: book
+category: ancient
+title: "The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts"
+authors: ["Anonymous (Standard Babylonian version attributed to Sin-leqi-unninni)"]
+year: -1200
+edition: "Ed. and trans. A. R. George, 2 vols, Oxford University Press, 2003"
+translator: "Andrew R. George"
+isbn: "9780198149224"
+link: "https://openlibrary.org/works/OL5745896W"
+note: "The definitive critical edition of the Akkadian Gilgamesh texts with translation and a long introduction on the historical Gilgamesh, the Sumerian poems and the epic's growth. Highly specialist; the Penguin translation is the reader's version."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Oxford University Press 2003, 2 vols, ISBN 9780198149224)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -2700, end: -600 }

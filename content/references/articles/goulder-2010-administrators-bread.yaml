@@ -1,0 +1,15 @@
+id: goulder-2010-administrators-bread
+kind: article
+category: research
+title: "Administrators' Bread: An Experiment-Based Re-Assessment of the Functional and Cultural Role of the Uruk Bevel-Rim Bowl"
+authors: ["Jill Goulder"]
+journal: "Antiquity 84 (324): 351–362"
+year: 2010
+doi: "10.1017/S0003598X0006662X"
+openAccess: true
+link: "https://doi.org/10.1017/S0003598X0006662X"
+note: "Makes and uses replica bevelled-rim bowls, the crude mass-produced bowls of the Uruk period, and argues that they were used to bake bread handed out by the institutions, perhaps as rations or in return for labour, rather than only as ration measures. Academic; free to read at the publisher."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (author, title, journal, volume, issue, pages, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [economy, administration, archaeology]
+periodCovered: { start: -4000, end: -3100 }

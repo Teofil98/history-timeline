@@ -1,0 +1,15 @@
+id: cooper-presargonic-inscriptions
+kind: book
+category: ancient
+title: "Presargonic Inscriptions (Sumerian and Akkadian Royal Inscriptions I)"
+authors: ["Rulers of Sumer (royal inscriptions)"]
+year: -2450
+edition: "Ed. and trans. Jerrold S. Cooper, American Oriental Society Translation Series 1, American Oriental Society / Eisenbrauns, 1986"
+translator: "Jerrold S. Cooper"
+isbn: "9780940490826"
+link: "https://openlibrary.org/works/OL3876904W"
+note: "English translations of the Early Dynastic royal inscriptions, Lagash above all (Ur-Nanshe, Eannatum, Enmetena, Urukagina), plus inscriptions of other Sumerian cities. More compact and readable than RIME 1; specialist but approachable."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (American Oriental Society 1986, ISBN 9780940490826)" }
+language: en
+tags: [politics, warfare, law]
+periodCovered: { start: -2700, end: -2350 }

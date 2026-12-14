@@ -1,0 +1,14 @@
+id: wright-johnson-1975-susiana-state-formation
+kind: article
+category: research
+title: "Population, Exchange, and Early State Formation in Southwestern Iran"
+authors: ["Henry T. Wright", "Gregory A. Johnson"]
+journal: "American Anthropologist 77 (2): 267–289"
+year: 1975
+doi: "10.1525/aa.1975.77.2.02a00020"
+link: "https://doi.org/10.1525/aa.1975.77.2.02a00020"
+note: "Uses settlement surveys and sealings from Susiana (around Susa) to argue that a state with a three-level administrative hierarchy had formed there in the Uruk period. A classic of state-formation archaeology."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [administration, urbanization, trade]
+periodCovered: { start: -4000, end: -3100 }

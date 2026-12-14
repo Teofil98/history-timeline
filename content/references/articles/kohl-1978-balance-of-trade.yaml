@@ -1,0 +1,14 @@
+id: kohl-1978-balance-of-trade
+kind: article
+category: research
+title: "The Balance of Trade in Southwestern Asia in the Mid-Third Millennium B.C."
+authors: ["Philip L. Kohl"]
+journal: "Current Anthropology 19 (3): 463–492"
+year: 1978
+doi: "10.1086/202136"
+link: "https://doi.org/10.1086/202136"
+note: "Uses the carved chlorite (soft-stone) vessels made at Tepe Yahya and found from Mari to the Indus to model long-distance trade between Mesopotamia and eastern Iran. Published with comments; academic."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [trade, art-literature]
+periodCovered: { start: -2700, end: -2300 }

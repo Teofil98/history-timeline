@@ -1,0 +1,14 @@
+id: algaze-uruk-world-system
+kind: book
+category: scholarly
+title: "The Uruk World System: The Dynamics of Expansion of Early Mesopotamian Civilization"
+authors: ["Guillermo Algaze"]
+year: 1993
+edition: "University of Chicago Press, 1993; 2nd ed. 2005"
+isbn: "9780226013824"
+link: "https://openlibrary.org/works/OL20998960W"
+note: "The classic statement of the view that Late Uruk cities planted colonies and outposts along the Euphrates and Tigris to secure raw materials. Influential and much debated; academic."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (University of Chicago Press 1993; 2nd ed. 2005, ISBN 9780226013824)" }
+language: en
+tags: [trade, colonialism, urbanization]
+periodCovered: { start: -3800, end: -3000 }

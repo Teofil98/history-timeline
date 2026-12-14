@@ -1,0 +1,14 @@
+id: black-green-gods-demons-symbols
+kind: book
+category: scholarly
+title: "Gods, Demons and Symbols of Ancient Mesopotamia: An Illustrated Dictionary"
+authors: ["Jeremy Black", "Anthony Green"]
+year: 1992
+edition: "British Museum Press / University of Texas Press, 1992"
+isbn: "9780292707948"
+link: "https://openlibrary.org/works/OL1964731W"
+note: "Short illustrated entries on the gods, demons, myths, temples, rituals and symbols of Mesopotamian religion. Reliable and accessible; the best first reference."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (British Museum Press / University of Texas Press 1992, ISBN 9780292707948)" }
+language: en
+tags: [religion, art-literature]
+periodCovered: { start: -3500, end: -300 }

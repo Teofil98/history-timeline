@@ -1,0 +1,14 @@
+id: crawford-ur-city-of-the-moon-god
+kind: book
+category: popular
+title: "Ur: The City of the Moon God"
+authors: ["Harriet Crawford"]
+year: 2015
+edition: "Bloomsbury Academic, Archaeological Histories, 2015"
+isbn: "9781472531698"
+link: "https://openlibrary.org/works/OL20756776W"
+note: "Short history of Ur and its excavation from its Ubaid beginnings through the Royal Cemetery and Ur III to its abandonment, including recent work at the site. Accessible."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Bloomsbury 2015, ISBN 9781472531698)" }
+language: en
+tags: [urbanization, religion, archaeology]
+periodCovered: { start: -5000, end: -300 }

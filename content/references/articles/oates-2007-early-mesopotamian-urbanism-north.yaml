@@ -1,0 +1,14 @@
+id: oates-2007-early-mesopotamian-urbanism-north
+kind: article
+category: research
+title: "Early Mesopotamian Urbanism: A New View from the North"
+authors: ["Joan Oates", "Augusta McMahon", "Philip Karsgaard", "Salam Al Quntar", "Jason Ur"]
+journal: "Antiquity 81 (313): 585–600"
+year: 2007
+doi: "10.1017/S0003598X00095600"
+link: "https://doi.org/10.1017/S0003598X00095600"
+note: "Results from Tell Brak in Syria showing that northern Mesopotamia was well on the way to urban life in the early fourth millennium BC, as early as the southern cities; urbanism did not simply spread from Sumer. Academic."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [urbanization, archaeology]
+periodCovered: { start: -4400, end: -3400 }

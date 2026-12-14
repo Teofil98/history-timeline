@@ -1,0 +1,14 @@
+id: steinkeller-1982-question-of-marhashi
+kind: article
+category: research
+title: "The Question of Marḫaši: A Contribution to the Historical Geography of Iran in the Third Millennium B.C."
+authors: ["Piotr Steinkeller"]
+journal: "Zeitschrift für Assyriologie 72 (2): 237–265"
+year: 1982
+doi: "10.1515/zava.1982.72.2.237"
+link: "https://doi.org/10.1515/zava.1982.72.2.237"
+note: "Collects the cuneiform references to Marhashi, a powerful eastern land, and locates it in south-eastern Iran; later linked by many to the Jiroft culture. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [diplomacy, trade]
+periodCovered: { start: -2500, end: -1900 }

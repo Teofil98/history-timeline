@@ -1,0 +1,15 @@
+id: etcsl-debate-between-hoe-and-plough
+kind: book
+category: ancient
+title: "The Debate between the Hoe and the Plough"
+authors: ["Anonymous Sumerian scribes"]
+year: -1900
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section5/tr531.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section5/tr531.htm"
+note: "Comic school debate in which the hoe and the plough each boast of their usefulness; the hoe wins. Full of farming vocabulary and the agricultural year. ETCSL composition 5.3.1."
+verified: { date: "2026-12-14", method: "ETCSL catalogue and translation page opened (c.5.3.1, page title checked)" }
+language: en
+tags: [agriculture, art-literature]
+periodCovered: { start: -2600, end: -1800 }

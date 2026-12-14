@@ -1,0 +1,14 @@
+id: van-de-mieroop-ancient-mesopotamian-city
+kind: book
+category: scholarly
+title: "The Ancient Mesopotamian City"
+authors: ["Marc Van De Mieroop"]
+year: 1997
+edition: "Clarendon Press / Oxford University Press, 1997; paperback 1999"
+isbn: "9780198152866"
+link: "https://openlibrary.org/works/OL1995208W"
+note: "Thematic study of the Mesopotamian city from the third to the first millennium BC: its origins, layout, institutions, economy, crafts and relation to the countryside. Academic and readable."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Clarendon/OUP 1997; paperback 1999, ISBN 9780198152866)" }
+language: en
+tags: [urbanization, economy, administration]
+periodCovered: { start: -3500, end: -500 }

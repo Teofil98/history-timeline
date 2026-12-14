@@ -1,0 +1,15 @@
+id: chavalas-women-in-the-ancient-near-east
+kind: book
+category: ancient
+title: "Women in the Ancient Near East: A Sourcebook"
+authors: ["Various ancient authors"]
+year: -2400
+edition: "Ed. Mark W. Chavalas, Routledge, 2014"
+translator: "Various specialists, ed. Mark W. Chavalas"
+isbn: "9780415448550"
+link: "https://openlibrary.org/works/OL20371975W"
+note: "Translated texts about and by women from Sumer to the first millennium BC, including Sumerian material, each section introduced by a specialist. Academic sourcebook."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Routledge, Oct 2013 [2014 imprint], ISBN 9780415448550)" }
+language: en
+tags: [women, law, religion]
+periodCovered: { start: -2700, end: -500 }

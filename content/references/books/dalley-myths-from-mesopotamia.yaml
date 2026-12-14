@@ -1,0 +1,15 @@
+id: dalley-myths-from-mesopotamia
+kind: book
+category: ancient
+title: "Myths from Mesopotamia: Creation, the Flood, Gilgamesh, and Others"
+authors: ["Anonymous Babylonian and Assyrian scribes"]
+year: -1700
+edition: "Oxford World's Classics, trans. Stephanie Dalley, Oxford University Press, 1989; revised 2008"
+translator: "Stephanie Dalley"
+isbn: "9780199538362"
+link: "https://openlibrary.org/works/OL16974656W"
+note: "Translations of the main Akkadian myths: Atrahasis (the Flood), Gilgamesh, the Descent of Ishtar, Etana, Adapa, Anzu and the Epic of Creation, with notes. Accessible."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (OUP 1989; Oxford World's Classics rev. ed. 2008, ISBN 9780199538362)" }
+language: en
+tags: [religion, art-literature]
+periodCovered: { start: -2900, end: -600 }

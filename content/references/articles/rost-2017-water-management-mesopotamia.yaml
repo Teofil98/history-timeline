@@ -1,0 +1,14 @@
+id: rost-2017-water-management-mesopotamia
+kind: article
+category: review
+title: "Water Management in Mesopotamia from the Sixth till the First Millennium B.C."
+authors: ["Stephanie Rost"]
+journal: "WIREs Water 4 (5): e1230"
+year: 2017
+doi: "10.1002/wat2.1230"
+link: "https://doi.org/10.1002/wat2.1230"
+note: "Review of how Mesopotamians managed water over five millennia, questioning the old link between large irrigation works and the rise of the state; early irrigation was mostly local. Academic but clear."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [agriculture, administration, climate-environment]
+periodCovered: { start: -6000, end: -500 }

@@ -1,0 +1,14 @@
+id: rubio-1999-pre-sumerian-substratum
+kind: article
+category: research
+title: "On the Alleged 'Pre-Sumerian Substratum'"
+authors: ["Gonzalo Rubio"]
+journal: "Journal of Cuneiform Studies 51: 1–16"
+year: 1999
+doi: "10.2307/1359726"
+link: "https://doi.org/10.2307/1359726"
+note: "Tests the theory that words like the names of crafts and cities came from a language spoken before Sumerian, and concludes that the evidence does not support a single 'pre-Sumerian' substratum. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [migration, art-literature]
+periodCovered: { start: -3500, end: -2000 }

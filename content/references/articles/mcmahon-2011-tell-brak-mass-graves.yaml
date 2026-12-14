@@ -1,0 +1,14 @@
+id: mcmahon-2011-tell-brak-mass-graves
+kind: article
+category: research
+title: "Late Chalcolithic Mass Graves at Tell Brak, Syria, and Violent Conflict during the Growth of Early City-States"
+authors: ["Augusta McMahon", "Arkadiusz Sołtysiak", "Jill Weber"]
+journal: "Journal of Field Archaeology 36 (3): 201–220"
+year: 2011
+doi: "10.1179/009346911X12991472411123"
+link: "https://doi.org/10.1179/009346911X12991472411123"
+note: "Publishes several mass graves on the edge of Tell Brak, dated about 3800–3600 BC (the early fourth millennium), when the city was expanding fast; they held as many as several hundred people, mostly young adults and people not yet fully grown, and the authors interpret them as the result of large-scale violence, perhaps the treatment of defeated enemies. Academic."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year); abstract checked via OpenAlex (graves dated ca. 3800–3600 B.C.)" }
+language: en
+tags: [warfare, urbanization, archaeology]
+periodCovered: { start: -3900, end: -3500 }

@@ -1,0 +1,14 @@
+id: bbc-hotw-early-writing-tablet
+kind: video
+format: podcast
+title: "A History of the World in 100 Objects: Early Writing Tablet (episode 15)"
+year: 2010
+creator: "BBC Radio 4 (Neil MacGregor)"
+length: "15 min"
+url: "https://www.bbc.co.uk/programmes/b00qb5y1"
+academic: false
+note: "Neil MacGregor on a proto-cuneiform tablet of c. 3100–3000 BC recording beer rations for workers, and how writing began as accounting in the first cities. Short, accessible radio essay."
+verified: { date: "2026-12-14", method: "BBC programme page (A History of the World in 100 Objects, Early Writing Tablet, first broadcast 5 Feb 2010; object c. 3100–3000 BC, beer rations)" }
+language: en
+tags: [administration, economy, art-literature]
+periodCovered: { start: -3300, end: -2900 }

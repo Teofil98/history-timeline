@@ -1,0 +1,14 @@
+id: bbc-hotw-standard-of-ur
+kind: video
+format: podcast
+title: "A History of the World in 100 Objects: Standard of Ur (episode 12)"
+year: 2010
+creator: "BBC Radio 4 (Neil MacGregor)"
+length: "15 min"
+url: "https://www.bbc.co.uk/programmes/b00qb5xv"
+academic: false
+note: "The British Museum's director on the Standard of Ur and what its scenes of war and banquets say about Sumerian kingship, wealth and the first city-states. Short, accessible radio essay."
+verified: { date: "2026-12-14", method: "BBC programme page (A History of the World in 100 Objects, 'The First Cities and States (4000–2000 BC)', Standard of Ur, first broadcast 2 Feb 2010)" }
+language: en
+tags: [warfare, art-literature, urbanization]
+periodCovered: { start: -2600, end: -2400 }

@@ -1,0 +1,14 @@
+id: larsen-ancient-kanesh
+kind: book
+category: scholarly
+title: "Ancient Kanesh: A Merchant Colony in Bronze Age Anatolia"
+authors: ["Mogens Trolle Larsen"]
+year: 2015
+edition: "Cambridge University Press, 2015"
+isbn: "9781107119567"
+link: "https://openlibrary.org/works/OL20011489W"
+note: "The leading specialist's account of the Assyrian merchants at Kanesh in Anatolia around 1900 BC, known from some 23,000 letters and contracts: their families, firms, caravans, credit and dealings with local rulers. Later than this lane's third-millennium entries, but the best-documented ancient trading network and a model for how earlier long-distance trade may have worked. Readable for a scholarly book."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (author, title, subtitle, Cambridge University Press 2015, ISBN 9781107119567)" }
+language: en
+tags: [trade, economy]
+periodCovered: { start: -1950, end: -1700 }

@@ -1,0 +1,13 @@
+id: alvarez-mon-elamite-world
+kind: book
+category: scholarly
+title: "The Elamite World"
+authors: ["Javier Álvarez-Mon (ed.)", "Gian Pietro Basello (ed.)", "Yasmina Wicks (ed.)"]
+year: 2018
+edition: "Routledge Worlds, Routledge, 2018"
+link: "https://doi.org/10.4324/9781315658032"
+note: "Chapters by many specialists on Elam from the proto-Elamite period to the Achaemenids, including the proto-Elamite and Linear Elamite scripts, Susa, Anshan and Elam's relations with Mesopotamia. Academic reference."
+verified: { date: "2026-12-14", method: "Crossref book and chapter records (10.4324/9781315658032; editors from the Introduction; Dahl and Desset chapters)" }
+language: en
+tags: [politics, religion, administration]
+periodCovered: { start: -3200, end: -330 }

@@ -1,0 +1,14 @@
+id: hudson-forgive-them-their-debts
+kind: book
+category: popular
+title: "...and Forgive Them Their Debts: Lending, Foreclosure and Redemption from Bronze Age Finance to the Jubilee Year"
+authors: ["Michael Hudson"]
+year: 2018
+edition: "ISLET-Verlag, 2018"
+isbn: "9783981826029"
+link: "https://openlibrary.org/works/OL19081994W"
+note: "An economist's history of interest-bearing debt and royal debt cancellations, starting with Enmetena's and Urukagina's 'freedom' (amargi) proclamations in Lagash. Thought-provoking but argues a strong thesis; read alongside the specialists."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (ISLET 2018, ISBN 9783981826029)" }
+language: en
+tags: [economy, money, law]
+periodCovered: { start: -2500, end: 70 }

@@ -1,0 +1,15 @@
+id: louvre-dahl-uruk-to-susa-proto-elamite
+kind: video
+format: youtube-video
+title: "From Uruk to Susa: Deciphering Proto-Elamite (original language version)"
+year: 2023
+creator: "Musée du Louvre (Jacob Dahl)"
+length: "31 min"
+url: "https://www.youtube.com/watch?v=2to8h8oDSG8"
+embed: true
+academic: true
+note: "Conference talk in English by the leading specialist on proto-Elamite, the writing of Susa and Iran c. 3100–2900 BC: its origins in Uruk accounting and progress towards decipherment. Academic."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official Musée du Louvre (Jacob Dahl) channel (title, channel, published 18 Jan 2023 (talk 2 Dec 2022), length, description)" }
+language: en
+tags: [administration, art-literature]
+periodCovered: { start: -3300, end: -2900 }

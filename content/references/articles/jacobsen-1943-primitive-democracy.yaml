@@ -1,0 +1,14 @@
+id: jacobsen-1943-primitive-democracy
+kind: article
+category: review
+title: "Primitive Democracy in Ancient Mesopotamia"
+authors: ["Thorkild Jacobsen"]
+journal: "Journal of Near Eastern Studies 2 (3): 159–172"
+year: 1943
+doi: "10.1086/370672"
+link: "https://doi.org/10.1086/370672"
+note: "Famous essay using myths and Gilgamesh and Aga to argue that early Sumerian cities were governed by assemblies of free men before kingship. Classic; its thesis is now treated with caution."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [politics, law]
+periodCovered: { start: -3000, end: -2350 }

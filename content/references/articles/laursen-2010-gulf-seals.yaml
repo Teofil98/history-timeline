@@ -1,0 +1,14 @@
+id: laursen-2010-gulf-seals
+kind: article
+category: research
+title: "The Westward Transmission of Indus Valley Sealing Technology: Origin and Development of the 'Gulf Type' Seal and Other Administrative Technologies in Early Dilmun, c. 2100–2000 BC"
+authors: ["Steffen Terp Laursen"]
+journal: "Arabian Archaeology and Epigraphy 21 (2): 96–134"
+year: 2010
+doi: "10.1111/j.1600-0471.2010.00329.x"
+link: "https://doi.org/10.1111/j.1600-0471.2010.00329.x"
+note: "Shows how Indus-style stamp seals and weights were adopted in Dilmun as it became the hub of Gulf trade at the end of the third millennium. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [trade, administration]
+periodCovered: { start: -2200, end: -1900 }

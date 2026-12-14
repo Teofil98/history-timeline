@@ -1,0 +1,14 @@
+id: jacobsen-1939-sumerians-and-semites
+kind: article
+category: review
+title: "The Assumed Conflict between Sumerians and Semites in Early Mesopotamian History"
+authors: ["Thorkild Jacobsen"]
+journal: "Journal of the American Oriental Society 59 (4): 485"
+year: 1939
+doi: "10.2307/594482"
+link: "https://doi.org/10.2307/594482"
+note: "Classic article arguing that Sumerian and Semitic (Akkadian) speakers lived together and that the wars of early Mesopotamia were between cities, not ethnic groups. Still the starting point; academic."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [migration, politics]
+periodCovered: { start: -2900, end: -2000 }

@@ -1,0 +1,15 @@
+id: harvard-george-epic-of-gilgamesh
+kind: video
+format: youtube-video
+title: "The Epic of Gilgamesh, Lecture by Andrew George"
+year: 2017
+creator: "Harvard Museum of the Ancient Near East (Andrew George)"
+length: "1 h 29 min"
+url: "https://www.youtube.com/watch?v=Rd7MrGy_tEg"
+embed: true
+academic: true
+note: "The epic's leading editor and translator on how the tablets were recovered, how the text was reconstructed, the story it tells and its message about life and death. Academic but accessible."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official Harvard Museum of the Ancient Near East (Andrew George) channel (title, channel, published 30 Jan 2017, length, description)" }
+language: en
+tags: [art-literature, religion, archaeology]
+periodCovered: { start: -2700, end: -600 }

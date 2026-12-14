@@ -1,0 +1,14 @@
+id: tigay-evolution-gilgamesh-epic
+kind: book
+category: scholarly
+title: "The Evolution of the Gilgamesh Epic"
+authors: ["Jeffrey H. Tigay"]
+year: 1982
+edition: "University of Pennsylvania Press, 1982; reprinted Bolchazy-Carducci, 2002"
+isbn: "9780812278057"
+link: "https://openlibrary.org/works/OL3237774W"
+note: "Classic study of how the Gilgamesh epic grew from separate Sumerian poems through the Old Babylonian epic to the Standard Babylonian version. Academic."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (University of Pennsylvania Press 1982, ISBN 9780812278057)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -2100, end: -600 }

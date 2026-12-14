@@ -1,0 +1,15 @@
+id: bm-royal-game-of-ur-finkel-scott
+kind: video
+format: youtube-video
+title: "Tom Scott vs Irving Finkel: The Royal Game of Ur"
+year: 2017
+creator: "The British Museum (Irving Finkel and Tom Scott)"
+length: "26 min"
+url: "https://www.youtube.com/watch?v=WZskjLq040I"
+embed: true
+academic: false
+note: "A British Museum curator teaches the board game found in the Royal Cemetery of Ur, using rules he reconstructed from a much later cuneiform tablet, and plays it with a YouTuber. Light and entertaining."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official The British Museum (Irving Finkel and Tom Scott) channel (title, channel, published 28 Apr 2017, length, description)" }
+language: en
+tags: [art-literature, archaeology]
+periodCovered: { start: -2600, end: -100 }

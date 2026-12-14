@@ -1,0 +1,14 @@
+id: postgate-artefacts-of-complexity
+kind: book
+category: scholarly
+title: "Artefacts of Complexity: Tracking the Uruk in the Near East"
+authors: ["J. N. Postgate (ed.)"]
+year: 2002
+edition: "Iraq Archaeological Reports 5, British School of Archaeology in Iraq / Aris & Phillips, Warminster, 2002"
+isbn: "9780856687365"
+link: "https://openlibrary.org/works/OL3960455W"
+note: "Conference volume in which specialists trace the objects that mark the Uruk world, such as bevelled-rim bowls, numerical tablets, cylinder seals and clay sealings, across Mesopotamia, Syria, Anatolia and Iran. Specialist."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (title, subtitle, Iraq Archaeological Reports 5, Aris & Phillips 2002, ISBN 9780856687365)" }
+language: en
+tags: [archaeology, administration, trade]
+periodCovered: { start: -4000, end: -3000 }

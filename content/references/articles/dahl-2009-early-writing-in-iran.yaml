@@ -1,0 +1,14 @@
+id: dahl-2009-early-writing-in-iran
+kind: article
+category: review
+title: "Early Writing in Iran, a Reappraisal"
+authors: ["Jacob L. Dahl"]
+journal: "Iran 47: 23–31"
+year: 2009
+doi: "10.1080/05786967.2009.11864757"
+link: "https://doi.org/10.1080/05786967.2009.11864757"
+note: "A specialist reassesses proto-Elamite writing: its sign system, numerical notation, origin from Uruk-style accounting and the state of decipherment. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [administration, art-literature]
+periodCovered: { start: -3200, end: -2800 }

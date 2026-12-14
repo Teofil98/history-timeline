@@ -1,0 +1,14 @@
+id: crawford-sumerian-world
+kind: book
+category: scholarly
+title: "The Sumerian World"
+authors: ["Harriet Crawford (ed.)"]
+year: 2013
+edition: "Routledge Worlds, Routledge, 2013"
+isbn: "9780415569675"
+link: "https://openlibrary.org/works/OL16618083W"
+note: "Chapters by many specialists on Sumer from the Uruk period to Ur III: landscape and marshes, settlement, the economy, writing, religion, women and agency, art, and relations with Iran, the Gulf and the Indus. Academic reference work."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Routledge, ed. H. Crawford, ISBN 9780415569675); Crossref chapter records (Pournelle, Ur, Asher-Greve, Foster chapters)" }
+language: en
+tags: [economy, religion, urbanization]
+periodCovered: { start: -4000, end: -2000 }

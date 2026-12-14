@@ -1,0 +1,14 @@
+id: nissen-heine-from-mesopotamia-to-iraq
+kind: book
+category: popular
+title: "From Mesopotamia to Iraq: A Concise History"
+authors: ["Hans J. Nissen", "Peter Heine"]
+year: 2009
+edition: "University of Chicago Press, 2009 (trans. Hans J. Nissen; German original 2003)"
+isbn: "9780226586649"
+link: "https://openlibrary.org/works/OL784385W"
+note: "Compact history of Iraq from prehistory to the present, the ancient half written by the excavator of Uruk. Accessible."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (University of Chicago Press 2009, ISBN 9780226586649)" }
+language: en
+tags: [politics, urbanization]
+periodCovered: { start: -10000, end: 2003 }

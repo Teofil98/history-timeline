@@ -1,0 +1,15 @@
+id: bm-finkel-how-to-write-cuneiform
+kind: video
+format: youtube-video
+title: "How to write cuneiform with Irving Finkel (Curator's Corner S4 Ep9)"
+year: 2018
+creator: "The British Museum (Irving Finkel)"
+length: "26 min"
+url: "https://www.youtube.com/watch?v=XVmsfL5LG90"
+embed: true
+academic: false
+note: "Irving Finkel shows how cuneiform signs are made with a reed stylus in clay and explains how the script worked. Accessible and fun."
+verified: { date: "2026-12-14", method: "YouTube oEmbed and video page on the official The British Museum (Irving Finkel) channel (title, channel, published 7 Dec 2018, length, description)" }
+language: en
+tags: [art-literature, administration]
+periodCovered: { start: -3300, end: 75 }

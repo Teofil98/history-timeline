@@ -1,0 +1,14 @@
+id: finkel-ark-before-noah
+kind: book
+category: popular
+title: "The Ark Before Noah: Decoding the Story of the Flood"
+authors: ["Irving Finkel"]
+year: 2014
+edition: "Hodder & Stoughton, 2014; Doubleday (US), 2014"
+isbn: "9781444757057"
+link: "https://openlibrary.org/works/OL17530323W"
+note: "A British Museum curator tells the story of an Old Babylonian tablet describing a round coracle Ark and uses it to trace the Mesopotamian Flood story from Sumer to the Bible. Witty and accessible, with a scholarly edition of the tablet."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Hodder & Stoughton 2014, ISBN 9781444757057)" }
+language: en
+tags: [religion, art-literature]
+periodCovered: { start: -2900, end: -500 }

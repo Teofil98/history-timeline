@@ -1,0 +1,15 @@
+id: etcsl-rulers-of-lagash
+kind: book
+category: ancient
+title: "The Rulers of Lagash"
+authors: ["Anonymous Sumerian scribes"]
+year: -1800
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr212.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr212.htm"
+note: "A school composition that gives Lagash its own king list, starting after the Flood with the god Ningirsu giving people the pickaxe, spade, basket and plough so that they can dig canals and farm, and ending with Gudea; its reign lengths are fantastic, and it has been read as a reply to, or parody of, the Sumerian King List, which leaves Lagash out. Written down in the Old Babylonian period. ETCSL composition 2.1.2."
+verified: { date: "2026-12-14", method: "ETCSL translation page opened (c.2.1.2, page title checked)" }
+language: en
+tags: [politics, agriculture, art-literature]
+periodCovered: { start: -2500, end: -2100 }

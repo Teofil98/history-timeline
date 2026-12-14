@@ -1,0 +1,14 @@
+id: harper-aruz-tallon-royal-city-of-susa
+kind: book
+category: scholarly
+title: "The Royal City of Susa: Ancient Near Eastern Treasures in the Louvre"
+authors: ["Prudence O. Harper (ed.)", "Joan Aruz (ed.)", "Françoise Tallon (ed.)"]
+year: 1992
+edition: "Metropolitan Museum of Art, 1992"
+isbn: "9780870996511"
+link: "https://openlibrary.org/works/OL8688018W"
+note: "Exhibition catalogue of the Louvre's finds from Susa, from the painted pottery of Susa I through proto-Elamite tablets and seals to Elamite and Achaemenid art, with essays on each period. Illustrated; academic but accessible."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Metropolitan Museum of Art 1992, eds. Harper, Aruz, Tallon, ISBN 9780870996511)" }
+language: en
+tags: [art-literature, archaeology, urbanization]
+periodCovered: { start: -4200, end: -330 }

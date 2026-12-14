@@ -1,0 +1,15 @@
+id: egberts-2023-girsu-canals
+kind: article
+category: research
+title: "Dating Ancient Canal Systems Using Radiocarbon Dating and Archaeological Evidence at Tello/Girsu, Southern Mesopotamia, Iraq"
+authors: ["Ella Egberts", "Jaafar Jotheri", "Angelo Di Michele", "Antony Baxter", "Sebastien Rey"]
+journal: "Radiocarbon 65 (4): 979–1002"
+year: 2023
+doi: "10.1017/RDC.2023.40"
+openAccess: true
+link: "https://doi.org/10.1017/RDC.2023.40"
+note: "British Museum Girsu Project study giving the first direct dates for an ancient canal system at Girsu, the religious capital of Lagash, and showing how river water distorts radiocarbon dates on shells. Academic; free to read."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year); OpenAlex open-access status (free at publisher)" }
+language: en
+tags: [agriculture, climate-environment, archaeology]
+periodCovered: { start: -3000, end: -1700 }

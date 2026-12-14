@@ -1,0 +1,14 @@
+id: molleson-hodgson-2003-human-remains-ur
+kind: article
+category: research
+title: "The Human Remains from Woolley's Excavations at Ur"
+authors: ["Theya Molleson", "Dawn Hodgson"]
+journal: "Iraq 65: 91–129"
+year: 2003
+doi: "10.2307/4200535"
+link: "https://doi.org/10.2307/4200535"
+note: "Re-examines the skeletons kept from Woolley's excavations at Ur, including people from the Royal Cemetery: their age, sex, health and the wear left by daily work. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, year); OpenAlex record (pages 91–129)" }
+language: en
+tags: [archaeology]
+periodCovered: { start: -2600, end: -2000 }

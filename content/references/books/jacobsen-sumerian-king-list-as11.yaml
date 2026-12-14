@@ -1,0 +1,15 @@
+id: jacobsen-sumerian-king-list-as11
+kind: book
+category: scholarly
+title: "The Sumerian King List"
+authors: ["Thorkild Jacobsen"]
+year: 1939
+edition: "Assyriological Studies 11, University of Chicago Press / Oriental Institute, 1939"
+isbn: "9780226622736"
+freeOnline: "https://isac.uchicago.edu/publications/sumerian-king-list"
+link: "https://isac.uchicago.edu/publications/sumerian-king-list"
+note: "The classic edition and study of the Sumerian King List, with all manuscripts then known, a translation and Jacobsen's analysis of overlapping dynasties. Dated in places but still basic; free PDF from ISAC."
+verified: { date: "2026-12-14", method: "ISAC (Oriental Institute) publication page (AS 11, free PDF); Open Library work and edition records (1939)" }
+language: en
+tags: [politics, succession]
+periodCovered: { start: -2900, end: -1800 }

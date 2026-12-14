@@ -1,0 +1,15 @@
+id: etcsl-lugalbanda-in-the-mountain-cave
+kind: book
+category: ancient
+title: "Lugalbanda in the Mountain Cave"
+authors: ["Anonymous Sumerian scribes"]
+year: -2050
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section1/tr1821.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section1/tr1821.htm"
+note: "Lugalbanda falls ill on Enmerkar's campaign against Aratta, is left in a mountain cave and survives with the help of the gods. Legend, not history; probably composed under the Third Dynasty of Ur and known from Old Babylonian copies. ETCSL composition 1.8.2.1."
+verified: { date: "2026-12-14", method: "ETCSL catalogue and translation page opened (c.1.8.2.1, page title checked)" }
+language: en
+tags: [art-literature, religion, warfare]
+periodCovered: { start: -2900, end: -2600 }

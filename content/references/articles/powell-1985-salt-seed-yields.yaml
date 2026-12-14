@@ -1,0 +1,14 @@
+id: powell-1985-salt-seed-yields
+kind: article
+category: research
+title: "Salt, Seed, and Yields in Sumerian Agriculture: A Critique of the Theory of Progressive Salinization"
+authors: ["Marvin A. Powell"]
+journal: "Zeitschrift für Assyriologie 75: 7–38"
+year: 1985
+doi: "10.1515/zava.1985.75.1.7"
+link: "https://doi.org/10.1515/zava.1985.75.1.7"
+note: "Re-examines the Sumerian field texts behind the salinisation theory and argues that yields and crop choice do not show a steady decline. Specialist; the standard counter to Jacobsen and Adams."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [agriculture, climate-environment, economy]
+periodCovered: { start: -2600, end: -1700 }

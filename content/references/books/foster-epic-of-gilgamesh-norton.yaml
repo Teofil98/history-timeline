@@ -1,0 +1,15 @@
+id: foster-epic-of-gilgamesh-norton
+kind: book
+category: ancient
+title: "The Epic of Gilgamesh (Norton Critical Edition)"
+authors: ["Anonymous (Standard Babylonian version attributed to Sin-leqi-unninni)"]
+year: -1200
+edition: "Trans. Benjamin R. Foster, with Sumerian poems trans. Douglas Frayne and the Hittite Gilgamesh trans. Gary Beckman, W. W. Norton, 2001"
+translator: "Benjamin R. Foster; Douglas Frayne; Gary Beckman"
+isbn: "9780393975161"
+link: "https://openlibrary.org/works/OL17296922W"
+note: "Verse translation of the Standard Babylonian epic with the Sumerian Gilgamesh poems, the Old Babylonian fragments and a selection of critical essays. A good teaching edition for students."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Norton Critical Edition 2001; Foster, Frayne, Beckman)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -2700, end: -600 }

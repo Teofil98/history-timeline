@@ -1,0 +1,14 @@
+id: gelb-1965-ration-system
+kind: article
+category: research
+title: "The Ancient Mesopotamian Ration System"
+authors: ["Ignace J. Gelb"]
+journal: "Journal of Near Eastern Studies 24 (3): 230–243"
+year: 1965
+doi: "10.1086/371817"
+link: "https://doi.org/10.1086/371817"
+note: "The classic description of how the great households of Mesopotamia paid their dependants in rations of barley, oil and wool, with amounts graded by sex, age and status. Classic; dated in places. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (author, title, journal, volume, issue, pages, year)" }
+language: en
+tags: [economy, administration]
+periodCovered: { start: -3000, end: -1600 }

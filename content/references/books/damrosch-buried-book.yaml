@@ -1,0 +1,14 @@
+id: damrosch-buried-book
+kind: book
+category: popular
+title: "The Buried Book: The Loss and Rediscovery of the Great Epic of Gilgamesh"
+authors: ["David Damrosch"]
+year: 2007
+edition: "Henry Holt, 2007"
+isbn: "9780805080292"
+link: "https://openlibrary.org/works/OL550261W"
+note: "Narrative history of how the Gilgamesh epic was lost and rediscovered: George Smith, Rassam, Layard and Ashurbanipal's library, back to the epic's composition. Accessible and well researched."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Henry Holt 2007, ISBN 9780805080292)" }
+language: en
+tags: [art-literature, archaeology]
+periodCovered: { start: -2700, end: 1900 }

@@ -1,0 +1,14 @@
+id: collins-sumerians
+kind: book
+category: popular
+title: "Sumerians"
+authors: ["Paul Collins"]
+year: 2021
+edition: "Reaktion Books, Lost Civilizations, 2021"
+isbn: "9781789144239"
+link: "https://openlibrary.org/works/OL25791994W"
+note: "A curator of the Ancient Near East shows how the idea of 'the Sumerians' was built from excavations and texts over 150 years, and what we can and cannot say about them. Short, accessible and critical."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Reaktion Books 2021, Lost Civilizations, ISBN 9781789144239)" }
+language: en
+tags: [archaeology, art-literature, migration]
+periodCovered: { start: -3500, end: -2000 }

@@ -1,0 +1,15 @@
+id: etcsl-temple-hymns
+kind: book
+category: ancient
+title: "The Temple Hymns"
+authors: ["Anonymous Sumerian scribes"]
+year: -2250
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section4/tr4801.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section4/tr4801.htm"
+note: "A cycle of short hymns to the temples of Sumer and Akkad, each naming a city's temple and god, from Eridu and Nippur onwards; the closing lines name Enheduanna, daughter of Sargon, as compiler. Useful for the gods and temples of each city. ETCSL composition 4.80.1."
+verified: { date: "2026-12-14", method: "ETCSL catalogue and translation page opened (c.4.80.1, page title checked)" }
+language: en
+tags: [religion, building-architecture, art-literature]
+periodCovered: { start: -2500, end: -1800 }

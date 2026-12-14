@@ -1,0 +1,14 @@
+id: archi-biga-2003-victory-over-mari
+kind: article
+category: research
+title: "A Victory over Mari and the Fall of Ebla"
+authors: ["Alfonso Archi", "Maria Giovanna Biga"]
+journal: "Journal of Cuneiform Studies 55: 1–44"
+year: 2003
+doi: "10.2307/3515951"
+link: "https://doi.org/10.2307/3515951"
+note: "Uses the Ebla archives to reconstruct the wars between Ebla and Mari in the last decades before Ebla's destruction, around 2300 BC: an Eblaite victory over Mari, the sequence of Ebla's kings and viziers, and the argument that Mari, not Akkad, destroyed Ebla. Specialist."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, issue, pages, year)" }
+language: en
+tags: [warfare, diplomacy, politics]
+periodCovered: { start: -2400, end: -2300 }

@@ -1,0 +1,15 @@
+id: vanstiphout-epics-of-sumerian-kings
+kind: book
+category: ancient
+title: "Epics of Sumerian Kings: The Matter of Aratta"
+authors: ["Anonymous Sumerian scribes"]
+year: -2050
+edition: "Ed. and trans. Herman Vanstiphout, Writings from the Ancient World 20, Society of Biblical Literature, 2003"
+translator: "Herman L. J. Vanstiphout"
+isbn: "9781589830837"
+link: "https://openlibrary.org/works/OL8976334W"
+note: "Text and translation of the four Sumerian poems about Enmerkar, Lugalbanda and Aratta, with introductions on their literary and historical background. The best English edition for these epics."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (SBL Writings from the Ancient World 2003, ISBN 9781589830837)" }
+language: en
+tags: [art-literature, trade, warfare]
+periodCovered: { start: -2900, end: -2600 }

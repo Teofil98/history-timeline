@@ -1,0 +1,14 @@
+id: kramer-history-begins-at-sumer
+kind: book
+category: popular
+title: "History Begins at Sumer: Thirty-Nine Firsts in Recorded History"
+authors: ["Samuel Noah Kramer"]
+year: 1956
+edition: "Doubleday/Falcon's Wing, 1956 (as From the Tablets of Sumer); 3rd rev. ed., University of Pennsylvania Press, 1981"
+isbn: "9780812212761"
+link: "https://openlibrary.org/works/OL8050413W"
+note: "A famous Sumerologist presents 'firsts' from Sumerian texts: the first schools, the first bicameral assembly (Gilgamesh and Aga), the first tax reduction (Urukagina), the first proverbs and love song. Lively and classic; dated in places."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Doubleday 1956/1959; University of Pennsylvania Press, ISBN 9780812212761)" }
+language: en
+tags: [art-literature, law, religion]
+periodCovered: { start: -3000, end: -1700 }

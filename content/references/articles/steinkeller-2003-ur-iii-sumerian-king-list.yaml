@@ -1,0 +1,12 @@
+id: steinkeller-2003-ur-iii-sumerian-king-list
+kind: article
+category: research
+title: "An Ur III Manuscript of the Sumerian King List"
+authors: ["Piotr Steinkeller"]
+journal: "In W. Sallaberger, K. Volk and A. Zgoll (eds), Literatur, Politik und Recht in Mesopotamien: Festschrift für Claus Wilcke (Orientalia Biblica et Christiana 14; Harrassowitz, 2003): 267–292"
+year: 2003
+note: "Publishes the oldest known copy of the Sumerian King List, written under the Third Dynasty of Ur, which differs from the later versions (it has no kings before the Flood) and supports the view that the list was first composed at the Ur III court. In English. Specialist."
+verified: { date: "2026-12-14", method: "KeiBi (Tübingen) bibliographic record (title, Fs Wilcke 2003, pp. 267–292); DAI Zenon and LMU catalogue records for the volume (editors, Harrassowitz, OBC 14, 2003)" }
+language: en
+tags: [politics, succession, art-literature]
+periodCovered: { start: -2900, end: -2000 }

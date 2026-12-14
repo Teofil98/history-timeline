@@ -1,0 +1,15 @@
+id: etcsl-enki-and-the-world-order
+kind: book
+category: ancient
+title: "Enki and the World Order"
+authors: ["Anonymous Sumerian scribes"]
+year: -1800
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section1/tr113.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section1/tr113.htm"
+note: "Myth in which the god Enki organizes the world: he blesses Sumer, Ur, Meluhha and Dilmun, sets up rivers, fields, herds and crafts, and assigns gods to their tasks. A key text for Sumerian ideas of cosmic and economic order and of foreign lands. ETCSL composition 1.1.3."
+verified: { date: "2026-12-14", method: "ETCSL catalogue and translation page opened (c.1.1.3, page title checked)" }
+language: en
+tags: [religion, art-literature, trade]
+periodCovered: { start: -2600, end: -1700 }

@@ -1,0 +1,14 @@
+id: pollock-1992-uruk-jemdet-nasr
+kind: article
+category: review
+title: "Bureaucrats and Managers, Peasants and Pastoralists, Imperialists and Traders: Research on the Uruk and Jemdet Nasr Periods in Mesopotamia"
+authors: ["Susan Pollock"]
+journal: "Journal of World Prehistory 6 (3): 297–336"
+year: 1992
+doi: "10.1007/BF00980430"
+link: "https://doi.org/10.1007/BF00980430"
+note: "Critical review of research on the Uruk and Jemdet Nasr periods: chronology, settlement, administration, economy and the expansion, with attention to ordinary producers. Academic."
+verified: { date: "2026-12-14", method: "Crossref record for the DOI (authors, title, journal, volume, pages, year)" }
+language: en
+tags: [urbanization, administration, economy]
+periodCovered: { start: -4000, end: -2900 }

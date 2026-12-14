@@ -1,0 +1,15 @@
+id: glassner-mesopotamian-chronicles
+kind: book
+category: ancient
+title: "Mesopotamian Chronicles"
+authors: ["Mesopotamian scribes"]
+year: -2100
+edition: "Jean-Jacques Glassner, English edition ed. Benjamin R. Foster, Writings from the Ancient World 19, Society of Biblical Literature, 2004"
+translator: "Jean-Jacques Glassner (English edition ed. Benjamin R. Foster)"
+isbn: "9781589830905"
+link: "https://openlibrary.org/works/OL15057318W"
+note: "Translations of Mesopotamian chronicles and king lists, including the Sumerian King List and the Tummal chronicle, with a study of how Mesopotamians wrote history. Specialist but clear."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (SBL Writings from the Ancient World 2004, ISBN 9781589830905)" }
+language: en
+tags: [politics, succession]
+periodCovered: { start: -2900, end: -300 }

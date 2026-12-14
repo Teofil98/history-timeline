@@ -1,0 +1,14 @@
+id: wilkinson-archaeological-landscapes-near-east
+kind: book
+category: scholarly
+title: "Archaeological Landscapes of the Near East"
+authors: ["T. J. Wilkinson"]
+year: 2003
+edition: "University of Arizona Press, 2003"
+isbn: "9780816521739"
+link: "https://openlibrary.org/works/OL8530593W"
+note: "How surveys, remote sensing and geoarchaeology reveal ancient canals, field systems, roads and settlement patterns, with long sections on irrigation in southern Mesopotamia and rain-fed farming in the north. Academic."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (University of Arizona Press 2003, ISBN 9780816521739)" }
+language: en
+tags: [agriculture, climate-environment, archaeology]
+periodCovered: { start: -8000, end: 1500 }

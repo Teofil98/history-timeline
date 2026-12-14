@@ -1,0 +1,14 @@
+id: potts-arabian-gulf-in-antiquity
+kind: book
+category: scholarly
+title: "The Arabian Gulf in Antiquity, Volume I: From Prehistory to the Fall of the Achaemenid Empire"
+authors: ["D. T. Potts"]
+year: 1990
+edition: "Clarendon Press, Oxford, 1990"
+isbn: "9780198143901"
+link: "https://openlibrary.org/works/OL1967252W"
+note: "Detailed archaeological history of the Gulf, including the Umm an-Nar culture of Magan, Dilmun and the Mesopotamian texts about the Gulf trade. Specialist reference."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Clarendon 1990, vol. I, ISBN 9780198143901)" }
+language: en
+tags: [trade, archaeology]
+periodCovered: { start: -6000, end: -330 }

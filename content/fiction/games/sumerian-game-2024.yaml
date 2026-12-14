@@ -1,0 +1,16 @@
+id: sumerian-game-2024
+kind: game
+title: "The Sumerian Game"
+year: 2024
+developer: "HareSoft"
+publisher: "HareSoft"
+platforms: ["Windows", "macOS", "Linux"]
+accuracy: loose
+accuracyNote: "A rebuilt version of a 1960s educational mainframe game: you manage grain, seed and population in a Sumerian city; the history is a light frame for the arithmetic."
+content: { rating: "USK 0 (Germany); ClassInd L (Brazil)", pornographic: false, checkedWith: "Steam store data (Germany and Brazil age ratings)" }
+link: "https://store.steampowered.com/app/2699250/"
+note: "Did you know? One of the first computer games, written in the early 1960s to teach children economics, put them in charge of a Sumerian city's grain stores; this reconstruction lets you play it again."
+verified: { date: "2026-12-14", method: "Steam store app 2699250 (developer, publisher, release 15 Jul 2024, platforms, description: developed 1963–65, rebuilt; ratings)" }
+language: en
+tags: [agriculture, economy]
+periodCovered: { start: -3500, end: -2350 }

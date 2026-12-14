@@ -1,0 +1,14 @@
+id: delougaz-lloyd-pre-sargonid-temples-diyala
+kind: book
+category: scholarly
+title: "Pre-Sargonid Temples in the Diyala Region"
+authors: ["Pinhas Delougaz", "Seton Lloyd"]
+year: 1942
+edition: "Oriental Institute Publications 58, University of Chicago Press, 1942 (with chapters by Henri Frankfort and Thorkild Jacobsen)"
+freeOnline: "https://isac.uchicago.edu/publications/pre-sargonid-temples-diyala-region"
+link: "https://isac.uchicago.edu/publications/pre-sargonid-temples-diyala-region"
+note: "Excavation report of the Early Dynastic temples of Tell Asmar (Eshnunna), Khafajah and Tell Agrab, including the temple at Tell Asmar where the famous hoard of votive statues was found. The stratigraphy behind the ED I–III sequence; specialist, free PDF from ISAC."
+verified: { date: "2026-12-14", method: "ISAC (Oriental Institute) publication page (OIP 58, authors and contributors, free PDF)" }
+language: en
+tags: [religion, building-architecture, archaeology]
+periodCovered: { start: -3000, end: -2300 }

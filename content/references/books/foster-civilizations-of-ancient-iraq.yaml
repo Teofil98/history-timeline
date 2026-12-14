@@ -1,0 +1,14 @@
+id: foster-civilizations-of-ancient-iraq
+kind: book
+category: popular
+title: "Civilizations of Ancient Iraq"
+authors: ["Benjamin R. Foster", "Karen Polinger Foster"]
+year: 2009
+edition: "Princeton University Press, 2009"
+isbn: "9780691137223"
+link: "https://openlibrary.org/works/OL3529027W"
+note: "A short, readable history of Mesopotamia from the first villages to the Arab conquest by an Assyriologist and an art historian, with good chapters on Uruk and the Sumerian city-states. Accessible."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Princeton University Press 2009, ISBN 9780691137223)" }
+language: en
+tags: [politics, urbanization, art-literature]
+periodCovered: { start: -6000, end: 651 }

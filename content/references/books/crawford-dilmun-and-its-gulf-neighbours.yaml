@@ -1,0 +1,14 @@
+id: crawford-dilmun-and-its-gulf-neighbours
+kind: book
+category: scholarly
+title: "Dilmun and Its Gulf Neighbours"
+authors: ["Harriet Crawford"]
+year: 1998
+edition: "Cambridge University Press, 1998"
+isbn: "9780521586795"
+link: "https://openlibrary.org/works/OL2645581W"
+note: "Concise survey of Dilmun (Bahrain and Failaka) and Magan (Oman) from the fourth to the second millennium BC and their role as middlemen between Sumer and the Indus. Academic but readable."
+verified: { date: "2026-12-14", method: "Open Library work and edition records (Cambridge University Press 1998, ISBN 9780521586795)" }
+language: en
+tags: [trade, archaeology]
+periodCovered: { start: -3500, end: -1500 }

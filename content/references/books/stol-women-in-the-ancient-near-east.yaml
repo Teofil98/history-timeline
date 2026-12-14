@@ -1,0 +1,15 @@
+id: stol-women-in-the-ancient-near-east
+kind: book
+category: scholarly
+title: "Women in the Ancient Near East"
+authors: ["Marten Stol"]
+year: 2016
+edition: "De Gruyter, 2016 (translated from the Dutch); open access"
+isbn: "9781614512639"
+freeOnline: "https://doi.org/10.1515/9781614512639"
+link: "https://doi.org/10.1515/9781614512639"
+note: "Encyclopedic survey of women's lives in Mesopotamia from the third millennium on: marriage, children, property, work, law, religion, queens and priestesses. Academic; free to read at the publisher."
+verified: { date: "2026-12-14", method: "Crossref book record (10.1515/9781614512639, De Gruyter 2016); OpenAlex open-access status (free at publisher); Open Library edition record" }
+language: en
+tags: [women, law, economy]
+periodCovered: { start: -2700, end: -500 }
