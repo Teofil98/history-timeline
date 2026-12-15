@@ -1,0 +1,18 @@
+# Snapshot polygons (geo/historical-basemaps/) that are wrong for the years they cover and are left
+# off the map. A hidden polygon leaves the area blank (or to a hand-made keyframe) rather than
+# showing a state that did not exist. Remove an entry once a keyframe covers those years.
+# Each entry: the snapshot year (file name), the polygon's NAME, and why it is hidden.
+
+- snapshot: -2000
+  name: Ur
+  reason: >-
+    One "Ur" state covering all Mesopotamia from Mari to the Gulf, shown for 2000–1501 BC. The Third
+    Dynasty of Ur fell in 2004 BC; the period that follows (Isin, Larsa, Eshnunna, Assur, Mari, then
+    Babylon) has many states. Our Mesopotamia keyframes end in 2000 BC; hand-made keyframes for
+    2000–1500 BC belong to the Bronze Age slice.
+- snapshot: -2000
+  name: Elam
+  reason: >-
+    Elam drawn in Fars and Kerman without Susa, its lowland capital, shown for 2000–1501 BC (the
+    Shimashki and sukkalmah kings ruled from Susa and Anshan). To be replaced by keyframes in the
+    Bronze Age slice.
