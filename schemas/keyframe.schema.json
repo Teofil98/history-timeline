@@ -6,6 +6,10 @@
   "required": ["type", "features"],
   "properties": {
     "type": { "const": "FeatureCollection" },
+    "until": {
+      "$ref": "common.schema.json#/$defs/histYear",
+      "description": "Optional: the year from which this keyframe stops applying and the snapshot borders show again (e.g. the last keyframe of a written stretch of a lane's history). Without it a keyframe lasts until the next one or the lane's end."
+    },
     "features": {
       "type": "array",
       "minItems": 1,
@@ -25,8 +29,9 @@
             "properties": {
               "lane": { "$ref": "common.schema.json#/$defs/id" },
               "year": { "$ref": "common.schema.json#/$defs/histYear" },
-              "label": { "type": "string" },
-              "status": { "enum": ["core", "province", "client", "ally", "breakaway"] },
+              "label": { "type": "string", "description": "Long description, shown in the territory tooltip." },
+              "name": { "type": "string", "minLength": 1, "description": "Short name written on the map (e.g. Sumer, Elam). Features without one are labelled with the lane's name; features sharing a name share one label." },
+              "status": { "enum": ["core", "province", "client", "ally", "sphere", "breakaway"], "description": "sphere: an outpost, trading enclave or area of influence that was not ruled from the centre (drawn dashed, like client and ally)." },
               "confidence": { "enum": ["high", "medium", "low"] },
               "sources": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
               "notes": { "type": "string" }

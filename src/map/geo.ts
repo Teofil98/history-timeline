@@ -11,6 +11,7 @@ import { loadJson } from '../data/load';
 import { data } from '../data/store.svelte';
 import { makeProjection } from './projection';
 import { toAstro } from '../util/years';
+import { pickKeyframe } from './keyframes';
 
 export const projection = makeProjection();
 const pathString = geoPath(projection);
@@ -26,7 +27,9 @@ export interface MapFeature {
   key: string;
   name: string;
   lane?: string;
-  status?: string; // keyframes: core | province | client | ally | breakaway
+  status?: string; // keyframes: core | province | client | ally | sphere | breakaway
+  /** Keyframes: short name written on the map (the tooltip uses `name`, the long label). */
+  mapName?: string;
   province?: string;
   confidence?: string;
   path: Path2D;
@@ -325,6 +328,7 @@ export function loadSnapshot(year: number): Promise<MapFeature[]> {
             .features.map((f, i) => {
               const props = (f.properties ?? {}) as { NAME?: string | null; SUBJECTO?: string | null; PARTOF?: string | null };
               const name = props.NAME ?? '';
+              if (data.hiddenPolygons.has(`${year}|${name}`)) return null;
               const lane = data.laneOfPolygon.get(name) ?? (props.SUBJECTO ? data.laneOfPolygon.get(props.SUBJECTO) : undefined);
               return toMapFeature(f, `s${year}:${i}`, { name, lane });
             })
@@ -340,13 +344,9 @@ export function loadSnapshot(year: number): Promise<MapFeature[]> {
 
 const keyframeCache = new Map<string, Promise<MapFeature[]>>();
 
-/** The keyframe year in force for a lane at t: the latest one not after t, within the lane's life. */
+/** The keyframe year in force for a lane at t (see pickKeyframe). */
 export function keyframeFor(lane: string, t: number): number | null {
-  const l = data.laneById.get(lane);
-  if (l?.end && t >= toAstro(l.end.year) + 1) return null;
-  let best: number | null = null;
-  for (const k of data.keyframes) if (k.lane === lane && toAstro(k.year) <= t) best = k.year;
-  return best;
+  return pickKeyframe(data.keyframes, lane, t, data.laneById.get(lane)?.end?.year);
 }
 
 export function lanesWithKeyframes(): string[] {
@@ -362,9 +362,10 @@ export function loadKeyframe(lane: string, year: number): Promise<MapFeature[]> 
       ? loadJson<FeatureCollection>(k.file).then((fc) =>
           fc.features
             .map((f, i) => {
-              const pr = (f.properties ?? {}) as { label?: string; status?: string; province?: string; confidence?: string };
+              const pr = (f.properties ?? {}) as { label?: string; name?: string; status?: string; province?: string; confidence?: string };
               return toMapFeature(f, `k${id}:${i}`, {
                 name: pr.label ?? '',
+                mapName: pr.name,
                 lane,
                 status: pr.status,
                 province: pr.province,
@@ -379,11 +380,16 @@ export function loadKeyframe(lane: string, year: number): Promise<MapFeature[]> 
   return p;
 }
 
+/** Keyframe statuses for land that is not ruled directly: drawn faint and dashed, left out of labels and gains/losses. */
+export function isLoose(f: { status?: string }): boolean {
+  return f.status === 'client' || f.status === 'ally' || f.status === 'sphere';
+}
+
 /** Gained and lost territory between two keyframes (core + province + breakaway only). */
 export function diffTerritory(before: MapFeature[], after: MapFeature[]): { gained: Path2D | null; lost: Path2D | null } {
   const solid = (fs: MapFeature[]): PCMulti =>
     fs
-      .filter((f) => f.status !== 'client' && f.status !== 'ally')
+      .filter((f) => !isLoose(f))
       .flatMap((f) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates as PCPoly] : (f.geometry.coordinates as PCPoly[])));
   try {
     const a = solid(before);

@@ -10,6 +10,7 @@
   import {
     diffTerritory,
     keyframeFor,
+    isLoose,
     labelFor,
     lanesWithKeyframes,
     loadBase,
@@ -201,12 +202,25 @@
     const out: LabelGeom[] = [];
     const overridden = new Set(keyframes.keys());
     for (const [lane, k] of keyframes) {
-      const solid = k.features.filter((f) => f.status !== 'client' && f.status !== 'ally');
-      if (!solid.length) continue;
-      // Keyframe features carry long descriptive labels (for tooltips); the map shows the lane name,
-      // laid out over everything the lane controls (allies included), as painted maps do.
-      const l = labelFor(data.laneById.get(lane)?.name ?? lane, k.features, true, lane);
-      if (l) out.push(l);
+      // Keyframe features carry long descriptive labels (for tooltips); the map shows their short
+      // name, or else the lane's name, laid out over everything under that name (allies included),
+      // as painted maps do. A name with no solid territory (only allies or clients) is not written.
+      const laneName = data.laneById.get(lane)?.name ?? lane;
+      const groups = new Map<string, MapFeature[]>();
+      for (const f of k.features) {
+        const n = f.mapName ?? laneName;
+        groups.set(n, [...(groups.get(n) ?? []), f]);
+      }
+      const made: LabelGeom[] = [];
+      for (const [name, fs] of groups) {
+        if (!fs.some((f) => !isLoose(f))) continue;
+        const l = labelFor(name, fs, true, lane);
+        if (l) made.push(l);
+      }
+      // The largest named state also carries the lane's name (Sumer → Mesopotamia), as for snapshots.
+      const host = made.filter((l) => !l.text.toLowerCase().includes(laneName.toLowerCase())).sort((a, b) => b.size - a.size)[0];
+      if (host && !made.some((l) => l.text === laneName)) host.caption = laneName;
+      out.push(...made);
     }
     const byName = new Map<string, MapFeature[]>();
     for (const f of snapshot) {
@@ -376,7 +390,7 @@
     if (mode === 'terrain') return null;
     const color = f.lane ? data.laneColor(f.lane) : '#b9a78a';
     let alpha = f.lane ? 0.42 : 0.14;
-    if (fromKeyframe && (f.status === 'client' || f.status === 'ally')) alpha = 0.2;
+    if (fromKeyframe && isLoose(f)) alpha = 0.2;
     if (mode === 'markers') alpha *= 0.5;
     if (mode === 'story' || mode === 'people') {
       if (f.lane !== focusLane) return { fill: 'rgba(120,112,100,0.10)', stroke: 'rgba(30,25,20,0.35)', glow: null };
@@ -406,7 +420,7 @@
       }
       ctx.strokeStyle = s.stroke;
       ctx.lineWidth = (f.lane ? 0.9 : 0.5) / k;
-      if (fromKeyframe && (f.status === 'client' || f.status === 'ally')) ctx.setLineDash([4 / k, 3 / k]);
+      if (fromKeyframe && isLoose(f)) ctx.setLineDash([4 / k, 3 / k]);
       ctx.stroke(f.path);
       ctx.setLineDash([]);
     };
@@ -1229,7 +1243,14 @@
     if (lane) {
       const rulers = data.rulersAt(lane.id, app.t);
       if (rulers.length) lines.push(`${formatYear(app.year)}: ${rulers.map((r) => r.title).join(', ')}`);
-      if (f.status && f.status !== 'core') lines.push(f.status === 'client' ? 'Client state' : f.status === 'ally' ? 'Allied territory' : f.status === 'breakaway' ? 'Breakaway state' : 'Province');
+      const STATUS: Record<string, string> = {
+        province: 'Province',
+        client: 'Client state',
+        ally: 'Allied territory',
+        sphere: 'Outpost or sphere of influence, not ruled from the centre',
+        breakaway: 'Breakaway state',
+      };
+      if (f.status && STATUS[f.status]) lines.push(STATUS[f.status]!);
       lines.push('Click to open');
     }
     if (f.province) {

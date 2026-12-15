@@ -159,5 +159,7 @@ Hard rules (PLAN.md §12.3):
 | `npm run validate` | Schema and integrity checks (fails on errors) |
 | `npm run check:references` | Reference and fiction coverage report |
 | `npm run check:people` | Report of unlinked names |
+| `npm run check:borders` | Report of suspicious map borders (jumps, anachronistic names, capitals outside their territory); `--lane=`, `--slice=` |
+| `npm run check:ui` | Browser checks against a running preview: keyframes, story starts, the timeline following the current time |
 | `npm run build:content` | Rebuild `public/data/` |
 | `npm start` | Rebuild what changed, serve, open the browser |

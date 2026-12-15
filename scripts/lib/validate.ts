@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import Ajv2020, { type ErrorObject, type ValidateFunction } from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
-import { ROOT, SCHEMAS } from './paths';
+import { GEO, ROOT, SCHEMAS } from './paths';
 import { walk } from './fsutil';
 import type { Corpus, Issue } from './content';
 import type { Completeness, EntryFM, PersonFM } from './types';
@@ -597,6 +597,12 @@ export function validateCorpus(
       if (ft.properties?.year !== undefined && ft.properties.year !== k.year)
         err(k.file, `feature year ${ft.properties.year} does not match file name ${k.year}`);
     }
+    if (k.until !== undefined) {
+      if (k.until <= k.year) err(k.file, `until ${k.until} must be after the keyframe year ${k.year}`);
+      const next = corpus.keyframes.filter((o) => o.lane === k.lane && o.year > k.year).sort((a, b) => a.year - b.year)[0];
+      if (next && next.year < k.until)
+        err(k.file, `until ${k.until} is after the next keyframe (${next.year}); a keyframe already ends where the next begins`);
+    }
   }
 
   // ---------- places ----------
@@ -633,6 +639,27 @@ export function validateCorpus(
         seenNames.set(n, lane);
       }
     }
+  }
+
+  // ---------- hidden snapshot polygons ----------
+  if (corpus.snapshotHide) {
+    const shFile = corpus.snapshotHide.file;
+    const idxPath = path.join(GEO, 'historical-basemaps', 'index.json');
+    const idx = fs.existsSync(idxPath)
+      ? (JSON.parse(fs.readFileSync(idxPath, 'utf8')) as { years: { year: number; names: string[] }[] })
+      : null;
+    const list = corpus.snapshotHide.data;
+    if (!Array.isArray(list)) err(shFile, 'must be a list of { snapshot, name, reason }');
+    else
+      for (const h of list) {
+        if (!h || typeof h.snapshot !== 'number' || typeof h.name !== 'string' || !h.reason?.trim()) {
+          err(shFile, `each entry needs snapshot (a year), name and reason: ${JSON.stringify(h)}`);
+          continue;
+        }
+        const y = idx?.years.find((x) => x.year === h.snapshot);
+        if (idx && !y) err(shFile, `there is no ${h.snapshot} snapshot`);
+        else if (y && !y.names.includes(h.name)) err(shFile, `the ${h.snapshot} snapshot has no polygon "${h.name}"`);
+      }
   }
 
   const errors = issues.filter((i) => i.level === 'error').length;

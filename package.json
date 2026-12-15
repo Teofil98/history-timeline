@@ -17,6 +17,8 @@
     "validate": "tsx scripts/validate.ts",
     "check:references": "tsx scripts/check-references.ts",
     "check:people": "tsx scripts/check-people.ts",
+    "check:ui": "tsx scripts/check-ui.ts",
+    "check:borders": "tsx scripts/check-borders.ts",
     "prepare-geo": "tsx scripts/prepare-geo.ts",
     "test": "vitest run",
     "test:watch": "vitest",

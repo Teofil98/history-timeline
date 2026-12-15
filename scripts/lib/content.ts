@@ -29,10 +29,18 @@ export interface Loaded<T> {
   body?: string; // Markdown body, for .md files
 }
 
+export interface SnapshotHide {
+  snapshot: number;
+  name: string;
+  reason: string;
+}
+
 export interface Keyframe {
   file: string;
   lane: string;
   year: number;
+  /** Year from which the keyframe stops applying (snapshot borders show again). */
+  until?: number;
   data: unknown;
 }
 
@@ -54,6 +62,8 @@ export interface Corpus {
   stories: Loaded<Story>[];
   keyframes: Keyframe[];
   laneMapping: Loaded<Record<string, string[]>> | null;
+  /** Snapshot polygons left off the map (geo/snapshot-hide.yaml). */
+  snapshotHide: Loaded<SnapshotHide[]> | null;
   basemapNames: Set<string> | null;
   issues: Issue[];
 }
@@ -127,6 +137,7 @@ export function loadCorpus(contentDir = CONTENT, geoDir = GEO): Corpus {
     stories: [],
     keyframes: [],
     laneMapping: null,
+    snapshotHide: null,
     basemapNames: null,
     issues,
   };
@@ -190,11 +201,13 @@ export function loadCorpus(contentDir = CONTENT, geoDir = GEO): Corpus {
       continue;
     }
     try {
+      const json = JSON.parse(fs.readFileSync(f, 'utf8')) as { until?: unknown };
       corpus.keyframes.push({
         file: rel(f),
         lane,
         year: Number(m[1]),
-        data: JSON.parse(fs.readFileSync(f, 'utf8')),
+        until: typeof json.until === 'number' ? json.until : undefined,
+        data: json,
       });
     } catch (e) {
       issues.push({
@@ -207,6 +220,8 @@ export function loadCorpus(contentDir = CONTENT, geoDir = GEO): Corpus {
 
   const lm = path.join(geoDir, 'lane-mapping.yaml');
   if (fs.existsSync(lm)) corpus.laneMapping = readYaml<Record<string, string[]>>(lm, issues);
+  const sh = path.join(geoDir, 'snapshot-hide.yaml');
+  if (fs.existsSync(sh)) corpus.snapshotHide = readYaml<SnapshotHide[]>(sh, issues);
   const names = path.join(geoDir, 'historical-basemaps', 'names.txt');
   if (fs.existsSync(names))
     corpus.basemapNames = new Set(fs.readFileSync(names, 'utf8').split(/\r?\n/).filter(Boolean));

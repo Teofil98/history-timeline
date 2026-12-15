@@ -4,7 +4,8 @@
   import { data } from '../data/store.svelte';
   import { jumpToEvent } from '../state/nav.svelte';
   import { BREAKPOINTS, ticks, tToU } from './scale';
-  import { dateLabel, GUTTER_LEFT, GUTTER_RIGHT, panBy, tToX, uToX, xToT, xToU, zoomAround } from './view';
+  import { dateLabel, GUTTER_LEFT, GUTTER_RIGHT, panBy, setView, tToX, uToX, xToT, xToU, zoomAround } from './view';
+  import { followWindow } from './follow';
   import { datePoint, formatYear, parseYear } from '../util/years';
   import { tip } from '../ui/tooltip.svelte';
   import Icon from '../ui/Icon.svelte';
@@ -99,20 +100,14 @@
     node.select();
   }
 
-  // Follow the current time. While playing, keep it near the left of the window. When the time
-  // jumps out of view (a story chapter, a date link, a search, a typed year), centre the window on
-  // it at the same zoom. Only a change of time triggers this, so panning away by hand is left alone;
-  // nor does it move the window while the handle is being dragged.
+  // Follow the current time (see follow.ts). Only a change of time triggers this, so panning away
+  // by hand is left alone; nor does the window move while the handle is being dragged.
   $effect(() => {
     const t = app.t;
     untrack(() => {
-      const u = tToU(t);
-      const span = app.viewU1 - app.viewU0;
-      if (app.playing) {
-        if (u > app.viewU1 - span * 0.04 || u < app.viewU0) panBy(u - (app.viewU0 + span * 0.2));
-      } else if (drag?.mode !== 'scrub' && (u < app.viewU0 + span * 0.01 || u > app.viewU1 - span * 0.01)) {
-        panBy(u - (app.viewU0 + app.viewU1) / 2);
-      }
+      if (!app.playing && drag?.mode === 'scrub') return;
+      const w = followWindow(tToU(t), app.viewU0, app.viewU1, app.playing);
+      if (w) setView(w[0], w[1]);
     });
   });
 </script>

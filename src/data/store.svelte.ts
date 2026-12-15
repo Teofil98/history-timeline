@@ -1,4 +1,5 @@
 /** Loads the build output and answers queries about it. Lane bodies are fetched lazily. */
+import type { KeyframeRef } from '../map/keyframes';
 import { loadJson } from './load';
 import type {
   CatalogItem,
@@ -79,7 +80,7 @@ class DataStore {
   stories: Story[] = [];
   storyById = new Map<string, Story>();
   storyByLane = new Map<string, Story>();
-  keyframes: { lane: string; year: number; file: string }[] = [];
+  keyframes: KeyframeRef[] = [];
   offices = new Map<string, Office[]>(); // lane → offices
   tags: VocabItem[] = [];
   tagById = new Map<string, VocabItem>();
@@ -93,6 +94,8 @@ class DataStore {
   laneOfPolygon = new Map<string, string>();
   /** Polygon names of each lane, main state first (order of geo/lane-mapping.yaml). */
   polygonsOfLane = new Map<string, string[]>();
+  /** Snapshot polygons left off the map, as `<snapshot year>|<name>` (geo/snapshot-hide.yaml). */
+  hiddenPolygons = new Set<string>();
 
   private laneBodies = new Map<string, Promise<Map<string, EntryFull>>>();
   private peopleBodies = new Map<string, Promise<Record<string, PersonBody>>>();
@@ -109,7 +112,7 @@ class DataStore {
           loadJson<CatalogItem[]>('fiction.json'),
           loadJson<Marker[]>('markers.json'),
           loadJson<Story[]>('stories.json'),
-          loadJson<{ lane: string; year: number; file: string }[]>('keyframes-index.json'),
+          loadJson<KeyframeRef[]>('keyframes-index.json'),
           loadJson<{ lane: string; offices: Office[] }[]>('offices.json'),
           loadJson<VocabItem[]>('tags.json'),
           loadJson<VocabItem[]>('roles.json'),
@@ -159,11 +162,13 @@ class DataStore {
       for (const p of places) this.placeById.set(p.id, p);
 
       // Map data indexes (optional: the app works without them).
-      const [relief, basemaps, mapping] = await Promise.all([
+      const [relief, basemaps, mapping, hidden] = await Promise.all([
         loadJson<ReliefIndex>('geo/relief/index.json').catch(() => null),
         loadJson<BasemapIndex>('geo/historical-basemaps/index.json').catch(() => null),
         loadJson<Record<string, string[]>>('geo/lane-mapping.json').catch(() => ({})),
+        loadJson<{ snapshot: number; name: string }[]>('geo/snapshot-hide.json').catch(() => []),
       ]);
+      for (const h of hidden) this.hiddenPolygons.add(`${h.snapshot}|${h.name}`);
       this.relief = relief;
       this.basemaps = basemaps;
       for (const [lane, names] of Object.entries(mapping)) {

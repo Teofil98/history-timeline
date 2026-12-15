@@ -215,6 +215,7 @@ export function buildContent(): boolean {
       lane: k.lane,
       year: k.year,
       file: `geo/keyframes/${k.lane}/${k.year}.geojson`,
+      ...(k.until !== undefined ? { until: k.until } : {}),
     })),
   );
 
@@ -228,6 +229,10 @@ export function buildContent(): boolean {
     }
   }
   if (corpus.laneMapping) writeJson(path.join(OUT, 'geo', 'lane-mapping.json'), corpus.laneMapping.data);
+  writeJson(
+    path.join(OUT, 'geo', 'snapshot-hide.json'),
+    (corpus.snapshotHide?.data ?? []).map((h) => ({ snapshot: h.snapshot, name: h.name })),
+  );
   // Portraits (downloaded, resized WebP; credits live on the person records).
   const portraits = path.join(ROOT, 'assets', 'portraits');
   for (const f of walk(portraits, (p) => p.endsWith('.webp'))) {
