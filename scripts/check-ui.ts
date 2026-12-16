@@ -102,6 +102,48 @@ for (const k of corpus.keyframes) {
   }
 }
 
+// 4. Clicking a territory opens it without moving the time (owner, 2026-12-16). The test hovers a
+// grid of points until the hover card offers a lane territory ("Click to open"), then clicks there.
+for (const [year, lon, lat] of [
+  [-2240, 45.5, 32.0],
+  [-300, 12.8, 42.3],
+  [117, 12.5, 42.5],
+] as const) {
+  await go(`#year=${year}&map=${lon},${lat},8`, 2500);
+  const box = await page.locator('canvas.interactive').boundingBox();
+  let target: [number, number] | null = null;
+  let laneName = '';
+  if (box) {
+    search: for (let fy = 0.25; fy <= 0.7; fy += 0.05)
+      for (let fx = 0.4; fx <= 0.8; fx += 0.03) {
+        const x = box.x + box.width * fx;
+        const y = box.y + box.height * fy;
+        await page.mouse.move(x, y);
+        await page.waitForTimeout(60);
+        const card = await page.locator('.hovercard').allInnerTexts();
+        const hit = card.find((c) => c.includes('Click to open'));
+        if (hit) {
+          target = [x, y];
+          laneName = hit.trim().split('\n')[0]!.trim();
+          break search;
+        }
+      }
+  }
+  if (!target) {
+    check(false, `found a lane territory to click at ${formatYear(year)}`);
+    continue;
+  }
+  await page.mouse.click(target[0], target[1]);
+  await page.waitForTimeout(800);
+  const hash = await page.evaluate(() => location.hash);
+  const overview = corpus.lanes?.data.lanes.find((l) => l.name.toLowerCase() === laneName.toLowerCase())?.overviewEntry;
+  check(
+    hash.includes(`year=${year}`) && (!overview || hash.includes(`entry=${overview}`)),
+    `clicking ${laneName || 'a territory'} at ${formatYear(year)} opens it and keeps the year (${hash})`,
+  );
+  await page.keyboard.press('Escape');
+}
+
 check(errors.length === 0, `no page errors${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
 await browser.close();
 console.log(`\n${passed} passed, ${failures.length} failed.`);

@@ -1220,7 +1220,8 @@
       return;
     }
     const lane = h.feature?.lane ? data.laneById.get(h.feature.lane) : null;
-    if (lane?.overviewEntry) openEntry(lane.overviewEntry);
+    // Opening a territory never moves the time (owner, 2026-12-16): the overview opens at the current date.
+    if (lane?.overviewEntry) app.openEntry(lane.overviewEntry);
     else if (h.feature?.province) {
       const g = governedProvinces().get(h.feature.province);
       if (g?.[0]) openPerson(g[0], ev);
