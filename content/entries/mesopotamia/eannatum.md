@@ -9,6 +9,7 @@ person: mesopotamia-p-eannatum
 start: { year: -2455, approx: true }
 end: { year: -2425, approx: true }
 parent: mesopotamia-early-dynastic-period
+realm: lagash
 importance: 4
 tags: [warfare, politics, diplomacy, art-literature, religion]
 summary: >

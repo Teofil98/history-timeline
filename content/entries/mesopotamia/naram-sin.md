@@ -9,6 +9,7 @@ person: mesopotamia-p-naram-sin
 start: { year: -2254, approx: true }
 end: { year: -2218, approx: true }
 parent: mesopotamia-overview
+realm: akkad
 importance: 4
 tags: [politics, warfare, religion, art-literature]
 summary: >

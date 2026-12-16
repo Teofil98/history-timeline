@@ -180,6 +180,40 @@ const mari = (label: string, notes: string, status: Status = 'core', extra: stri
   name: 'Mari', label, status, confidence: 'low', sources: [SRC.arcane, ...extra, SRC.method], notes, geom: MARI,
 });
 
+/** Realm ids (content/realms/mesopotamia.yaml) of the names on the map. */
+const REALM_OF_NAME: Record<string, string> = {
+  'Ubaid culture': 'ubaid',
+  'Uruk culture': 'uruk-culture',
+  Susiana: 'susiana',
+  'Proto-Elamite': 'proto-elamite',
+  Sumer: 'sumer',
+  Kish: 'kish',
+  Mari: 'mari',
+  Nagar: 'nagar',
+  Elam: 'elam',
+  Akkad: 'akkad',
+  Lagash: 'lagash',
+  Ur: 'ur-iii',
+  Isin: 'isin',
+  Eshnunna: 'eshnunna',
+};
+
+/**
+ * The realm a feature belongs to and, for a realm drawn as another's client, ally or province, its
+ * overlord. In 2350 BC 'Sumer' is Lugalzagesi's kingdom of Uruk; Akkad's and Ur's own provinces
+ * carry their names and belong to them.
+ */
+function realmOf(year: number, d: Def): { realm: string; of?: string } {
+  const realm = year === -2350 && d.name === 'Sumer' ? 'uruk' : REALM_OF_NAME[d.name];
+  if (!realm) throw new Error(`No realm for map name "${d.name}" (${year})`);
+  if (d.status === 'core' || d.status === 'sphere') return { realm };
+  const power = year >= -2334 && year <= -2154 ? 'akkad' : year >= -2112 && year <= -2004 ? 'ur-iii' : undefined;
+  // A province drawn under its own name is its realm's own (Elam's hold on the Diyala in 2110 BC),
+  // except Mari, which was governed for the Akkadian kings in 2240 BC.
+  if (d.status === 'province' && realm !== 'mari') return { realm };
+  return power && power !== realm ? { realm, of: power } : { realm };
+}
+
 const FRAMES: Frame[] = [
   {
     year: -4400,
@@ -534,7 +568,7 @@ for (const fr of FRAMES) {
     return {
       type: 'Feature',
       geometry: { type: 'MultiPolygon', coordinates: g },
-      properties: { lane: 'mesopotamia', year: fr.year, label: d.label, name: d.name, status: d.status, confidence: d.confidence, sources: d.sources, notes: d.notes },
+      properties: { lane: 'mesopotamia', year: fr.year, label: d.label, name: d.name, ...realmOf(fr.year, d), status: d.status, confidence: d.confidence, sources: d.sources, notes: d.notes },
     };
   });
   const fc = { type: 'FeatureCollection', ...(fr.until !== undefined ? { until: fr.until } : {}), features };

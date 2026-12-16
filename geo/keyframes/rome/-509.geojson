@@ -77,15 +77,16 @@
    "properties": {
     "lane": "rome",
     "year": -509,
-    "label": "Roman territory at the end of the monarchy (c. 800 km\u00b2)",
+    "label": "Roman territory at the end of the monarchy (c. 800 km²)",
     "status": "core",
     "confidence": "low",
     "sources": [
-     "K. J. Beloch's estimate of 822 km\u00b2, discussed in Cornell, The Beginnings of Rome (1995), ch. 8",
+     "K. J. Beloch's estimate of 822 km², discussed in Cornell, The Beginnings of Rome (1995), ch. 8",
      "First treaty between Rome and Carthage, Polybius 3.22 (Roman claims on the Latin coast)",
      "Pleiades coordinates for Veii, Fidenae, Gabii, Collatia, Ficana, Lavinium and Alba Longa"
     ],
-    "notes": "Approximate outline from the Tiber mouth to the Anio and Collatia, stopping short of Veii, Gabii, Lavinium and the Alban towns. Rome's wider leadership of the Latins (Ardea, Antium, Circeii, Tarracina in the Carthage treaty) is hegemony, not territory, and is not drawn."
+    "notes": "Approximate outline from the Tiber mouth to the Anio and Collatia, stopping short of Veii, Gabii, Lavinium and the Alban towns. Rome's wider leadership of the Latins (Ardea, Antium, Circeii, Tarracina in the Carthage treaty) is hegemony, not territory, and is not drawn.",
+    "realm": "roman-republic"
    }
   }
  ]

@@ -8,6 +8,7 @@ person: mesopotamia-p-gudea
 start: { year: -2144, approx: true }
 end: { year: -2124, approx: true }
 parent: mesopotamia-overview
+realm: lagash
 importance: 3
 tags: [building-architecture, religion, art-literature, trade]
 summary: >

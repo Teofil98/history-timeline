@@ -117,10 +117,11 @@
     "status": "core",
     "confidence": "low",
     "sources": [
-     "Cornell, The Beginnings of Rome (1995), ch. 2 and 8: the old Roman territory marked by festivals at the 5th\u20136th milestone",
+     "Cornell, The Beginnings of Rome (1995), ch. 2 and 8: the old Roman territory marked by festivals at the 5th–6th milestone",
      "Strabo, Geography 5.3.2 (the boundary between the 5th and 6th milestone)"
     ],
-    "notes": "Schematic: a radius of about 8 km round the Palatine, narrower on the right bank. The traditional date is legendary; the area is an approximation of the oldest Roman territory, not a known border."
+    "notes": "Schematic: a radius of about 8 km round the Palatine, narrower on the right bank. The traditional date is legendary; the area is an approximation of the oldest Roman territory, not a known border.",
+    "realm": "rome-kingdom"
    }
   }
  ]

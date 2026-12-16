@@ -9,6 +9,7 @@ person: mesopotamia-p-urukagina
 start: { year: -2358, approx: true }
 end: { year: -2350, approx: true }
 parent: mesopotamia-overview
+realm: lagash
 importance: 3
 tags: [law, economy, taxation, religion, women, administration]
 summary: >

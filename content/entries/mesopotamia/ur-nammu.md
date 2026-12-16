@@ -9,6 +9,7 @@ person: mesopotamia-p-ur-nammu
 start: { year: -2112, approx: true }
 end: { year: -2095, approx: true }
 parent: mesopotamia-overview
+realm: ur-iii
 importance: 4
 tags: [law, building-architecture, politics]
 summary: >

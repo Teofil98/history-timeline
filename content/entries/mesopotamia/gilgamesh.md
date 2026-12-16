@@ -8,6 +8,7 @@ altNames: ["Bilgames", "Gilgameš"]
 person: mesopotamia-p-gilgamesh
 start: { year: -2700, approx: true, dating: traditional }
 parent: mesopotamia-overview
+realm: uruk
 importance: 4
 tags: [art-literature, religion, politics]
 summary: >

@@ -1,0 +1,185 @@
+# Realms of the Mesopotamia lane: the states, groups of city-states and archaeological cultures drawn on
+# its map, plus their neighbours that appear in relations. Dates follow the Middle Chronology.
+# Keyframe features name their realm with the `realm` property (scripts/keyframes/mesopotamia.ts).
+# Schema: schemas/realms.schema.json. See CONTENT_GUIDE.md, "Realms and relations".
+
+- id: ubaid
+  name: Ubaid culture
+  lane: mesopotamia
+  kind: culture
+  start: { year: -6500, approx: true }
+  end: { year: -4000, approx: true }
+  mapNames: ["Ubaid"]
+  summary: "The farming culture of southern Mesopotamia before the first cities, named after Tell al-Ubaid near Ur: villages and temple towns such as Eridu, sharing a way of life across the alluvium and beyond. Not a state."
+
+- id: uruk-culture
+  name: Uruk culture
+  lane: mesopotamia
+  kind: culture
+  start: { year: -4000, approx: true }
+  end: { year: -3100, approx: true }
+  summary: "The age of the first cities in southern Mesopotamia, named after Uruk, the largest of them: great temples, administrators, cylinder seals and, at the end, the first writing. Many independent centres, not one state; their outposts reached Syria, Anatolia and Iran."
+  entry: mesopotamia-uruk-period
+
+- id: susiana
+  name: Susiana
+  lane: mesopotamia
+  kind: culture
+  start: { year: -4400, approx: true }
+  end: { year: -2600, approx: true }
+  capitals: [{ marker: city-susa-elam, start: -4200 }]
+  summary: "The towns of the Susiana plain in south-western Iran, among them Chogha Mish and, from about 4200 BC, Susa. Closely tied to Mesopotamia, but not yet part of a state called Elam."
+  entry: mesopotamia-susa
+
+- id: proto-elamite
+  name: Proto-Elamite culture
+  lane: mesopotamia
+  kind: culture
+  start: { year: -3100, approx: true }
+  end: { year: -2900, approx: true }
+  capitals: [{ marker: city-susa-elam, start: -3100 }]
+  summary: "The culture of Susa and the Iranian plateau that used the undeciphered proto-Elamite script, found from Susa to Tepe Yahya. Whether it formed a single state is unknown."
+  entry: mesopotamia-early-elam
+
+- id: sumer
+  name: Sumer
+  lane: mesopotamia
+  kind: group
+  start: { year: -3100, approx: true }
+  end: { year: -2112, approx: true }
+  members: [ur, uruk, lagash, umma, adab]
+  summary: "The cities of southern Mesopotamia, each with its own ruler and patron god: Ur, Uruk, Lagash, Umma, Adab and others. One shading on the map, but separate states that allied, fought and were sometimes united by a conqueror."
+  entry: mesopotamia-early-dynastic-period
+
+- id: kish
+  name: Kish
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2900, approx: true }
+  end: { year: -2334, approx: true }
+  capitals: [{ marker: city-kish, start: -2900 }]
+  summary: "The leading city of the northern alluvium in the Early Dynastic period. Its kingship was so prestigious that 'king of Kish' came to mean overlord of the whole land."
+  entry: mesopotamia-kish
+
+- id: ur
+  name: Ur
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2900, approx: true }
+  end: { year: -2112, approx: true }
+  capitals: [{ marker: city-ur, start: -2900 }]
+  summary: "A Sumerian city-state on the Euphrates near the Gulf, home of the moon god Nanna. Its First Dynasty and the Royal Cemetery belong to the Early Dynastic period."
+  entry: mesopotamia-first-dynasty-of-ur
+
+- id: uruk
+  name: Uruk
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2900, approx: true }
+  end: { year: -2112, approx: true }
+  capitals: [{ marker: city-uruk, start: -2900 }]
+  summary: "The oldest great city of Sumer, seat of the goddess Inanna. Its king Lugalzagesi united Sumer for a time before Sargon, and Utu-hegal drove out the Gutians."
+  entry: mesopotamia-uruk
+
+- id: lagash
+  name: Lagash
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2900, approx: true }
+  end: { year: -2110, approx: true }
+  capitals: [{ marker: city-girsu, start: -2900 }]
+  summary: "A Sumerian city-state of three cities (Girsu, Lagash and Nigin), best known from its rulers' inscriptions: its long border war with Umma, Urukagina's reforms and Gudea's temples."
+  entry: mesopotamia-lagash
+
+- id: umma
+  name: Umma
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2900, approx: true }
+  end: { year: -2112, approx: true }
+  capitals: [{ marker: city-umma, start: -2900 }]
+  summary: "A Sumerian city-state north-west of Lagash, its rival for generations over the fields of the Gu-edena; the home city of Lugalzagesi."
+
+- id: adab
+  name: Adab
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2900, approx: true }
+  end: { year: -2112, approx: true }
+  summary: "A Sumerian city-state in the centre of the alluvium, between Nippur and Umma."
+
+- id: mari
+  name: Mari
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2900, approx: true }
+  end: { year: -1761 }
+  capitals: [{ marker: city-mari, start: -2900 }]
+  summary: "A city founded about 2900 BC on the middle Euphrates, controlling the river route between Babylonia and Syria. A rich kingdom, later ruled by governors (shakkanakku), until Hammurabi of Babylon destroyed it."
+  entry: mesopotamia-mari
+
+- id: nagar
+  name: Nagar
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2500, approx: true }
+  end: { year: -2250, approx: true }
+  summary: "The kingdom of Nagar (Tell Brak) in the Khabur plains of north-eastern Syria, a leading power of the north in the age of the Ebla archives, until the Akkadian kings took it."
+  entry: mesopotamia-tell-brak
+
+- id: elam
+  name: Elam
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2600, approx: true }
+  end: { year: -539, approx: true }
+  mapNames: ["Elam"]
+  capitals: [{ marker: city-susa-elam, start: -2600 }]
+  summary: "The lands of south-western Iran, joining the lowland plain of Susa and the highlands of Anshan, with their own language, Elamite. Its kings of Awan and later Shimashki were Mesopotamia's great eastern rivals."
+  entry: mesopotamia-early-elam
+
+- id: akkad
+  name: Akkad
+  lane: mesopotamia
+  kind: empire
+  start: { year: -2334 }
+  end: { year: -2154 }
+  summary: "The empire founded by Sargon from Agade, a city whose site is still unknown. It united Sumer and the north under one king for the first time and reached from Elam to Syria."
+  entry: mesopotamia-akkadian-empire
+
+- id: gutians
+  name: Gutians
+  lane: mesopotamia
+  kind: people
+  start: { year: -2200, approx: true }
+  end: { year: -2110, approx: true }
+  summary: "A people from the Zagros mountains whose kings held parts of Mesopotamia after the fall of Akkad; later tradition remembered them as barbarians. Their territory cannot be mapped."
+  entry: mesopotamia-gutian-period
+
+- id: ur-iii
+  name: Ur (Third Dynasty)
+  altNames: ["Ur III", "Third Dynasty of Ur"]
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2112 }
+  end: { year: -2004 }
+  capitals: [{ marker: city-ur, start: -2112 }]
+  summary: "The kingdom founded by Ur-Nammu, 'king of Sumer and Akkad': a tightly run state of provinces with governors and a vast bureaucracy, until the Elamites sacked Ur in 2004 BC."
+  entry: mesopotamia-ur-iii
+
+- id: isin
+  name: Isin
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2017 }
+  end: { year: -1794 }
+  capitals: [{ marker: city-isin, start: -2017 }]
+  summary: "The kingdom founded by Ishbi-Erra, an officer of Ur who broke away while Ur collapsed; its kings claimed to be the heirs of Ur."
+
+- id: eshnunna
+  name: Eshnunna
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2026, approx: true }
+  end: { year: -1762 }
+  summary: "A city of the Diyala valley that broke away from Ur near the end of the Third Dynasty and became an independent kingdom, until Hammurabi conquered it."

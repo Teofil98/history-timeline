@@ -9,6 +9,7 @@ person: mesopotamia-p-enmetena
 start: { year: -2405, approx: true }
 end: { year: -2375, approx: true }
 parent: mesopotamia-early-dynastic-period
+realm: lagash
 importance: 3
 tags: [diplomacy, warfare, economy, law, art-literature]
 summary: >

@@ -9,6 +9,7 @@ person: mesopotamia-p-lugalzagesi
 start: { year: -2360, approx: true }
 end: { year: -2334, approx: true }
 parent: mesopotamia-overview
+realm: uruk
 importance: 3
 tags: [politics, warfare, religion, succession]
 summary: >

@@ -9,6 +9,7 @@ person: mesopotamia-p-shulgi
 start: { year: -2094, approx: true }
 end: { year: -2047, approx: true }
 parent: mesopotamia-overview
+realm: ur-iii
 importance: 4
 tags: [administration, economy, taxation, warfare, art-literature]
 summary: >

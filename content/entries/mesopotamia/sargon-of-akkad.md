@@ -9,6 +9,7 @@ person: mesopotamia-p-sargon
 start: { year: -2334, approx: true }
 end: { year: -2279, approx: true }
 parent: mesopotamia-overview
+realm: akkad
 importance: 5
 tags: [politics, warfare, trade]
 summary: >

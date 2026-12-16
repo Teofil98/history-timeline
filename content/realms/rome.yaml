@@ -1,0 +1,48 @@
+# Realms of the Rome lane and of Rome's neighbours in Italy and the western Mediterranean, to 264 BC
+# for now. Early dates follow the Roman tradition (dating: traditional) where the sources give no other.
+# Schema: schemas/realms.schema.json. See CONTENT_GUIDE.md, "Realms and relations".
+
+- id: rome-kingdom
+  name: Rome (kingdom)
+  altNames: ["Rome", "Romans"]
+  lane: rome
+  kind: kingdom
+  start: { year: -753, dating: traditional }
+  end: { year: -509, dating: traditional }
+  mapNames: ["Rome"]
+  capitals: [{ marker: city-rome, start: -753 }]
+  leaderOffices: [king]
+  entry: rome-kingdom
+  summary: "Rome under its kings, by tradition seven from Romulus to Tarquin the Proud: a growing city on the Tiber that came to lead the Latins of the plain south of it."
+
+- id: roman-republic
+  name: Roman Republic
+  altNames: ["Rome", "Romans"]
+  lane: rome
+  kind: republic
+  start: { year: -509, dating: traditional }
+  end: { year: -27 }
+  mapNames: ["Rome", "Roman Republic"]
+  capitals: [{ marker: city-rome, start: -509 }]
+  leaderOffices: [consul, consular-tribune, dictator]
+  entry: rome-early-republic
+  summary: "Rome after the expulsion of the kings, governed by annually elected magistrates, the Senate and the assemblies. By 264 BC it led all of peninsular Italy through a network of alliances."
+
+- id: latin-league
+  name: Latin League
+  altNames: ["Latins"]
+  kind: league
+  start: { year: -500, approx: true }
+  end: { year: -338 }
+  summary: "The alliance of the Latin cities of Latium (Tusculum, Aricia, Lanuvium, Praeneste, Tibur and others), bound to Rome by treaty from 493 BC and dissolved after its defeat in the Latin War."
+  entry: rome-latin-war
+
+- id: carthage
+  name: Carthage
+  altNames: ["Carthaginians", "Punic"]
+  lane: carthage
+  kind: republic
+  start: { year: -814, dating: traditional }
+  end: { year: -146 }
+  mapNames: ["Carthage", "Carthaginian Empire"]
+  summary: "The Phoenician city on the coast of Tunisia, founded by Tyre according to tradition in 814 BC, which built a sea power reaching Sardinia, western Sicily and southern Spain. It made treaties with Rome long before their wars."
