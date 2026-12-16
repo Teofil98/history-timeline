@@ -55,6 +55,8 @@ export interface EntryIndex {
   died?: HistDate;
   parent?: string;
   person?: string;
+  /** For rulers: the realm ruled (content/realms/). */
+  realm?: string;
   importance: number;
   tags: string[];
   summary?: string;
@@ -130,6 +132,7 @@ export interface Person {
   gender: 'male' | 'female' | 'unknown';
   roles: string[];
   offices?: OfficeHolding[];
+  reigns?: { realm: string; title?: string; start: HistDate; end?: HistDate }[];
   family?: {
     father?: string;
     mother?: string;

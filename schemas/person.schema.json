@@ -56,6 +56,21 @@
         }
       }
     },
+    "reigns": {
+      "type": "array",
+      "description": "Realms (content/realms/) this person ruled, with the years: shown as its leader in the country window. Ruler entries say the same with their own `realm` and dates.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["realm", "start"],
+        "properties": {
+          "realm": { "$ref": "common.schema.json#/$defs/id" },
+          "title": { "type": "string", "minLength": 1, "description": "e.g. king, ensi, governor (shakkanakku), sukkalmah." },
+          "start": { "$ref": "common.schema.json#/$defs/histDate" },
+          "end": { "$ref": "common.schema.json#/$defs/histDate" }
+        }
+      }
+    },
     "family": {
       "type": "object",
       "additionalProperties": false,

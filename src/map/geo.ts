@@ -30,6 +30,9 @@ export interface MapFeature {
   status?: string; // keyframes: core | province | client | ally | sphere | breakaway
   /** Keyframes: short name written on the map (the tooltip uses `name`, the long label). */
   mapName?: string;
+  /** Keyframes: the realm (content/realms/) the territory belongs to, and for loose statuses its overlord. */
+  realm?: string;
+  of?: string;
   province?: string;
   confidence?: string;
   path: Path2D;
@@ -362,10 +365,12 @@ export function loadKeyframe(lane: string, year: number): Promise<MapFeature[]> 
       ? loadJson<FeatureCollection>(k.file).then((fc) =>
           fc.features
             .map((f, i) => {
-              const pr = (f.properties ?? {}) as { label?: string; name?: string; status?: string; province?: string; confidence?: string };
+              const pr = (f.properties ?? {}) as { label?: string; name?: string; status?: string; province?: string; confidence?: string; realm?: string; of?: string };
               return toMapFeature(f, `k${id}:${i}`, {
                 name: pr.label ?? '',
                 mapName: pr.name,
+                realm: pr.realm,
+                of: pr.of,
                 lane,
                 status: pr.status,
                 province: pr.province,

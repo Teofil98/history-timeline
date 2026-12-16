@@ -180,6 +180,8 @@ export function validateCorpus(
   for (const pf of corpus.placeFiles) check('places', pf.file, pf.data);
   for (const s of corpus.stories) check('story', s.file, s.data);
   for (const k of corpus.keyframes) check('keyframe', k.file, k.data);
+  for (const rf of corpus.realmFiles) check('realms', rf.file, rf.data);
+  for (const rf of corpus.relationFiles) check('relations', rf.file, rf.data);
 
   // ---------- id registries ----------
   const registry = <I extends { file: string; data: { id?: unknown } }>(
@@ -602,6 +604,101 @@ export function validateCorpus(
       const next = corpus.keyframes.filter((o) => o.lane === k.lane && o.year > k.year).sort((a, b) => a.year - b.year)[0];
       if (next && next.year < k.until)
         err(k.file, `until ${k.until} is after the next keyframe (${next.year}); a keyframe already ends where the next begins`);
+    }
+  }
+
+  // ---------- realms and relations (country windows) ----------
+  const realms = registry(corpus.realms, 'realm');
+  /** Astronomical [start, end) of a realm; an open end runs to the far future. */
+  const realmSpan = (id: string): [number, number] | null => {
+    const r = realms.get(id)?.data;
+    if (!r || !isHistYear(r.start?.year)) return null;
+    const end = r.end && isHistYear(r.end.year) ? toAstro(r.end.year) + 1 : Infinity;
+    return [toAstro(r.start.year), end];
+  };
+  const realmAt = (id: string, year: number) => {
+    const sp = realmSpan(id);
+    return !sp || (toAstro(year) >= sp[0] - 1 && toAstro(year) < sp[1] + 1);
+  };
+  for (const [id, r] of realms) {
+    const d = r.data;
+    if (d.lane && !lanes.has(d.lane)) err(r.file, `realm "${id}": unknown lane "${d.lane}"`);
+    if (d.entry && !entries.has(d.entry)) err(r.file, `realm "${id}": entry "${d.entry}" not found`);
+    for (const m of d.members ?? []) if (!realms.has(m)) err(r.file, `realm "${id}": member "${m}" is not a realm`);
+    if (d.members?.length && d.kind !== 'group' && d.kind !== 'league')
+      warn(r.file, `realm "${id}": members are listed but kind is "${d.kind}" (use group or league)`);
+    for (const c of d.capitals ?? []) if (!markers.has(c.marker)) err(r.file, `realm "${id}": capital marker "${c.marker}" not found`);
+    for (const o of d.leaderOffices ?? [])
+      if (!d.lane || !offices.has(`${d.lane}/${o}`)) err(r.file, `realm "${id}": leader office "${o}" is not an office of lane "${d.lane}"`);
+    for (const n of d.mapNames ?? [])
+      if (corpus.basemapNames && !corpus.basemapNames.has(n)) err(r.file, `realm "${id}": "${n}" is not a historical-basemaps polygon name`);
+    if (d.start && d.end && isHistYear(d.start.year) && isHistYear(d.end.year) && compareDates(d.start, d.end) > 0)
+      err(r.file, `realm "${id}": start is after end`);
+  }
+  for (const [id, e] of entries) {
+    const realm = e.data.realm;
+    if (!realm) continue;
+    if (!realms.has(realm)) err(e.file, `realm "${realm}" not found in content/realms/`);
+    else if (e.data.start && isHistYear(e.data.start.year) && !realmAt(realm, e.data.start.year))
+      warn(e.file, `${id}: realm "${realm}" does not exist in ${e.data.start.year}`);
+  }
+  for (const [id, p] of people)
+    for (const rg of p.data.reigns ?? []) {
+      if (!realms.has(rg.realm)) err(p.file, `${id}: reign realm "${rg.realm}" not found in content/realms/`);
+      else if (rg.start && isHistYear(rg.start.year) && !realmAt(rg.realm, rg.start.year))
+        warn(p.file, `${id}: realm "${rg.realm}" does not exist in ${rg.start.year}`);
+      if (rg.start && rg.end && isHistYear(rg.start.year) && isHistYear(rg.end.year) && compareDates(rg.start, rg.end) > 0)
+        err(p.file, `${id}: reign of ${rg.realm} starts after it ends`);
+    }
+  const relationIds = new Map<string, string>();
+  const relations: { file: string; r: import('./types').Relation }[] = [];
+  const covered: { lane: string; from: number; to: number }[] = [];
+  for (const rf of corpus.relationFiles) {
+    for (const c of rf.data?.covers ?? []) {
+      if (!lanes.has(c.lane)) err(rf.file, `covers: unknown lane "${c.lane}"`);
+      if (isHistYear(c.from) && isHistYear(c.to) && toAstro(c.from) >= toAstro(c.to)) err(rf.file, `covers ${c.lane}: from must be before to`);
+      covered.push(c);
+    }
+    for (const r of rf.data?.relations ?? []) {
+      const where = `${rf.file} (${r.id})`;
+      if (relationIds.has(r.id)) err(where, `Duplicate relation id "${r.id}" (also in ${relationIds.get(r.id)})`);
+      relationIds.set(r.id, rf.file);
+      relations.push({ file: where, r });
+      for (const pid of r.parties ?? []) {
+        if (!realms.has(pid)) err(where, `party "${pid}" is not a realm (content/realms/)`);
+        else if (r.start && isHistYear(r.start.year) && r.end && isHistYear(r.end.year)) {
+          const sp = realmSpan(pid);
+          if (sp && (toAstro(r.end.year) + 1 < sp[0] - 1 || toAstro(r.start.year) > sp[1] + 1))
+            warn(where, `party "${pid}" does not exist during ${r.start.year}…${r.end.year}`);
+        }
+      }
+      if (r.type === 'subject' && r.parties?.length !== 2) err(where, 'a subject relation has exactly two parties: [overlord, subject]');
+      if (r.start && r.end && isHistYear(r.start.year) && isHistYear(r.end.year) && compareDates(r.start, r.end) > 0)
+        err(where, 'start is after end');
+      if (r.entry && !entries.has(r.entry)) err(where, `entry "${r.entry}" not found`);
+      for (const pid of r.people ?? []) if (!people.has(pid)) err(where, `person "${pid}" not found`);
+      checkCites(where, r.references, undefined);
+    }
+  }
+  /** Is there a subject or alliance relation tying realm to overlord in the given year? */
+  const tiedIn = (overlord: string, realm: string, year: number) =>
+    relations.some(
+      ({ r }) =>
+        (r.type === 'subject' ? r.parties[0] === overlord && r.parties[1] === realm : r.type !== 'war' && r.parties.includes(overlord) && r.parties.includes(realm)) &&
+        toAstro(r.start.year) <= toAstro(year) + 25 &&
+        toAstro(year) <= toAstro(r.end.year) + 25,
+    );
+  for (const k of corpus.keyframes) {
+    const feats = (k.data as { features?: { properties?: { realm?: string; of?: string; status?: string } }[] }).features ?? [];
+    for (const ft of feats) {
+      const pr = ft.properties ?? {};
+      if (pr.realm && !realms.has(pr.realm)) err(k.file, `feature realm "${pr.realm}" not found in content/realms/`);
+      else if (pr.realm && !realmAt(pr.realm, k.year)) warn(k.file, `feature realm "${pr.realm}" does not exist in ${k.year}`);
+      if (pr.of && !realms.has(pr.of)) err(k.file, `feature of "${pr.of}" not found in content/realms/`);
+      if (pr.of && pr.status === 'core') warn(k.file, `feature with of "${pr.of}" has status core`);
+      const laneCovered = covered.some((c) => c.lane === k.lane && toAstro(c.from) <= toAstro(k.year) && toAstro(k.year) <= toAstro(c.to));
+      if (pr.of && pr.realm && laneCovered && realms.has(pr.of) && !tiedIn(pr.of, pr.realm, k.year))
+        warn(k.file, `${pr.realm} is drawn as ${pr.status} of ${pr.of} in ${k.year}, but no relation between them covers that year`);
     }
   }
 

@@ -23,6 +23,7 @@
   import Search from './search/Search.svelte';
   import Filters from './filters/Filters.svelte';
   import MarkerCard from './map/MarkerCard.svelte';
+  import CountryWin from './map/CountryWindow.svelte';
   import Help from './help/Help.svelte';
   import TooltipLayer from './ui/TooltipLayer.svelte';
 
@@ -166,6 +167,9 @@
     <SpeedWidget />
     <LanesDrawer />
     <BottomStrip />
+    {#each app.countries as w, i (w.key)}
+      <CountryWin win={w} z={55 + i} />
+    {/each}
     {#each app.windows as w, i (w.key)}
       <CharacterWindow win={w} z={60 + i} />
     {/each}

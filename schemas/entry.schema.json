@@ -23,6 +23,10 @@
       "$ref": "common.schema.json#/$defs/id",
       "description": "For ruler/person entries: the person record this entry is about."
     },
+    "realm": {
+      "$ref": "common.schema.json#/$defs/id",
+      "description": "For ruler entries: the realm (content/realms/) the ruler ruled, e.g. lagash for Eannatum. Shown as its ruler in the country window."
+    },
     "importance": { "$ref": "common.schema.json#/$defs/importance" },
     "tags": { "allOf": [{ "$ref": "common.schema.json#/$defs/tagList" }, { "minItems": 1 }] },
     "summary": { "type": "string" },

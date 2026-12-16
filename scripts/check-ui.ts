@@ -1,3 +1,4 @@
+/// <reference lib="dom" />
 /*
  * npm run check:ui — drives the built app in a headless browser and checks what unit tests cannot:
  * the timeline following the current time, stories starting at chapter 1, and hand-made borders
@@ -102,8 +103,8 @@ for (const k of corpus.keyframes) {
   }
 }
 
-// 4. Clicking a territory opens it without moving the time (owner, 2026-12-16). The test hovers a
-// grid of points until the hover card offers a lane territory ("Click to open"), then clicks there.
+// 4. Clicking a territory opens its country window without moving the time (owner, 2026-12-16). The test hovers a
+// grid of points until the hover card offers a lane territory ("Click for details"), then clicks there.
 for (const [year, lon, lat] of [
   [-2240, 45.5, 32.0],
   [-300, 12.8, 42.3],
@@ -121,7 +122,7 @@ for (const [year, lon, lat] of [
         await page.mouse.move(x, y);
         await page.waitForTimeout(60);
         const card = await page.locator('.hovercard').allInnerTexts();
-        const hit = card.find((c) => c.includes('Click to open'));
+        const hit = card.find((c) => c.includes('Click for details'));
         if (hit) {
           target = [x, y];
           laneName = hit.trim().split('\n')[0]!.trim();
@@ -136,11 +137,42 @@ for (const [year, lon, lat] of [
   await page.mouse.click(target[0], target[1]);
   await page.waitForTimeout(800);
   const hash = await page.evaluate(() => location.hash);
-  const overview = corpus.lanes?.data.lanes.find((l) => l.name.toLowerCase() === laneName.toLowerCase())?.overviewEntry;
+  const win = await page.locator('.window .country').count();
   check(
-    hash.includes(`year=${year}`) && (!overview || hash.includes(`entry=${overview}`)),
-    `clicking ${laneName || 'a territory'} at ${formatYear(year)} opens it and keeps the year (${hash})`,
+    hash.includes(`year=${year}`) && win > 0,
+    `clicking ${laneName || 'a territory'} at ${formatYear(year)} opens its country window and keeps the year (${hash})`,
   );
+  await page.keyboard.press('Escape');
+  await page.keyboard.press('Escape');
+}
+
+// 5. Clicking a marker that is on the map opens it without moving the time (owner, 2026-12-16): e.g.
+// the Cloaca Maxima at 300 BC used to jump to Tarquinius Priscus in 616 BC.
+for (const [year, lon, lat] of [
+  [-300, 12.49, 41.89],
+  [-2240, 46.0, 31.5],
+] as const) {
+  await go(`#year=${year}&map=${lon},${lat},14`, 2500);
+  const box = await page.locator('canvas.interactive').boundingBox();
+  let clicked = '';
+  if (box)
+    search: for (let fy = 0.25; fy <= 0.75; fy += 0.04)
+      for (let fx = 0.4; fx <= 0.8; fx += 0.02) {
+        const x = box.x + box.width * fx;
+        const y = box.y + box.height * fy;
+        await page.mouse.move(x, y);
+        await page.waitForTimeout(120);
+        const card = (await page.locator('.hovercard').allInnerTexts())[0];
+        const [kicker, title] = (card ?? '').split('\n');
+        if (kicker && /^(city|monument|battle|siege|site|route)\b/i.test(kicker.trim())) {
+          await page.mouse.click(x, y);
+          clicked = title ?? kicker;
+          break search;
+        }
+      }
+  await page.waitForTimeout(800);
+  const hash = await page.evaluate(() => location.hash);
+  check(!!clicked && hash.includes(`year=${year}`), `clicking the marker "${clicked}" at ${formatYear(year)} keeps the year (${hash})`);
   await page.keyboard.press('Escape');
 }
 

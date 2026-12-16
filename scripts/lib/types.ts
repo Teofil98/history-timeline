@@ -25,6 +25,7 @@ export interface EntryFM {
   died?: HistDate;
   parent?: string;
   person?: string;
+  realm?: string;
   importance: number;
   tags: string[];
   summary?: string;
@@ -74,6 +75,7 @@ export interface PersonFM {
   gender: string;
   roles: string[];
   offices?: OfficeHolding[];
+  reigns?: { realm: string; title?: string; start: HistDate; end?: HistDate }[];
   family?: {
     father?: string;
     mother?: string;
@@ -197,4 +199,40 @@ export interface GlossaryTerm {
   language?: string;
   definition: string;
   entry?: string;
+}
+
+export interface Realm {
+  id: string;
+  name: string;
+  altNames?: string[];
+  lane?: string;
+  kind: string;
+  start: HistDate;
+  end?: HistDate;
+  summary: string;
+  members?: string[];
+  capitals?: { marker: string; start: number; end?: number }[];
+  mapNames?: string[];
+  leaderOffices?: string[];
+  entry?: string;
+  confidence?: string;
+}
+
+export interface Relation {
+  id: string;
+  type: 'war' | 'alliance' | 'subject' | 'treaty' | 'marriage' | 'trade';
+  parties: string[];
+  start: HistDate;
+  end: HistDate;
+  title: string;
+  summary: string;
+  people?: string[];
+  entry?: string;
+  confidence: string;
+  references: Cite[];
+}
+
+export interface RelationsFile {
+  covers: { lane: string; from: number; to: number }[];
+  relations: Relation[];
 }

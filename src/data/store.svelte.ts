@@ -1,5 +1,6 @@
 /** Loads the build output and answers queries about it. Lane bodies are fetched lazily. */
 import type { KeyframeRef } from '../map/keyframes';
+import { realmExistsAt, type Coverage, type Realm, type Relation } from './realms';
 import { loadJson } from './load';
 import type {
   CatalogItem,
@@ -19,6 +20,17 @@ import type {
   VocabItem,
 } from './types';
 import { dateToT, toAstro, type HistDate } from '../util/years';
+
+/** A realm's leader at some moment, from a ruler entry or a person's reigns. */
+export interface Leader {
+  title: string;
+  role?: string;
+  start: HistDate;
+  end?: HistDate;
+  entry?: string;
+  person?: string;
+  importance: number;
+}
 
 export interface ReliefIndex {
   tile: number;
@@ -81,6 +93,10 @@ class DataStore {
   storyById = new Map<string, Story>();
   storyByLane = new Map<string, Story>();
   keyframes: KeyframeRef[] = [];
+  realms: Realm[] = [];
+  realmById = new Map<string, Realm>();
+  relations: Relation[] = [];
+  relationCovers: Coverage[] = [];
   offices = new Map<string, Office[]>(); // lane → offices
   tags: VocabItem[] = [];
   tagById = new Map<string, VocabItem>();
@@ -162,6 +178,15 @@ class DataStore {
       for (const p of places) this.placeById.set(p.id, p);
 
       // Map data indexes (optional: the app works without them).
+      const [realms, rels] = await Promise.all([
+        loadJson<Realm[]>('realms.json').catch(() => [] as Realm[]),
+        loadJson<{ covers: Coverage[]; relations: Relation[] }>('relations.json').catch(() => ({ covers: [], relations: [] })),
+      ]);
+      this.realms = realms;
+      for (const r of realms) this.realmById.set(r.id, r);
+      this.relations = rels.relations;
+      this.relationCovers = rels.covers;
+
       const [relief, basemaps, mapping, hidden] = await Promise.all([
         loadJson<ReliefIndex>('geo/relief/index.json').catch(() => null),
         loadJson<BasemapIndex>('geo/historical-basemaps/index.json').catch(() => null),
@@ -219,6 +244,37 @@ class DataStore {
     if (rulers.length) return rulers.sort((a, b) => b.importance - a.importance);
     const periods = active.filter((e) => ['period', 'dynasty'].includes(e.type));
     return periods.sort((a, b) => spanOf(a)[1] - spanOf(a)[0] - (spanOf(b)[1] - spanOf(b)[0])).slice(0, 1);
+  }
+
+  /**
+   * Leaders of a realm at t: ruler entries with this `realm`, and people whose `reigns` name it
+   * (a person with a ruler entry is listed once).
+   */
+  realmRulersAt(realm: Realm, t: number): Leader[] {
+    const out: Leader[] = [];
+    const seen = new Set<string>();
+    for (const e of this.entries) {
+      if (e.type !== 'ruler' || e.realm !== realm.id) continue;
+      const [a, b] = spanOf(e);
+      if (!(a <= t && t < b)) continue;
+      out.push({ title: e.title, start: e.start, end: e.end, entry: e.id, person: e.person, importance: e.importance });
+      if (e.person) seen.add(e.person);
+    }
+    for (const p of this.people) {
+      if (seen.has(p.id)) continue;
+      for (const r of p.reigns ?? []) {
+        if (r.realm !== realm.id) continue;
+        const [a, b] = spanOf(r);
+        if (!(a <= t && t < b)) continue;
+        out.push({ title: p.displayName ?? p.name, role: r.title, start: r.start, end: r.end, person: p.id, importance: p.importance });
+      }
+    }
+    return out.sort((a, b) => b.importance - a.importance);
+  }
+
+  /** Member realms of a group that exist at t. */
+  membersAt(realm: Realm, t: number): Realm[] {
+    return (realm.members ?? []).map((id) => this.realmById.get(id)).filter((r): r is Realm => !!r && realmExistsAt(r, t));
   }
 
   /** Office-holders in a given historical year. */

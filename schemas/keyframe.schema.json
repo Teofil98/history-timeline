@@ -34,7 +34,9 @@
               "status": { "enum": ["core", "province", "client", "ally", "sphere", "breakaway"], "description": "sphere: an outpost, trading enclave or area of influence that was not ruled from the centre (drawn dashed, like client and ally)." },
               "confidence": { "enum": ["high", "medium", "low"] },
               "sources": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
-              "notes": { "type": "string" }
+              "notes": { "type": "string" },
+              "realm": { "$ref": "common.schema.json#/$defs/id", "description": "The realm (content/realms/) this territory belongs to; clicking it opens that realm's country window." },
+              "of": { "$ref": "common.schema.json#/$defs/id", "description": "For province, client, ally and sphere: the realm it is subject or allied to." }
             }
           }
         }

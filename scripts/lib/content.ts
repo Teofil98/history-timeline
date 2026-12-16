@@ -13,6 +13,8 @@ import type {
   Marker,
   OfficesFile,
   PersonFM,
+  Realm,
+  RelationsFile,
   Story,
   VocabItem,
 } from './types';
@@ -60,6 +62,9 @@ export interface Corpus {
   places: Loaded<Place>[];
   markerFiles: Loaded<Marker[]>[];
   stories: Loaded<Story>[];
+  realmFiles: Loaded<Realm[]>[];
+  realms: Loaded<Realm>[];
+  relationFiles: Loaded<RelationsFile>[];
   keyframes: Keyframe[];
   laneMapping: Loaded<Record<string, string[]>> | null;
   /** Snapshot polygons left off the map (geo/snapshot-hide.yaml). */
@@ -135,6 +140,9 @@ export function loadCorpus(contentDir = CONTENT, geoDir = GEO): Corpus {
     places: [],
     markerFiles: [],
     stories: [],
+    realmFiles: [],
+    realms: [],
+    relationFiles: [],
     keyframes: [],
     laneMapping: null,
     snapshotHide: null,
@@ -188,6 +196,16 @@ export function loadCorpus(contentDir = CONTENT, geoDir = GEO): Corpus {
 
   for (const f of walk(path.join(contentDir, 'stories'), isYaml))
     push(corpus.stories, readYaml(f, issues));
+
+  for (const f of walk(path.join(contentDir, 'realms'), isYaml)) {
+    const rf = readYaml<Realm[]>(f, issues);
+    if (!rf) continue;
+    corpus.realmFiles.push(rf);
+    if (Array.isArray(rf.data))
+      rf.data.forEach((r, i) => corpus.realms.push({ file: `${rf.file}#${i}`, data: r }));
+  }
+  for (const f of walk(path.join(contentDir, 'relations'), isYaml))
+    push(corpus.relationFiles, readYaml(f, issues));
 
   for (const f of walk(path.join(geoDir, 'keyframes'), (p) => p.endsWith('.geojson'))) {
     const lane = path.basename(path.dirname(f));

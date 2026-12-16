@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/realms.schema.json",
+  "title": "Realms: the states, leagues and peoples a reader can click on the map (content/realms/<file>.yaml)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "name", "kind", "start", "summary"],
+    "properties": {
+      "id": { "$ref": "common.schema.json#/$defs/id" },
+      "name": { "type": "string", "minLength": 1 },
+      "altNames": { "type": "array", "items": { "type": "string" } },
+      "lane": {
+        "$ref": "common.schema.json#/$defs/id",
+        "description": "The civilization lane the realm belongs to, if any (Samnites or Dilmun may have none)."
+      },
+      "kind": {
+        "enum": ["city-state", "kingdom", "empire", "republic", "league", "people", "group", "culture"],
+        "description": "group: several independent states shown as one shading on the map (e.g. the city-states of Sumer); list them in members. culture: an archaeological culture, not a state."
+      },
+      "start": { "$ref": "common.schema.json#/$defs/histDate" },
+      "end": { "$ref": "common.schema.json#/$defs/histDate" },
+      "summary": { "type": "string", "minLength": 10, "description": "One or two sentences: what the realm was. Plain text." },
+      "members": {
+        "type": "array",
+        "items": { "$ref": "common.schema.json#/$defs/id" },
+        "description": "For a group or league: the realms in it."
+      },
+      "capitals": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["marker", "start"],
+          "properties": {
+            "marker": { "$ref": "common.schema.json#/$defs/id" },
+            "start": { "$ref": "common.schema.json#/$defs/histYear" },
+            "end": { "$ref": "common.schema.json#/$defs/histYear" }
+          }
+        }
+      },
+      "mapNames": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 },
+        "description": "Snapshot polygon NAMEs (geo/historical-basemaps) that stand for this realm while it exists. Keyframe features name their realm directly with the `realm` property."
+      },
+      "leaderOffices": {
+        "type": "array",
+        "items": { "$ref": "common.schema.json#/$defs/id" },
+        "description": "Offices of the realm's lane (content/offices/) whose holders are its leaders, e.g. [king, consul, dictator] for Rome."
+      },
+      "entry": { "$ref": "common.schema.json#/$defs/id", "description": "The entry to read about the realm." },
+      "confidence": { "$ref": "common.schema.json#/$defs/confidence" }
+    }
+  }
+}

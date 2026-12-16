@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schemas/relations.schema.json",
+  "title": "Diplomatic relations between realms (content/relations/<file>.yaml)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["covers", "relations"],
+  "properties": {
+    "covers": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Lanes and years for which this file records relations. Outside them the country window says relations are not written yet, rather than 'none'.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["lane", "from", "to"],
+        "properties": {
+          "lane": { "$ref": "common.schema.json#/$defs/id" },
+          "from": { "$ref": "common.schema.json#/$defs/histYear" },
+          "to": { "$ref": "common.schema.json#/$defs/histYear" }
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "type", "parties", "start", "end", "title", "summary", "confidence", "references"],
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "type": {
+            "enum": ["war", "alliance", "subject", "treaty", "marriage", "trade"],
+            "description": "subject: parties[0] is the overlord, parties[1] the subject (province, vassal, tributary or client). treaty: a sworn agreement (peace, boundary, brotherhood); its end is when it stopped applying, or its own year if only the making is known. marriage: a dynastic marriage between two realms' ruling houses."
+          },
+          "parties": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/id" },
+            "minItems": 2,
+            "uniqueItems": true,
+            "description": "Realm ids (content/realms/). Two for subject; two or more otherwise."
+          },
+          "start": { "$ref": "common.schema.json#/$defs/histDate" },
+          "end": { "$ref": "common.schema.json#/$defs/histDate" },
+          "title": { "type": "string", "minLength": 3, "description": "Short, e.g. 'Lagash–Umma border war' or 'Mari allied to Ur by marriage'." },
+          "summary": { "type": "string", "minLength": 20, "description": "One to three sentences in plain English: what happened and how we know." },
+          "people": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "description": "People involved (person ids), e.g. the bride and groom of a marriage." },
+          "entry": { "$ref": "common.schema.json#/$defs/id", "description": "The entry that tells this story." },
+          "confidence": { "$ref": "common.schema.json#/$defs/confidence" },
+          "references": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "common.schema.json#/$defs/referenceCite" }
+          }
+        }
+      }
+    }
+  }
+}

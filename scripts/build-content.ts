@@ -118,6 +118,7 @@ export function buildContent(): boolean {
       died: d.died,
       parent: d.parent,
       person: d.person,
+      realm: d.realm,
       importance: d.importance,
       tags: d.tags,
       summary: d.summary,
@@ -209,6 +210,14 @@ export function buildContent(): boolean {
     path.join(OUT, 'stories.json'),
     corpus.stories.map((s) => s.data),
   );
+  writeJson(
+    path.join(OUT, 'realms.json'),
+    corpus.realms.map((r) => r.data),
+  );
+  writeJson(path.join(OUT, 'relations.json'), {
+    covers: corpus.relationFiles.flatMap((f) => f.data.covers ?? []),
+    relations: corpus.relationFiles.flatMap((f) => f.data.relations ?? []),
+  });
   writeJson(
     path.join(OUT, 'keyframes-index.json'),
     corpus.keyframes.map((k) => ({

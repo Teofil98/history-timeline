@@ -20,6 +20,8 @@ After any change, run `npm run validate`. It fails on errors and lists warnings.
 | Map markers | `content/markers/<group>.yaml` | YAML list |
 | Places (gazetteer for place links) | `content/places/<group>.yaml` | YAML list |
 | Stories | `content/stories/<id>.yaml` | YAML |
+| Realms (states, leagues, peoples, cultures) | `content/realms/<lane>.yaml` | YAML list |
+| Relations between realms | `content/relations/<lane>.yaml` | YAML (`covers:` + `relations:`) |
 | Territory keyframes | `geo/keyframes/<lane>/<year>.geojson` | GeoJSON |
 
 The JSON Schemas in `schemas/` define every field.
@@ -131,6 +133,16 @@ Length targets are in `PLAN.md` §11.3.
 | B | Important non-rulers | 400–1,500 words with the Tier B sections | `people/<lane>/<name>.md` |
 | C | Everyone named in the text | A 50–250 word card | `people/<lane>/<name>.md` |
 | D | Office-holders from lists, other attested names | Data plus a 1–3 sentence `summary` where anything is known | `people/<lane>/index-*.yaml` |
+
+## Realms and relations
+
+Clicking a territory on the map opens its **country window** at the current date (it never moves the time): leaders, standing, capital, relations with other realms and recent battles.
+
+- **Realms** (`content/realms/<lane>.yaml`) are the states, leagues, peoples and archaeological cultures a reader can click: `id`, `name`, `kind` (city-state, kingdom, empire, republic, league, people, group, culture), `start`/`end`, a one- or two-sentence `summary`, and optionally `lane`, `members` (for a `group` such as the city-states of Sumer), `capitals` (marker ids with years), `mapNames` (snapshot polygon NAMEs that stand for the realm while it exists), `leaderOffices` (offices of the lane whose holders lead it, e.g. consuls) and `entry`.
+- **Map links.** Keyframe features name their realm with `realm`, and a province, client or ally of another realm with `of` (generators set both). Snapshot polygons are matched by `mapNames` and date.
+- **Leaders.** A ruler entry names its realm with `realm:`. A person without a ruler entry lists `reigns: [{ realm, title, start, end }]`.
+- **Relations** (`content/relations/<lane>.yaml`): `covers` lists the lanes and years the file records in full (elsewhere the window says relations are not written yet, rather than "none"); each relation has `id`, `type` (war, alliance, subject, treaty, marriage, trade), `parties` (realm ids; for `subject`, overlord first), `start`, `end` (for a treaty known only from its making, its own year), `title`, a plain-text `summary`, `confidence` and at least one reference from the catalog, plus optional `entry` and `people`. Never infer a relation the sources do not state; say "probably" in the summary and lower the confidence where scholars disagree.
+- The validator checks every id, that parties exist at the time, and warns when a keyframe draws a realm as another's province, client or ally in a covered year with no relation between them.
 
 ## References and Fiction
 

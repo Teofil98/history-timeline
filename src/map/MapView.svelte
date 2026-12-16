@@ -5,7 +5,8 @@
   import { interpolateZoom } from 'd3-interpolate';
   import { app, type MapMode } from '../state/app.svelte';
   import { data, spanOf } from '../data/store.svelte';
-  import { openEntry, openPerson } from '../state/nav.svelte';
+  import { openPerson } from '../state/nav.svelte';
+  import { realmForFeature } from '../data/realms';
   import { WORLD_H, WORLD_W } from './projection';
   import {
     diffTerritory,
@@ -1215,15 +1216,21 @@
     const r = overlayCanvas.getBoundingClientRect();
     const h = hitTest(ev.clientX - r.left, ev.clientY - r.top);
     if (h.marker) {
-      if (h.marker.entry && data.entryById.has(h.marker.entry) && data.entryById.get(h.marker.entry)!.type !== 'overview') openEntry(h.marker.entry);
+      // A marker on the map is there at the current date, so its entry opens without moving the time.
+      if (h.marker.entry && data.entryById.has(h.marker.entry) && data.entryById.get(h.marker.entry)!.type !== 'overview') app.openEntry(h.marker.entry);
       else app.markerCard = h.marker.id;
       return;
     }
-    const lane = h.feature?.lane ? data.laneById.get(h.feature.lane) : null;
-    // Opening a territory never moves the time (owner, 2026-12-16): the overview opens at the current date.
-    if (lane?.overviewEntry) app.openEntry(lane.overviewEntry);
-    else if (h.feature?.province) {
-      const g = governedProvinces().get(h.feature.province);
+    const f = h.feature;
+    if (!f) return;
+    // Clicking a territory opens its country window at the current date and never moves the time
+    // (owner, 2026-12-16).
+    const realm = realmForFeature(data.realms, f, app.t);
+    const near = { x: ev.clientX, y: ev.clientY };
+    if (realm) app.openCountry({ realm: realm.id }, near);
+    else if (f.lane) app.openCountry({ lane: f.lane, name: f.mapName ?? (f.key.startsWith('s') ? f.name : undefined) }, near);
+    else if (f.province) {
+      const g = governedProvinces().get(f.province);
       if (g?.[0]) openPerson(g[0], ev);
     }
   }
@@ -1240,9 +1247,12 @@
     }
     const f = hover.feature!;
     const lane = f.lane ? data.laneById.get(f.lane) : null;
+    const realm = realmForFeature(data.realms, f, app.t);
     const lines: string[] = [];
+    if (realm && !lane) lines.push('Click for details');
     if (lane) {
-      const rulers = data.rulersAt(lane.id, app.t);
+      const own = realm ? data.realmRulersAt(realm, app.t) : [];
+      const rulers = own.length ? own : realm ? [] : data.rulersAt(lane.id, app.t);
       if (rulers.length) lines.push(`${formatYear(app.year)}: ${rulers.map((r) => r.title).join(', ')}`);
       const STATUS: Record<string, string> = {
         province: 'Province',
@@ -1251,14 +1261,17 @@
         sphere: 'Outpost or sphere of influence, not ruled from the centre',
         breakaway: 'Breakaway state',
       };
-      if (f.status && STATUS[f.status]) lines.push(STATUS[f.status]!);
-      lines.push('Click to open');
+      if (f.status && STATUS[f.status]) {
+        const of = f.of ? data.realmById.get(f.of)?.name : undefined;
+        lines.push(STATUS[f.status]! + (of ? ` of ${of}` : ''));
+      }
+      lines.push('Click for details');
     }
     if (f.province) {
       const g = governedProvinces().get(f.province);
       if (g) lines.push(`Governor: ${g.map((id) => data.personById.get(id)?.displayName ?? data.personById.get(id)?.name).join(', ')}`);
     }
-    return { kicker: lane ? lane.name : 'Territory', title: f.name || lane?.name || '', lines };
+    return { kicker: lane ? lane.name : 'Territory', title: (realm && f.key.startsWith('s') ? realm.name : f.name) || lane?.name || '', lines };
   });
 
   // ---------- lifecycle ----------

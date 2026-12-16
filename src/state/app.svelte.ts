@@ -15,6 +15,16 @@ export interface CharWindow {
   y: number;
 }
 
+/** A country window: a realm (content/realms/), or failing that a lane territory by its map name. */
+export interface CountryWindow {
+  key: number;
+  realm?: string;
+  lane?: string;
+  name?: string;
+  x: number;
+  y: number;
+}
+
 export interface Filters {
   types: string[]; // empty = all
   tags: string[]; // entries must have any of these (empty = all)
@@ -111,6 +121,7 @@ class AppState {
 
   // Floating windows and overlays.
   windows = $state<CharWindow[]>([]);
+  countries = $state<CountryWindow[]>([]);
   searchOpen = $state(false);
   helpOpen = $state(false);
   peopleOpen = $state(false);
@@ -219,6 +230,29 @@ class AppState {
     this.windows = [...this.windows, { key: this.nextKey++, personId, x: Math.max(10, x), y: Math.max(60, y) }];
   }
 
+  /** Open (or bring to front) the country window of a realm or lane territory. Never moves the time. */
+  openCountry(target: { realm?: string; lane?: string; name?: string }, near?: { x: number; y: number }): void {
+    const same = (w: CountryWindow) => (target.realm ? w.realm === target.realm : !w.realm && w.lane === target.lane && w.name === target.name);
+    const existing = this.countries.find(same);
+    if (existing) {
+      this.countries = [...this.countries.filter((w) => w !== existing), existing];
+      return;
+    }
+    const n = this.countries.length;
+    const x = near ? Math.min(near.x + 24, window.innerWidth - 440) : window.innerWidth / 2 - 200 + n * 28;
+    const y = near ? Math.min(Math.max(near.y - 60, 60), window.innerHeight - 520) : 90 + n * 28;
+    this.countries = [...this.countries, { key: this.nextKey++, ...target, x: Math.max(10, x), y: Math.max(60, y) }];
+  }
+
+  closeCountry(key: number): void {
+    this.countries = this.countries.filter((w) => w.key !== key);
+  }
+
+  focusCountry(key: number): void {
+    const w = this.countries.find((x) => x.key === key);
+    if (w && this.countries[this.countries.length - 1] !== w) this.countries = [...this.countries.filter((x) => x !== w), w];
+  }
+
   closeWindow(key: number): void {
     this.windows = this.windows.filter((w) => w.key !== key);
   }
@@ -237,6 +271,10 @@ class AppState {
     if (this.markerCard) return !(this.markerCard = null);
     if (this.windows.length) {
       this.windows = this.windows.slice(0, -1);
+      return true;
+    }
+    if (this.countries.length) {
+      this.countries = this.countries.slice(0, -1);
       return true;
     }
     if (this.filtersOpen) return !(this.filtersOpen = false);
