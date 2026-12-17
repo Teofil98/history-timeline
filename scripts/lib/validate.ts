@@ -743,8 +743,19 @@ export function validateCorpus(
     const shFile = corpus.snapshotHide.file;
     const idxPath = path.join(GEO, 'historical-basemaps', 'index.json');
     const idx = fs.existsSync(idxPath)
-      ? (JSON.parse(fs.readFileSync(idxPath, 'utf8')) as { years: { year: number; names: string[] }[] })
+      ? (JSON.parse(fs.readFileSync(idxPath, 'utf8')) as { years: { year: number; file: string; names: string[] }[] })
       : null;
+    // The dataset's own name list leaves out a few polygons (e.g. "Italy" in 300 BC): read the file.
+    const topoNames = (file: string): Set<string> => {
+      const f = path.join(GEO, 'historical-basemaps', file);
+      if (!fs.existsSync(f)) return new Set();
+      const topo = JSON.parse(fs.readFileSync(f, 'utf8')) as {
+        objects: Record<string, { geometries?: { properties?: { NAME?: string | null } }[] }>;
+      };
+      return new Set(
+        Object.values(topo.objects).flatMap((o) => (o.geometries ?? []).map((g) => g.properties?.NAME ?? '')),
+      );
+    };
     const list = corpus.snapshotHide.data;
     if (!Array.isArray(list)) err(shFile, 'must be a list of { snapshot, name, reason }');
     else
@@ -755,7 +766,26 @@ export function validateCorpus(
         }
         const y = idx?.years.find((x) => x.year === h.snapshot);
         if (idx && !y) err(shFile, `there is no ${h.snapshot} snapshot`);
-        else if (y && !y.names.includes(h.name)) err(shFile, `the ${h.snapshot} snapshot has no polygon "${h.name}"`);
+        else if (y && !y.names.includes(h.name) && !topoNames(y.file).has(h.name))
+          err(shFile, `the ${h.snapshot} snapshot has no polygon "${h.name}"`);
+        if (h.outsideLane !== undefined && typeof h.outsideLane !== 'boolean')
+          err(shFile, `${h.snapshot} "${h.name}": outsideLane must be true or false`);
+        if (!h.outsideLane) continue;
+        // Hidden only outside its lane's years: it needs a lane, and the lane must begin or end while
+        // the snapshot is shown (until the next snapshot), or the entry does nothing.
+        const laneId = Object.entries(corpus.laneMapping?.data ?? {}).find(([, ns]) => ns.includes(h.name))?.[0];
+        const lane = laneId ? lanes.get(laneId)?.data : undefined;
+        if (!lane) {
+          err(shFile, `${h.snapshot} "${h.name}": outsideLane needs a polygon mapped to a lane in geo/lane-mapping.yaml`);
+          continue;
+        }
+        const next = idx?.years.map((x) => x.year).filter((x) => x > h.snapshot).sort((a, b) => a - b)[0];
+        const from = toAstro(h.snapshot);
+        const to = next !== undefined ? toAstro(next) : Infinity;
+        const a = lane.start ? toAstro(lane.start.year) : -Infinity;
+        const b = lane.end ? toAstro(lane.end.year) + 1 : Infinity;
+        if (a <= from && to <= b)
+          warn(shFile, `${h.snapshot} "${h.name}": outsideLane has no effect, the ${laneId} lane exists for all the years this snapshot is shown`);
       }
   }
 

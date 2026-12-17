@@ -176,6 +176,34 @@ for (const [year, lon, lat] of [
   await page.keyboard.press('Escape');
 }
 
+// 6. Lane territory only in the lane's years (owner, 2026-12-16; src/map/laneYears.ts): the 700 BC
+// snapshot's Babylonia is Mesopotamia's in 560 BC and gone after the lane ends in 539 BC; the Franks of
+// AD 450, before the France lane begins in 481, are drawn uncoloured, as a people.
+/** Hover cards met over a grid of the map, as "KICKER | title". */
+async function sweep(year: number, lon: number, lat: number, z: number): Promise<Set<string>> {
+  await go(`#year=${year}&map=${lon},${lat},${z}`, 2500);
+  const box = await page.locator('canvas.interactive').boundingBox();
+  const seen = new Set<string>();
+  if (box)
+    for (let fy = 0.1; fy <= 0.8; fy += 0.05)
+      for (let fx = 0.25; fx <= 0.95; fx += 0.035) {
+        await page.mouse.move(box.x + box.width * fx, box.y + box.height * fy);
+        await page.waitForTimeout(80);
+        const card = (await page.locator('.hovercard').allInnerTexts())[0];
+        if (card) seen.add(card.split('\n').slice(0, 2).map((s) => s.trim()).join(' | '));
+      }
+  return seen;
+}
+{
+  const before = await sweep(-560, 45, 33, 10);
+  check(before.has('MESOPOTAMIA | Babylonia'), `560 BC: Babylonia is drawn as Mesopotamia's territory`);
+  const after = await sweep(-520, 45, 33, 10);
+  const left = [...after].filter((c) => /\| (Assyria|Babylonia|Elam|Hittites)$/.test(c));
+  check(left.length === 0, `520 BC, after the Mesopotamia lane ends: no Assyria, Babylonia, Elam or Hittites${left.length ? ` (${left.join(', ')})` : ''}`);
+  const franks = await sweep(450, 6.7, 51.5, 20);
+  check(franks.has('TERRITORY | Franks'), `AD 450, before the France lane begins: the Franks are drawn uncoloured`);
+}
+
 check(errors.length === 0, `no page errors${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
 await browser.close();
 console.log(`\n${passed} passed, ${failures.length} failed.`);

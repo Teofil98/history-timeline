@@ -35,6 +35,8 @@ export interface MapFeature {
   of?: string;
   province?: string;
   confidence?: string;
+  /** Snapshots: left off the map while its lane does not exist (geo/snapshot-hide.yaml, laneYears.ts). */
+  hideOutsideLane?: boolean;
   path: Path2D;
   box: Box;
   area: number; // world units², of the projected outline
@@ -333,7 +335,9 @@ export function loadSnapshot(year: number): Promise<MapFeature[]> {
               const name = props.NAME ?? '';
               if (data.hiddenPolygons.has(`${year}|${name}`)) return null;
               const lane = data.laneOfPolygon.get(name) ?? (props.SUBJECTO ? data.laneOfPolygon.get(props.SUBJECTO) : undefined);
-              return toMapFeature(f, `s${year}:${i}`, { name, lane });
+              const hideOutsideLane = data.hiddenOutsideLane.has(`${year}|${name}`) || undefined;
+              // The lane is kept here; snapshotAt (laneYears.ts) drops it outside the lane's years.
+              return toMapFeature(f, `s${year}:${i}`, { name, lane, hideOutsideLane });
             })
             .filter((x): x is MapFeature => x !== null),
         )

@@ -34,6 +34,8 @@ export interface Loaded<T> {
 export interface SnapshotHide {
   snapshot: number;
   name: string;
+  /** Hide only while the polygon's lane does not exist (see src/map/laneYears.ts). */
+  outsideLane?: boolean;
   reason: string;
 }
 

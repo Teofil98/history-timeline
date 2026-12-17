@@ -1,5 +1,6 @@
 /*
- * npm run check:borders — reports suspicious borders on the map, frame by frame. A report, not a gate.
+ * npm run check:borders — reports suspicious borders on the map, frame by frame. Mostly a report; it
+ * fails (exit 1) only on territory of a lane shown outside the lane's years (3 below).
  *
  * The map shows, for each lane, either its hand-made keyframe in force (geo/keyframes/<lane>/) or the
  * historical-basemaps snapshot polygons mapped to it (geo/lane-mapping.yaml). This walks every
@@ -8,7 +9,9 @@
  *      overlaps its old self (e.g. Elam moving from Susiana to Fars in the 4000 BC snapshot);
  *   2. anachronistic names: a territory named after a city of the lane whose marker begins later
  *      (e.g. a state "Ur" shown at 4000 BC when the city marker begins c. 2900 BC);
- *   3. territory of a lane shown before the lane begins or after it ends;
+ *   3. territory of a lane shown before the lane begins or after it ends. Snapshot polygons follow the
+ *      app's rule (src/map/laneYears.ts: uncoloured or hidden outside the lane's years), so this
+ *      catches keyframes and any change that bypasses the rule. An error;
  *   4. capitals outside their lane's territory: a city marker with `capitalOf` that does not lie in
  *      the lane's territory at the start and the middle of its years as capital.
  * Add --lane=<id> to report one lane only, --slice=<id> (a slice in content/lanes.yaml) for one period.
@@ -23,6 +26,7 @@ import type { Feature, MultiPolygon, Polygon } from 'geojson';
 import { loadCorpus } from './lib/content';
 import { GEO } from './lib/paths';
 import { pickKeyframe, type KeyframeRef } from '../src/map/keyframes';
+import { snapshotStanding } from '../src/map/laneYears';
 import { formatYear, toAstro } from '../src/util/years';
 
 const onlyLane = process.argv.find((a) => a.startsWith('--lane='))?.slice(7);
@@ -43,6 +47,8 @@ const JUMP_OVERLAP = 0.25;
 interface Shape {
   name: string;
   lane: string;
+  /** Snapshots: hidden outside the lane's years (geo/snapshot-hide.yaml `outsideLane`). */
+  hideOutsideLane?: boolean;
   /** Solid territory (not allies or clients). */
   solid: boolean;
   polys: PCMulti;
@@ -73,11 +79,14 @@ function snapshotShapes(year: number): Shape[] {
   const fc = feature(topo, obj) as unknown as { features: Feature[] };
   s = [];
   for (const f of fc.features) {
-    const name = (f.properties as { NAME?: string } | null)?.NAME;
-    const lane = name ? laneOfName.get(name) : undefined;
-    if (name && corpus.snapshotHide?.data.some((h) => h.snapshot === year && h.name === name)) continue;
+    const props = f.properties as { NAME?: string; SUBJECTO?: string } | null;
+    const name = props?.NAME;
+    // As the app (src/map/geo.ts): by name, else by the state it is subject to.
+    const lane = name ? (laneOfName.get(name) ?? (props?.SUBJECTO ? laneOfName.get(props.SUBJECTO) : undefined)) : undefined;
+    const hide = name ? corpus.snapshotHide?.data.find((h) => h.snapshot === year && h.name === name) : undefined;
+    if (hide && !hide.outsideLane) continue;
     if (!name || !lane || !f.geometry || (f.geometry.type !== 'Polygon' && f.geometry.type !== 'MultiPolygon')) continue;
-    s.push({ name, lane, solid: true, polys: toPolys(f.geometry) });
+    s.push({ name, lane, solid: true, hideOutsideLane: Boolean(hide), polys: toPolys(f.geometry) });
   }
   snapCache.set(year, s);
   return s;
@@ -95,6 +104,10 @@ function keyframeShapes(lane: string, year: number): Shape[] {
   }));
 }
 
+/** Each snapshot polygon of a lane as drawn at t (laneYears.ts): its lane's, or none (uncoloured or hidden). */
+const asDrawn = (s: Shape[], t: number) =>
+  s.filter((x) => snapshotStanding(x.lane, laneById.get(x.lane), t, x.hideOutsideLane) === 'lane');
+
 /** What the map shows for every lane at year y (historical), as the app does. */
 function shapesAt(y: number): { shapes: Shape[]; source: Map<string, string> } {
   const t = toAstro(y) + 0.5;
@@ -110,7 +123,7 @@ function shapesAt(y: number): { shapes: Shape[]; source: Map<string, string> } {
     source.set(lane, `keyframe ${formatYear(k)}`);
   }
   if (snap !== undefined)
-    for (const s of snapshotShapes(snap))
+    for (const s of asDrawn(snapshotShapes(snap), t))
       if (!withKeyframe.has(s.lane)) {
         shapes.push(s);
         if (!source.has(s.lane)) source.set(s.lane, `snapshot ${formatYear(snap)}`);
@@ -203,9 +216,16 @@ for (const k of corpus.keyframes) {
   changeYears.add(k.year);
   if (k.until !== undefined) changeYears.add(k.until);
 }
+// A lane's territory appears when it begins and goes when it ends (the year after its end year).
+for (const l of lanes) {
+  if (l.start && l.start.year >= OLDEST_SNAPSHOT) changeYears.add(l.start.year);
+  if (l.end) changeYears.add(l.end.year === -1 ? 1 : l.end.year + 1);
+}
 const years = [...changeYears].sort((a, b) => a - b);
 const lanesToCheck = lanes.filter((l) => !onlyLane || l.id === onlyLane);
 const reports: string[] = [];
+/** Territory shown outside the lane's years: the one kind of report that fails the check. */
+const errors: string[] = [];
 
 const cityMarkers = corpus.markers.flatMap((m) => m.data).filter((m) => m.type === 'city');
 const lonLat = (loc: unknown): [number, number] | null => {
@@ -225,7 +245,7 @@ for (const y of years) {
     const life: [number, number] = [lane.start ? toAstro(lane.start.year) : -Infinity, lane.end ? toAstro(lane.end.year) + 1 : Infinity];
     const t = toAstro(y) + 0.5;
     if (now.size && (t < life[0] || t >= life[1]))
-      reports.push(`${lane.id} @ ${formatYear(y)} (${cur.source.get(lane.id)}): territory shown (${[...now.keys()].join(', ')}) outside the lane's years`);
+      errors.push(`${lane.id} @ ${formatYear(y)} (${cur.source.get(lane.id)}): territory shown (${[...now.keys()].join(', ')}) outside the lane's years`);
 
     // Anachronistic names: a territory named after one of the lane's cities that does not exist yet.
     for (const name of now.keys()) {
@@ -270,4 +290,12 @@ for (const m of cityMarkers) {
 }
 
 for (const r of reports) console.log(r);
-console.log(`\n${reports.length} border report(s)${onlyLane ? ` for ${onlyLane}` : ''}${slice ? ` in ${slice.name}` : ''}.`);
+for (const r of errors) console.log(`ERROR ${r}`);
+const scope = `${onlyLane ? ` for ${onlyLane}` : ''}${slice ? ` in ${slice.name}` : ''}`;
+console.log(`\n${reports.length} border report(s)${scope}.`);
+if (errors.length) {
+  console.log(
+    `${errors.length} error(s): lane territory outside the lane's years. Fix the keyframe, the lane's years, or geo/snapshot-hide.yaml.`,
+  );
+  process.exitCode = 1;
+}

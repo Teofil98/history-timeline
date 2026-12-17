@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
+  import { onMount, untrack } from 'svelte';
   import { select } from 'd3-selection';
   import { zoom as d3zoom, zoomIdentity, type ZoomBehavior, type ZoomTransform } from 'd3-zoom';
   import { interpolateZoom } from 'd3-interpolate';
@@ -7,6 +7,7 @@
   import { data, spanOf } from '../data/store.svelte';
   import { openPerson } from '../state/nav.svelte';
   import { realmForFeature } from '../data/realms';
+  import { liveLanesKey, snapshotAt } from './laneYears';
   import { WORLD_H, WORLD_W } from './projection';
   import {
     diffTerritory,
@@ -52,6 +53,8 @@
   let seaLevel = $state<number | null>(null);
   let shelf: { depth: number; path: Path2D } | null = null;
   let ice = $state<{ age: number; path: Path2D } | null>(null);
+  /** The snapshot as loaded, and as drawn at the current date (lane territory only in the lane's years). */
+  let snapshotRaw: MapFeature[] = [];
   let snapshot: MapFeature[] = [];
   /** lane → { year, features } for lanes with hand-made keyframes in force. */
   let keyframes = new Map<string, { year: number; features: MapFeature[] }>();
@@ -90,19 +93,31 @@
     if (y === snapshotYear) return;
     const target = y;
     if (target === null) {
-      snapshot = [];
+      snapshotRaw = [];
       snapshotYear = null;
-      rebuildLabels();
-      baseDirty = true;
+      applySnapshot();
       return;
     }
     loadSnapshot(target).then((fs) => {
       if (snapshotFor(app.t) !== target) return;
-      snapshot = fs;
+      snapshotRaw = fs;
       snapshotYear = target;
-      rebuildLabels();
+      applySnapshot();
     });
   });
+
+  /** Changes only when some lane begins or ends, not on every frame of playback. */
+  const liveLanes = $derived(liveLanesKey(data.lanes, app.t));
+  $effect(() => {
+    void liveLanes;
+    untrack(applySnapshot);
+  });
+
+  function applySnapshot() {
+    snapshot = snapshotAt(snapshotRaw, (id) => data.laneById.get(id), app.t);
+    rebuildLabels();
+    baseDirty = true;
+  }
 
   $effect(() => {
     const t = app.t;
@@ -237,7 +252,7 @@
     const captionHost = new Map<string, string>();
     for (const [lane, names] of data.polygonsOfLane) {
       if (overridden.has(lane)) continue;
-      const host = names.find((n) => byName.has(n));
+      const host = names.find((n) => byName.get(n)?.some((f) => f.lane === lane));
       const laneName = data.laneById.get(lane)?.name;
       if (host && laneName && !laneName.toLowerCase().includes(host.toLowerCase())) captionHost.set(host, laneName);
     }

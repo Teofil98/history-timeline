@@ -112,6 +112,8 @@ class DataStore {
   polygonsOfLane = new Map<string, string[]>();
   /** Snapshot polygons left off the map, as `<snapshot year>|<name>` (geo/snapshot-hide.yaml). */
   hiddenPolygons = new Set<string>();
+  /** Snapshot polygons left off the map only outside their lane's years (`outsideLane: true`). */
+  hiddenOutsideLane = new Set<string>();
 
   private laneBodies = new Map<string, Promise<Map<string, EntryFull>>>();
   private peopleBodies = new Map<string, Promise<Record<string, PersonBody>>>();
@@ -191,9 +193,9 @@ class DataStore {
         loadJson<ReliefIndex>('geo/relief/index.json').catch(() => null),
         loadJson<BasemapIndex>('geo/historical-basemaps/index.json').catch(() => null),
         loadJson<Record<string, string[]>>('geo/lane-mapping.json').catch(() => ({})),
-        loadJson<{ snapshot: number; name: string }[]>('geo/snapshot-hide.json').catch(() => []),
+        loadJson<{ snapshot: number; name: string; outsideLane?: boolean }[]>('geo/snapshot-hide.json').catch(() => []),
       ]);
-      for (const h of hidden) this.hiddenPolygons.add(`${h.snapshot}|${h.name}`);
+      for (const h of hidden) (h.outsideLane ? this.hiddenOutsideLane : this.hiddenPolygons).add(`${h.snapshot}|${h.name}`);
       this.relief = relief;
       this.basemaps = basemaps;
       for (const [lane, names] of Object.entries(mapping)) {
