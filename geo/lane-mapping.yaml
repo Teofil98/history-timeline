@@ -29,11 +29,13 @@ china: ["Zhou states", "Qin", "Han", "Han Empire", "Jin", "Jin Empire", "Sui Emp
 japan: ["Yamato", "Japan", "Japan (Warring States)", "Jōmon"]
 korea: ["Silla", "Goryeo", "Korea", "Koreans"]
 southeast-asia: ["Austro-Asiatic rice cultures", "Khmer Empire", "Srivijaya Empire", "Ayutthaya"]
-nubia: ["Kush", "Kushites", "Meroe", "Kerma"]
+# "Kushites" (AD 700) is a polygon in the Horn of Africa (Somalia), not Nubia: left unmapped.
+nubia: ["Kush", "Meroe", "Kerma"]
 ethiopia: ["Axum", "Ethiopia"]
 west-africa: ["Ghana", "Mali", "Songhai", "Kanem", "Kanem-Bornu", "Benin", "Oyo", "Asante", "Sokoto Caliphate"]
 east-southern-africa: ["Zimbabwe", "Zulu", "Zululand"]
-mesoamerica: ["Mesoamerican hunter-gatherers and maïze farmers", "Olmec", "Teotihuacan", "Maya", "Maya city-states", "Maya states", "Maya chiefdoms and states", "Aztec Empire"]
+# "Maya" (AD 1600–1815) is a polygon in Western Australia (around Carnarvon), not the Maya: left unmapped.
+mesoamerica: ["Mesoamerican hunter-gatherers and maïze farmers", "Olmec", "Teotihuacan", "Maya city-states", "Maya states", "Maya chiefdoms and states", "Aztec Empire"]
 andes: ["Wari", "Chimú", "Chimú Empire", "Inca Empire", "Norte Chico", "Valdivia", "Chinchorro culture"]
 north-america: ["United States", "United States of America"]
 latin-america: ["Mexico"]

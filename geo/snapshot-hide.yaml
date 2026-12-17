@@ -2,6 +2,11 @@
 # off the map. A hidden polygon leaves the area blank (or to a hand-made keyframe) rather than
 # showing a state that did not exist. Remove an entry once a keyframe covers those years.
 # Each entry: the snapshot year (file name), the polygon's NAME, and why it is hidden.
+#
+# Outside its lane's years a polygon mapped to a lane is drawn uncoloured, like an unmapped people
+# (src/map/laneYears.ts). `outsideLane: true` hides it then instead, when its name is wrong for those
+# years; while the lane exists it is drawn as usual. `npm run check:borders` fails on any lane
+# territory left outside its lane's years.
 
 - snapshot: -2000
   name: Ur
@@ -23,3 +28,77 @@
     lane begins. No state existed there: the Susiana plain had farming villages and towns such as
     Chogha Mish, and the name Elam is first found in Mesopotamian texts of the mid-third millennium
     BC. From 4400 BC the hand-made keyframes draw the Susiana plain.
+
+# ---- Lane territory outside the lane's years (owner, 2026-12-16; DECISIONS.md 2026-12-17) ----
+- snapshot: -5000
+  name: Hurrian Kingdoms
+  reason: >-
+    "Hurrian Kingdoms" around the upper Tigris and Lake Van, shown for 5000–4001 BC, before the
+    Anatolia & Levant lane begins. The Hurrians first appear in texts of the late third millennium
+    BC; there were no kingdoms of theirs in the fifth millennium.
+- snapshot: -4000
+  name: Hurrian Kingdoms
+  outsideLane: true
+  reason: >-
+    The same polygon, hidden for 4000–3301 BC, before the Anatolia & Levant lane begins (the name is
+    still early after that; for the Bronze Age slice).
+- snapshot: -4000
+  name: Minoan
+  outsideLane: true
+  reason: >-
+    "Minoan" on Crete, hidden for 4000–3201 BC, before the Greece lane begins: Crete was in its
+    Final Neolithic, and the Early Minoan period begins about 3100 BC.
+- snapshot: -4000
+  name: Cycladic
+  outsideLane: true
+  reason: >-
+    "Cycladic" in the central Cyclades, hidden for 4000–3201 BC, before the Greece lane begins: the
+    Early Cycladic culture begins about 3200 BC.
+- snapshot: -4000
+  name: Indus valley civilization
+  outsideLane: true
+  reason: >-
+    "Indus valley civilization" from Gujarat to the Punjab, hidden for 4000–3301 BC, before the
+    India lane begins. Its Early Harappan phase begins about 3300 BC and its cities about 2600 BC;
+    before that the region had farming villages such as Mehrgarh.
+- snapshot: -4000
+  name: Kerma
+  outsideLane: true
+  reason: >-
+    "Kerma" on the Nile around the Third Cataract, hidden for 4000–3801 BC, before the Nubia lane
+    begins. The Kerma culture is named after a town that grew up from about 2500 BC.
+- snapshot: -700
+  name: Assyria
+  outsideLane: true
+  reason: >-
+    Shown until 501 BC by the 700 BC snapshot; hidden after 539 BC, when the Mesopotamia lane ends
+    with Cyrus taking Babylon and the region is part of the Achaemenid Empire. (Assyria itself fell in
+    612–609 BC; the polygon is wrong from then on, for the keyframes of the Iron Age slice.)
+- snapshot: -700
+  name: Babylonia
+  outsideLane: true
+  reason: >-
+    Hidden after 539 BC, when Cyrus took Babylon and the Mesopotamia lane ends; the 700 BC snapshot
+    would otherwise show an independent Babylonia until 501 BC.
+- snapshot: -700
+  name: Elam
+  outsideLane: true
+  reason: >-
+    Hidden after 539 BC, when the Mesopotamia lane ends; Susa and the Elamite lowlands were then part
+    of the Achaemenid Empire.
+- snapshot: -700
+  name: Hittites
+  outsideLane: true
+  reason: >-
+    "Hittites" over central and south-eastern Anatolia, hidden after 546 BC, when the Anatolia &
+    Levant lane ends with Cyrus' conquest of Lydia and Anatolia is Achaemenid.
+- snapshot: -300
+  name: Italy
+  reason: >-
+    A small polygon named "Italy" in western Sicily, around Panormus and Lilybaeum, shown for
+    300–201 BC, when the Italy lane has not begun and that part of Sicily was held by Carthage.
+- snapshot: 400
+  name: Meroe
+  reason: >-
+    "Meroe" on the middle Nile, shown for AD 400–499, after the Nubia lane ends: the kingdom of Meroe
+    ended in the mid-fourth century AD.
