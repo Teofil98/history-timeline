@@ -22,8 +22,26 @@
 
   let personBody = $state<PersonBody | null>(null);
 
+  // Back/Forward return to where the reader left an entry: the panel reports its scroll position
+  // when navigation leaves a history slot, and restores it after the entry renders again.
+  app.readPanelScroll = () => scroller?.scrollTop ?? null;
+  $effect(() => () => (app.readPanelScroll = null));
+
+  /** After an entry renders: go to a requested section, back to a remembered position, or to the top. */
+  function place(): void {
+    const sec = app.pendingSection;
+    const y = app.panelRestore;
+    app.pendingSection = null;
+    app.panelRestore = null;
+    if (!scroller) return;
+    const target = sec ? scroller.querySelector(`#sec-${CSS.escape(sec)}`) : null;
+    if (target) target.scrollIntoView({ block: 'start' });
+    else scroller.scrollTop = y ?? 0;
+  }
+
   $effect(() => {
     const id = app.entryId;
+    void app.panelNav; // Back/Forward to the same entry id must still re-place the scroll
     if (!id) {
       full = null;
       return;
@@ -37,7 +55,7 @@
         personBody = b;
         loading = false;
         await tick();
-        if (scroller) scroller.scrollTop = 0;
+        place();
       });
       return;
     }
@@ -46,11 +64,7 @@
       full = e;
       loading = false;
       await tick();
-      const sec = app.pendingSection;
-      if (sec && scroller) {
-        scroller.querySelector(`#sec-${CSS.escape(sec)}`)?.scrollIntoView({ block: 'start' });
-        app.pendingSection = null;
-      } else if (scroller) scroller.scrollTop = 0;
+      place();
     });
   });
 

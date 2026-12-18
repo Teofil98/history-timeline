@@ -112,6 +112,14 @@ class AppState {
   readingMode = $state(saved.readingMode);
   /** Section to scroll to after the entry renders. */
   pendingSection = $state<string | null>(null);
+  /** Where each panel-history slot was left, so Back/Forward return to the same place (parallel to panelHistory). */
+  private panelScroll: number[] = [];
+  /** Scroll position to restore after the entry renders (set by Back/Forward). */
+  panelRestore: number | null = null;
+  /** Bumped on every Back/Forward, so the panel re-places itself even when the entry id is unchanged. */
+  panelNav = $state(0);
+  /** Reads the panel's current scroll position; registered by the reading panel (null when it is not shown). */
+  readPanelScroll: (() => number | null) | null = null;
 
   // Story mode.
   storyId = $state<string | null>(null);
@@ -191,28 +199,45 @@ class AppState {
       return;
     }
     if (!opts.keepHistory) {
+      this.rememberPanelScroll();
       const h = this.panelHistory.slice(0, this.panelIndex + 1);
+      const sc = this.panelScroll.slice(0, this.panelIndex + 1);
       h.push(id);
+      sc.push(0);
       this.panelHistory = h.slice(-100);
+      this.panelScroll = sc.slice(-100);
       this.panelIndex = this.panelHistory.length - 1;
     }
     this.entryId = id;
     this.pendingSection = opts.section ?? null;
+    this.panelRestore = null;
     this.panelCollapsed = false;
   }
 
+  /** Save where the reader is in the current history slot before leaving it. */
+  private rememberPanelScroll(): void {
+    const y = this.readPanelScroll?.();
+    if (this.panelIndex >= 0 && y != null) this.panelScroll[this.panelIndex] = y;
+  }
+
+  /** Go to a slot of the panel history, back where it was left. */
+  goToPanelIndex(i: number): void {
+    if (i < 0 || i >= this.panelHistory.length || i === this.panelIndex) return;
+    this.rememberPanelScroll();
+    this.panelIndex = i;
+    this.entryId = this.panelHistory[i]!;
+    this.pendingSection = null;
+    this.panelRestore = this.panelScroll[i] ?? 0;
+    this.panelCollapsed = false;
+    this.panelNav++;
+  }
+
   panelBack(): void {
-    if (this.panelIndex > 0) {
-      this.panelIndex--;
-      this.entryId = this.panelHistory[this.panelIndex]!;
-    }
+    this.goToPanelIndex(this.panelIndex - 1);
   }
 
   panelForward(): void {
-    if (this.panelIndex < this.panelHistory.length - 1) {
-      this.panelIndex++;
-      this.entryId = this.panelHistory[this.panelIndex]!;
-    }
+    this.goToPanelIndex(this.panelIndex + 1);
   }
 
   private nextKey = 1;

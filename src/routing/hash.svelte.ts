@@ -3,6 +3,8 @@
  * #entry=rome-trajan&year=106, #person=rome-p-agrippa, #map=12.5,41.9,40 (lon,lat,zoom; read only).
  * Chapters are 1-based in the URL.
  * Entry, story and person changes push history entries; year changes only replace the URL.
+ * Each browser history entry also records the reading panel's history slot ({ panel: index }), so the
+ * browser's Back/Forward return to that slot and to where the reader left it.
  */
 import { app } from '../state/app.svelte';
 import { data } from '../data/store.svelte';
@@ -64,17 +66,27 @@ export function useHashRouting(): void {
   $effect(() => {
     if (!data.ready || !app.routeReady) return; // never overwrite a deep link before it has been applied
     const hash = buildHash();
+    const state = { panel: app.panelIndex };
     if (applying) return;
     if (hash === location.hash) return;
     const structural = hash.replace(/&?year=-?\d+/, '');
     if (structural !== lastStructural) {
-      history.pushState(null, '', hash);
+      history.pushState(state, '', hash);
       lastStructural = structural;
     } else {
-      history.replaceState(null, '', hash);
+      history.replaceState(state, '', hash);
     }
   });
-  const onPop = () => applyHash(location.hash);
+  const onPop = (ev: PopStateEvent) => {
+    // Return to the panel-history slot this browser entry was made in, if it still holds the same entry.
+    const slot = (ev.state as { panel?: unknown } | null)?.panel;
+    const entry = parseHash(location.hash).entry;
+    if (typeof slot === 'number' && entry && app.panelHistory[slot] === entry) {
+      applying = true;
+      app.goToPanelIndex(slot);
+    }
+    applyHash(location.hash);
+  };
   window.addEventListener('popstate', onPop);
   $effect(() => () => window.removeEventListener('popstate', onPop));
 }
