@@ -1,11 +1,12 @@
 ---
 id: mesopotamia-p-enheduanna
 lane: mesopotamia
-tier: C
+tier: A
 importance: 4
 entry: mesopotamia-enheduanna
 name: Enheduanna
 altNames:
+- Enheduana
 - En-hedu-ana
 floruit:
   start: -2285
@@ -17,20 +18,24 @@ roles:
 - noblewoman
 family:
   father: mesopotamia-p-sargon
+  siblings:
+  - mesopotamia-p-rimush
+  - mesopotamia-p-manishtushu
 relations:
 - type: enemy
   person: mesopotamia-p-lugal-ane
-  note: The rebel who, in her hymn, drove her from her temple
+  note: The rebel who, in The Exaltation of Inana, drove her from her temple at Ur
+deeds:
+- label: En-priestess of Nanna at Ur, known from her disk
+  entry: mesopotamia-enheduanna
 silhouette:
   culture: near-eastern
   role: priest
-summary: Daughter of Sargon of Akkad and en-priestess of the moon god at Ur, to whom hymns to Inanna and a cycle of temple hymns are attributed; often called the first author known by name.
+summary: Daughter of Sargon of Akkad and en-priestess of the moon god Nanna at Ur (c. 2285–2250 BC), known from a disk and the seals of her household; later scribes attributed to her hymns to Inana and the Temple Hymns, and she is often called the first author known by name, though her authorship is debated.
 tags:
 - religion
 - art-literature
 - women
-completeness: brief
+completeness: full
 confidence: medium
 ---
-
-Enheduanna was installed by her father [[p:mesopotamia-p-sargon|Sargon]] as *en-priestess* of the moon god Nanna at [[l:ur|Ur]], an office she held into the reign of [[p:mesopotamia-p-naram-sin|Naram-Sin]], about 2285–2250 BC. A calcite disk found at Ur in the 1920s shows her at a libation and names her as Sargon's daughter. Later scribes attributed to her two hymns to Inanna, including *The Exaltation of Inanna*, in which she tells how the rebel [[p:mesopotamia-p-lugal-ane|Lugal-Ane]] drove her from her temple, and a collection of 42 temple hymns. She is often called the first author known by name, although whether she composed these works is debated.

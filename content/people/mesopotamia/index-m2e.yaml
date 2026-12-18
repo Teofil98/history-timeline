@@ -1,0 +1,299 @@
+description: Tier D records for the Mesopotamia full-depth batch 2, group E (the kings of Ur) — the wives, children,
+  priestesses and officials of Ur-Nammu, Shulgi, Amar-Sin and Shu-Sin, the king of Mari allied to them by marriage, and a
+  later governor of Ur who searched the ruins of their temples.
+records:
+- id: mesopotamia-p-apil-kin
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Apil-kin
+  altNames:
+  - Apil-kīn
+  floruit:
+    start: -2100
+    end: -2100
+  gender: male
+  roles:
+  - foreign-ruler
+  family:
+    children:
+    - mesopotamia-p-taram-uram
+  silhouette:
+    culture: near-eastern
+  reigns:
+  - { realm: mari, title: "king (shakkanakku)", start: { year: -2100, approx: true }, end: { year: -2100, approx: true } }
+  summary: Ruler of Mari in the time of Ur-Nammu, one of the dynasty of military governors (shakkanakku) who ruled the
+    city after Akkad; his daughter Taram-Uram, in her own inscription, calls him "king of Mari" and herself Ur-Nammu's
+    daughter-in-law (RIME 3/2, E3/2.1.1.52).
+  confidence: medium
+- id: mesopotamia-p-shuqurtum
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Shuqurtum
+  altNames:
+  - Šūqurtum
+  floruit:
+    start: -2094
+    end: -2047
+  gender: female
+  roles:
+  - empress-queen
+  family:
+    spouses:
+    - mesopotamia-p-shulgi
+  silhouette:
+    culture: near-eastern
+  summary: A wife of Shulgi of Ur with the title lukur, named on a stone vase from Ur inscribed "Shulgi, the powerful man,
+    king of Ur, king of Sumer and Akkad; Shuqurtum is his beloved lukur" (RIME 3/2, E3/2.1.2.85).
+  confidence: medium
+- id: mesopotamia-p-ea-nisha
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ea-nisha
+  altNames:
+  - Ea-niša
+  floruit:
+    start: -2094
+    end: -2047
+  gender: female
+  roles:
+  - empress-queen
+  family:
+    spouses:
+    - mesopotamia-p-shulgi
+  silhouette:
+    culture: near-eastern
+  summary: A wife of Shulgi of Ur with the title lukur. She dedicated a bead to Inanna for the king's life and set up a
+    statue of "her king", calling herself his beloved lukur and "lukur of the campaign" (RIME 3/2, E3/2.1.2.72 and 81).
+  confidence: medium
+- id: mesopotamia-p-simat-enlil
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Simat-Enlil
+  floruit:
+    start: -2094
+    end: -2047
+  gender: female
+  roles:
+  - noblewoman
+  family:
+    father: mesopotamia-p-shulgi
+  silhouette:
+    culture: near-eastern
+  summary: A daughter of Shulgi of Ur, named on a bowl from Ur inscribed "Shulgi, the powerful man, king of Ur, king of
+    the four quarters; Simat-Enlil is his daughter" (RIME 3/2, E3/2.1.2.89).
+  confidence: medium
+- id: mesopotamia-p-ninturturgu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ninturturgu
+  altNames:
+  - Nin-TUR.TUR-gu
+  floruit:
+    start: -2094
+    end: -2047
+  gender: unknown
+  roles:
+  - noblewoman
+  family:
+    father: mesopotamia-p-shulgi
+  silhouette:
+    culture: near-eastern
+  summary: A child of Shulgi of Ur, for whose well-being, together with his own, the king dedicated a bead to Ninlil
+    (RIME 3/2, E3/2.1.2.88). The reading of the name is uncertain.
+  confidence: low
+- id: mesopotamia-p-enmahgalanna
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Enmahgalanna
+  altNames:
+  - En-mah-gal-ana
+  floruit:
+    start: -2043
+    end: -2038
+  gender: female
+  roles:
+  - priest
+  silhouette:
+    culture: near-eastern
+  summary: En-priestess of Nanna at Ur under Amar-Sin. His fourth year (2043 BC) is named after her choice by omens and his
+    fifth after her installation; a bowl from Ur bears her name and title (RIME 3/2, E3/2.1.3.19).
+  confidence: medium
+- id: mesopotamia-p-taddin-eshtar
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Taddin-Eshtar
+  altNames:
+  - Taddin-Eštar
+  floruit:
+    start: -2046
+    end: -2038
+  gender: unknown
+  roles:
+  - noblewoman
+  family:
+    father: mesopotamia-p-amar-sin
+  silhouette:
+    culture: near-eastern
+  summary: A child of Amar-Sin of Ur, to whom the king presented an inscribed vessel, calling Taddin-Eshtar "his beloved
+    child" (RIME 3/2, E3/2.1.3.21).
+  confidence: medium
+- id: mesopotamia-p-tiamat-bashti
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ti'amat-bashti
+  altNames:
+  - Tiamat-bašti
+  floruit:
+    start: -2037
+    end: -2029
+  gender: female
+  roles:
+  - empress-queen
+  family:
+    spouses:
+    - mesopotamia-p-shu-sin
+  silhouette:
+    culture: near-eastern
+  summary: A wife of Shu-Sin of Ur with the title lukur, named on an inscribed bead from Uruk as "the beloved lukur of
+    Shu-Sin, king of Ur" (RIME 3/2, E3/2.1.4.29).
+  confidence: medium
+- id: mesopotamia-p-babati
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Babati
+  floruit:
+    start: -2037
+    end: -2029
+  gender: male
+  roles:
+  - official
+  - governor
+  family:
+    siblings:
+    - mesopotamia-p-abi-simti
+  silhouette:
+    culture: near-eastern
+  summary: Brother of the queen mother Abi-simti and a leading official of Shu-Sin of Ur. Seals given to him by the king
+    call him archivist, royal comptroller, military governor of Mashkan-sharrum, governor of Awal (and Apiak) and
+    administrator of the temples of two goddesses (RIME 3/2, E3/2.1.4.32–33).
+  confidence: medium
+- id: mesopotamia-p-ituria
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ituria
+  floruit:
+    start: -2037
+    end: -2028
+  gender: male
+  roles:
+  - governor
+  family:
+    children:
+    - mesopotamia-p-shu-iliya
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Eshnunna under Shu-Sin and into the reign of Ibbi-Sin, who built the temple of the deified
+    Shu-Sin beside the governors' palace at Eshnunna (Tell Asmar), excavated in the 1930s (RIME 3/2, E3/2.1.4.12). His
+    son Shu-iliya made Eshnunna independent.
+  confidence: medium
+- id: mesopotamia-p-habaluke
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Habaluke
+  altNames:
+  - Habaluge
+  - Ḫabaluke
+  floruit:
+    start: -2037
+    end: -2029
+  gender: male
+  roles:
+  - governor
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Adab who built a temple to the deified Shu-Sin, "his beloved god" (RIME 3/2, E3/2.1.4.11); a
+    governor of the same name also dedicated an object for the life of Shulgi (E3/2.1.2.2004).
+  confidence: medium
+- id: mesopotamia-p-lugal-magure
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lugal-magure
+  altNames:
+  - Lugal-magurre
+  floruit:
+    start: -2037
+    end: -2029
+  gender: male
+  roles:
+  - governor
+  - soldier
+  silhouette:
+    culture: near-eastern
+  summary: Captain of the guard and governor of Ur under Shu-Sin, who built a temple there to the deified king, "his god"
+    (RIME 3/2, E3/2.1.4.15).
+  confidence: medium
+- id: mesopotamia-p-ninkala
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ninkala
+  altNames:
+  - Nin-kalla
+  floruit:
+    start: -2074
+    end: -2047
+  gender: female
+  roles:
+  - noblewoman
+  silhouette:
+    culture: near-eastern
+  summary: Nin-kalla, "his beloved citizen of Nippur" in the ETCSRI translation, who set up a statue of Shulgi dedicated "for Shulgi, the personal god of his
+    land" (RIME 3/2, E3/2.1.2.83–84), evidence for the cult of the living king. Sharlach (2017) argues that a wife of Shulgi
+    named Nin-kalla was queen at Nippur at the end of his reign; whether she is the dedicant of the statue is not certain.
+  confidence: low
+- id: mesopotamia-p-ur-shulpae
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-Shulpae
+  altNames:
+  - Ur-Šulpa'e
+  gender: male
+  roles:
+  - official
+  family:
+    children:
+    - mesopotamia-p-arad-nanna
+  silhouette:
+    culture: near-eastern
+  summary: Grand vizier (sukkalmah) of the Third Dynasty of Ur and father of Arad-Nanna, who held the same office under
+    Shu-Sin; known from his son's seal (Šu-Suen 2002 in ETCSRI).
+  confidence: medium
+- id: mesopotamia-p-sin-balassu-iqbi
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Sin-balassu-iqbi
+  altNames:
+  - Sîn-balāssu-iqbi
+  gender: male
+  roles:
+  - governor
+  silhouette:
+    culture: near-eastern
+  summary: Governor of Ur in the seventh century BC. A later copy of an inscribed brick of Amar-Sin records that it was
+    found when he searched for the ground plan of Nanna's temple, the Ekishnugal, and that a lamentation-priest copied it
+    "for viewing" (RIME 3/2, E3/2.1.3.11).
+  confidence: low

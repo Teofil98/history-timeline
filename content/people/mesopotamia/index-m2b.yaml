@@ -1,0 +1,135 @@
+description: Tier D records for the Mesopotamia full-depth batch 2, group B (Naram-Sin and the end of the dynasty of Akkad)
+  — leaders of the Great Revolt, Naram-Sin's children, a ruler of Magan and an official of Shar-kali-sharri.
+records:
+- id: mesopotamia-p-ili-resi
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ili-resi
+  altNames:
+  - Ilī-rēṣī
+  gender: male
+  roles:
+  - general
+  - rebel
+  silhouette:
+    culture: near-eastern
+  summary: General (šagina) of Kish in the Great Revolt against Naram-Sin of Akkad, captured in the battle near Tiwa,
+    according to Naram-Sin's account of the revolt (RIME 2, E2.1.4.6, Old Babylonian copies).
+  confidence: medium
+- id: mesopotamia-p-puzur-ningal
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Puzur-Ningal
+  gender: male
+  roles:
+  - governor
+  - rebel
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Tiwa, a city of northern Babylonia, who joined the Great Revolt of Kish against Naram-Sin
+    and was captured with his captain in the battle near Tiwa (RIME 2, E2.1.4.6).
+  confidence: medium
+- id: mesopotamia-p-ilish-takal
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ilish-takal
+  altNames:
+  - Iliš-takal
+  gender: male
+  roles:
+  - governor
+  - rebel
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Sippar in the Great Revolt against Naram-Sin, captured in the second battle, at the gate
+    of Kish, according to Naram-Sin's account (RIME 2, E2.1.4.6).
+  confidence: medium
+- id: mesopotamia-p-lipit-ili
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lipit-ili
+  altNames:
+  - Lipit-ilī
+  gender: male
+  roles:
+  - governor
+  family:
+    father: mesopotamia-p-naram-sin
+  silhouette:
+    culture: near-eastern
+  summary: Son of Naram-Sin of Akkad and governor (ensi) of Marad, who built the temple of the city god Lugal-Marda,
+    according to an inscribed door socket of his father now at Yale (RIME 2, E2.1.4.9).
+  confidence: medium
+- id: mesopotamia-p-taram-agade
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Taram-Agade
+  altNames:
+  - Tar'am-Agade
+  - Tar'am-Akkade
+  gender: female
+  roles:
+  - noblewoman
+  family:
+    father: mesopotamia-p-naram-sin
+  silhouette:
+    culture: near-eastern
+  summary: Daughter of Naram-Sin of Akkad, known from impressions of her seal found in 1999 at Urkesh (Tell Mozan) in
+    a dump of door sealings with those of the king of Urkesh and his officials; the excavators conclude that she was
+    probably queen or queen mother of this Hurrian kingdom, which suggests a marriage alliance.
+  confidence: medium
+- id: mesopotamia-p-tuttanabshum
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Tuttanabshum
+  altNames:
+  - Tuṭṭanabšum
+  - Tutanapshum
+  gender: female
+  roles:
+  - priest
+  family:
+    father: mesopotamia-p-naram-sin
+  silhouette:
+    culture: near-eastern
+  summary: Daughter of Naram-Sin of Akkad and high priestess (en) of Enlil at Nippur, named as his daughter in his
+    dedicatory inscriptions. An administrative tablet in the Iraq Museum, published by Nicholas Kraus in 2020, writes
+    her name as that of a goddess, the only evidence that a member of the royal family other than the king was deified.
+  confidence: medium
+- id: mesopotamia-p-manium
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Manium
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  reigns:
+  - { realm: magan, title: lord, start: { year: -2240, approx: true }, end: { year: -2240, approx: true } }
+  summary: Lord of Magan (the Oman peninsula) whom Naram-Sin of Akkad claims to have captured when he conquered Magan;
+    known only from Naram-Sin's own inscriptions.
+  confidence: low
+- id: mesopotamia-p-ibni-sharrum
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ibni-sharrum
+  altNames:
+  - Ibni-šarrum
+  gender: male
+  roles:
+  - official
+  silhouette:
+    culture: near-eastern
+  summary: Scribe of Shar-kali-sharri of Akkad, owner of one of the finest Akkadian cylinder seals (Louvre AO 22303),
+    showing two nude heroes giving water to two water buffalo, with an inscription naming him the servant of "the
+    divine Shar-kali-sharri, the mighty king of Agade".
+  confidence: medium

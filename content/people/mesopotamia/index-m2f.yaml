@@ -1,0 +1,97 @@
+description: Tier D records for the Mesopotamia full-depth batch 2, group F (the Ur III state and its fall) — the
+  family and officials of the last kings of Ur, the rulers who broke away from it, and the first Amorite and Isin
+  rulers named in those entries.
+records:
+- id: mesopotamia-p-tukin-hatti-migrisha
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Tukin-hatti-migrisha
+  altNames:
+  - Tukīn-ḫaṭṭi-migrīša
+  floruit:
+    start: -2024
+    end: -2024
+  gender: female
+  roles:
+  - noblewoman
+  family:
+    father: mesopotamia-p-ibbi-sin
+  silhouette:
+    culture: near-eastern
+  summary: Daughter of Ibbi-Sin of Ur. His fifth year (2024 BC) is named after her marriage to the governor (ensi) of
+    Zabshali, the leading land of Shimashki in highland Iran, one of the marriages by which the kings of Ur bound the
+    rulers of the east.
+  confidence: medium
+- id: mesopotamia-p-sharrum-bani
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Sharrum-bani
+  altNames:
+  - Šarrum-bani
+  floruit:
+    start: -2034
+    end: -2034
+  gender: male
+  roles:
+  - official
+  - general
+  silhouette:
+    culture: near-eastern
+  summary: Official of Shu-Sin of Ur, known from two royal letters copied in the Old Babylonian schools (ETCSL 3.1.15–16),
+    in which he reports on building the Amorite wall Muriq-Tidnim, 26 danna long, fighting the Martu and their allies
+    of Simurrum, and asks the king for more workers.
+  confidence: low
+- id: mesopotamia-p-shu-iliya
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Shu-iliya
+  altNames:
+  - Šu-iliya
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  reigns:
+  - { realm: eshnunna, title: "ruler", start: { year: -2026, approx: true }, end: { year: -2026, approx: true } }
+  summary: Ruler of Eshnunna in the Diyala valley who, early in the reign of Ibbi-Sin of Ur, stopped dating by the
+    years of the king of Ur and ruled in his own name, the first independent ruler of Eshnunna after the Ur III
+    period.
+  confidence: medium
+- id: mesopotamia-p-shu-ilishu-of-isin
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Shu-ilishu
+  disambiguation: "king of Isin"
+  altNames:
+  - Šu-ilišu
+  gender: male
+  roles:
+  - ruler
+  family:
+    father: mesopotamia-p-ishbi-erra
+  silhouette:
+    culture: near-eastern
+  reigns:
+  - { realm: isin, title: king, start: { year: -1984, approx: true }, end: { year: -1975, approx: true } }
+  summary: Son and successor of Ishbi-Erra as king of Isin (c. 1984–1975 BC). An inscription of his from Ur credits him
+    with bringing the statue of the moon god Nanna back from Anshan, where the Elamites had taken it after the sack of
+    Ur.
+  confidence: medium
+- id: mesopotamia-p-naplanum
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Naplanum
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: An Amorite leader whom the later king list of Larsa names as the first king of that city, in the last
+    decades of the Third Dynasty of Ur; nothing contemporary is known of his rule at Larsa.
+  confidence: low

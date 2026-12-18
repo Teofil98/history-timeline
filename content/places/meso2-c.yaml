@@ -1,0 +1,48 @@
+# Places for the Mesopotamia full-depth batch 2, group C (the Akkadian state, the Gutians and the memory of Akkad).
+# Coordinates are Pleiades representative points (checked 2026-12-18) unless stated otherwise. Dabrum and Karkar,
+# two stations of Utu-hegal's campaign against Tirigan, are left without a location: Pleiades lists Tell Jidr as a
+# possible site of either. Simurrum and Lullubum are regions without an agreed outline; their points are schematic.
+
+- id: dabrum
+  name: Dabrum
+  kind: city
+  lane: mesopotamia
+  pleiades: "912957"
+  description: "A town of central Babylonia to which the Gutian king Tirigan fled after his defeat by Utu-hegal; its people handed him over. Its site is uncertain: Tell Jidr, south-east of Adab, has been proposed both for Dabrum and for Karkar."
+  source: "Pleiades 912957 ('Tell Jidr/[Dabrum]?/Karkar?', from the Barrington Atlas, map 93 B2); RIME 2.13.6.4."
+- id: karkar
+  name: Karkar
+  altNames: ["Karkara"]
+  kind: city
+  lane: mesopotamia
+  pleiades: "912957"
+  description: "A town of central Babylonia, city of the storm god Ishkur, where Utu-hegal camped on the sixth day of his march against the Gutians. Its site is uncertain; Tell Jidr has been proposed for it, and also for Dabrum."
+  source: "Pleiades 912957 ('Tell Jidr/[Dabrum]?/Karkar?', from the Barrington Atlas, map 93 B2); RIME 2.13.6.4."
+- id: simurrum
+  name: Simurrum
+  altNames: ["Simurum"]
+  kind: region
+  lane: mesopotamia
+  location: { lon: 45.4, lat: 34.6, confidence: low }
+  zoom: 8
+  description: "A kingdom of the Zagros foothills east of the Tigris, probably on the upper Diyala (Sirwan), against which the Gutian king Erridu-pizir and, later, Shulgi of Ur campaigned."
+  source: "Schematic point on the Diyala (Sirwan) in the foothills; location as in content/realms/mesopotamia.yaml (simurrum). Not in Pleiades."
+- id: lullubum
+  name: Lullubum
+  altNames: ["Lullubi", "Lulubum", "land of the Lullubi"]
+  kind: region
+  lane: mesopotamia
+  location: { lon: 45.8, lat: 35.3, confidence: low }
+  zoom: 8
+  description: "The land of the Lullubi, a mountain people of the central Zagros around the Shahrizor plain, defeated by Naram-Sin of Akkad and fought by the Gutian king Erridu-pizir and the kings of Ur."
+  source: "Schematic point on the Shahrizor plain; location as in content/realms/mesopotamia.yaml (lullubi). Not in Pleiades."
+- id: gasur
+  name: Gasur
+  altNames: ["Nuzi", "Yorgan Tepe"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 44.2548, lat: 35.3708, confidence: high }
+  zoom: 24
+  pleiades: "894054"
+  description: "A town east of the Tigris near modern Kirkuk, called Gasur in the third millennium and Nuzi in the second. Administrative tablets of the Akkadian period were found there, a record of the empire's rule east of the Tigris."
+  source: "Pleiades 894054 (Nuzi, Yorgan Tepe)."

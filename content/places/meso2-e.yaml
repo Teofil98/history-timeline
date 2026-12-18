@@ -1,0 +1,35 @@
+# Places for Mesopotamia II, group E (the kings of Ur): the lands of Shulgi's, Amar-Sin's and Shu-Sin's wars that
+# other files of this batch do not already have. Simurrum, Lullubum, Kimash, Zabshali, Huhnur, Kazallu, Zimudar and
+# Ebih are in meso2-c, meso2-d and meso2-f.
+
+- id: urbilum
+  name: Urbilum
+  altNames: ["Urbillum", "Arbela", "Erbil"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 44.0094, lat: 36.1913, confidence: high }
+  zoom: 28
+  pleiades: "874341"
+  description: "The city on the citadel mound of modern Erbil, between the two Zab rivers east of the Tigris. Shulgi of Ur destroyed it in his 45th year and Amar-Sin in his second, and under Shu-Sin it had a military governor of Ur."
+  source: "Pleiades 874341 (Arbela/Arba-ilu), OSM location of the citadel of Erbil; Shulgi's and Amar-Sin's year names (CDLI); RIME 3/2, E3/2.1.4.13."
+- id: simanum
+  name: Simanum
+  altNames: ["Šimanum"]
+  kind: region
+  lane: mesopotamia
+  description: "A kingdom on the upper Tigris in northern Mesopotamia, whose ruling house took a daughter of Shu-Sin of Ur in marriage; when it rebelled with Habura and drove her out, Shu-Sin conquered it (his third year, 2035 BC). Its exact site is unknown."
+  source: "Unlocated; Shu-Sin's year names (CDLI) and his inscription on Simanum (RIME 3/2); Michalowski, 'The Bride of Simanum' (JAOS 95, 1975)."
+- id: karahar
+  name: Karahar
+  altNames: ["Karhar", "Harhar"]
+  kind: region
+  lane: mesopotamia
+  description: "A land of the Zagros foothills east of the Tigris, destroyed by Shulgi of Ur in his 24th, 31st, 33rd and 45th years; under Shu-Sin it was governed, with Hamazi, by the grand vizier Arad-Nanna. Its location is debated."
+  source: "Unlocated; Shulgi's year names (CDLI); RIME 3/2, E3/2.1.4.13."
+- id: harshi
+  name: Harshi
+  altNames: ["Ḫarši"]
+  kind: region
+  lane: mesopotamia
+  description: "A land of the Zagros, named with Kimash and Hurti among the conquests of Shulgi of Ur in his 27th and 48th years. Its location is unknown."
+  source: "Unlocated; Shulgi's year names (CDLI)."

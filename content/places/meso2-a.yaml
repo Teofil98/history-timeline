@@ -1,0 +1,24 @@
+# Places for the Mesopotamia full-depth batch 2, group A (Sargon and his sons, Agade, Enheduanna).
+# Coordinates are Pleiades representative points (checked 2026-12-18). Agade itself is already in the gazetteer
+# (meso-3000bc.yaml, no location). Kazallu and Marad are in meso2-f.yaml and meso2-d.yaml.
+
+- id: ishan-mizyad
+  name: Ishan Mizyad
+  altNames: ["Ishān Miziyād", "Tell Mizyad"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 44.5560, lat: 32.5932, confidence: high }
+  zoom: 30
+  pleiades: "215156343"
+  description: "A large mound a few kilometres north of Kish with Akkadian-period remains and inscriptions, proposed by Harvey Weiss in 1975 as the site of Agade; most later proposals place Agade on the Tigris instead."
+  source: "Pleiades 215156343 (Ishān Miziyād: 'large mound north of Kish, Akkadian settlement and find place for cuneiform inscriptions')."
+- id: tell-muhammad
+  name: Tell Muhammad
+  altNames: ["Tall Muḥamad"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 44.4751, lat: 33.2973, confidence: high }
+  zoom: 30
+  pleiades: "249999668"
+  description: "A mound in the south-eastern suburbs of Baghdad, near where the Diyala meets the Tigris, perhaps ancient Diniktum; proposed by Christophe Wall-Romana in 1990 as the site of Agade, though no Akkadian-period remains are known there."
+  source: "Pleiades 249999668 (Diniktum / Tell Muhammad)."

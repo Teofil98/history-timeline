@@ -1,0 +1,251 @@
+description: Tier D records for the Mesopotamia full-depth batch 2, group D (Lagash, Susa and the city of Ur) — the
+  rulers and royal women of the Second Dynasty of Lagash, the en-priestesses of Ur, Puzur-Inshushinak's father and
+  the later lawgiver Lipit-Ishtar.
+records:
+- id: mesopotamia-p-ur-ningirsu-i
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-Ningirsu
+  displayName: Ur-Ningirsu I
+  disambiguation: early ruler of Lagash II
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: An early ruler (ensi) of the Second Dynasty of Lagash, before Ur-Baba, known from a few dedicatory
+    objects (RIME 3/1.1.1) and listed first among the dead rulers who received offerings in Ur III Girsu; father of
+    Pirigme. Not to be confused with Gudea's son of the same name. His dates are unknown.
+  confidence: low
+- id: mesopotamia-p-pirigme
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Pirigme
+  altNames:
+  - Pirig-me
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Ruler (ensi) of Lagash, "child of Ur-Ningirsu, ruler of Lagash", who built a weir on the Ursag-ani canal
+    (RIME 3/1.1.2.1). His father is taken to be Ur-Ningirsu I, so that he ruled before Ur-Baba, as in the Ur III
+    offering lists followed by RIME 3/1 and by Sallaberger and Schrakamp; some older handbooks put him after Gudea's
+    son Ur-Ningirsu II.
+  confidence: low
+- id: mesopotamia-p-ur-gar
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-gar
+  altNames:
+  - Ur-GAR
+  - Ur-nig
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  reigns:
+  - { realm: lagash, title: "ensi (ruler)", start: { year: -2117, approx: true }, end: { year: -2113, approx: true } }
+  summary: Ruler (ensi) of Lagash after Gudea's son; a daughter of Ur-Baba made a dedication for his life, which
+    suggests he was Ur-Baba's son-in-law (RIME 3/1.1.9.2), and his wife Ninkagina, daughter of Kaku, dedicated a mace
+    head for him (RIME 3/1.1.9.1). His dates (c. 2117–2113 BC traditionally) are estimates.
+  confidence: low
+- id: mesopotamia-p-ur-mama
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-Mama
+  disambiguation: ruler of Lagash
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: A ruler (ensi) of Lagash of the Second Dynasty known from a bowl dedicated for his well-being to the
+    goddess Ninmarki (RIME 3/1.1.11.1); his place in the sequence is uncertain.
+  confidence: low
+- id: mesopotamia-p-kaku
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Kaku
+  altNames:
+  - Kakug
+  disambiguation: ruler of Lagash
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: A governor of Lagash known from one year name and a few tablets, which Sallaberger and Schrakamp link to
+    the time of Ur-Nammu; his place in the dynasty is uncertain. His daughter Ninkagina, wife of Ur-gar and mother of
+    Nammahani, dedicated objects for the life of both.
+  confidence: low
+- id: mesopotamia-p-lu-baba
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lu-Baba
+  altNames:
+  - Lu-Bau
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: A governor of Lagash known from one year name and a few tablets, which Sallaberger and Schrakamp link to
+    the time of Ur-Nammu; his place in the Second Dynasty is uncertain.
+  confidence: low
+- id: mesopotamia-p-lugula
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lugula
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: A governor of Lagash known from one year name and a few tablets, which Sallaberger and Schrakamp link to
+    the time of Ur-Nammu; his place in the Second Dynasty is uncertain.
+  confidence: low
+- id: mesopotamia-p-ninalla
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ninalla
+  altNames:
+  - Ninala
+  gender: female
+  roles:
+  - noblewoman
+  family:
+    father: mesopotamia-p-ur-baba
+    spouses:
+    - mesopotamia-p-gudea
+  silhouette:
+    culture: near-eastern
+  summary: Daughter of Ur-Baba of Lagash and wife of Gudea, for whose life she dedicated a mace, a bowl and a statuette
+    (RIME 3/1.1.7.90, 98, 99); through her Gudea came to rule Lagash.
+  confidence: medium
+- id: mesopotamia-p-ninhedu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ninhedu
+  gender: female
+  roles:
+  - noblewoman
+  family:
+    father: mesopotamia-p-ur-baba
+    spouses:
+    - mesopotamia-p-nammahani
+  silhouette:
+    culture: near-eastern
+  summary: Daughter of Ur-Baba of Lagash and wife of Nammahani, the last ruler of the Second Dynasty of Lagash; she
+    dedicated a mace to the god Shulshagana and a round stone slab for his well-being (RIME 3/1.1.12).
+  confidence: medium
+- id: mesopotamia-p-enanepada
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Enanepada
+  altNames:
+  - En-Ane-pada
+  gender: female
+  roles:
+  - priest
+  family:
+    father: mesopotamia-p-ur-baba
+  silhouette:
+    culture: near-eastern
+  summary: Daughter of Ur-Baba of Lagash and en-priestess of the moon god Nanna at Ur, named on two vessels from Ur
+    (RIME 3/1.1.6.12–13); she held the office between Naram-Sin's daughter Enmenana and Ur-Nammu's daughter Ennirgalana.
+  confidence: medium
+- id: mesopotamia-p-ninkagina
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ninkagina
+  gender: female
+  roles:
+  - noblewoman
+  family:
+    father: mesopotamia-p-kaku
+    spouses:
+    - mesopotamia-p-ur-gar
+    children:
+    - mesopotamia-p-nammahani
+  silhouette:
+    culture: near-eastern
+  summary: Daughter of Kaku, wife of Ur-gar, ruler of Lagash, and mother of Nammahani, the last ruler of the Second
+    Dynasty of Lagash; she dedicated a mace head for Ur-gar and maces, a vessel and statuettes for Nammahani's life
+    (RIME 3/1.1.9.1; 3/1.1.12.6–10).
+  confidence: medium
+- id: mesopotamia-p-ur-abba
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-abba
+  disambiguation: governor of Lagash
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Lagash, listed between Ur-gar and Ur-Mama among the dead rulers who received offerings in
+    Ur III Girsu; a year name recording his appointment is grouped with year names of Ur-Nammu, and he appears in texts
+    dated to Ur-Nammu's reign.
+  confidence: low
+- id: mesopotamia-p-ennirgalana
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ennirgalana
+  altNames:
+  - En-nirgal-ana
+  gender: female
+  roles:
+  - priest
+  family:
+    father: mesopotamia-p-ur-nammu
+  silhouette:
+    culture: near-eastern
+  summary: Daughter of Ur-Nammu and en-priestess of Nanna at Ur, who dedicated a vessel to the goddess Ningal for the
+    well-being of "Ur-Nammu, the mighty man, king of Ur, king of Sumer and Akkad, her father" (RIME 3/2.1.1.54).
+  confidence: medium
+- id: mesopotamia-p-shimpi-ishhuk
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Shimpi-ishhuk
+  altNames:
+  - Šimpi-išhuk
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: Father of Puzur-Inshushinak, named in his son's inscriptions from Susa; his Elamite name points to an
+    Elamite family. Nothing else is known of him.
+  confidence: low
+- id: mesopotamia-p-lipit-ishtar
+  lane: mesopotamia
+  tier: D
+  importance: 2
+  name: Lipit-Ishtar
+  altNames:
+  - Lipit-Eshtar
+  gender: male
+  roles:
+  - ruler
+  - jurist
+  silhouette:
+    culture: near-eastern
+  summary: King of Isin in the early second millennium BC (c. 1934–1924 BC), in whose name a Sumerian law collection
+    was issued, the next after the Laws of Ur-Nammu, with a prologue, laws and an epilogue.
+  confidence: medium

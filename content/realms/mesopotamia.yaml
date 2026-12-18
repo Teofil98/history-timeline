@@ -68,7 +68,7 @@
   start: { year: -2900, approx: true }
   end: { year: -2112, approx: true }
   capitals: [{ marker: city-ur, start: -2900 }]
-  summary: "A Sumerian city-state on the Euphrates near the Gulf, home of the moon god Nanna. Its First Dynasty and the Royal Cemetery belong to the Early Dynastic period."
+  summary: "A Sumerian city-state on the Euphrates near the Gulf, home of the moon god Nanna. Its First Dynasty and the Royal Cemetery belong to the Early Dynastic period; in the last years before the Third Dynasty, Ur-Nammu governed it for Utu-hegal of Uruk."
   entry: mesopotamia-first-dynasty-of-ur
 
 - id: uruk
@@ -106,6 +106,7 @@
   kind: city-state
   start: { year: -2900, approx: true }
   end: { year: -2112, approx: true }
+  capitals: [{ marker: city-adab, start: -2900 }]
   summary: "A Sumerian city-state in the centre of the alluvium, between Nippur and Umma."
 
 - id: mari
@@ -152,8 +153,8 @@
   lane: mesopotamia
   kind: people
   start: { year: -2220, approx: true }
-  end: { year: -2116, approx: true }
-  summary: "A people from the Zagros mountains whose kings held parts of Mesopotamia after the fall of Akkad; later tradition remembered them as barbarians. Their territory cannot be mapped."
+  end: { year: -2095, approx: true }
+  summary: "A people from the Zagros mountains whose kings held parts of Mesopotamia after the fall of Akkad; later tradition remembered them as barbarians. After Utu-hegal defeated Tirigan they are known only as Ur-Nammu's enemies, and under Shu-Sin a 'land of Gutebum' had a governor of Ur. Their territory cannot be mapped."
   entry: mesopotamia-gutian-period
 
 - id: ur-iii
@@ -303,9 +304,9 @@
   name: Simurrum
   lane: mesopotamia
   kind: kingdom
-  start: { year: -2100, approx: true }
+  start: { year: -2300, approx: true }
   end: { year: -1950, approx: true }
-  summary: "A kingdom of the Zagros foothills east of the Tigris, probably on the upper Diyala (Sirwan), which Shulgi of Ur attacked again and again."
+  summary: "A kingdom of the Zagros foothills east of the Tigris, probably on the upper Diyala (Sirwan). A year name of Sargon of Akkad and the inscriptions of the Gutian king Erridu-pizir already name it (RIME 2); Shulgi of Ur attacked it again and again."
   confidence: medium
 
 - id: lullubi
@@ -326,6 +327,7 @@
   start: { year: -2400, approx: true }
   end: { year: -1600, approx: true }
   summary: "The Martu of the Sumerian texts: Semitic-speaking pastoralists of the Syrian steppe whom the kings of Akkad fought and the kings of Ur tried to keep out with a wall. After the fall of Ur their leaders founded kingdoms across Mesopotamia."
+  entry: mesopotamia-amorites
   confidence: medium
 
 - id: simanum
@@ -344,8 +346,8 @@
   lane: mesopotamia
   kind: city-state
   start: { year: -2100, approx: true }
-  end: { year: -2050, approx: true }
-  summary: "The city of Erbil east of the Tigris, independent until Shulgi of Ur conquered it about 2050 BC."
+  end: { year: -2027, approx: true }
+  summary: "The city of Erbil east of the Tigris. Shulgi of Ur conquered it about 2050 BC and Amar-Sin destroyed it again in 2045 BC; it then sent Ur a tax in livestock and under Shu-Sin had a military governor, until the deliveries stop early in Ibbi-Sin's reign."
   confidence: medium
 
 - id: kimash
@@ -355,4 +357,33 @@
   start: { year: -2150, approx: true }
   end: { year: -2000, approx: true }
   summary: "A land in the Zagros, east of the Tigris, known for its copper mines; with neighbouring Hurti and Harshi it was a target of Shulgi's last campaigns. Its exact location and form of rule are unknown."
+  confidence: low
+
+- id: der
+  name: Der
+  altNames: ["Tell Aqar"]
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2100, approx: true }
+  end: { year: -2074, approx: true }
+  summary: "A city east of the Tigris, near Badra on the road from Babylonia to Elam. A variant of Shulgi's 21st year name (2074 BC) says that it was destroyed; its earlier and later history is not recorded here."
+  confidence: low
+
+- id: karahar
+  name: Karahar
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2100, approx: true }
+  end: { year: -2029, approx: true }
+  summary: "A land in the Zagros foothills east of the Tigris whose site is unknown. Shulgi of Ur destroyed it in four campaigns from 2071 BC, his first foreign conquest in Steinkeller's view, and under Shu-Sin it had a governor of Ur."
+  confidence: low
+
+- id: shashrum
+  name: Shashrum
+  altNames: ["Šašrum", "Shusharra", "Tell Shemshara"]
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2100, approx: true }
+  end: { year: -2041, approx: true }
+  summary: "A town of the Zagros foothills, generally (though not by all) identified with Shusharra, modern Tell Shemshara on the Lesser Zab. The kings of Ur destroyed it in 2053 BC and again in 2041 BC."
   confidence: low

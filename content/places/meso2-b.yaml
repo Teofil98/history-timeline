@@ -1,0 +1,91 @@
+# Places for the Mesopotamia full-depth batch 2, group B (Naram-Sin and the end of the dynasty of Akkad).
+# Coordinates are Pleiades representative points (checked 2026-12-18) unless stated otherwise.
+# Tiwa, Giritab, Apiak, Eresh, Urum and Armanum, named in Naram-Sin's inscriptions, are left without a location:
+# their sites are not securely identified. Marad (meso2-d), Kazallu, Borsippa and Jebel Bishri (meso2-f) are
+# defined by other writers.
+
+- id: kutha
+  name: Kutha
+  altNames: ["Cutha", "Gudua", "Tell Ibrahim"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 44.6114, lat: 32.7607, confidence: high }
+  zoom: 28
+  pleiades: "893977"
+  description: "A city of northern Babylonia, north-east of later Babylon, the home of Nergal, god of the underworld. It joined Kish in the Great Revolt against Naram-Sin, and its god was among those asked to make him a god."
+  source: "Pleiades 893977 (Cutha, Tell Ibrahim); RIME 2, E2.1.4.6 and E2.1.4.10."
+- id: dilbat
+  name: Dilbat
+  altNames: ["Tell ed-Duleym", "Tall al-Dilaiym"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 44.4669, lat: 32.2958, confidence: high }
+  zoom: 28
+  pleiades: "893987"
+  description: "A small city south-east of later Babylon on the Euphrates, the home of the god Urash. Its governor was captured by Naram-Sin at the gate of Kish in the Great Revolt."
+  source: "Pleiades 893987 (Dilbat, Tall al-Dilaiym); RIME 2, E2.1.4.6."
+- id: tiwa
+  name: Tiwa
+  kind: city
+  lane: mesopotamia
+  description: "A city of northern Babylonia whose governor joined Iphur-Kish of Kish in the Great Revolt; Naram-Sin defeated the rebels near it, in the 'field of Sin' between Tiwa and Urum. Its site has not been identified."
+  source: "RIME 2, E2.1.4.6; site unidentified."
+- id: urum
+  name: Urum
+  kind: city
+  lane: mesopotamia
+  description: "A town of northern Babylonia near Tiwa; Iphur-Kish drew up his army between the two before his defeat by Naram-Sin. Its identification with a modern site is uncertain."
+  source: "RIME 2, E2.1.4.6; site not securely identified."
+- id: giritab
+  name: Giritab
+  altNames: ["Girtab"]
+  kind: city
+  lane: mesopotamia
+  description: "A town of northern Babylonia whose governor fought for Kish in the Great Revolt and was captured by Naram-Sin at the gate of Kish. Its site has not been identified."
+  source: "RIME 2, E2.1.4.6; site unidentified."
+- id: apiak
+  name: Apiak
+  kind: city
+  lane: mesopotamia
+  description: "A town of northern Babylonia whose governor and captains joined Kish in the Great Revolt against Naram-Sin. Its site has not been identified."
+  source: "RIME 2, E2.1.4.6; site unidentified."
+- id: eresh
+  name: Eresh
+  altNames: ["Ereš"]
+  kind: city
+  lane: mesopotamia
+  description: "A city of Babylonia whose governor and a captain fought for Kish in the Great Revolt against Naram-Sin. Its site has not been securely identified."
+  source: "RIME 2, E2.1.4.6; site not securely identified."
+- id: armanum
+  name: Armanum
+  kind: city
+  lane: mesopotamia
+  description: "A city of northern Syria which Naram-Sin claims to have conquered together with Ebla, capturing its king. Its site is unknown and much debated."
+  source: "RIME 2, E2.1.4.26; site unidentified."
+- id: urkesh
+  name: Urkesh
+  altNames: ["Tell Mozan", "Tall Mūzān", "Urkiš"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 40.9978, lat: 37.0578, confidence: high }
+  zoom: 28
+  pleiades: "260976011"
+  description: "A Hurrian city in the foothills of the Taurus in north-eastern Syria. Seal impressions of Naram-Sin's daughter Taram-Agade found there suggest that she was its queen; the city stayed occupied when many neighbouring sites were abandoned after the fall of Akkad."
+  source: "Pleiades 260976011 (Tall Mūzān / Urkesh); Buccellati and Kelly-Buccellati 2002."
+- id: bassetki
+  name: Bassetki
+  kind: town
+  lane: mesopotamia
+  location: { lon: 42.7187, lat: 36.9696, confidence: medium }
+  zoom: 24
+  description: "A village in the Duhok governorate of northern Iraq, north of Mosul, where road builders found a copper statue base of Naram-Sin whose inscription records his victory in the Great Revolt and his deification."
+  source: "OpenStreetMap (village of Basitke, Semel district, Duhok); the statue: RIME 2, E2.1.4.10, Iraq Museum IM 77823."
+- id: pir-huseyin
+  name: Pir Hüseyin
+  altNames: ["Pir Hüseyin Höyüğü"]
+  kind: site
+  lane: mesopotamia
+  location: { lon: 40.3876, lat: 38.1113, confidence: medium }
+  zoom: 24
+  description: "A mound near Diyarbakır in south-eastern Turkey where a fragment of a stone stele of Naram-Sin of Akkad was found; it is now in the Istanbul Archaeological Museums."
+  source: "OpenStreetMap (Pir Hüseyin Höyüğü, archaeological site, checked 2026-12-18); the stele: RIME 2, E2.1.4.24 (CDLI: Istanbul, EŞEM 1027)."

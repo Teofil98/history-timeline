@@ -1,0 +1,79 @@
+# Markers for the Mesopotamia full-depth batch 2, group B (Naram-Sin and the end of the dynasty of Akkad).
+# Coordinates as in content/places (Pleiades where available, else OpenStreetMap). The battle near Tiwa has no
+# marker because Tiwa's site is unknown; the second battle of the Great Revolt was fought beside Kish.
+# The battle at Basar is placed at the approximate centre of the Jebel Bishri range.
+
+- id: battle-kish-great-revolt
+  type: battle
+  title: "Naram-Sin defeats Iphur-Kish at the gate of Kish, c. 2250 BC"
+  lane: mesopotamia
+  date: { year: -2250, approx: true }
+  location: { lon: 44.5932, lat: 32.5461, confidence: medium, pleiades: "894028", note: "The account places the battle 'right beside Kish, at the gate of the goddess Ninkarak'. The date within Naram-Sin's reign is uncertain." }
+  sides: [Akkad, Kish]
+  commanders: { Akkad: [mesopotamia-p-naram-sin], Kish: [mesopotamia-p-iphur-kish] }
+  outcome: "Victory of Akkad: the governors of Kazallu, Kutha, Sippar, Giritab, Eresh and Dilbat captured with 2,015 captives; Kish taken and its walls destroyed (Naram-Sin's own account)."
+  entry: mesopotamia-great-revolt
+  source: "RIME 2, E2.1.4.6 (Old Babylonian copies of Naram-Sin's account); Pleiades 894028 (Kish)."
+  tags: [warfare, civil-war]
+- id: site-bassetki-statue
+  type: site
+  title: "Bassetki: findspot of Naram-Sin's copper statue base"
+  lane: mesopotamia
+  start: { year: -2250, approx: true }
+  end: { year: -2218, approx: true }
+  location: { lon: 42.7187, lat: 36.9696, confidence: medium, note: "The village of Bassetki (Basitke) in the Duhok governorate, from OpenStreetMap; the statue was found by chance during road building nearby. It is now in the Iraq Museum (IM 77823)." }
+  entry: mesopotamia-naram-sin
+  source: "OpenStreetMap; RIME 2, E2.1.4.10 (the inscription on the revolt and the deification)."
+  tags: [religion, art-literature, archaeology]
+- id: monument-naram-sin-victory-stele
+  type: monument
+  title: "Naram-Sin's victory stele over the Lullubi, set up at Sippar"
+  lane: mesopotamia
+  start: { year: -2250, approx: true }
+  end: { year: -1150, approx: true }
+  location: { lon: 44.2542, lat: 33.0597, confidence: medium, pleiades: "894089", note: "The Louvre gives Sippar as the stele's place of creation; Shutruk-Nahhunte of Elam carried it to Susa in the 12th century BC, where it was found in 1898 (Louvre Sb 4)." }
+  entry: mesopotamia-akkadian-art
+  source: "Louvre Sb 4 (collections record); RIME 2, E2.1.4.31; Pleiades 894089 (Sippar)."
+  tags: [art-literature, warfare]
+- id: site-urkesh-taram-agade
+  type: site
+  title: "Urkesh (Tell Mozan): the seal impressions of Taram-Agade, daughter of Naram-Sin"
+  lane: mesopotamia
+  start: { year: -2250, approx: true }
+  end: { year: -2200, approx: true }
+  location: { lon: 40.9978, lat: 37.0578, confidence: high, pleiades: "260976011" }
+  entry: mesopotamia-naram-sin
+  source: "Pleiades 260976011 (Tall Mūzān / Urkesh); Buccellati and Kelly-Buccellati 2002 (sealings found in 1999)."
+  tags: [diplomacy, archaeology]
+- id: site-tell-leilan-collapse
+  type: site
+  title: "Tell Leilan: the abandonment of c. 2200 BC and the drought hypothesis"
+  lane: mesopotamia
+  start: { year: -2250, approx: true }
+  end: { year: -1900, approx: true }
+  location: { lon: 41.5067, lat: 36.9567, confidence: high, pleiades: "223856813" }
+  entry: mesopotamia-end-of-akkad
+  source: "Pleiades 223856813 (Tell Leilan); Weiss et al. 1993 (Science 261: 995–1004)."
+  tags: [climate-environment, archaeology, urbanization]
+- id: monument-pir-huseyin-stele
+  type: monument
+  title: "Pir Hüseyin: findspot of a stele of Naram-Sin"
+  lane: mesopotamia
+  start: { year: -2250, approx: true }
+  end: { year: -2218, approx: true }
+  location: { lon: 40.3876, lat: 38.1113, confidence: medium, note: "Pir Hüseyin Höyüğü near Diyarbakır (OpenStreetMap). The stele fragment is in the Istanbul Archaeological Museums." }
+  entry: mesopotamia-akkadian-art
+  source: "OpenStreetMap (Pir Hüseyin Höyüğü); RIME 2, E2.1.4.24."
+  tags: [art-literature, warfare]
+- id: battle-basar-amorites
+  type: battle
+  title: "Shar-kali-sharri defeats the Amorites at Mount Basar"
+  lane: mesopotamia
+  date: { year: -2205, approx: true }
+  location: { lon: 39.22, lat: 35.29, confidence: low, note: "Approximate centre of the Jebel Bishri range, the Basar of the texts. The year within Shar-kali-sharri's reign (c. 2217–2193 BC) is unknown; the date is the middle of the reign." }
+  sides: [Akkad, Amorites]
+  commanders: { Akkad: [mesopotamia-p-shar-kali-sharri] }
+  outcome: "Victory of Akkad, according to a year name of Shar-kali-sharri."
+  entry: mesopotamia-shar-kali-sharri
+  source: "Shar-kali-sharri's year names (RIME 2); location as the place jebel-bishri (approximate centre of the range, low confidence)."
+  tags: [warfare, migration]

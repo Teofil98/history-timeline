@@ -1,0 +1,78 @@
+# Places for the Mesopotamia full-depth batch 2, group F (the Ur III state and its fall).
+# Kazallu, Garshana, Iri-Sagrig and Zimudar are known from texts but their sites are not identified, so they have no
+# location. Pleiades was searched for each (2026-12-18) without a match. The two ranges of hills have schematic points.
+
+- id: kazallu
+  name: Kazallu
+  kind: city
+  lane: mesopotamia
+  description: "A city and province of northern Babylonia under the kings of Ur, where Ibbi-Sin sent Ishbi-Erra to buy grain and whose governor reported Ishbi-Erra's advance in the royal letters. Its site has not been identified."
+  source: "Unlocated; not in Pleiades. The Ur III letters (ETCSL 3.1.17–3.1.20; Michalowski 2011)."
+- id: garshana
+  name: Garshana
+  altNames: ["Garšana"]
+  kind: town
+  lane: mesopotamia
+  description: "A town of the Ur III period, probably in the province of Umma, known from the archive of a great estate of about 1,700 tablets that reached the antiquities market. Its site is unknown."
+  source: "Unlocated; not in Pleiades. Tablet count from the Database of Neo-Sumerian Texts (BDTNS), November 2026."
+- id: iri-sagrig
+  name: Iri-Sagrig
+  altNames: ["Irisagrig", "Al-Sharrakī"]
+  kind: city
+  lane: mesopotamia
+  description: "A provincial capital of the Ur III state in northern Babylonia, whose archive of about 3,000 tablets, largely about travellers and messengers fed by the province, came from illicit digging. Its site is not securely identified."
+  source: "Unlocated; not in Pleiades. Tablet count from the Database of Neo-Sumerian Texts (BDTNS), November 2026."
+- id: zimudar
+  name: Zimudar
+  kind: region
+  lane: mesopotamia
+  description: "A province of the Ur III state, probably in the Diyala region, whose governor sent 7,200 workers to build Shu-Sin's wall against the Amorites, according to a letter copied in the schools."
+  source: "Unlocated; not in Pleiades. ETCSL 3.1.15 (letter of Sharrum-bani to Shu-Sin)."
+- id: jebel-bishri
+  name: Jebel Bishri
+  altNames: ["Basar", "Bishri", "Jabal Bishri"]
+  kind: mountain
+  lane: mesopotamia
+  location: { lon: 39.22, lat: 35.29, confidence: low }
+  zoom: 9
+  description: "A range of hills in the Syrian steppe between Palmyra and the Euphrates, the Basar of the cuneiform texts, where Shar-kali-sharri of Akkad defeated the Amorites; later texts call it the mountain of the Amorites."
+  source: "Approximate centre of the range, as given in Wikipedia's article (used as a pointer; not in Pleiades). Identification with Basar: Shar-kali-sharri's year names (RIME 2)."
+- id: ebih
+  name: Ebih
+  altNames: ["Jebel Hamrin", "Hamrin Mountains"]
+  kind: mountain
+  lane: mesopotamia
+  location: { lon: 44.3, lat: 34.6, confidence: low }
+  zoom: 8
+  description: "The Sumerian name of a range of hills usually identified with the Jebel Hamrin, which runs from the Tigris south-east towards the Diyala and the Iranian border; Shu-Sin's officer fought the Martu there while building the Amorite wall."
+  source: "Schematic point on the middle of the Jebel Hamrin ridge (the range runs from about 35.0 N 43.6 E south-east to the Diyala); not in Pleiades. ETCSL 3.1.15."
+- id: borsippa
+  name: Borsippa
+  altNames: ["Birs Nimrud"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 44.3434, lat: 32.3924, confidence: high }
+  zoom: 28
+  pleiades: "893964"
+  description: "A city of northern Babylonia south-west of Babylon, a province of the Ur III state; in the royal letters Ishbi-Erra restores its governor to his post under his own authority."
+  source: "Pleiades 893964 (Borsippa/Burs); ETCSL 3.1.19."
+- id: zabshali
+  name: Zabshali
+  altNames: ["Zabšali"]
+  kind: region
+  lane: mesopotamia
+  description: "The leading land of Shimashki in the Iranian highlands, whose ruler married a daughter of Ibbi-Sin of Ur and which Shu-Sin claimed to have destroyed. Its location is unknown."
+  source: "Unlocated; not in Pleiades. Shu-Sin's year 7 and Ibbi-Sin's year 5 (RIME 3/2); Steinkeller 2007."
+- id: huhnur
+  name: Huhnur
+  altNames: ["Huhnuri"]
+  kind: city
+  lane: mesopotamia
+  description: "A town in the hills between Susa and Anshan, called 'the bolt of the land of Anshan' in the year name of Ibbi-Sin's ninth year; its site is uncertain."
+  source: "Unlocated; not in Pleiades. Ibbi-Sin's year 9 (RIME 3/2); Potts, The Archaeology of Elam."
+- id: adamdun
+  name: Adamdun
+  kind: city
+  lane: mesopotamia
+  description: "A town and province of the Ur III period in lowland Elam near Susa, which Ibbi-Sin claimed to have overwhelmed with Susa and Awan in his fourteenth year; its site is uncertain."
+  source: "Unlocated; not in Pleiades. Ibbi-Sin's year 14 (RIME 3/2)."

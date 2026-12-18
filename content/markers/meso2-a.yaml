@@ -1,0 +1,14 @@
+# Markers for the Mesopotamia full-depth batch 2, group A (Sargon and his sons, Agade, Enheduanna).
+# Agade's site is unknown and has no marker; Ishan Mizyad is marked as an Akkadian town once proposed as Agade.
+# The kings' other places use existing markers (city-kish, city-ur, city-nippur, city-susa-elam, site-gipar-of-ur…).
+
+- id: site-ishan-mizyad
+  type: site
+  title: "Ishan Mizyad: an Akkadian town once proposed as Agade"
+  lane: mesopotamia
+  start: { year: -2334, approx: true }
+  end: { year: -2154, approx: true }
+  location: { lon: 44.5560, lat: 32.5932, confidence: high, pleiades: "215156343", note: "A large mound north of Kish with Akkadian-period remains. Its identification as Agade (Weiss 1975) is not accepted by most scholars; the point marks the mound, not the capital." }
+  entry: mesopotamia-agade
+  source: "Pleiades 215156343 (Ishān Miziyād)."
+  tags: [archaeology, urbanization]

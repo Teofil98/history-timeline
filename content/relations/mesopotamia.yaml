@@ -2,7 +2,7 @@
 # Before about 2600 BC no text states a relation between named states, so the Ubaid, Uruk, Susiana and
 # proto-Elamite cultures have none here. Every relation rests on a royal inscription, year name, archive or
 # literary text named in its references; claims a king makes about himself are marked as his own.
-# Ur III years are converted from year names: Shulgi year n = 2095 - n BC, Shu-Sin n = 2038 - n,
+# Ur III years are converted from year names: Shulgi year n = 2095 - n BC, Amar-Sin n = 2047 - n, Shu-Sin n = 2038 - n,
 # Ibbi-Sin n = 2029 - n, Ishbi-Erra n = 2018 - n.
 # Schema: schemas/relations.schema.json. See CONTENT_GUIDE.md, "Realms and relations".
 
@@ -471,7 +471,7 @@ relations:
     title: "Sargon's war in Elam and Marhashi"
     summary: "Captions of Sargon's statues, copied at Nippur, name among the rulers he defeated Luh-ishan, son of Hishiprashini, king of Elam, and Sanam-Shimut, governor of Elam, as well as Sidgau, general of Marhashi (Parahshum). The claims are Sargon's own."
     people: [mesopotamia-p-sargon, mesopotamia-p-luh-ishan, mesopotamia-p-sanam-shimut, mesopotamia-p-sidgau]
-    entry: mesopotamia-early-elam
+    entry: mesopotamia-sargon-of-akkad
     confidence: medium
     references:
       - { ref: frayne-rime-2-sargonic-gutian, passage: "E2.1.1.8 (Sargon, captions of Old Babylonian copies from Nippur: Luh-ishan, Sanam-Shimut, Parahshum)" }
@@ -500,7 +500,7 @@ relations:
     title: "Rimush crushes the revolts in Sumer"
     summary: "Rimush's inscriptions, copied at Nippur, describe how he defeated the rebel cities of Sumer one after another, Ur and Lagash, Umma, Adab and Zabalam, and also Kazallu in the north, capturing their rulers and listing thousands killed and taken prisoner. The figures are his own."
     people: [mesopotamia-p-rimush]
-    entry: mesopotamia-akkadian-empire
+    entry: mesopotamia-rimush
     confidence: medium
     references:
       - { ref: frayne-rime-2-sargonic-gutian, passage: "Rimush's inscriptions on his campaigns in Sumer (Old Babylonian copies from Nippur)" }
@@ -509,15 +509,15 @@ relations:
   - id: akkad-elam-marhashi-war-rimush
     type: war
     parties: [akkad, elam, marhashi]
-    start: { year: -2275, approx: true }
-    end: { year: -2275, approx: true }
+    start: { year: -2276, approx: true }
+    end: { year: -2276, approx: true }
     title: "Rimush against Elam and Marhashi"
-    summary: "Rimush says that he defeated Abalgamash, king of Marhashi, with his allies from Zahara and Elam, in a battle between Awan and Susa, captured Emahsini, king of Elam, and the general Sidgau, and tore out the foundation of Marhashi from the land of Elam. The account is his own."
+    summary: "Rimush says that he defeated Abalgamash, king of Marhashi, with his allies from Zahara and Elam, in a battle between Awan and Susa, captured Emahsini, king of Elam, and the general Sidgau, and tore out the foundation of Marhashi from the land of Elam. He dates the war to the third year after Enlil gave him the kingship (c. 2276 BC). The account is his own."
     people: [mesopotamia-p-rimush, mesopotamia-p-abalgamash, mesopotamia-p-emahsini, mesopotamia-p-sidgau]
-    entry: mesopotamia-early-elam
+    entry: mesopotamia-rimush
     confidence: medium
     references:
-      - { ref: frayne-rime-2-sargonic-gutian, passage: "E2.1.2.6 (Rimush, Old Babylonian copy from Nippur: the war with Parahshum and Elam)" }
+      - { ref: frayne-rime-2-sargonic-gutian, passage: "E2.1.2.6 (Rimush, Old Babylonian copy from Nippur: the war with Parahshum and Elam, 'in the third year that Enlil gave him the kingship')" }
       - { ref: steinkeller-1982-question-of-marhashi }
       - { ref: potts-archaeology-of-elam }
 
@@ -529,7 +529,7 @@ relations:
     title: "Manishtushu conquers Anshan and crosses the sea"
     summary: "Manishtushu says that when he conquered Anshan and Shirihum he crossed the Lower Sea in ships, defeated thirty-two cities on the far shore that had gathered against him, struck down their rulers and quarried black stone in their mountains. The account is his own."
     people: [mesopotamia-p-manishtushu]
-    entry: mesopotamia-akkadian-empire
+    entry: mesopotamia-manishtushu
     confidence: medium
     references:
       - { ref: frayne-rime-2-sargonic-gutian, passage: "E2.1.3.1 (Manishtushu, Old Babylonian copy of a statue inscription: Anshan, Shirihum and the Lower Sea)" }
@@ -537,16 +537,16 @@ relations:
 
   - id: akkad-great-revolt
     type: war
-    parties: [akkad, kish, uruk]
+    parties: [akkad, kish, uruk, amorites]
     start: { year: -2250, approx: true }
     end: { year: -2250, approx: true }
     title: "The Great Revolt against Naram-Sin"
-    summary: "Naram-Sin says that the land rose against him: Kish made Iphur-Kish its king and Uruk followed Amar-girid, each with a coalition of cities, and he defeated them in nine battles in a single year, an achievement for which the citizens of Agade asked the gods to make him a god. Known from his Bassetki statue and Old Babylonian copies; later legends retold the revolt."
+    summary: "Naram-Sin says that the land rose against him: Kish made Iphur-Kish its king and Uruk followed Amar-girid, each with a coalition of cities, and highlanders of the Amorite land fought on Kish's side; he defeated them in nine battles in a single year, an achievement for which the citizens of Agade asked the gods to make him a god. Known from his Bassetki statue and Old Babylonian copies; later legends retold the revolt."
     people: [mesopotamia-p-naram-sin, mesopotamia-p-iphur-kish, mesopotamia-p-amar-girid]
-    entry: mesopotamia-naram-sin
+    entry: mesopotamia-great-revolt
     confidence: medium
     references:
-      - { ref: frayne-rime-2-sargonic-gutian, passage: "Naram-Sin's accounts of the Great Revolt (Old Babylonian copies) and the Bassetki statue inscription" }
+      - { ref: frayne-rime-2-sargonic-gutian, passage: "E2.1.4.6 (Naram-Sin's account of the Great Revolt, Old Babylonian copies: the Amorite highlanders with Kish); E2.1.4.10 (the Bassetki statue)" }
       - { ref: westenholz-legends-kings-of-akkade, passage: "The literary versions of the Great Revolt against Naram-Sin" }
       - { ref: van-de-mieroop-history-ancient-near-east }
 
@@ -642,7 +642,7 @@ relations:
     title: "Shar-kali-sharri against the Gutians"
     summary: "One of Shar-kali-sharri's year names celebrates the capture of Sharlag, king of Gutium, one of the first signs of the Gutians who would overrun Akkad after his death."
     people: [mesopotamia-p-shar-kali-sharri]
-    entry: mesopotamia-gutian-period
+    entry: mesopotamia-shar-kali-sharri
     confidence: medium
     references:
       - { ref: frayne-rime-2-sargonic-gutian, passage: "Shar-kali-sharri's year names" }
@@ -656,7 +656,7 @@ relations:
     title: "Shar-kali-sharri against the Amorites"
     summary: "A year name of Shar-kali-sharri records his defeat of the Amorites (Martu) at Mount Basar, the Jebel Bishri of the Syrian steppe."
     people: [mesopotamia-p-shar-kali-sharri]
-    entry: mesopotamia-akkadian-empire
+    entry: mesopotamia-shar-kali-sharri
     confidence: medium
     references:
       - { ref: frayne-rime-2-sargonic-gutian, passage: "Shar-kali-sharri's year names" }
@@ -670,11 +670,52 @@ relations:
     title: "Shar-kali-sharri against Elam"
     summary: "A year name of Shar-kali-sharri records a victory over Elam and Zahara near Akshak, in Akkad's own heartland, a sign that the eastern lands had broken free."
     people: [mesopotamia-p-shar-kali-sharri]
-    entry: mesopotamia-early-elam
+    entry: mesopotamia-shar-kali-sharri
     confidence: medium
     references:
       - { ref: frayne-rime-2-sargonic-gutian, passage: "Shar-kali-sharri's year names" }
       - { ref: potts-archaeology-of-elam }
+
+  - id: akkad-uruk-war-shar-kali-sharri
+    type: war
+    parties: [akkad, uruk]
+    start: { year: -2200, approx: true }
+    end: { year: -2193, approx: true }
+    title: "Uruk breaks away from Shar-kali-sharri"
+    summary: "Towards the end of Shar-kali-sharri's reign Uruk was independent and at war with Akkad: tablets from Girsu record 'booty of Uruk' and a year named after 'the battle with Uruk and Kabsu' (RTC 99). Sallaberger and Schrakamp conclude that Uruk's Fourth Dynasty began while Akkad still had a king."
+    people: [mesopotamia-p-shar-kali-sharri]
+    entry: mesopotamia-gutian-period
+    confidence: medium
+    references:
+      - { ref: sallaberger-schrakamp-arcane-history-philology, passage: "§8.4 (the end of Shar-kali-sharri's reign: the Girsu year name of the battle with Uruk and Kabsu, RTC 99, and the booty of Uruk)" }
+
+  - id: akkad-lagash-war-dudu
+    type: war
+    parties: [akkad, lagash]
+    start: { year: -2189, approx: true }
+    end: { year: -2169, approx: true }
+    title: "Dudu of Akkad against Girsu"
+    summary: "Dudu, one of the last kings of Akkad, still fought Girsu, the capital of Lagash, according to the documents of his reign discussed by Sallaberger and Schrakamp. When in his 21 years this happened is not known."
+    people: [mesopotamia-p-dudu-of-akkad]
+    entry: mesopotamia-gutian-period
+    confidence: medium
+    references:
+      - { ref: sallaberger-schrakamp-arcane-history-philology, passage: "§8.4 (Dudu's wars with Girsu and Umma)" }
+      - { ref: frayne-rime-2-sargonic-gutian, passage: "E2.1.10 (Dudu)" }
+
+  - id: akkad-umma-war-dudu
+    type: war
+    parties: [akkad, umma]
+    start: { year: -2189, approx: true }
+    end: { year: -2169, approx: true }
+    title: "Dudu of Akkad destroys Umma"
+    summary: "A tablet is dated to the year 'when Dudu destroyed Umma with Elam', a sign that the last kings of Akkad still fought in Sumer. The year within Dudu's reign is not known."
+    people: [mesopotamia-p-dudu-of-akkad]
+    entry: mesopotamia-gutian-period
+    confidence: medium
+    references:
+      - { ref: sallaberger-schrakamp-arcane-history-philology, passage: "§8.4 (Dudu's wars with Girsu and Umma: the year 'Dudu destroyed Umma with Elam')" }
+
 
   # ---------------- Gutians, Lagash II and Puzur-Inshushinak (c. 2200–2100 BC) ----------------
 
@@ -737,6 +778,49 @@ relations:
       - { ref: etcsri-sumerian-royal-inscriptions, passage: "Gudea Statue D, with English translation" }
       - { ref: crawford-dilmun-and-its-gulf-neighbours }
 
+  - id: gutians-umma-subject
+    type: subject
+    parties: [gutians, umma]
+    start: { year: -2160, approx: true }
+    end: { year: -2120, approx: true }
+    title: "Umma under Gutian kings"
+    summary: "Two governors of Umma dated their buildings by kings of Gutium: Nammahni by the reign of Yarlagan, and Lugal-anatum, 'thirty-five years after Umma had been divided up', by the time of Si'um. Umma thus recognised Gutian overlords for part of the period; the kings' dates are uncertain."
+    people: [mesopotamia-p-yarlagan, mesopotamia-p-si-um, mesopotamia-p-nammahni-of-umma, mesopotamia-p-lugal-anatum]
+    entry: mesopotamia-gutian-period
+    confidence: medium
+    references:
+      - { ref: frayne-rime-2-sargonic-gutian, passage: "E2.11.12.1 (Nammahni of Umma, dated by Yarlagan); E2.11.13.1 (Lugal-anatum of Umma, dated by Si'um)" }
+      - { ref: etcsri-sumerian-royal-inscriptions, passage: "Namahni 1 and Lugal-ana-tuma 1, with English translation" }
+      - { ref: sallaberger-schrakamp-arcane-history-philology, passage: "Ch. 8 ('The Gutean period'): the Gutian kings known from texts of their time" }
+
+  - id: gutians-simurrum-war-erridu-pizir
+    type: war
+    parties: [gutians, simurrum]
+    start: { year: -2165, approx: true }
+    end: { year: -2100, approx: true }
+    title: "Erridu-pizir of Gutium against Simurrum"
+    summary: "Old Babylonian copies of the inscriptions on Erridu-pizir's statues at Nippur say that in Akkad the whole army assembled for him and marched against Simurrum. His date is uncertain: Sallaberger and Schrakamp place him after the first years of Shu-Durul of Akkad and before the later years of Ur-Nammu. The account is his own."
+    people: [mesopotamia-p-erridu-pizir]
+    entry: mesopotamia-gutian-period
+    confidence: medium
+    references:
+      - { ref: frayne-rime-2-sargonic-gutian, passage: "E2.2.1.1–3 (Erridu-pizir, Old Babylonian copies of his statue inscriptions from Nippur)" }
+      - { ref: sallaberger-schrakamp-arcane-history-philology, passage: "Ch. 8 ('The Gutean period'): the date of Erridu-pizir" }
+
+  - id: gutians-lullubi-war-erridu-pizir
+    type: war
+    parties: [gutians, lullubi]
+    start: { year: -2165, approx: true }
+    end: { year: -2100, approx: true }
+    title: "Erridu-pizir of Gutium against the Lullubi"
+    summary: "The copies of Erridu-pizir's statue inscriptions from Nippur also tell of his war with the Lullubi of the Zagros, beside Simurrum and Madga. His date is uncertain, between the reign of Shu-Durul of Akkad and the later years of Ur-Nammu. The account is his own."
+    people: [mesopotamia-p-erridu-pizir]
+    entry: mesopotamia-gutian-period
+    confidence: medium
+    references:
+      - { ref: frayne-rime-2-sargonic-gutian, passage: "E2.2.1.1–3 (Erridu-pizir, Old Babylonian copies of his statue inscriptions from Nippur)" }
+
+
   - id: uruk-gutians-war-utu-hegal
     type: war
     parties: [uruk, gutians]
@@ -745,11 +829,26 @@ relations:
     title: "Utu-hegal defeats Tirigan"
     summary: "Utu-hegal of Uruk tells how he marched out against Tirigan, king of Gutium, captured his generals, defeated his army near Adab, and had Tirigan, who had fled to Dabrum, arrested there with his wife and children and brought to him. He claimed to have restored the kingship of Sumer."
     people: [mesopotamia-p-utu-hegal, mesopotamia-p-tirigan]
-    entry: mesopotamia-gutian-period
+    entry: mesopotamia-utu-hegal
     confidence: high
     references:
       - { ref: frayne-rime-2-sargonic-gutian, passage: "E2.13.6.4 (Utu-hegal, Old Babylonian copies: the victory over Tirigan)" }
       - { ref: etcsri-sumerian-royal-inscriptions, passage: "Utu-hegal 4, with English translation" }
+      - { ref: etcsl-poem-of-utu-hegal, passage: "ETCSL 2.1.6 (the victory of Utu-hegal)" }
+
+  - id: uruk-ur-subject-utu-hegal
+    type: subject
+    parties: [uruk, ur]
+    start: { year: -2119, approx: true }
+    end: { year: -2113, approx: true }
+    title: "Ur governed for Utu-hegal"
+    summary: "A fragmentary stele from Ur was dedicated to the goddess Ningal for the life of Utu-hegal, king of Uruk, by Ur-Nammu, 'military governor of Ur': Ur was ruled for the king of Uruk until Ur-Nammu made himself king."
+    people: [mesopotamia-p-utu-hegal, mesopotamia-p-ur-nammu]
+    entry: mesopotamia-utu-hegal
+    confidence: high
+    references:
+      - { ref: frayne-rime-2-sargonic-gutian, passage: "E2.13.6.2001 (stele from Ur: Ur-Nammu, military governor of Ur, for the life of Utu-hegal)" }
+
 
   - id: elam-shimashki-subject-puzur-inshushinak
     type: subject
@@ -759,7 +858,7 @@ relations:
     title: "Shimashki submits to Puzur-Inshushinak"
     summary: "Among the conquests listed in his inscriptions from Susa, Puzur-Inshushinak, the last king of Awan, records that the king of Shimashki came and grasped his feet in submission."
     people: [mesopotamia-p-puzur-inshushinak]
-    entry: mesopotamia-early-elam
+    entry: mesopotamia-puzur-inshushinak
     confidence: medium
     references:
       - { ref: frayne-rime-2-sargonic-gutian, passage: "The inscriptions of Puzur-Inshushinak from Susa" }
@@ -772,12 +871,13 @@ relations:
     start: { year: -2110, approx: true }
     end: { year: -2110, approx: true }
     title: "Ur-Nammu against Puzur-Inshushinak"
-    summary: "A damaged inscription of Ur-Nammu names Awal, Kismar, Mashkan-sharrum, the land of Eshnunna, Tutub, Simudar and Akkad in connection with Puzur-Inshushinak of Elam, apparently as lands Ur-Nammu took back from him. Steinkeller argues that Puzur-Inshushinak had held much of northern Babylonia."
+    summary: "A damaged inscription of Ur-Nammu, known from an Old Babylonian copy on a tablet from Isin, names Awal, Kismar, Mashkan-sharrum, the land of Eshnunna, Tutub, Simudar and Akkad in connection with Puzur-Inshushinak of Elam, apparently as lands Ur-Nammu took back from him; Steinkeller argues that Puzur-Inshushinak had held much of northern Babylonia. Fragments of stone vessels from Ur, dedicated when Ur-Nammu 'conquered Susa and turned it into his booty', suggest that he carried the war into Elam itself."
     people: [mesopotamia-p-ur-nammu, mesopotamia-p-puzur-inshushinak]
     entry: mesopotamia-ur-nammu
     confidence: medium
     references:
-      - { ref: frayne-rime-3-2-ur-iii, passage: "E3/2.1.1.29 (Ur-Nammu: the lands taken from Puzur-Inshushinak)" }
+      - { ref: frayne-rime-3-2-ur-iii, passage: "E3/2.1.1.29 (Ur-Nammu, Old Babylonian copy on a tablet from Isin: the lands taken from Puzur-Inshushinak); E3/2.1.6.1019–1022 (vessels from Ur: the conquest of Susa, edited there as unattributed)" }
+      - { ref: etcsri-sumerian-royal-inscriptions, passage: "Ur-Namma 55add–56add (the Susa booty vessels, attributed to Ur-Nammu), with English translation" }
       - { ref: steinkeller-2013-puzur-inshushinak-at-susa }
 
   # ---------------- The Third Dynasty of Ur (2112–2004 BC) and its fall ----------------
@@ -788,13 +888,29 @@ relations:
     start: { year: -2110, approx: true }
     end: { year: -2110, approx: true }
     title: "Ur-Nammu ends the independence of Lagash"
-    summary: "The prologue of Ur-Nammu's laws names his victory over Nammahni, ruler of Lagash (the verb is broken and usually restored as 'killed'), after which Lagash became a province of Ur."
-    people: [mesopotamia-p-ur-nammu]
+    summary: "The prologue of Ur-Nammu's laws names Nammahani, ruler of Lagash, but the verb that tells what Ur-Nammu did to him is broken. Older translations restore 'killed'; Wilcke (2002), followed by Sallaberger and Schrakamp, reads 'I had Nammahani follow in the governorship of Lagash', linking it to Nammahani's own year name 'Nammahani followed', so he may have been kept on as Ur's governor. Either way, Lagash then became a province of Ur."
+    people: [mesopotamia-p-ur-nammu, mesopotamia-p-nammahani]
+    entry: mesopotamia-ur-nammu
+    confidence: low
+    references:
+      - { ref: frayne-rime-3-2-ur-iii, passage: "E3/2.1.1.20, lines 75–79 (Ur-Nammu, prologue of the laws: Nammahani of Lagash)" }
+      - { ref: etcsri-sumerian-royal-inscriptions, passage: "Ur-Namma 20 (Laws of Ur-Namma)" }
+      - { ref: sallaberger-schrakamp-arcane-history-philology, passage: "§8.5.1 (the Nammahani lines of the prologue, after Wilcke 2002, and Nammahani's year name)" }
+
+  - id: ur-iii-gutians-war-ur-nammu
+    type: war
+    parties: [ur-iii, gutians]
+    start: { year: -2112, approx: true }
+    end: { year: -2095, approx: true }
+    title: "Ur-Nammu against the Gutians"
+    summary: "One of Ur-Nammu's year names, whose place in his reign is unknown, records that 'the land of Gutium was destroyed'; an inscription of his names Gutarla, 'son of Gutium', as an enemy, and a praise poem (Ur-Namma C) has him deal with 'the savage hands of the Gutians' (the verb is broken). What remained of Gutian power after Tirigan's defeat is unclear."
+    people: [mesopotamia-p-ur-nammu, mesopotamia-p-gutarla]
     entry: mesopotamia-ur-nammu
     confidence: medium
     references:
-      - { ref: frayne-rime-3-2-ur-iii, passage: "E3/2.1.1.20 (Ur-Nammu, prologue of the laws: Nammahni of Lagash)" }
-      - { ref: etcsri-sumerian-royal-inscriptions, passage: "Ur-Namma 20 (Laws of Ur-Namma)" }
+      - { ref: frayne-rime-3-2-ur-iii, passage: "Ur-Nammu's year names (year d: the land of Gutium destroyed); E3/2.1.1.30 (Gutarla, son of Gutium)" }
+      - { ref: etcsl-ur-namma-c, passage: "ETCSL 2.4.1.3, lines 86–100 (the savage hands of the Gutians)" }
+
 
   - id: ur-iii-magan-trade
     type: trade
@@ -884,6 +1000,36 @@ relations:
       - { ref: firth-2013-shulgi-year-names }
       - { ref: frayne-rime-3-2-ur-iii, passage: "Shulgi's year names (year 30)" }
 
+  - id: ur-iii-der-war
+    type: war
+    parties: [ur-iii, der]
+    start: { year: -2074 }
+    end: { year: -2074 }
+    title: "Shulgi destroys Der"
+    summary: "A variant of the name of Shulgi's 21st year (2074 BC) records that Der was destroyed. Der lay east of the Tigris, on the road from Babylonia to Elam."
+    people: [mesopotamia-p-shulgi]
+    entry: mesopotamia-shulgi
+    confidence: medium
+    references:
+      - { ref: firth-2013-shulgi-year-names, passage: "Year 21 and its variants" }
+      - { ref: frayne-rime-3-2-ur-iii, passage: "Shulgi's year names (year 21, variant)" }
+
+  - id: ur-iii-karahar-war
+    type: war
+    parties: [ur-iii, karahar]
+    start: { year: -2071 }
+    end: { year: -2050 }
+    title: "Shulgi's wars against Karahar"
+    summary: "Shulgi named his 24th year (2071 BC) after the destruction of Karahar, which Steinkeller counts as his first foreign conquest, and destroyed it again in his 31st and 33rd years (2064 and 2062 BC); his 45th year (2050 BC) names Karahar with Urbilum, Simurrum and Lullubum."
+    people: [mesopotamia-p-shulgi]
+    entry: mesopotamia-shulgi
+    confidence: high
+    references:
+      - { ref: firth-2013-shulgi-year-names, passage: "Year 24" }
+      - { ref: frayne-rime-3-2-ur-iii, passage: "Shulgi's year names (years 24, 31, 33 and 45)" }
+      - { ref: steinkeller-1987-ur-iii-core-and-periphery }
+
+
   - id: ur-iii-anshan-war
     type: war
     parties: [ur-iii, anshan]
@@ -939,6 +1085,49 @@ relations:
     references:
       - { ref: frayne-rime-3-2-ur-iii, passage: "Shulgi's year names (year 45)" }
 
+  - id: ur-iii-shashrum-war
+    type: war
+    parties: [ur-iii, shashrum]
+    start: { year: -2053 }
+    end: { year: -2041 }
+    title: "Shulgi and Amar-Sin destroy Shashrum"
+    summary: "Shulgi's 42nd year (2053 BC) is named after the destruction of Shashrum, and Amar-Sin's sixth (2041 BC) after its destruction 'for the second time', together with Shurudhum. Shashrum is generally, though not by all, identified with Tell Shemshara on the Lesser Zab."
+    people: [mesopotamia-p-shulgi, mesopotamia-p-amar-sin]
+    entry: mesopotamia-amar-sin
+    confidence: high
+    references:
+      - { ref: frayne-rime-3-2-ur-iii, passage: "Shulgi's year names (year 42); year name Amar-Suen 6" }
+      - { ref: sallaberger-schrakamp-arcane-history-philology, passage: "Year name Amar-Suen 6" }
+
+  - id: ur-iii-urbilum-war-amar-sin
+    type: war
+    parties: [ur-iii, urbilum]
+    start: { year: -2045 }
+    end: { year: -2045 }
+    title: "Amar-Sin destroys Urbilum"
+    summary: "Amar-Sin's second year (2045 BC) is named 'Amar-Suen the king destroyed Urbilum', five years after Shulgi had smashed the same city, perhaps after a revolt."
+    people: [mesopotamia-p-amar-sin]
+    entry: mesopotamia-amar-sin
+    confidence: high
+    references:
+      - { ref: frayne-rime-3-2-ur-iii, passage: "Year name Amar-Suen 2" }
+      - { ref: sallaberger-schrakamp-arcane-history-philology, passage: "Year name Amar-Suen 2" }
+
+  - id: ur-iii-urbilum-subject
+    type: subject
+    parties: [ur-iii, urbilum]
+    start: { year: -2045, approx: true }
+    end: { year: -2027, approx: true }
+    title: "Urbilum a province of Ur"
+    summary: "After Amar-Sin's conquest Urbilum paid Ur the livestock tax of the periphery, delivered as late as Shu-Sin's seventh year (2031 BC), and under Shu-Sin the grand vizier Arad-Nanna was its military governor. The records of such deliveries stop after Ibbi-Sin's second year (2027 BC), so when Ur lost the city is not known."
+    people: [mesopotamia-p-arad-nanna, mesopotamia-p-amar-sin, mesopotamia-p-shu-sin]
+    entry: mesopotamia-shu-sin
+    confidence: medium
+    references:
+      - { ref: frayne-rime-3-2-ur-iii, passage: "E3/2.1.4.13 (door socket from Girsu: Arad-Nanna, military governor of Urbilum)" }
+      - { ref: steinkeller-1987-ur-iii-core-and-periphery, passage: "n. 48 (the tax from Urbilum)" }
+
+
   - id: ur-iii-kimash-war
     type: war
     parties: [ur-iii, kimash]
@@ -967,6 +1156,21 @@ relations:
       - { ref: steinkeller-2007-shimashki-rulers }
       - { ref: potts-archaeology-of-elam }
 
+  - id: ur-iii-anshan-war-amar-sin
+    type: war
+    parties: [ur-iii, anshan]
+    start: { year: -2040 }
+    end: { year: -2040 }
+    title: "Amar-Sin destroys Huhnuri"
+    summary: "Amar-Sin's seventh year (2040 BC) is named after the destruction of Bitum-rabium, Jabru, their lands, and Huhnuri. Huhnuri lay between Susa and Anshan, and Ibbi-Sin later called it 'the bolt of the land of Anshan'."
+    people: [mesopotamia-p-amar-sin]
+    entry: mesopotamia-amar-sin
+    confidence: medium
+    references:
+      - { ref: frayne-rime-3-2-ur-iii, passage: "Year name Amar-Suen 7; Ibbi-Sin's year names (year 9: Huhnur, the bolt of the land of Anshan)" }
+      - { ref: sallaberger-schrakamp-arcane-history-philology, passage: "Year name Amar-Suen 7" }
+
+
   - id: ur-iii-simanum-marriage
     type: marriage
     parties: [ur-iii, simanum]
@@ -975,7 +1179,7 @@ relations:
     title: "Shu-Sin's daughter in Simanum"
     summary: "A daughter of Shu-Sin had married into the ruling house of Simanum on the upper Tigris. Shu-Sin's inscription says that Simanum and its neighbours rebelled and drove her out, and that after defeating them he restored her to her place."
     people: [mesopotamia-p-shu-sin]
-    entry: mesopotamia-ur-iii
+    entry: mesopotamia-shu-sin
     confidence: medium
     references:
       - { ref: frayne-rime-3-2-ur-iii, passage: "Shu-Sin's inscription on the conquest of Simanum (Old Babylonian copy from Nippur)" }
@@ -989,7 +1193,7 @@ relations:
     title: "Shu-Sin conquers Simanum"
     summary: "Shu-Sin's third year (2035 BC) is named after the destruction of Simanum, which had rebelled with Habura and their districts and expelled his daughter; his inscription says he conquered them and put her back."
     people: [mesopotamia-p-shu-sin]
-    entry: mesopotamia-ur-iii
+    entry: mesopotamia-shu-sin
     confidence: medium
     references:
       - { ref: frayne-rime-3-2-ur-iii, passage: "Shu-Sin's year names (year 3) and his inscription on the conquest of Simanum" }
@@ -1003,7 +1207,7 @@ relations:
     title: "Shu-Sin's wall against the Amorites"
     summary: "Shu-Sin named his fourth year (2034 BC) after building the Amorite wall called Muriq-Tidnim, 'which keeps the Tidnum away', and his door-socket inscriptions say that he turned the Amorite troops back into their land."
     people: [mesopotamia-p-shu-sin]
-    entry: mesopotamia-ur-iii
+    entry: mesopotamia-shu-sin
     confidence: high
     references:
       - { ref: frayne-rime-3-2-ur-iii, passage: "E3/2.1.4.17 (Shu-Sin, door socket: the wall Muriq-Tidnim); Shu-Sin's year names (year 4)" }
@@ -1017,12 +1221,27 @@ relations:
     title: "Shu-Sin's campaign against Zabshali and Shimashki"
     summary: "Shu-Sin's inscriptions celebrate his conquest of Zabshali and the other Shimashkian lands, with blinded captives sent to the temple orchards and a statue made from Shimashkian gold; Anshan meanwhile sent him a goat as a diplomatic gift. His seventh year (2031 BC) is named after the destruction of Zabshali."
     people: [mesopotamia-p-shu-sin]
-    entry: mesopotamia-early-elam
+    entry: mesopotamia-shu-sin
     confidence: high
     references:
       - { ref: frayne-rime-3-2-ur-iii, passage: "E3/2.1.4.3 (Shu-Sin: the Shimashkian lands); E3/2.1.4.6 (Zabshali and the gift of Anshan); Shu-Sin's year names (year 7)" }
       - { ref: etcsri-sumerian-royal-inscriptions, passage: "Šu-Suen 03 and 06, with English translation" }
       - { ref: steinkeller-2007-shimashki-rulers }
+
+  - id: ur-iii-karahar-subject
+    type: subject
+    parties: [ur-iii, karahar]
+    start: { year: -2037, approx: true }
+    end: { year: -2029, approx: true }
+    title: "Karahar governed for Shu-Sin"
+    summary: "A door socket from Girsu lists among the offices of Shu-Sin's grand vizier Arad-Nanna that of governor of Hamazi and Karahar, so Karahar was by then ruled for the king of Ur. When this began and ended is not known."
+    people: [mesopotamia-p-arad-nanna, mesopotamia-p-shu-sin]
+    entry: mesopotamia-shu-sin
+    confidence: medium
+    references:
+      - { ref: frayne-rime-3-2-ur-iii, passage: "E3/2.1.4.13 (door socket from Girsu: the offices of Arad-Nanna)" }
+      - { ref: steinkeller-1987-ur-iii-core-and-periphery }
+
 
   - id: ur-iii-shimashki-marriage
     type: marriage
@@ -1032,7 +1251,7 @@ relations:
     title: "Ibbi-Sin's daughter marries the ruler of Zabshali"
     summary: "Ibbi-Sin's fifth year (2024 BC) is named after the marriage of his daughter Tukin-hatti-migrisha to the governor (ensi) of Zabshali, the leading land of Shimashki."
     people: [mesopotamia-p-ibbi-sin]
-    entry: mesopotamia-fall-of-ur
+    entry: mesopotamia-ibbi-sin
     confidence: high
     references:
       - { ref: frayne-rime-3-2-ur-iii, passage: "Ibbi-Sin's year names (year 5)" }
@@ -1061,7 +1280,7 @@ relations:
     title: "Ibbi-Sin's wars in Elam"
     summary: "Ibbi-Sin named his ninth year (2020 BC) after a march against Huhnur, 'the bolt of the land of Anshan', and his fourteenth (2015 BC) after overwhelming Susa, Adamdun and Awan in a single day, attempts to win back the east as his kingdom shrank."
     people: [mesopotamia-p-ibbi-sin]
-    entry: mesopotamia-fall-of-ur
+    entry: mesopotamia-ibbi-sin
     confidence: high
     references:
       - { ref: frayne-rime-3-2-ur-iii, passage: "Ibbi-Sin's year names (years 9 and 14)" }
@@ -1087,7 +1306,7 @@ relations:
     start: { year: -2004 }
     end: { year: -2004 }
     title: "Kindattu sacks Ur"
-    summary: "In 2004 BC an army of Shimashki and Elam under Kindattu took Ur, sacked it and led Ibbi-Sin captive to Anshan, ending the Third Dynasty of Ur. The Sumerian laments for Ur and for Sumer name the Elamites and the Shimashkians as the destroyers."
+    summary: "In 2004 BC an army of Shimashki and Elam under Kindattu took Ur, sacked it and led Ibbi-Sin captive to Elam (a later omen says Anshan), ending the Third Dynasty of Ur. The Sumerian laments for Ur and for Sumer name the Elamites and the Shimashkians as the destroyers."
     people: [mesopotamia-p-kindattu, mesopotamia-p-ibbi-sin]
     entry: mesopotamia-fall-of-ur
     confidence: high
@@ -1101,9 +1320,9 @@ relations:
     type: war
     parties: [isin, shimashki]
     start: { year: -2004, approx: true }
-    end: { year: -1991, approx: true }
+    end: { year: -1992, approx: true }
     title: "Ishbi-Erra drives the Elamites from Ur"
-    summary: "After the sack an Elamite garrison held Ur. A fragmentary praise poem tells of Ishbi-Erra's war with Kindattu, 'the man of Elam', and a year name of his 27th year (about 1991 BC) celebrates his bringing the Elamite who sat in Ur out of the city with his weapon."
+    summary: "After the sack an Elamite garrison held Ur. A fragmentary praise poem tells of Ishbi-Erra's war with Kindattu, 'the man of Elam', and the year name of his 26th year (about 1992 BC; some lists count it as his 27th) celebrates his bringing the Elamite who sat in Ur out of the city with his weapon."
     people: [mesopotamia-p-ishbi-erra, mesopotamia-p-kindattu]
     entry: mesopotamia-fall-of-ur
     confidence: medium

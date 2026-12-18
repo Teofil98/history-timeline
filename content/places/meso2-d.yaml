@@ -1,0 +1,29 @@
+# Places for the Mesopotamia full-depth batch 2, group D (Lagash II, Puzur-Inshushinak, Ur, the Laws of Ur-Nammu).
+# Tutub is the existing place khafajah. Kazallu, Awal, Kismar, Mashkan-sharrum, Simudar, Gubin, Madga, Hahum,
+# Ursu, Umanum and Tidanum cannot be located with confidence and are named in plain text only.
+- id: diyala
+  name: Diyala
+  altNames: ["Diyala river", "Turnat", "Durul"]
+  kind: river
+  lane: mesopotamia
+  location: { lon: 44.83, lat: 33.97, confidence: medium }
+  zoom: 9
+  description: "A river that rises in the Zagros and joins the Tigris just below Baghdad; its valley, with Eshnunna and Tutub, was the main road from the Iranian plateau into northern Babylonia."
+  source: "OpenStreetMap (the river near Muqdadiyah, 33.970 N 44.824 E); Pleiades 583407059 lists the name but its representative point is not on the river."
+- id: marad
+  name: Marad
+  altNames: ["Tell Wannat es-Sadum", "Tall Sadum"]
+  kind: city
+  lane: mesopotamia
+  location: { lon: 44.7856, lat: 32.0814, confidence: high }
+  zoom: 28
+  pleiades: "912901"
+  description: "A city of northern Babylonia between Babylon and Isin, home of the god Lugal-Marada; the prologue of Ur-Nammu's laws names it among the cities he set free."
+  source: "Pleiades 912901 (Marad / Tall Sadum)."
+- id: kimash
+  name: Kimash
+  altNames: ["Kimaš"]
+  kind: region
+  lane: mesopotamia
+  description: "A land of the Zagros, east of the Tigris, from whose mountains Gudea says he mined copper. Its exact place is unknown."
+  source: "Unlocated; Gudea Statue B (RIME 3/1.1.7.StB) and Cylinder A (ETCSL 2.1.7, lines 434–437)."

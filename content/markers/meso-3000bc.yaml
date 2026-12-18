@@ -13,7 +13,7 @@
   location: { lon: 46.1054, lat: 30.9613, confidence: high, pleiades: "912985", note: "Tell al-Muqayyar, Dhi Qar, Iraq." }
   capitalOf:
     - { lane: mesopotamia, start: -2112, end: -2004 }
-  entry: mesopotamia-ur-iii
+  entry: mesopotamia-ur
   source: "Pleiades 912985 (Ur(i)); capital of the Third Dynasty of Ur, 2112–2004 BC (Middle Chronology)."
   tags: [urbanization, religion]
 - id: city-uruk
@@ -184,6 +184,6 @@
   start: { year: -2056, approx: true }
   end: { year: -2026, approx: true }
   location: { lon: 45.2921, lat: 32.0594, confidence: high, pleiades: "359215729" }
-  entry: mesopotamia-shulgi
+  entry: mesopotamia-ur-iii-economy
   source: "Pleiades 359215729 (Puzriš-Dagan); founded in Shulgi's 39th year, its records end early in the reign of Ibbi-Sin."
   tags: [administration, economy, archaeology]

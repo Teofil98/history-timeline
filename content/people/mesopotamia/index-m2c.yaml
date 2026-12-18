@@ -1,0 +1,357 @@
+description: Tier D records for the Mesopotamia full-depth batch 2, group C (the Akkadian state, the Gutians and the memory
+  of Akkad) — the kings of the years of anarchy at Akkad, Gutian kings and generals, rulers of Umma and Uruk in the
+  Gutian period, Akkadian governors and figures of the later legends.
+records:
+- id: mesopotamia-p-igigi
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Igigi
+  altNames:
+  - Irgigi
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  reigns:
+  - { realm: akkad, title: king, start: { year: -2192, approx: true }, end: { year: -2192, approx: true } }
+  summary: First of the four kings who, according to the Sumerian King List, followed Shar-kali-sharri at Akkad in
+    the years of anarchy (c. 2192–2190 BC). A letter from Umma that says "Akkad is king!" and tells its reader to send
+    men of Akkad to "Irgigi" probably refers to him.
+  confidence: low
+- id: mesopotamia-p-nanum
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Nanum
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  reigns:
+  - { realm: akkad, title: king, start: { year: -2191, approx: true }, end: { year: -2191, approx: true } }
+  summary: One of the four kings of Akkad in the years of anarchy after Shar-kali-sharri (c. 2192–2190 BC), named in
+    the Sumerian King List, whose manuscripts disagree on the order of the four.
+  confidence: low
+- id: mesopotamia-p-imi
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Imi
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  reigns:
+  - { realm: akkad, title: king, start: { year: -2191, approx: true }, end: { year: -2191, approx: true } }
+  summary: One of the four kings of Akkad in the years of anarchy after Shar-kali-sharri (c. 2192–2190 BC), known
+    only from the Sumerian King List.
+  confidence: low
+- id: mesopotamia-p-elulu-of-akkad
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Elulu
+  disambiguation: king of Akkad
+  altNames:
+  - Ilulu
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  reigns:
+  - { realm: akkad, title: king, start: { year: -2190, approx: true }, end: { year: -2190, approx: true } }
+  summary: Last of the four kings of Akkad in the years of anarchy after Shar-kali-sharri (c. 2192–2190 BC), named in
+    the Sumerian King List; after him Dudu reigned.
+  confidence: low
+- id: mesopotamia-p-sarlag
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Sarlag
+  altNames:
+  - Sharlag
+  - Sarlagab
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Gutium captured by Shar-kali-sharri of Akkad, according to one of Shar-kali-sharri's year names
+    found on tablets from Girsu and Adab; the earliest Gutian king known from a source of his own time. His
+    identification with Zarlagab of the Sumerian King List is doubtful.
+  confidence: medium
+- id: mesopotamia-p-la-erabum
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: La-erabum
+  altNames:
+  - La'arab
+  - La-arabum
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Gutium known from his own inscription on a stone mace-head from Sippar, "La'arab, the mighty, king
+    of Gutium" (RIME 2.2.14.1); his name is usually restored in the broken fourteenth entry of the Gutian kings in
+    the Sumerian King List.
+  confidence: medium
+- id: mesopotamia-p-yarlagan
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Yarlagan
+  altNames:
+  - Iarlagan
+  - Arlagan
+  - Yarlaganda
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Gutium named as overlord in an inscription of Nammahni, governor of Umma, and in his own inscription
+    added to a stone bowl of Shu-Durul of Akkad; probably the Yarlaganda of the Sumerian King List.
+  confidence: medium
+- id: mesopotamia-p-si-um
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Si'um
+  altNames:
+  - Sium
+  - Si-u
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: King of Gutium in whose time Lugal-anatum, governor of Umma, built the Egidru temple, according to
+    Lugal-anatum's inscription (RIME 2.11.13.1); Jacobsen restored his name in a broken entry of the Sumerian King
+    List, a restoration no manuscript yet confirms.
+  confidence: medium
+- id: mesopotamia-p-gutarla
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Gutarla
+  gender: male
+  roles:
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: A "son of Gutium" named as an opponent of Ur-Nammu of Ur in one of Ur-Nammu's inscriptions (RIME
+    3/2.1.1.30), the last Gutian leader attested in a text of the time.
+  confidence: low
+- id: mesopotamia-p-ur-ninazu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-Ninazu
+  gender: male
+  roles:
+  - foreign-general
+  silhouette:
+    culture: near-eastern
+  summary: General of the Gutian king Tirigan who, with Nabi-Enlil, was sent as an envoy to Sumer and captured by
+    Utu-hegal of Uruk, according to Utu-hegal's victory account (RIME 2.13.6.4).
+  confidence: medium
+- id: mesopotamia-p-nabi-enlil
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Nabi-Enlil
+  gender: male
+  roles:
+  - foreign-general
+  silhouette:
+    culture: near-eastern
+  summary: General of the Gutian king Tirigan who, with Ur-Ninazu, was sent as an envoy to Sumer and captured by
+    Utu-hegal of Uruk, according to Utu-hegal's victory account (RIME 2.13.6.4).
+  confidence: medium
+- id: mesopotamia-p-lugal-anatum
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lugal-anatum
+  altNames:
+  - Lugal-annatum
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Umma in the Gutian period whose building inscription for the Egidru temple (RIME
+    2.11.13.1) is dated "thirty-five years after Umma was divided up", when Si'um was king of Gutium.
+  confidence: medium
+- id: mesopotamia-p-nammahni-of-umma
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Nammahni
+  disambiguation: governor of Umma
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Umma in the Gutian period who rebuilt the E-ula of the goddess Ninura and dated his
+    inscription (RIME 2.11.12.1) by Yarlagan, king of Gutium. Not to be confused with Nammahani of Lagash.
+  confidence: medium
+- id: mesopotamia-p-ur-nigin
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-nigin
+  altNames:
+  - Ur-nigina
+  - Ur-nigar
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: First king of the "Fourth Dynasty" of Uruk in the Sumerian King List, which puts it after Akkad, though it
+    probably ruled at the same time as the last kings of Akkad; his son Ur-gigir names him "king of Uruk" in an
+    inscription (RIME 2.13.1.1).
+  confidence: medium
+- id: mesopotamia-p-ur-gigir
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ur-gigir
+  altNames:
+  - Ur-gigira
+  gender: male
+  roles:
+  - ruler
+  family:
+    father: mesopotamia-p-ur-nigin
+  silhouette:
+    culture: near-eastern
+  summary: Son of Ur-nigin and his successor as king of Uruk in the Sumerian King List; as a prince he built a temple
+    of the goddess Ninshesheggara at Bad-tibira (RIME 2.13.1.1).
+  confidence: medium
+- id: mesopotamia-p-ititi
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ititi
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Ruler at Assur whose own inscription (RIME 2.4.1.1) dedicates booty taken from Gasur (later Nuzi);
+    Sallaberger and Schrakamp date his attack to the end of Shar-kali-sharri's reign, when Akkad's distant provinces
+    were breaking away. Durand's identification of him with Ididish of Mari is doubtful.
+  confidence: low
+- id: mesopotamia-p-puzur-mama
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Puzur-Mama
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Ruler of Lagash after the Akkadian governor Lugal-ushumgal, called governor (ensi) of Lagash in a letter
+    and "king of Lagash" in his own fragmentary inscription from Girsu (RIME 2.12.5.1); the first independent ruler of
+    Lagash after Akkad, perhaps from the end of Shar-kali-sharri's reign or the years of anarchy that followed.
+  confidence: medium
+- id: mesopotamia-p-lugal-ushumgal
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lugal-ushumgal
+  altNames:
+  - Lugal-ušumgal
+  gender: male
+  roles:
+  - governor
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Lagash, with his seat at Girsu, under Naram-Sin and Shar-kali-sharri of Akkad; he is
+    named in many administrative documents and used two different seals, one in each reign.
+  confidence: medium
+- id: mesopotamia-p-enmenana
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Enmenana
+  gender: female
+  roles:
+  - priest
+  family:
+    father: mesopotamia-p-naram-sin
+  silhouette:
+    culture: near-eastern
+  summary: Daughter of Naram-Sin of Akkad who, after Enheduanna, served as en-priestess of the moon god Nanna at Ur;
+    how long she held the office is unknown.
+  confidence: medium
+- id: mesopotamia-p-mesag
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Mesag
+  gender: male
+  roles:
+  - governor
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Umma under Naram-Sin and Shar-kali-sharri of Akkad, who managed a large royal estate,
+    probably from Sagub on the border with Lagash; his archive shows him holding 1,176 iku of purchased land and 2,424
+    iku of allotment land granted by the crown.
+  confidence: medium
+- id: mesopotamia-p-lugal-nigzu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lugal-nigzu
+  altNames:
+  - Lugal-nizu
+  gender: male
+  roles:
+  - governor
+  - priest
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Nippur and chief administrator (sanga) of the temple of Enlil in the Akkadian period,
+    known from inscribed bricks from Nippur (RIME 2.6.2.1).
+  confidence: medium
+- id: mesopotamia-p-nabonidus
+  lane: mesopotamia
+  tier: D
+  importance: 3
+  name: Nabonidus
+  altNames:
+  - Nabû-naʾid
+  gender: male
+  roles:
+  - ruler
+  silhouette:
+    culture: near-eastern
+  summary: Last king of Babylon (556–539 BC), a restorer of ancient temples, who recorded on a cylinder from Sippar
+    that he had found a foundation deposit of Naram-Sin of Akkad, which he dated 3,200 years before his own time.
+  confidence: high
+- id: mesopotamia-p-gula-an
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Gula-AN
+  gender: male
+  roles:
+  - legendary
+  - foreign-ruler
+  silhouette:
+    culture: near-eastern
+  summary: Leader of the seventeen kings who rise against Naram-Sin in an Old Babylonian legend of the Great Revolt;
+    later tradition also calls him a Gutian whom Naram-Sin defeated. Not known from contemporary sources.
+  confidence: legendary

@@ -1,0 +1,14 @@
+# Markers for Mesopotamia II, group E (the kings of Ur). Ur, its ziggurat, the Gipar and Puzrish-Dagan already have
+# markers (city-ur, monument-ziggurat-of-ur, site-gipar-of-ur, site-puzrish-dagan). Shulgi's and Amar-Sin's wars are
+# known only from year names and have no battle markers.
+
+- id: monument-shu-sin-temple-eshnunna
+  type: monument
+  title: "Eshnunna: the temple of the deified Shu-Sin"
+  lane: mesopotamia
+  start: { year: -2037, approx: true }
+  end: { year: -2026, approx: true }
+  location: { lon: 44.7281, lat: 33.4845, confidence: medium, pleiades: "90720956", note: "Tell Asmar (Eshnunna); the temple stood beside the Palace of the Rulers in the lower town, point approximate for the building." }
+  entry: mesopotamia-shu-sin
+  source: "Pleiades 90720956 (Eshnunna); built by the governor Ituria for Shu-Sin (RIME 3/2, E3/2.1.4.12), excavated by the Oriental Institute in the early 1930s (Frankfort, Lloyd and Jacobsen 1940; Reichel 2008). The end date is when Eshnunna left Ur's calendar."
+  tags: [religion, building-architecture, archaeology]

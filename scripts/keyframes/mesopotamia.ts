@@ -417,13 +417,13 @@ const FRAMES: Frame[] = [
       {
         name: 'Akkad', label: 'The last kings of Akkad: a small kingdom around Agade', status: 'core', confidence: 'low',
         sources: [SRC.rime2, SRC.arcane, SRC.method],
-        notes: 'After Shar-kali-sharri (d. c. 2193 BC) the Sumerian King List asks "Who was king? Who was not king?"; Dudu and Shu-Durul ruled only a small state in the north until c. 2154 BC.',
+        notes: 'After Shar-kali-sharri (d. c. 2193 BC) the Sumerian King List counts four kings in three years and asks "Who was king? Who was the king?" (ETCSL 2.1.1); Dudu and Shu-Durul ruled only a small state in the north until c. 2154 BC. Umma, inside the shading of Sumer, still recognised Akkad\'s king in the years of anarchy: a letter from Umma says "Akkad is king!" and has men of Akkad sent to Irgigi, probably the first of the four kings (Sallaberger and Schrakamp, ARCANE §8.4.2).',
         geom: minus(around([S.kish, S.sippar, [44.8, 33.0]], 30), SUMER),
       },
       {
-        name: 'Sumer', label: 'The independent cities of Sumer after Akkad (Uruk, Ur, Lagash, Umma…)', status: 'core', confidence: 'low',
+        name: 'Sumer', label: 'The cities of Sumer after Akkad (Uruk, Ur, Lagash…), most of them independent', status: 'core', confidence: 'low',
         sources: [SRC.rime2, SRC.rime31, SRC.arcane, SRC.method],
-        notes: 'The southern cities became independent again under their own rulers; Gutian kings held parts of the land, but where is unclear. Several states under one shading.',
+        notes: 'The southern cities became independent again under their own rulers: Uruk had broken away and fought Akkad before Shar-kali-sharri died, and Lagash had its own king. Umma, though, still recognised the king of Akkad in the years of anarchy, and Dudu of Akkad later fought both Umma and Girsu (ARCANE §8.4). Gutian kings held parts of the land, but where is unclear. Several states under one shading.',
         geom: SUMER,
       },
       susiana('Elam', 'Elam: Susa and its plain, independent again', 'Akkad\'s governors in Elam made themselves independent; later, around 2110 BC, Puzur-Inshushinak would build a large Elamite state.'),
@@ -455,7 +455,7 @@ const FRAMES: Frame[] = [
       {
         name: 'Ur', label: 'Ur-Nammu\'s kingdom: Sumer under the Third Dynasty of Ur', status: 'core', confidence: 'medium',
         sources: [SRC.rime32, SRC.arcane, SRC.method],
-        notes: 'Ur-Nammu, Utu-hegal\'s military governor at Ur, became king c. 2112 BC and united the south; he defeated Nammahani, ruler of Lagash, and turned north against Puzur-Inshushinak.',
+        notes: 'Ur-Nammu, Utu-hegal\'s military governor at Ur, became king c. 2112 BC and united the south. He brought Lagash under Ur: the prologue of his laws names Nammahani, its ruler, but the verb is broken, read either as "killed" or, by Wilcke and in ARCANE, as "had him follow in the governorship of Lagash". He then turned north against Puzur-Inshushinak.',
         geom: SUMER,
       },
       susiana('Elam', 'Puzur-Inshushinak\'s Elam: Susa and its plain', 'Puzur-Inshushinak, governor of Susa and then king of Awan, built the first great Elamite state; his victories in the Zagros cannot be mapped.', 'core', [SRC.st13]),
@@ -537,7 +537,7 @@ const FRAMES: Frame[] = [
       {
         name: 'Elam', label: 'Elam under Kindattu of Shimashki: Susa, Anshan, and an Elamite garrison in Ur', status: 'core', confidence: 'low',
         sources: [SRC.st07, SRC.potts, SRC.rime32, SRC.method],
-        notes: 'In 2004 BC an army of Shimashki and Susa sacked Ur and led Ibbi-Sin captive to Anshan; an Elamite garrison held Ur until Ishbi-Erra of Isin drove it out some years later.',
+        notes: 'In 2004 BC an army of Shimashki and Susa sacked Ur and led Ibbi-Sin captive to Elam (a later omen says Anshan); an Elamite garrison held Ur until Ishbi-Erra of Isin drove it out some years later.',
         geom: union(SUSIANA, ANSHAN, around([S.ur], 14)),
       },
       {

@@ -1,7 +1,7 @@
 ---
 id: mesopotamia-p-shulgi
 lane: mesopotamia
-tier: C
+tier: A
 importance: 4
 entry: mesopotamia-shulgi
 name: Shulgi
@@ -18,22 +18,29 @@ roles:
 - general
 family:
   father: mesopotamia-p-ur-nammu
+  spouses:
+  - mesopotamia-p-taram-uram
+  - mesopotamia-p-shuqurtum
+  - mesopotamia-p-ea-nisha
   children:
   - mesopotamia-p-amar-sin
+  - mesopotamia-p-liwwir-mittashu
+  - mesopotamia-p-simat-enlil
 deeds:
-- label: Created the provinces and taxes of the Ur III state
+- label: Created the provinces, taxes and bureaucracy of the Ur III state
   entry: mesopotamia-ur-iii
-- label: Founded Puzrish-Dagan in his 39th year
+- label: Founded Puzrish-Dagan in his 39th year (2056 BC)
+- label: Deified in his lifetime; hero of more than twenty royal hymns
+  entry: mesopotamia-shulgi
 silhouette:
   culture: near-eastern
   role: ruler
-summary: Second king of the Third Dynasty of Ur (c. 2094–2047 BC), who organised its provinces, taxes, army and bureaucracy, was deified, and was celebrated in royal hymns.
+summary: Second king of the Third Dynasty of Ur (2094–2047 BC), who in a 48-year reign created its standing army, provinces, bala tax, Puzrish-Dagan and standard measures, made himself a god, fought for two decades in the Zagros and was praised in more hymns than any other Sumerian king.
 tags:
 - administration
 - economy
 - taxation
-completeness: brief
-confidence: medium
+- religion
+completeness: full
+confidence: high
 ---
-
-Shulgi, son of [[p:mesopotamia-p-ur-nammu|Ur-Nammu]], reigned 48 years, about 2094–2047 BC. From around his twentieth year he was deified and created the institutions of the Ur III state: a standing army, provinces under civil and military governors, the rotating *bala* tax, standard weights and measures, and the livestock centre at [[l:puzrish-dagan|Puzrish-Dagan]] near [[l:nippur|Nippur]]. He fought for decades in the [[l:zagros|Zagros]] and married his daughters to rulers in Iran. His royal hymns present him as warrior, scholar and athlete who ran from Nippur to [[l:ur|Ur]] and back in a day, and call [[p:mesopotamia-p-gilgamesh|Gilgamesh]] his brother. He was succeeded by [[p:mesopotamia-p-amar-sin|Amar-Sin]].

@@ -1,0 +1,138 @@
+description: Tier D records for the Mesopotamia full-depth batch 2, group A (Sargon and his sons, Agade and Enheduanna) —
+  figures of the later legends of Sargon and later kings who invoked the kings of Agade.
+records:
+- id: mesopotamia-p-la-ibum
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: La'ibum
+  altNames:
+  - Laibum
+  gender: male
+  roles:
+  - legendary
+  silhouette:
+    culture: near-eastern
+  summary: Named as Sargon's father in the Old Babylonian Sumerian legend of Sargon's youth (ETCSL 2.1.4); the king
+    list calls Sargon's father a gardener, and Sargon's own inscriptions never name him.
+  confidence: legendary
+- id: mesopotamia-p-belish-tikal
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Belish-tikal
+  altNames:
+  - Beliš-tikal
+  - Belic-tikal
+  gender: male
+  roles:
+  - legendary
+  - official
+  silhouette:
+    culture: near-eastern
+  summary: In the Sumerian legend of Sargon's youth, the chief smith of Ur-Zababa of Kish, ordered to throw the young
+    cupbearer Sargon into a casting mould; the goddess Inana saved Sargon.
+  confidence: legendary
+- id: mesopotamia-p-akki
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Akki
+  altNames:
+  - Aqqi
+  gender: male
+  roles:
+  - legendary
+  silhouette:
+    culture: near-eastern
+  summary: In the Akkadian birth legend of Sargon, known from first-millennium copies, the water-drawer who lifted the
+    infant Sargon from the river, raised him and made him his gardener.
+  confidence: legendary
+- id: mesopotamia-p-sargon-ii
+  lane: mesopotamia
+  tier: D
+  importance: 3
+  name: Sargon II
+  altNames:
+  - Šarru-kīn II
+  - Sharru-ukin
+  gender: male
+  roles:
+  - ruler
+  - general
+  silhouette:
+    culture: near-eastern
+  summary: King of Assyria (721–705 BC) who bore the name of Sargon of Akkad, perhaps deliberately, and built a new
+    capital at Dur-Sharrukin (Khorsabad).
+  confidence: high
+- id: mesopotamia-p-shamshi-adad-i
+  lane: mesopotamia
+  tier: D
+  importance: 3
+  name: Shamshi-Adad I
+  altNames:
+  - Šamši-Adad
+  gender: male
+  roles:
+  - ruler
+  - general
+  silhouette:
+    culture: near-eastern
+  summary: Amorite ruler of Upper Mesopotamia (c. 1808–1776 BC) from Shubat-Enlil and Assur, who wrote that Manishtushu
+    of Akkad had built the temple of Ishtar at Nineveh, which he himself restored.
+  confidence: medium
+- id: mesopotamia-p-meskigala
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Meskigala
+  altNames:
+  - Meskigal
+  gender: male
+  roles:
+  - governor
+  - rebel
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Adab who, according to Rimush's inscription known from Old Babylonian copies (RIME
+    E2.1.2.1), was captured when Rimush defeated Adab and Zabalam in the revolt after Sargon's death.
+  confidence: medium
+- id: mesopotamia-p-lugalgalzu
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Lugalgalzu
+  gender: male
+  roles:
+  - governor
+  - rebel
+  silhouette:
+    culture: near-eastern
+  summary: Governor (ensi) of Zabalam, captured by Rimush in his war against Adab and Zabalam, according to Rimush's
+    inscription known from Old Babylonian copies (RIME E2.1.2.1).
+  confidence: medium
+- id: mesopotamia-p-adda-steward
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Adda
+  gender: male
+  roles:
+  - official
+  silhouette:
+    culture: near-eastern
+  summary: Steward of the en-priestess Enheduanna at Ur, known from his seal (ETCSRI Sargon 2004).
+  confidence: medium
+- id: mesopotamia-p-ilum-palil
+  lane: mesopotamia
+  tier: D
+  importance: 1
+  name: Ilum-palil
+  gender: male
+  roles:
+  - official
+  silhouette:
+    culture: near-eastern
+  summary: Hairdresser of the en-priestess Enheduanna at Ur, known from a seal impression that names him as her servant
+    (ETCSRI Sargon 2003).
+  confidence: medium

@@ -1,0 +1,26 @@
+# Markers for the Mesopotamia full-depth batch 2, group C (the Akkadian state, the Gutians and the memory of Akkad).
+# Agade has no marker: its site is unknown. The battle marker for Utu-hegal's victory over Tirigan is placed at Adab,
+# since the account says only that he defeated the Gutian generals "above Adab".
+
+- id: city-adab
+  type: city
+  title: Adab
+  lane: mesopotamia
+  start: { year: -2900, approx: true }
+  end: { year: -1700, approx: true }
+  location: { lon: 45.6233, lat: 31.9509, confidence: high, pleiades: "787747618", note: "The mounds of Bismaya." }
+  entry: mesopotamia-gutian-period
+  source: "Pleiades 787747618 (Adab, Bismaya). Its tablets of the Akkadian period include many references to Gutians, and the Ur III copy of the king list has a dynasty of Adab ending with the Gutian king Tirigan."
+  tags: [urbanization, administration]
+- id: battle-utu-hegal-tirigan
+  type: battle
+  title: "Utu-hegal defeats the Gutians of Tirigan, c. 2116 BC"
+  lane: mesopotamia
+  date: { year: -2116, approx: true }
+  location: { lon: 45.6233, lat: 31.9509, confidence: low, note: "The account says only that Utu-hegal defeated the Gutian generals after a night march, 'above Adab'; the exact place is unknown." }
+  sides: [Uruk, Gutium]
+  commanders: { Uruk: [mesopotamia-p-utu-hegal], Gutium: [mesopotamia-p-tirigan] }
+  outcome: "Victory of Uruk; Tirigan fled to Dabrum and was handed over to Utu-hegal (RIME 2.13.6.4)."
+  entry: mesopotamia-utu-hegal
+  source: "RIME 2.13.6.4 (ETCSRI Utu-hegal 4; ETCSL 2.1.6). Date: within Utu-hegal's reign, c. 2119–2113 BC, as in the Tirigan record."
+  tags: [warfare]
