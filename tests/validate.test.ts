@@ -221,6 +221,16 @@ describe('markdown', () => {
     expect(html).toContain('href="#year=-509" class="date-link" data-date="-509">that year</a>');
   });
 
+  it('keeps links with custom text whole inside table cells', () => {
+    const html = md.render(
+      '| King | Reign |\n|---|---|\n| [[p:rome-p-agrippa|Marcus Agrippa]] | [[d:-27|27 BC]] |\n',
+    );
+    expect(html).toContain(
+      '<td><a href="#person=rome-p-agrippa" class="person-link" data-person="rome-p-agrippa">Marcus Agrippa</a></td>',
+    );
+    expect(html).toContain('>27 BC</a></td>');
+  });
+
   it('escapes raw HTML', () => {
     expect(md.render('<script>alert(1)</script>')).not.toContain('<script>');
   });

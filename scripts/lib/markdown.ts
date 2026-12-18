@@ -56,6 +56,15 @@ export function createRenderer(resolve: NameResolver, formatDate?: (d: { year: n
   // Raw HTML is disabled: content is Markdown only. The browser sanitizes again (DOMPurify).
   const md = new MarkdownIt({ html: false, linkify: false, typographer: true });
 
+  // In a table row, the "|" of [[p:id|text]] would end the cell: escape it before the block parser splits the
+  // row (markdown-it drops the backslash when it splits cells, so the inline rule below sees the usual link).
+  md.core.ruler.before('block', 'wiki_link_table_pipes', (state) => {
+    if (state.inlineMode) return;
+    state.src = state.src.replace(/^[ \t]*\|.*$/gm, (row) =>
+      row.replace(/(\[\[[petld]:[^\]|\n]+)\|/g, '$1\\|'),
+    );
+  });
+
   md.inline.ruler.before('link', 'wiki_link', (state: StateInline, silent: boolean) => {
     const src = state.src.slice(state.pos);
     if (!src.startsWith('[[')) return false;
