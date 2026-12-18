@@ -1,0 +1,15 @@
+id: etcsl-ibbi-suen-c
+kind: book
+category: ancient
+title: "An adab to Suen for Ibbi-Suen (Ibbi-Suen C)"
+authors: ["Anonymous Sumerian scribes"]
+year: -2025
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr2453.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr2453.htm"
+note: "A hymn to the moon god as king of heaven and earth, who raises the young Ibbi-Sin to rule and promises him a long and prosperous reign, in hindsight an ironic wish. ETCSL composition 2.4.5.3."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.4.5.3, page title and content checked)" }
+language: en
+tags: [religion, politics]
+periodCovered: { start: -2028, end: -2004 }

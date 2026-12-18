@@ -1,0 +1,13 @@
+id: civil-2011-law-collection-ur-namma
+kind: article
+category: research
+title: "The Law Collection of Ur-Namma"
+authors: ["Miguel Civil"]
+journal: "In A. R. George (ed.), Cuneiform Royal Inscriptions and Related Texts in the Schøyen Collection (Cornell University Studies in Assyriology and Sumerology 17; CDL Press, 2011): 221–286"
+year: 2011
+link: "https://openlibrary.org/works/OL15976966W"
+note: "The current edition of the Laws of Ur-Namma, with a manuscript in the Schøyen Collection that restores much of the text, and a translation and commentary. Specialist."
+verified: { date: "2026-12-18", method: "Open Library work and edition records for the volume (A. R. George, with contributions by M. Civil et al., CDL Press 2011, CUSAS 17, ISBN 9781934309339); KeiBi and CDLI bibliography records via search (chapter title, pp. 221–286)" }
+language: en
+tags: [law, politics]
+periodCovered: { start: -2112, end: -2095 }

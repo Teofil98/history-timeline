@@ -1,0 +1,15 @@
+id: etcsl-amar-suena-a
+kind: book
+category: ancient
+title: "Amar-Suena and Enki's Temple (Amar-Suena A)"
+authors: ["Anonymous Sumerian scribes"]
+year: -2040
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr2431.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr2431.htm"
+note: "A fragmentary composition about Amar-Sin and Enki's temple at Eridu: the temple stays in ruins year after year while the king seeks its divine plan and consults omens, until he builds it in the ninth year. The fragments may belong to more than one text. ETCSL composition 2.4.3.1."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.4.3.1, page title and content checked)" }
+language: en
+tags: [religion, building-architecture, art-literature]
+periodCovered: { start: -2046, end: -2038 }

@@ -1,0 +1,15 @@
+id: etcsl-letter-ibbi-suen-to-puzur-shulgi
+kind: book
+category: ancient
+title: "Letter from Ibbi-Suen to Puzur-Shulgi hoping for Ishbi-Erra's downfall"
+authors: ["Ibbi-Suen (attributed)"]
+year: -2017
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section3/tr3120.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section3/tr3120.htm"
+note: "Ibbi-Sin rebukes the governor of Kazallu for not confronting Ishbi-Erra, whom he calls an 'ape' come down from the mountain lands and a seller of asafoetida to whom Enlil has given the shepherdship, and hopes for his downfall. Known only from Old Babylonian school copies, so its wording may not be the original's. ETCSL composition 3.1.20; edited with commentary in Michalowski's The Correspondence of the Kings of Ur (2011)."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.3.1.20, page title and content checked)" }
+language: en
+tags: [politics, warfare]
+periodCovered: { start: -2028, end: -2004 }

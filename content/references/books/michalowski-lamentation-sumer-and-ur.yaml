@@ -1,0 +1,15 @@
+id: michalowski-lamentation-sumer-and-ur
+kind: book
+category: ancient
+title: "The Lamentation over the Destruction of Sumer and Ur"
+authors: ["Anonymous Sumerian scribes"]
+year: -1950
+edition: "Mesopotamian Civilizations 1, ed. and trans. Piotr Michalowski, Eisenbrauns, 1989"
+translator: "Piotr Michalowski"
+isbn: "9780931464430"
+link: "https://openlibrary.org/works/OL16979354W"
+note: "Edition, translation and commentary of the Sumerian lament on the fall of the Ur III state, with a study of when and why such city laments were composed. Specialist; the ETCSL version (etcsl-lament-for-sumer-and-urim) is the free alternative."
+verified: { date: "2026-12-18", method: "Eisenbrauns (Penn State University Press) book page (title, author, 1989, Mesopotamian Civilizations, 264 pages, ISBNs); Open Library edition record (MC 1, ISBN 9780931464430)" }
+language: en
+tags: [religion, warfare, art-literature]
+periodCovered: { start: -2030, end: -2004 }

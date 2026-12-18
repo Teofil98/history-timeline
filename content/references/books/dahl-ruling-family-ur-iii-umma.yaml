@@ -1,0 +1,14 @@
+id: dahl-ruling-family-ur-iii-umma
+kind: book
+category: scholarly
+title: "The Ruling Family of Ur III Umma: A Prosopographical Analysis of an Elite Family in Southern Iraq 4000 Years Ago"
+authors: ["Jacob L. Dahl"]
+year: 2007
+edition: "Publications de l'Institut historique-archéologique néerlandais de Stamboul (PIHANS) 108, Nederlands Instituut voor het Nabije Oosten / Peeters, 2007"
+isbn: "9789062583195"
+link: "https://openlibrary.org/works/OL33184524W"
+note: "Follows the family of governors who ran the province of Umma under the kings of Ur, using thousands of administrative tablets, and shows how local elites held office under the central state. Specialist."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (title and subtitle, NINO / Peeters 2007, series no. 108, ISBN 9789062583195, 180 pages)" }
+language: en
+tags: [administration, politics]
+periodCovered: { start: -2112, end: -2004 }

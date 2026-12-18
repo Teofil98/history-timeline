@@ -1,0 +1,15 @@
+id: etcsl-sargon-legend
+kind: book
+category: ancient
+title: "The Sargon legend"
+authors: ["Anonymous Sumerian scribes"]
+year: -1900
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr214.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr214.htm"
+note: "A fragmentary Old Babylonian tale of Sargon's rise: as cupbearer to Ur-Zababa of Kish he dreams that Inana drowns the king in a river of blood, and Ur-Zababa tries to have him killed, finally sending him to Lugal-zage-si of Uruk with a clay tablet asking for his murder. Legend, not history. ETCSL composition 2.1.4."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.1.4, page title and content checked)" }
+language: en
+tags: [politics, art-literature]
+periodCovered: { start: -2340, end: -2300 }

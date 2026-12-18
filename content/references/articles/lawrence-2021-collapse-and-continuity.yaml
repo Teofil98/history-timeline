@@ -1,0 +1,15 @@
+id: lawrence-2021-collapse-and-continuity
+kind: article
+category: research
+title: "Collapse and continuity: A multi-proxy reconstruction of settlement organization and population trajectories in the Northern Fertile Crescent during the 4.2kya Rapid Climate Change event"
+authors: ["Dan Lawrence", "Alessio Palmisano", "Michelle W. de Gruchy"]
+journal: "PLOS ONE 16(1): e0244871"
+year: 2021
+doi: "10.1371/journal.pone.0244871"
+openAccess: true
+link: "https://doi.org/10.1371/journal.pone.0244871"
+note: "Uses radiocarbon dates, eighteen settlement surveys and a list of all sites over ten hectares across northern Mesopotamia and the northern Levant to trace population and urbanism from 6,000 to 3,000 years ago. It finds decline at the time of the 4.2 ka event, but after centuries of growth that may have been unsustainable even without a drought. A useful counterweight to the simple drought story; open access."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (title, authors, PLOS ONE vol. 16 no. 1, e0244871, 11 Jan 2021, abstract); PLOS ONE is fully open access" }
+language: en
+tags: [climate-environment, archaeology, urbanization]
+periodCovered: { start: -2600, end: -1800 }

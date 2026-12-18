@@ -1,0 +1,14 @@
+id: robson-2001-tablet-house-nippur
+kind: article
+category: research
+title: "The Tablet House: A Scribal School in Old Babylonian Nippur"
+authors: ["Eleanor Robson"]
+journal: "Revue d'assyriologie et d'archéologie orientale 93(1): 39–66 (volume dated 1999)"
+year: 2001
+doi: "10.3917/assy.093.0039"
+link: "https://doi.org/10.3917/assy.093.0039"
+note: "Reconstructs what was taught in House F at Nippur, an eighteenth-century BC house that yielded more than 1,400 school tablets in a known findspot. It confirms the order of elementary and literary teaching proposed by Veldhuis and Tinney and finds a repertoire of compositions rather than a single fixed curriculum; this is how much of Sumerian literature, including the Ur III royal hymns, survives. Specialist."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (title, author, RA vol. 93 no. 1, pp. 39–66, Cairn, online March 2001, résumé); OpenAlex record (same pages)" }
+language: en
+tags: [art-literature, archaeology]
+periodCovered: { start: -1800, end: -1700 }

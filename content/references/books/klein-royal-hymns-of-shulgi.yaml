@@ -1,0 +1,14 @@
+id: klein-royal-hymns-of-shulgi
+kind: book
+category: scholarly
+title: "The Royal Hymns of Shulgi, King of Ur: Man's Quest for Immortal Fame"
+authors: ["Jacob Klein"]
+year: 1981
+edition: "Transactions of the American Philosophical Society 71/7, American Philosophical Society, 1981"
+isbn: "9780871697172"
+link: "https://openlibrary.org/works/OL6095052W"
+note: "A short study of Shulgi's hymns as a group: what they say about the king, how they were performed and why he wanted them written. Specialist but brief."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (title and subtitle, American Philosophical Society 1981, Transactions vol. 71 pt. 7, ISBN 9780871697172, 48 pages)" }
+language: en
+tags: [art-literature, politics]
+periodCovered: { start: -2094, end: -2047 }

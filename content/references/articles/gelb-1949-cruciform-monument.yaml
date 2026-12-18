@@ -1,0 +1,14 @@
+id: gelb-1949-cruciform-monument
+kind: article
+category: research
+title: "The Date of the Cruciform Monument of Maništušu"
+authors: ["I. J. Gelb"]
+journal: "Journal of Near Eastern Studies 8(4): 346–348"
+year: 1949
+doi: "10.1086/370937"
+link: "https://doi.org/10.1086/370937"
+note: "A short note on the Cruciform Monument, which claims to record Manishtushu's gifts to the temple of Shamash at Sippar, arguing from its language and writing that it is not a genuine Akkadian-period text but a later composition. Specialist."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (title, author, JNES vol. 8 no. 4, pp. 346–348, October 1949)" }
+language: en
+tags: [religion, politics]
+periodCovered: { start: -2269, end: -2255 }

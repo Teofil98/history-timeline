@@ -1,0 +1,14 @@
+id: radner-moeller-potts-oxford-history-ane-2
+kind: book
+category: scholarly
+title: "The Oxford History of the Ancient Near East, Volume II: From the End of the Third Millennium BC to the Fall of Babylon"
+authors: ["Karen Radner (ed.)", "Nadine Moeller (ed.)", "D. T. Potts (ed.)"]
+year: 2022
+edition: "Oxford University Press, 2022"
+isbn: "9780190687571"
+link: "https://doi.org/10.1093/oso/9780190687571.001.0001"
+note: "The second volume of the standard reference history. It opens with Höflmayer on absolute chronology, then Steven J. Garfinkle on 'The Kingdom of Ur' (pp. 121–189) and Klaus Wagensonner on 'The Middle East after the Fall of Ur' (pp. 190–309). Specialist but clear."
+verified: { date: "2026-12-18", method: "Crossref records for the book DOI (edited book, Radner, Moeller, Potts, Oxford University Press, 2022, ISBN 9780190687571) and chapter DOIs .003.0011–.003.0014 (titles, authors, pages)" }
+language: en
+tags: [politics, economy, administration]
+periodCovered: { start: -2200, end: -1500 }

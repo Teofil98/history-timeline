@@ -1,0 +1,14 @@
+id: michalowski-2020-akkad-in-contact
+kind: article
+category: review
+title: "The Kingdom of Akkad in Contact with the World"
+authors: ["Piotr Michalowski"]
+journal: "In K. Radner, N. Moeller and D. T. Potts (eds), The Oxford History of the Ancient Near East, Volume I (Oxford University Press, 2020): 686–764"
+year: 2020
+doi: "10.1093/oso/9780190687854.003.0011"
+link: "https://doi.org/10.1093/oso/9780190687854.003.0011"
+note: "Akkad's wars and diplomacy, judged only from contemporary sources and not from later legend: the revolts of the Babylonian cities, the outposts and trade routes in Iran and Syria, the search for booty, metals and stone, and the long contest with Marhashi in the east. Specialist but clear."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (chapter, author, pages 686–764, Oxford University Press 2020, abstract)" }
+language: en
+tags: [warfare, diplomacy, trade]
+periodCovered: { start: -2350, end: -2150 }

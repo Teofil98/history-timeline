@@ -1,0 +1,15 @@
+id: etcsl-lament-for-unug
+kind: book
+category: ancient
+title: "The lament for Unug"
+authors: ["Anonymous Sumerian scribes"]
+year: -1950
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr225.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr225.htm"
+note: "A fragmentary lament for the destruction of Uruk (Unug) and Kulaba, in which the enemy Gutium and Subir overrun Sumer; probably composed after the fall of the Ur III state. Literary, not an eyewitness record. ETCSL composition 2.2.5."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.2.5, page title and content checked)" }
+language: en
+tags: [warfare, religion, art-literature]
+periodCovered: { start: -2030, end: -2004 }

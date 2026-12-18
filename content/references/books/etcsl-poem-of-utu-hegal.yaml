@@ -1,0 +1,15 @@
+id: etcsl-poem-of-utu-hegal
+kind: book
+category: ancient
+title: "The victory of Utu-hegal (ETCSL: Poem of Utu-hejal)"
+authors: ["Utu-hegal (attributed)"]
+year: -2113
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr216.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr216.htm"
+note: "Utu-hegal of Uruk's account of his campaign against Tirigan, king of Gutium: Enlil charges him to wipe out the Gutians, he marches north with the citizens of Uruk, defeats the Gutian generals near Adab, and Tirigan, who fled to Dabrum, is handed over and made to lie at his feet. Survives in Old Babylonian copies of what presents itself as a royal inscription. ETCSL composition 2.1.6."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.1.6, page title and content checked)" }
+language: en
+tags: [warfare, politics, religion]
+periodCovered: { start: -2119, end: -2113 }

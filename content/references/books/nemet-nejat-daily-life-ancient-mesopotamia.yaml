@@ -1,0 +1,14 @@
+id: nemet-nejat-daily-life-ancient-mesopotamia
+kind: book
+category: popular
+title: "Daily Life in Ancient Mesopotamia"
+authors: ["Karen Rhea Nemet-Nejat"]
+year: 1998
+edition: "The Greenwood Press 'Daily Life through History' series, Greenwood Press, 1998"
+isbn: "9780313294976"
+link: "https://openlibrary.org/works/OL2756069W"
+note: "A topical introduction to everyday life in Mesopotamia across three millennia: family, schooling and scribes, food and clothing, work, law, religion and medicine. For general readers."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (Greenwood Press 1998, 'Daily life through history' series, ISBN 9780313294976, 346 pages)" }
+language: en
+tags: [economy, religion, women]
+periodCovered: { start: -3200, end: -500 }

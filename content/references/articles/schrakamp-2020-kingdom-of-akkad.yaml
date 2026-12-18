@@ -1,0 +1,14 @@
+id: schrakamp-2020-kingdom-of-akkad
+kind: article
+category: review
+title: "The Kingdom of Akkad"
+authors: ["Ingo Schrakamp"]
+journal: "In K. Radner, N. Moeller and D. T. Potts (eds), The Oxford History of the Ancient Near East, Volume I (Oxford University Press, 2020): 612–685"
+year: 2020
+doi: "10.1093/oso/9780190687854.003.0010"
+link: "https://doi.org/10.1093/oso/9780190687854.003.0010"
+note: "The inner workings of the Akkadian state, from its royal inscriptions and archives: autocratic conquering kingship, centralization on the capital, Akkadian as the language of administration, royal estates acquired by purchase and confiscation, the standing army and the land grants that bound elites to the king, and the state's ambiguous image in later tradition. Specialist but clear; the best recent overview in English."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (chapter, author, pages 612–685, Oxford University Press 2020, abstract)" }
+language: en
+tags: [politics, administration, economy]
+periodCovered: { start: -2350, end: -2150 }

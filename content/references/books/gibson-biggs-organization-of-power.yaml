@@ -1,0 +1,15 @@
+id: gibson-biggs-organization-of-power
+kind: book
+category: scholarly
+title: "The Organization of Power: Aspects of Bureaucracy in the Ancient Near East"
+authors: ["McGuire Gibson (ed.)", "Robert D. Biggs (ed.)"]
+year: 1987
+edition: "Studies in Ancient Oriental Civilization 46, Oriental Institute of the University of Chicago, 1987; 2nd edition 1991; free PDF from ISAC"
+isbn: "9780918986511"
+freeOnline: "https://isac.uchicago.edu/publications/organization-power-aspects-bureaucracy-ancient-near-east"
+link: "https://isac.uchicago.edu/publications/organization-power-aspects-bureaucracy-ancient-near-east"
+note: "Symposium volume on ancient bureaucracy; four of its papers are on the Ur III state: Steinkeller on its core and periphery provinces, Civil on its quantitative side, Winter on officials' seals and Zettler on the Inanna temple at Nippur. Specialist; free PDF from ISAC."
+verified: { date: "2026-12-18", method: "ISAC publication page opened (editors, SAOC 46, table of contents, 1991 second edition, DOI 10.83354/2wjb-nq09, PDF link); DataCite record for the DOI; Open Library edition record (1987, ISBN 9780918986511)" }
+language: en
+tags: [administration, economy, politics]
+periodCovered: { start: -2112, end: -2004 }

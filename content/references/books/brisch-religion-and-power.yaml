@@ -1,0 +1,15 @@
+id: brisch-religion-and-power
+kind: book
+category: scholarly
+title: "Religion and Power: Divine Kingship in the Ancient World and Beyond"
+authors: ["Nicole Brisch (ed.)"]
+year: 2008
+edition: "Oriental Institute Seminars 4, Oriental Institute of the University of Chicago, 2008 (second printing 2012); free PDF from ISAC"
+isbn: "9781885923554"
+freeOnline: "https://isac.uchicago.edu/publications/religion-and-power-divine-kingship-ancient-world-and-beyond"
+link: "https://isac.uchicago.edu/publications/religion-and-power-divine-kingship-ancient-world-and-beyond"
+note: "Seminar volume on kings who were worshipped as gods, with Michalowski on the deified kings of Ur, Winter on visual evidence for divine rulers, Reichel on the Shu-Sin cult at Eshnunna and Cooper's response on Mesopotamian divine kingship, beside chapters on Egypt, China, the Maya and Rome. Specialist; free PDF from ISAC."
+verified: { date: "2026-12-18", method: "ISAC publication page opened (editor, OIS 4, 2008, second printing 2012, ISBN, table of contents, DOI 10.83354/kgkp-w906, PDF link)" }
+language: en
+tags: [religion, politics]
+periodCovered: { start: -2300, end: -2000 }

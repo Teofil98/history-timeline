@@ -1,0 +1,14 @@
+id: visicato-westenholz-adab-tablets
+kind: book
+category: scholarly
+title: "Early Dynastic and Early Sargonic Tablets from Adab in the Cornell University Collections"
+authors: ["Giuseppe Visicato", "Aage Westenholz"]
+year: 2010
+edition: "Cornell University Studies in Assyriology and Sumerology (CUSAS) 11, CDL Press, Bethesda, 2010"
+isbn: "9781934309100"
+link: "https://openlibrary.org/works/OL15533227W"
+note: "Publishes administrative tablets from Adab dating from the end of the Early Dynastic period into the early Akkadian period. Highly specialist."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (Visicato and Westenholz, CDL Press 2010, CUSAS 11, ISBN 9781934309100, 124 pages)" }
+language: en
+tags: [administration, economy]
+periodCovered: { start: -2400, end: -2250 }

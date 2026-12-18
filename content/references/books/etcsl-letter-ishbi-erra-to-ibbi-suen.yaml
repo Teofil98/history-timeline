@@ -1,0 +1,15 @@
+id: etcsl-letter-ishbi-erra-to-ibbi-suen
+kind: book
+category: ancient
+title: "Letter from Ishbi-Erra to Ibbi-Suen about the purchase of grain"
+authors: ["Ishbi-Erra (attributed)"]
+year: -2020
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section3/tr3117.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section3/tr3117.htm"
+note: "Ishbi-Erra reports that he bought grain at Isin and Kazallu with 20 talents of silver at one shekel per gur, but cannot deliver the 72,000 gur because the Martu have entered the land, and asks the king to make 600 barges ready. Known only from Old Babylonian school copies, so its wording may not be the original's. ETCSL composition 3.1.17; edited with commentary in Michalowski's The Correspondence of the Kings of Ur (2011)."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.3.1.17, page title and content checked)" }
+language: en
+tags: [economy, agriculture, warfare]
+periodCovered: { start: -2028, end: -2004 }

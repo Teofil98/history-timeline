@@ -1,0 +1,14 @@
+id: steinkeller-1988-date-of-gudea
+kind: article
+category: research
+title: "The Date of Gudea and His Dynasty"
+authors: ["Piotr Steinkeller"]
+journal: "Journal of Cuneiform Studies 40(1): 47–53"
+year: 1988
+doi: "10.2307/1359706"
+link: "https://doi.org/10.2307/1359706"
+note: "Argues from administrative texts and the careers of officials that the Second Dynasty of Lagash lasted into the reign of Ur-Nammu of Ur, so that Gudea ruled later than the traditional reckoning puts him. The starting point of the later dating of Gudea. Specialist."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (title, author, JCS vol. 40 no. 1, pp. 47–53, March 1988)" }
+language: en
+tags: [politics, succession]
+periodCovered: { start: -2160, end: -2100 }

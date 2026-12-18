@@ -1,0 +1,15 @@
+id: etcsl-shulgi-c
+kind: book
+category: ancient
+title: "A praise poem of Shulgi (Shulgi C)"
+authors: ["Anonymous Sumerian scribes"]
+year: -2070
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr24203.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr24203.htm"
+note: "A self-praise hymn in which Shulgi boasts of his strength, his skill in wrestling and athletics and his command of languages, saying he can answer Amorites in Amorite and Elamites in Elamite. Royal propaganda. ETCSL composition 2.4.2.03."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.4.2.03, page title and content checked)" }
+language: en
+tags: [politics, art-literature]
+periodCovered: { start: -2094, end: -2047 }

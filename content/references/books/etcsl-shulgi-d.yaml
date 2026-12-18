@@ -1,0 +1,15 @@
+id: etcsl-shulgi-d
+kind: book
+category: ancient
+title: "Self-praise of Shulgi (Shulgi D)"
+authors: ["Anonymous Sumerian scribes"]
+year: -2070
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr24204.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr24204.htm"
+note: "A long hymn that praises Shulgi as a heroic king and tells of a campaign in which he destroys foreign cities, 'scatters the seed of Gutium' and brings back lapis lazuli from the foreign lands. Royal propaganda. ETCSL composition 2.4.2.04."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.4.2.04, page title and content checked)" }
+language: en
+tags: [politics, warfare, art-literature]
+periodCovered: { start: -2094, end: -2047 }

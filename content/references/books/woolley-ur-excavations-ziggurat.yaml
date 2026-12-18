@@ -1,0 +1,13 @@
+id: woolley-ur-excavations-ziggurat
+kind: book
+category: scholarly
+title: "Ur Excavations V: The Ziggurat and its Surroundings"
+authors: ["Leonard Woolley"]
+year: 1939
+edition: "Ur Excavations 5, published for the Trustees of the British Museum and the University of Pennsylvania Museum, 1939"
+link: "https://openlibrary.org/works/OL1526121W"
+note: "Woolley's final report on the ziggurat of Ur-Nammu and the sacred precinct of the moon god around it, with plans and his reconstruction of the building. The primary excavation report; specialist."
+verified: { date: "2026-12-18", method: "Open Library work and edition record (The Ziggurat and its surroundings, Leonard Woolley, published for the Trustees of the Two Museums 1939, Ur Excavations v. 5, 150 pages)" }
+language: en
+tags: [archaeology, building-architecture, religion]
+periodCovered: { start: -2112, end: -540 }

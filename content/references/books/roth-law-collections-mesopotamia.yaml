@@ -1,0 +1,15 @@
+id: roth-law-collections-mesopotamia
+kind: book
+category: ancient
+title: "Law Collections from Mesopotamia and Asia Minor"
+authors: ["Mesopotamian and Hittite lawgivers and scribes"]
+year: -2100
+edition: "Writings from the Ancient World 6, ed. and trans. Martha T. Roth, with a contribution by Harry A. Hoffner Jr., Scholars Press, 1995; 2nd edition 1997"
+translator: "Martha T. Roth"
+isbn: "9780788503788"
+link: "https://openlibrary.org/works/OL2686820W"
+note: "Translations of the Mesopotamian law collections from the Laws of Ur-Namma to the Neo-Babylonian laws, including Lipit-Ishtar, Eshnunna and Hammurabi, plus the Hittite laws, each with an introduction. The standard English translation; accessible to general readers."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (Scholars Press 1995 and 1997, Writings from the Ancient World 6, ISBN 9780788503788, 304 pages, by-statement)" }
+language: en
+tags: [law, administration]
+periodCovered: { start: -2100, end: -550 }

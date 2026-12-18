@@ -1,0 +1,15 @@
+id: mckay-2024-4-2-ka-not-remarkable
+kind: article
+category: research
+title: "The 4.2 ka event is not remarkable in the context of Holocene climate variability"
+authors: ["Nicholas P. McKay", "Darrell S. Kaufman", "Stéphanie H. Arcusa", "et al."]
+journal: "Nature Communications 15: 6555"
+year: 2024
+doi: "10.1038/s41467-024-50886-w"
+openAccess: true
+link: "https://doi.org/10.1038/s41467-024-50886-w"
+note: "Tests 1,142 climate records from every continent and ocean for sharp swings during the Holocene. Some records show a change about 4,200 years ago, but not over large coherent regions, so the '4.2 ka event' was not a global climate excursion, unlike the cold, dry event of 8,200 years ago. Technical; open access."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (title, 12 authors, Nature Communications vol. 15, article 6555, published 2 Aug 2024, abstract); OpenAlex open-access status" }
+language: en
+tags: [climate-environment]
+periodCovered: { start: -9700, end: 1950 }

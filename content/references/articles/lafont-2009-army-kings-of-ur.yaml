@@ -1,0 +1,14 @@
+id: lafont-2009-army-kings-of-ur
+kind: article
+category: research
+title: "The Army of the Kings of Ur: The Textual Evidence"
+authors: ["Bertrand Lafont"]
+journal: "Cuneiform Digital Library Journal 2009:5"
+year: 2009
+openAccess: true
+link: "https://cdli.earth/articles/cdlj/2009-5"
+note: "Gathers the scattered evidence for the armies of the Third Dynasty of Ur from administrative archives, royal inscriptions and literary texts, checked where possible against archaeology and images. It finds that war booty was richest under Shulgi and stopped coming in by the middle of Amar-Sin's reign. Specialist; free online under CC BY."
+verified: { date: "2026-12-18", method: "CDLI article page as listed in search results (title, Bertrand Lafont, CDLJ 2009:5, dated 21 Oct 2009, CC BY 4.0, abstract; the CDLI server refused a direct connection); AWOL index record (English, cdlj2009_005)" }
+language: en
+tags: [warfare, military-reform, administration]
+periodCovered: { start: -2112, end: -2004 }

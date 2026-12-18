@@ -1,0 +1,13 @@
+id: maeda-1988-two-rulers-ur-ningirsu
+kind: article
+category: research
+title: "Two Rulers by the Name Ur-Ningirsu in Pre-Ur III Lagash"
+authors: ["Tohru Maeda"]
+journal: "Acta Sumerologica 10: 19–35"
+year: 1988
+link: "https://keibi.uni-tuebingen.de/Record/KEI00052595"
+note: "Argues from a tablet of year names (BM 18474) and other evidence that there were two rulers of Lagash called Ur-Ningirsu before the Third Dynasty of Ur, one before Gudea and one his son. Followed in the standard ordering of the Second Dynasty of Lagash. Specialist."
+verified: { date: "2026-12-18", method: "KeiBi (Tübingen) record via search (title, author, ASJ 10, 1988, pp. 19–35, 2 figures, 1 plate; the server refused a direct connection); cited for BM 18474 on the CDLI wiki page on Lagash II chronology (via search)" }
+language: en
+tags: [politics, succession]
+periodCovered: { start: -2200, end: -2110 }

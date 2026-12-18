@@ -1,0 +1,15 @@
+id: hallo-van-dijk-exaltation-of-inanna
+kind: book
+category: ancient
+title: "The Exaltation of Inanna"
+authors: ["Enheduanna (attributed)"]
+year: -2250
+edition: "Yale Near Eastern Researches 3, ed. and trans. William W. Hallo and J. J. A. van Dijk, Yale University Press, 1968"
+translator: "William W. Hallo and J. J. A. van Dijk"
+freeOnline: "https://babylonian-collection.yale.edu/sites/default/files/files/Hallo_Van%20Dijk%20(1968)%20-%20Exaltation%20of%20Inanna_YNER%203.pdf"
+link: "https://openlibrary.org/works/OL2767979W"
+note: "The first full edition of the hymn to Inanna attributed to Enheduanna, with a translation, commentary and a study of Enheduanna that did much to make her known. Dated in places but foundational. Specialist; free PDF from the Yale Babylonian Collection."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (Hallo and van Dijk, Yale University Press 1968, Yale Near Eastern Researches 3, 101 pages); PDF hosted on the Yale Babylonian Collection's YNER page" }
+language: en
+tags: [religion, women, art-literature]
+periodCovered: { start: -2300, end: -2250 }

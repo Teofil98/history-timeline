@@ -1,0 +1,15 @@
+id: etcsl-ur-namma-c
+kind: book
+category: ancient
+title: "A praise poem of Ur-Namma (Ur-Namma C)"
+authors: ["Anonymous Sumerian scribes"]
+year: -2100
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr2413.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr2413.htm"
+note: "A hymn in which Ur-Namma praises Ur and himself: he speaks of making justice apparent, of checking the Gutians, of restoring torn-down walls and of building Nanna's temple, and calls himself the older brother of Gilgamesh, son of Ninsun. Royal propaganda in poetic form. ETCSL composition 2.4.1.3."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.4.1.3, page title and content checked)" }
+language: en
+tags: [politics, religion, art-literature]
+periodCovered: { start: -2112, end: -2095 }

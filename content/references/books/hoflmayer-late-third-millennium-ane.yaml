@@ -1,0 +1,15 @@
+id: hoflmayer-late-third-millennium-ane
+kind: book
+category: scholarly
+title: "The Late Third Millennium in the Ancient Near East: Chronology, C14, and Climate Change"
+authors: ["Felix Höflmayer (ed.)"]
+year: 2017
+edition: "Oriental Institute Seminars 11, Oriental Institute of the University of Chicago, 2017; free PDF from ISAC (CC BY-NC-ND 4.0)"
+isbn: "9781614910367"
+freeOnline: "https://isac.uchicago.edu/publications/late-third-millennium-ancient-near-east-chronology-c14-and-climate-change"
+link: "https://isac.uchicago.edu/publications/late-third-millennium-ancient-near-east-chronology-c14-and-climate-change"
+note: "Seminar papers testing the link between the climate change around 2200 BC and the collapses of the late third millennium, with both sides heard: Weiss ('Seventeen Kings Who Lived in Tents') on the drought and the north, Schwartz on western Syria, Pfälzner on continuity in the Jezireh, Dornauer and Riehl on crops and climate, Burke on the Amorites, and chapters on the Levant and Egypt. Specialist; free PDF."
+verified: { date: "2026-12-18", method: "ISAC publication page opened (editor, OIS 11, 2017, ISBN, table of contents, CC BY-NC-ND licence, DOI 10.83354/czm1-mc29, PDF link)" }
+language: en
+tags: [climate-environment, archaeology, migration]
+periodCovered: { start: -2500, end: -1900 }

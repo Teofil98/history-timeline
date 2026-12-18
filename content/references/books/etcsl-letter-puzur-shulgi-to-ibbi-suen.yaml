@@ -1,0 +1,15 @@
+id: etcsl-letter-puzur-shulgi-to-ibbi-suen
+kind: book
+category: ancient
+title: "Letter from Puzur-Shulgi to Ibbi-Suen about Ishbi-Erra's claim on Isin"
+authors: ["Puzur-Shulgi (attributed)"]
+year: -2017
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section3/tr3119.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section3/tr3119.htm"
+note: "The governor of Kazallu forwards Ishbi-Erra's message that Enlil has given him the shepherdship of the land and the cities from Hamazi to the sea of Magan, and that he will take Kazallu. Known only from Old Babylonian school copies, so its wording may not be the original's. ETCSL composition 3.1.19; edited with commentary in Michalowski's The Correspondence of the Kings of Ur (2011)."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.3.1.19, page title and content checked)" }
+language: en
+tags: [politics, warfare]
+periodCovered: { start: -2028, end: -2004 }

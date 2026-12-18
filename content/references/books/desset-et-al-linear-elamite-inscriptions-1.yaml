@@ -1,0 +1,15 @@
+id: desset-et-al-linear-elamite-inscriptions-1
+kind: book
+category: scholarly
+title: "Linear Elamite Inscriptions and Related Cuneiform Texts I: Linear Elamite Texts from Susa"
+authors: ["François Desset", "Kambiz Tabibzadeh", "Gian Pietro Basello", "Gianni Marchesi"]
+year: 2026
+edition: "With the collaboration of Laurent Colonna d'Istria; OrientLab Series Maior 10, Ante Quem, Bologna, 2026"
+isbn: "9788878492257"
+freeOnline: "https://orbi.uliege.be/handle/2268/348212"
+link: "https://orbi.uliege.be/handle/2268/348212"
+note: "The first of three planned volumes publishing the Linear Elamite corpus; this one edits the Linear Elamite texts from Susa on the basis of the authors' 2022 decipherment. Highly specialist; the decipherment is not universally accepted."
+verified: { date: "2026-12-18", method: "ORBi (University of Liège) record opened (title, authors, Antequem, Bologna, 7 Aug 2026, ISBN 978-88-7849-225-7, OrientLab Series Maior 10, 182 pages, English, author postprint downloadable); Biblioiranica notice (author order, three-volume plan)" }
+language: en
+tags: [archaeology, art-literature]
+periodCovered: { start: -2300, end: -1880 }

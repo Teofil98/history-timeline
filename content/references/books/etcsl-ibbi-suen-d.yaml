@@ -1,0 +1,15 @@
+id: etcsl-ibbi-suen-d
+kind: book
+category: ancient
+title: "An ululumama to Suen for Ibbi-Suen (Ibbi-Suen D)"
+authors: ["Anonymous Sumerian scribes"]
+year: -2025
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr2454.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr2454.htm"
+note: "A hymn to the moon god, who rejoices in Ibbi-Sin and prays to his father Enlil at Nippur for abundance at Ur, the royal city. ETCSL composition 2.4.5.4."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.4.5.4, page title and content checked)" }
+language: en
+tags: [religion, politics]
+periodCovered: { start: -2028, end: -2004 }

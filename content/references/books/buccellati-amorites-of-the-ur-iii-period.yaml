@@ -1,0 +1,13 @@
+id: buccellati-amorites-of-the-ur-iii-period
+kind: book
+category: scholarly
+title: "The Amorites of the Ur III Period"
+authors: ["Giorgio Buccellati"]
+year: 1966
+edition: "Pubblicazioni del Seminario di Semitistica, Ricerche 1, Istituto Orientale di Napoli, 1966"
+link: "https://openlibrary.org/works/OL2571565W"
+note: "The classic collection and study of every mention of the Martu (Amorites) and their personal names in Ur III texts. Dated in places but still the starting point. Specialist."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (Istituto Orientale di Napoli 1966, Ricerche 1, 379 pages)" }
+language: en
+tags: [migration, politics]
+periodCovered: { start: -2112, end: -2004 }

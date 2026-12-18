@@ -1,0 +1,15 @@
+id: klein-three-shulgi-hymns
+kind: book
+category: ancient
+title: "Three Šulgi Hymns: Sumerian Royal Hymns Glorifying King Šulgi of Ur"
+authors: ["Anonymous Sumerian scribes"]
+year: -2070
+edition: "Bar-Ilan Studies in Near Eastern Languages and Culture, ed. and trans. Jacob Klein, Bar-Ilan University Press, 1981"
+translator: "Jacob Klein"
+isbn: "9789652260185"
+link: "https://openlibrary.org/works/OL6095053W"
+note: "Critical edition with translation and commentary of three of the long royal hymns of Shulgi. Highly specialist; the ETCSL translations are the free alternative."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (title and subtitle, Bar-Ilan University Press 1981, series, ISBN 9789652260185, 265 pages)" }
+language: en
+tags: [art-literature, politics, religion]
+periodCovered: { start: -2094, end: -2047 }

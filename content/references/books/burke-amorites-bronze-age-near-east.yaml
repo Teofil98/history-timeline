@@ -1,0 +1,14 @@
+id: burke-amorites-bronze-age-near-east
+kind: book
+category: scholarly
+title: "The Amorites and the Bronze Age Near East: The Making of a Regional Identity"
+authors: ["Aaron A. Burke"]
+year: 2020
+edition: "Cambridge University Press, 2020 (online December 2020)"
+isbn: "9781108495967"
+link: "https://doi.org/10.1017/9781108856461"
+note: "Traces the Amorites from the third millennium, when Sumerian texts called them Martu and treated them as outsiders, to the Amorite kingdoms of the Middle Bronze Age, arguing that 'Amorite' became a shared regional identity. Specialist but readable."
+verified: { date: "2026-12-18", method: "Crossref record for DOI 10.1017/9781108856461 (monograph, Cambridge University Press, issued 17 Dec 2020); Open Library edition record (subtitle, ISBN 9781108495967, 350 pages)" }
+language: en
+tags: [migration, politics]
+periodCovered: { start: -2500, end: -1600 }

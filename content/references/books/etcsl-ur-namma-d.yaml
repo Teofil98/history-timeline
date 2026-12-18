@@ -1,0 +1,15 @@
+id: etcsl-ur-namma-d
+kind: book
+category: ancient
+title: "Ur-Namma the canal-digger (Ur-Namma D)"
+authors: ["Anonymous Sumerian scribes"]
+year: -2100
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr2414.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr2414.htm"
+note: "A short song from Nippur on Ur-Namma as the digger of canals, whose waterways are full of fish and birds. Shows the king as provider of irrigation. ETCSL composition 2.4.1.4."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.4.1.4, page title and content checked)" }
+language: en
+tags: [agriculture, politics, art-literature]
+periodCovered: { start: -2112, end: -2095 }

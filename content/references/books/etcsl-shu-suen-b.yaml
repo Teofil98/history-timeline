@@ -1,0 +1,15 @@
+id: etcsl-shu-suen-b
+kind: book
+category: ancient
+title: "A love song of Shu-Suen (Shu-Suen B)"
+authors: ["Anonymous Sumerian scribes"]
+year: -2030
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr2442.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr2442.htm"
+note: "A frankly erotic love song addressed to Shu-Sin as lord and god, labelled 'a balbale of Inana' in its last line. Shows the king in the role of the goddess's lover. ETCSL composition 2.4.4.2."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.4.4.2, page title and content checked)" }
+language: en
+tags: [art-literature, religion]
+periodCovered: { start: -2037, end: -2029 }

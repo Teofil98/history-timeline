@@ -1,0 +1,15 @@
+id: helle-enheduana-complete-poems
+kind: book
+category: ancient
+title: "Enheduana: The Complete Poems of the World's First Author"
+authors: ["Enheduanna (attributed)"]
+year: -2250
+edition: "Yale University Press, 2023, trans. Sophus Helle"
+translator: "Sophus Helle"
+isbn: "9780300264173"
+link: "https://doi.org/10.12987/9780300271478"
+note: "New verse translations of all the poems attributed to Enheduanna, with essays on her life, her world, the authorship question and how she has been read since her rediscovery. Scholarly but written for general readers."
+verified: { date: "2026-12-18", method: "Crossref record for DOI 10.12987/9780300271478 (Yale University Press, 2023, Helle); Open Library edition record (subtitle, ISBN 9780300264173, 288 pages)" }
+language: en
+tags: [religion, women, art-literature]
+periodCovered: { start: -2300, end: -2250 }

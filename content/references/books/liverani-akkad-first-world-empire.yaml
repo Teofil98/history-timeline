@@ -1,0 +1,13 @@
+id: liverani-akkad-first-world-empire
+kind: book
+category: scholarly
+title: "Akkad, the First World Empire: Structure, Ideology, Traditions"
+authors: ["Mario Liverani (ed.)"]
+year: 1993
+edition: "History of the Ancient Near East / Studies 5, Sargon srl, Padua, 1993"
+link: "https://openlibrary.org/works/OL23575227W"
+note: "Conference volume on the Akkadian empire by leading specialists: its political origins, administration, ideology and royal image, and how later ages remembered Sargon and Naram-Sin. Specialist."
+verified: { date: "2026-12-18", method: "Open Library work and edition record (title and subtitle, edited by Mario Liverani, Sargon 1993, HANE/S 5, 182 pages)" }
+language: en
+tags: [politics, administration, art-literature]
+periodCovered: { start: -2350, end: -2150 }

@@ -1,0 +1,14 @@
+id: sallaberger-westenholz-akkade-zeit-ur-iii-zeit
+kind: book
+category: scholarly
+title: "Mesopotamien: Akkade-Zeit und Ur III-Zeit"
+authors: ["Walther Sallaberger", "Aage Westenholz"]
+year: 1999
+edition: "Orbis Biblicus et Orientalis 160/3 (Annäherungen 3), ed. Pascal Attinger and Markus Wäfler, Universitätsverlag Freiburg Schweiz / Vandenhoeck & Ruprecht, 1999"
+isbn: "9783525533253"
+link: "https://openlibrary.org/works/OL772167W"
+note: "Two long specialist histories in one volume: Aage Westenholz on the Old Akkadian period (in English) and Walther Sallaberger on the Ur III period (in German), both built on the archives and inscriptions and still the most detailed overviews of their periods. Specialist; only the Akkad part is in English."
+verified: { date: "2026-12-18", method: "Open Library edition records (title, authors Sallaberger and Westenholz, OBO 160-3, Annäherungen 3, Universitätsverlag Freiburg / Vandenhoeck & Ruprecht 1999, 414 pages, ISBNs); DAI Zenon and KeiBi records via search (editors Attinger and Wäfler; Westenholz on the Old Akkadian period, Sallaberger 'Ur III-Zeit')" }
+language: en
+tags: [politics, administration, economy, religion]
+periodCovered: { start: -2350, end: -2004 }

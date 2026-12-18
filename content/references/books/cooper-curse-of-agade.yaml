@@ -1,0 +1,15 @@
+id: cooper-curse-of-agade
+kind: book
+category: ancient
+title: "The Curse of Agade"
+authors: ["Anonymous Sumerian scribes"]
+year: -2000
+edition: "The Johns Hopkins Near Eastern Studies, ed. and trans. Jerrold S. Cooper, Johns Hopkins University Press, 1983"
+translator: "Jerrold S. Cooper"
+isbn: "9780801828461"
+link: "https://openlibrary.org/works/OL19404255W"
+note: "The standard edition of the Sumerian poem that blames the fall of Agade on Naram-Sin's sacrilege at Nippur, with a long introduction on its date, its manuscripts and the history behind the legend. Specialist."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (Johns Hopkins University Press 1983, Johns Hopkins Near Eastern Studies, ISBN 9780801828461, 292 pages)" }
+language: en
+tags: [religion, politics, art-literature]
+periodCovered: { start: -2250, end: -2150 }

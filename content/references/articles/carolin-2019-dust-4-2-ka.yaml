@@ -1,0 +1,14 @@
+id: carolin-2019-dust-4-2-ka
+kind: article
+category: research
+title: "Precise timing of abrupt increase in dust activity in the Middle East coincident with 4.2 ka social change"
+authors: ["Stacy A. Carolin", "Richard T. Walker", "Christopher C. Day", "et al."]
+journal: "Proceedings of the National Academy of Sciences 116(1): 67–72"
+year: 2019
+doi: "10.1073/pnas.1808103115"
+link: "https://doi.org/10.1073/pnas.1808103115"
+note: "A precisely dated stalagmite from a cave in northern Iran records two abrupt rises in dust, a sign of drying; the later one, from about 4,260 to 3,970 years ago, falls within decades of the abandonment of the cities of northern Mesopotamia. Strong climate evidence; the link to the fall of Akkad is an inference. Specialist."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (title, authors, PNAS vol. 116 no. 1, pp. 67–72, published online 24 Dec 2018, significance statement)" }
+language: en
+tags: [climate-environment, archaeology]
+periodCovered: { start: -2400, end: -1900 }

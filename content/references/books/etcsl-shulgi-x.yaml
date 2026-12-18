@@ -1,0 +1,15 @@
+id: etcsl-shulgi-x
+kind: book
+category: ancient
+title: "A praise poem of Shulgi (Shulgi X)"
+authors: ["Anonymous Sumerian scribes"]
+year: -2070
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section2/tr24224.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section2/tr24224.htm"
+note: "Shulgi sails to Uruk and enters Inana's temple, the E-ana, with offerings, and Inana speaks of lying with him and decrees him a good fate; one of the texts behind the idea of a 'sacred marriage' between king and goddess. A source for royal ideology and cult. ETCSL composition 2.4.2.24."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.2.4.2.24, page title and content checked)" }
+language: en
+tags: [religion, politics, art-literature]
+periodCovered: { start: -2094, end: -2047 }

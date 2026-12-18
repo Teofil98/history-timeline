@@ -1,0 +1,14 @@
+id: porter-mobile-pastoralism
+kind: book
+category: scholarly
+title: "Mobile Pastoralism and the Formation of Near Eastern Civilizations: Weaving Together Society"
+authors: ["Anne Porter"]
+year: 2012
+edition: "Cambridge University Press, 2012"
+isbn: "9780521764438"
+link: "https://doi.org/10.1017/CBO9780511895012"
+note: "Argues that mobile herders and town-dwellers in Syria and Mesopotamia formed parts of one society rather than opposing worlds, rereading the archaeological and textual evidence. Specialist and argumentative."
+verified: { date: "2026-12-18", method: "Crossref record for DOI 10.1017/cbo9780511895012 (monograph, Cambridge University Press, 2012); Open Library edition record (subtitle, ISBN 9780521764438)" }
+language: en
+tags: [migration, agriculture, urbanization]
+periodCovered: { start: -3000, end: -1700 }

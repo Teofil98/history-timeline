@@ -1,0 +1,14 @@
+id: garfinkle-entrepreneurs-and-enterprise
+kind: book
+category: scholarly
+title: "Entrepreneurs and Enterprise in Early Mesopotamia: A Study of Three Archives from the Third Dynasty of Ur (2112–2004 BC)"
+authors: ["Steven J. Garfinkle"]
+year: 2012
+edition: "Cornell University Studies in Assyriology and Sumerology (CUSAS) 22, CDL Press, 2012"
+isbn: "9781934309414"
+link: "https://openlibrary.org/works/OL16462026W"
+note: "Studies the private archives of three Ur III businessmen who lent silver and grain and worked alongside the great state households, and asks how much room the state left for private enterprise. Specialist."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (title and subtitle, CDL Press 2012, CUSAS 22, ISBN 9781934309414, 282 pages)" }
+language: en
+tags: [economy, trade]
+periodCovered: { start: -2112, end: -2004 }

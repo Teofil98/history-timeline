@@ -1,0 +1,14 @@
+id: tinney-1999-curricular-setting
+kind: article
+category: research
+title: "On the Curricular Setting of Sumerian Literature"
+authors: ["Steve Tinney"]
+journal: "Iraq 61: 159–172"
+year: 1999
+doi: "10.2307/4200472"
+link: "https://doi.org/10.2307/4200472"
+note: "Shows that Sumerian literature reached us through the Old Babylonian schools, where it was copied in a set order of study, and asks what that does to our reading of it. Essential background for any Sumerian poem about the kings of Akkad or Ur. Specialist."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (title, author, Iraq vol. 61, first page 159, 1999); OpenAlex record (pp. 159–172)" }
+language: en
+tags: [art-literature]
+periodCovered: { start: -2100, end: -1700 }

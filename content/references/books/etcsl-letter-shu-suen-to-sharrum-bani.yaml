@@ -1,0 +1,15 @@
+id: etcsl-letter-shu-suen-to-sharrum-bani
+kind: book
+category: ancient
+title: "Letter from Shu-Suen to Sharrum-bani about digging a trench"
+authors: ["Shu-Suen (attributed)"]
+year: -2034
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section3/tr3116.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section3/tr3116.htm"
+note: "Shu-Sin rebukes his official Sharrum-bani for not acting as ordered, reminds him that 'my throne is not the throne of Shulgi', has the ruler of Zimudar send 60 troops, and tells him to get the trench dug. The reply to the letter about keeping the Martu at bay; known only from Old Babylonian school copies. ETCSL composition 3.1.16; edited in Michalowski's The Correspondence of the Kings of Ur (2011)."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.3.1.16, page title and content checked)" }
+language: en
+tags: [warfare, building-architecture, administration]
+periodCovered: { start: -2037, end: -2029 }

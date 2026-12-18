@@ -1,0 +1,14 @@
+id: jacobsen-1953-reign-of-ibbi-suen
+kind: article
+category: research
+title: "The Reign of Ibbī-Suen"
+authors: ["Thorkild Jacobsen"]
+journal: "Journal of Cuneiform Studies 7(2): 36–47"
+year: 1953
+doi: "10.2307/1359488"
+link: "https://doi.org/10.2307/1359488"
+note: "The classic reconstruction of the last reign of the Third Dynasty of Ur from the year names, the dating of archives in the provinces and the royal letters: how the provinces broke away, how grain grew scarce, and how Ishbi-Erra rose at Isin before Ur fell. Reprinted in Jacobsen's Toward the Image of Tammuz (1970). Specialist."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (title, author, JCS vol. 7 no. 2, pp. 36–47, March 1953); Crossref record of the 1970 reprint" }
+language: en
+tags: [politics, economy]
+periodCovered: { start: -2028, end: -2004 }

@@ -1,0 +1,15 @@
+id: etcsl-letter-sharrum-bani-to-shu-suen
+kind: book
+category: ancient
+title: "Letter from Sharrum-bani to Shu-Suen about keeping the Martu at bay"
+authors: ["Sharrum-bani (attributed)"]
+year: -2034
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section3/tr3115.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section3/tr3115.htm"
+note: "Shu-Sin's official reports on building the great fortification 'Muriq-Tidnim' to cut off the route of the invading Amorites (Martu); he has built it to a length of 26 danna and reports the Martu camped in the mountains with Simurrum's help. Known only from Old Babylonian school copies, so its wording may not be the original's. ETCSL composition 3.1.15; edited with commentary in Michalowski's The Correspondence of the Kings of Ur (2011)."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.3.1.15, page title and content checked)" }
+language: en
+tags: [warfare, building-architecture, migration]
+periodCovered: { start: -2037, end: -2029 }

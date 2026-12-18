@@ -1,0 +1,15 @@
+id: etcsl-letter-ibbi-suen-to-ishbi-erra
+kind: book
+category: ancient
+title: "Letter from Ibbi-Suen to Ishbi-Erra about his bad conduct"
+authors: ["Ibbi-Suen (attributed)"]
+year: -2020
+edition: "Electronic Text Corpus of Sumerian Literature (ETCSL), University of Oxford, 1998–2006; English prose translation, free online"
+translator: "The ETCSL project (J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, G. Zólyomi et al.), University of Oxford"
+freeOnline: "https://etcsl.orinst.ox.ac.uk/section3/tr3118.htm"
+link: "https://etcsl.orinst.ox.ac.uk/section3/tr3118.htm"
+note: "Ibbi-Sin accuses Ishbi-Erra of charging him one shekel of silver per gur of grain when the price was two gur per shekel, laments that Enlil is handing Ur to the enemy, and asks why Puzur-Numushda let the Martu into the land. Known only from Old Babylonian school copies, so its wording may not be the original's. ETCSL composition 3.1.18; edited with commentary in Michalowski's The Correspondence of the Kings of Ur (2011)."
+verified: { date: "2026-12-18", method: "ETCSL translation page opened (c.3.1.18, page title and content checked)" }
+language: en
+tags: [economy, politics, warfare]
+periodCovered: { start: -2028, end: -2004 }

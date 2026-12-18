@@ -1,0 +1,14 @@
+id: podany-weavers-scribes-and-kings
+kind: book
+category: popular
+title: "Weavers, Scribes, and Kings: A New History of the Ancient Near East"
+authors: ["Amanda H. Podany"]
+year: 2022
+edition: "Oxford University Press, 2022"
+isbn: "9780190059040"
+link: "https://doi.org/10.1093/oso/9780190059040.001.0001"
+note: "A narrative history of the ancient Near East to about 1200 BC told through named people in the texts; the chapters 'A Conqueror and a Priestess' (Sargon, Enheduanna and their officials) and 'Brickmakers, Litigants, and Slaves' (Gudea and the Ur III kingdom) cover this period. Written for general readers by a specialist."
+verified: { date: "2026-12-18", method: "Crossref record for the book DOI (Oxford University Press, 2022, Podany) and its chapter records (titles, pages, abstracts); Open Library edition records (ISBN 9780190059040; paperback 2025 subtitle 'A New History of the Ancient Near East')" }
+language: en
+tags: [politics, economy, women, art-literature]
+periodCovered: { start: -3500, end: -1200 }

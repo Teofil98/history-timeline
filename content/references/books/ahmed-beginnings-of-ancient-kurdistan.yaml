@@ -1,0 +1,14 @@
+id: ahmed-beginnings-of-ancient-kurdistan
+kind: book
+category: scholarly
+title: "The Beginnings of Ancient Kurdistan (c. 2500–1500 BC): A Historical and Cultural Synthesis"
+authors: ["Kozad Mohamed Ahmed"]
+year: 2012
+edition: "PhD thesis, Leiden University, 2012 (supervisor W. H. van Soldt)"
+freeOnline: "https://hdl.handle.net/1887/19095"
+link: "https://hdl.handle.net/1887/19095"
+note: "A history of the early states and peoples of the lands now called Kurdistan, in northern Iraq and the neighbouring parts of Iran, Turkey and Syria, as they appear in Mesopotamian records and in recent inscriptions and finds, from small states to a larger kingdom by about 1500 BC. Specialist; open access from Leiden University."
+verified: { date: "2026-12-18", method: "Leiden University Scholarly Publications record opened (title, subtitle, doctoral thesis 2012, defended 19 June 2012, supervisor van Soldt, open access); OpenAlex record (author's full name)" }
+language: en
+tags: [politics, migration, warfare]
+periodCovered: { start: -2500, end: -1500 }

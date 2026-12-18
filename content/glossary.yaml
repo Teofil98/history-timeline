@@ -1213,7 +1213,7 @@
 - id: shakkanakku
   term: "shakkanakku"
   language: other
-  definition: "Akkadian title of a military governor, used by Akkadian governors, by Puzur-Inshushinak in Elam and by the rulers of Mari."
+  definition: "Akkadian title of a military governor or general (Sumerian shagina), used by Akkadian governors, by Puzur-Inshushinak in Elam, by the rulers of Mari and by the military governors of the Ur III periphery."
 - id: sukkal
   term: "sukkal"
   language: other
@@ -1274,3 +1274,91 @@
   term: "intercultural style"
   language: other
   definition: "Carved chlorite vessels of the mid-third millennium BC, made in south-eastern Iran and found from Mari and Sumer to the Gulf and the Indus (Philip Kohl's term)."
+- id: gipar
+  term: "gipar (giparu)"
+  language: other
+  definition: "The residence and cult building of an en-priestess; at Ur, the complex beside the temple of Ningal where the en-priestesses of the moon god Nanna lived and were buried."
+- id: temenos
+  term: "temenos"
+  language: english
+  definition: "Greek for a sacred precinct: the walled area around a city's chief temple; at Ur, the precinct of the moon god Nanna around the ziggurat."
+- id: ditilla
+  term: "di-til-la (\"completed case\")"
+  language: other
+  definition: "An Ur III court record of a lawsuit that had been decided, naming the parties, the witnesses, the oaths and the judges."
+- id: ummanum
+  term: "ummanum"
+  language: other
+  definition: "Akkadian \"army, troops\"."
+- id: ban
+  term: "ban"
+  language: other
+  definition: "Sumerian measure of capacity: in the standard of the Akkadian and Ur III kings, 10 sila, a thirtieth of the gur."
+- id: zirru
+  term: "zirru"
+  language: other
+  definition: "A priestly title borne by the en-priestess of the moon god at Ur, linked with her role as the god's spouse; its exact meaning is uncertain."
+- id: gurush
+  term: "gurush (guruš)"
+  language: other
+  definition: "Sumerian \"young man\": an able-bodied male worker in the Ur III labour accounts, counted in workdays and paid in rations."
+- id: eren
+  term: "eren (erin)"
+  language: other
+  definition: "Sumerian \"troops\": men owing labour or military service to the state, organised in gangs and units under foremen."
+- id: gun-mada
+  term: "gun mada"
+  language: other
+  definition: "Sumerian \"tax of the provinces\" (gun2 ma-da): the yearly levy in cattle and sheep paid by the military settlements of the Ur III periphery and delivered to Puzrish-Dagan."
+- id: shuku
+  term: "shuku (šuku)"
+  language: other
+  definition: "Sumerian \"allotment\": a subsistence field given to an official, craftsman or soldier in return for service, its harvest serving as his pay."
+- id: tigi
+  term: "tigi"
+  language: other
+  definition: "A Sumerian hymn genre named after a musical instrument, probably a drum or harp; many royal hymns of Ur III are tigi songs."
+- id: balbale
+  term: "balbale"
+  language: other
+  definition: "A Sumerian label for a kind of song or hymn, used for some royal and divine praise poems and for the love songs to Shu-Sin."
+- id: shir-namshub
+  term: "shir-namshub"
+  language: other
+  definition: "A Sumerian label for a kind of hymn, often translated \"incantation song\"; its exact sense is unclear."
+- id: kirugu
+  term: "kirugu"
+  language: other
+  definition: "A numbered section (stanza) of a Sumerian lament or hymn, marked in the manuscripts by the word ki-ru-gu2."
+- id: danna
+  term: "danna"
+  language: other
+  definition: "Sumerian \"double-hour\": a measure of distance of about 10.8 km, and of time."
+- id: dannum
+  term: "dannum"
+  language: other
+  definition: "Akkadian \"the mighty\": an epithet the kings of Akkad, from Naram-Sin on, placed beside their names."
+- id: lukur
+  term: "lukur"
+  language: other
+  definition: "A title borne by some wives of the Ur III kings and by women in temple service; whether it was a priestly or a courtly rank is debated."
+- id: nig-si-sa
+  term: "nig-si-sa"
+  language: other
+  definition: "Sumerian \"what is straight\": justice or equity, and a ruler's act of justice that set right debts and obligations."
+- id: gigunu
+  term: "gigunu"
+  language: other
+  definition: "A raised shrine on a temple terrace, often of cedar; its exact form is uncertain."
+- id: awilum
+  term: "awilum"
+  language: other
+  definition: "Akkadian \"man\": in the laws of Hammurabi, a free man of full status, as distinct from the commoner (mushkenum) and the slave."
+- id: eshesh
+  term: "eshesh"
+  language: other
+  definition: "A Sumerian festival held at the phases of the moon each month, recorded in the Ur III offering texts of Nippur, Ur and other cities."
+- id: four-point-two-ka-event
+  term: "4.2 ka event"
+  language: english
+  definition: "An abrupt dry and cool phase about 4,200 years ago (c. 2250–1950 BC) seen in many climate records and used to mark the start of the Meghalayan age; whether it was one global event, and how far it caused the crises of the time, is debated."

@@ -1,0 +1,14 @@
+id: steinkeller-2001-hydrology-southern-babylonia
+kind: article
+category: research
+title: "New Light on the Hydrology and Topography of Southern Babylonia in the Third Millennium"
+authors: ["Piotr Steinkeller"]
+journal: "Zeitschrift für Assyriologie und vorderasiatische Archäologie 91(1): 22–84"
+year: 2001
+doi: "10.1515/zava.2001.91.1.22"
+link: "https://doi.org/10.1515/zava.2001.91.1.22"
+note: "Reconstructs the rivers, canals and the positions of towns in southern Babylonia in the third millennium BC from the cuneiform texts. A basic study for the geography of Sumer. Specialist."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (title, author, ZA vol. 91 no. 1, 2001); OpenAlex record (pp. 22–84)" }
+language: en
+tags: [climate-environment, agriculture, urbanization]
+periodCovered: { start: -3000, end: -2000 }

@@ -1,0 +1,14 @@
+id: radner-moeller-potts-oxford-history-ane-1
+kind: book
+category: scholarly
+title: "The Oxford History of the Ancient Near East, Volume I: From the Beginnings to Old Kingdom Egypt and the Dynasty of Akkad"
+authors: ["Karen Radner (ed.)", "Nadine Moeller (ed.)", "D. T. Potts (ed.)"]
+year: 2020
+edition: "Oxford University Press, 2020"
+isbn: "9780190687854"
+link: "https://doi.org/10.1093/oso/9780190687854.001.0001"
+note: "The first volume of the new standard reference history. For Mesopotamia it has Selz on the Uruk phenomenon, Bartash on the Early Dynastic Near East, Ingo Schrakamp on 'The Kingdom of Akkad' (pp. 612–685) and Piotr Michalowski on 'The Kingdom of Akkad in Contact with the World' (pp. 686–764). Specialist but clear."
+verified: { date: "2026-12-18", method: "Crossref records for the book DOI and its chapter DOIs .003.0001–.003.0011 (titles, authors, pages, Oxford University Press 2020); Open Library edition record (subtitle, ISBN 9780190687854)" }
+language: en
+tags: [politics, economy, administration]
+periodCovered: { start: -10000, end: -2150 }

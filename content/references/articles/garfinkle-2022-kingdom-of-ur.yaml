@@ -1,0 +1,14 @@
+id: garfinkle-2022-kingdom-of-ur
+kind: article
+category: review
+title: "The Kingdom of Ur"
+authors: ["Steven J. Garfinkle"]
+journal: "In K. Radner, N. Moeller and D. T. Potts (eds), The Oxford History of the Ancient Near East, Volume II (Oxford University Press, 2022): 121–189"
+year: 2022
+doi: "10.1093/oso/9780190687571.003.0013"
+link: "https://doi.org/10.1093/oso/9780190687571.003.0013"
+note: "A survey of the Third Dynasty of Ur: its background and history, the sources and their abundance, and a critical look at its political economy and strategy, arguing that the state rested on tribute and patronage and failed when the later kings could no longer sustain them. Specialist but clear; the best recent overview in English."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (chapter, author, pages 121–189, Oxford University Press 2022, abstract)" }
+language: en
+tags: [politics, administration, economy]
+periodCovered: { start: -2112, end: -2004 }

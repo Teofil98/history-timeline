@@ -1,0 +1,15 @@
+id: snell-ledgers-and-prices
+kind: book
+category: scholarly
+title: "Ledgers and Prices: Early Mesopotamian Merchant Accounts"
+authors: ["Daniel C. Snell"]
+year: 1982
+edition: "Yale Near Eastern Researches 8, Yale University Press, 1982"
+isbn: "0300025173"
+freeOnline: "https://babylonian-collection.yale.edu/sites/default/files/files/YNER%208%20Snell%2C%20Ledgers%20and%20Prices%20-%20Early%20Mesopotamian%20Merchant%20Accounts%2C%201982.PDF"
+link: "https://openlibrary.org/works/OL3291777W"
+note: "A study of the balanced accounts of Ur III merchants, in which goods handed over were valued in silver, and of the prices those accounts imply. A basic work on Ur III trade and prices. Specialist; free PDF from the Yale Babylonian Collection."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (Yale University Press 1982, Yale Near Eastern Researches 8, ISBN 0300025173, 282 pages); PDF hosted on the Yale Babylonian Collection's YNER page" }
+language: en
+tags: [trade, economy, money]
+periodCovered: { start: -2112, end: -2004 }

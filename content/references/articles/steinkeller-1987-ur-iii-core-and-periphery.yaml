@@ -1,0 +1,14 @@
+id: steinkeller-1987-ur-iii-core-and-periphery
+kind: article
+category: research
+title: "The Administrative and Economic Organization of the Ur III State: The Core and the Periphery"
+authors: ["Piotr Steinkeller"]
+journal: "In McGuire Gibson and Robert D. Biggs (eds), The Organization of Power: Aspects of Bureaucracy in the Ancient Near East (Studies in Ancient Oriental Civilization 46; Oriental Institute, 1987; 2nd ed. 1991): 19–41 in the first edition"
+year: 1987
+openAccess: true
+link: "https://isac.uchicago.edu/publications/organization-power-aspects-bureaucracy-ancient-near-east"
+note: "The classic description of how the Ur III state was organized: a core of Babylonian provinces under civil governors that paid the bala, and a periphery of military districts in the east that paid a tax in livestock (the gun mada). Specialist; free PDF of the volume from ISAC."
+verified: { date: "2026-12-18", method: "ISAC publication page opened (chapter title and author in the table of contents, SAOC 46, second edition 1991, free PDF); KeiBi and CDLI records via search for the first-edition pages 19–41" }
+language: en
+tags: [administration, taxation, economy]
+periodCovered: { start: -2112, end: -2004 }

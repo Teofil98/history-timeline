@@ -1,0 +1,14 @@
+id: sharlach-provincial-taxation-ur-iii
+kind: book
+category: scholarly
+title: "Provincial Taxation and the Ur III State"
+authors: ["Tonia M. Sharlach"]
+year: 2004
+edition: "Cuneiform Monographs 26, Brill/Styx, 2004"
+isbn: "9789004135819"
+link: "https://doi.org/10.1163/9789047412342"
+note: "A study of the bala, the system by which the provinces of the Ur III state took turns supplying the centre with goods and labour, based on the provincial and central archives. Specialist."
+verified: { date: "2026-12-18", method: "Crossref record for DOI 10.1163/9789047412342 (monograph, Brill, author, 2004); Open Library edition record (Cuneiform Monographs 26, ISBN 9789004135819)" }
+language: en
+tags: [taxation, administration, economy]
+periodCovered: { start: -2112, end: -2004 }

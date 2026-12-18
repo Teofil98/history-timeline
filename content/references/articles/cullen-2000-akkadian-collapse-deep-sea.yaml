@@ -8,7 +8,7 @@ journal: "Geology"
 doi: "10.1130/0091-7613(2000)28<379:CCATCO>2.0.CO;2"
 openAccess: false
 link: "https://doi.org/10.1130/0091-7613(2000)28%3C379:CCATCO%3E2.0.CO;2"
-note: "A sediment core from the Gulf of Oman shows a sharp rise in wind-blown Mesopotamian dust about 4,200 years ago, supporting a severe drought at the time the Akkadian empire collapsed."
+note: "A sediment core from the Gulf of Oman shows a sharp rise in wind-blown Mesopotamian dust beginning 4,025 ± 125 calendar years BP and lasting about 300 years, which the authors link to a severe drought at the time the Akkadian empire collapsed."
 verified: { date: "2026-12-13", method: "Crossref record for the DOI (authors, title, journal, year); OpenAlex open-access status" }
 language: en
 tags: [climate-environment]

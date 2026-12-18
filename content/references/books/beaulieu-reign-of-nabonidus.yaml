@@ -1,0 +1,15 @@
+id: beaulieu-reign-of-nabonidus
+kind: book
+category: scholarly
+title: "The Reign of Nabonidus, King of Babylon, 556–539 B.C."
+authors: ["Paul-Alain Beaulieu"]
+year: 1989
+edition: "Yale Near Eastern Researches 10, Yale University Press, 1989"
+isbn: "0300043147"
+freeOnline: "https://babylonian-collection.yale.edu/sites/default/files/files/YNER%2010%20-%20Beaulieu%20-%20The%20Reign%20of%20Nabonidus%20King%20of%20Babylon%20556-549%20BC%20(1989).pdf"
+link: "https://openlibrary.org/works/OL551863W"
+note: "A history of the last native king of Babylon built from his inscriptions and dated documents, including his restorations of ancient temples and his interest in the inscriptions of much earlier kings. Specialist; free PDF from the Yale Babylonian Collection."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (Yale University Press 1989, Yale Near Eastern Researches 10, ISBN 0300043147, 270 pages); PDF hosted on the Yale Babylonian Collection's YNER page" }
+language: en
+tags: [politics, religion]
+periodCovered: { start: -556, end: -539 }

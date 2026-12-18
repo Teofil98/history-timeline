@@ -1,0 +1,14 @@
+id: weiss-megadrought-and-collapse
+kind: book
+category: scholarly
+title: "Megadrought and Collapse: From Early Agriculture to Angkor"
+authors: ["Harvey Weiss (ed.)"]
+year: 2017
+edition: "Oxford University Press, 2017"
+isbn: "9780199329199"
+link: "https://doi.org/10.1093/oso/9780199329199.001.0001"
+note: "Essays arguing that abrupt droughts caused societal collapses, including Weiss's own chapter on the 4.2 ka BP megadrought and the fall of Akkad. The strongest statement of the climate case; read with its critics. Specialist."
+verified: { date: "2026-12-18", method: "Crossref records for the book DOI and its chapters ('4.2 ka BP Megadrought and the Akkadian Collapse', Weiss); Open Library edition record (OUP 2017, ISBN 9780199329199, 344 pages)" }
+language: en
+tags: [climate-environment, archaeology]
+periodCovered: { start: -9000, end: 1500 }

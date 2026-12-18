@@ -1,0 +1,14 @@
+id: foster-age-of-agade
+kind: book
+category: scholarly
+title: "The Age of Agade: Inventing Empire in Ancient Mesopotamia"
+authors: ["Benjamin R. Foster"]
+year: 2015
+edition: "Routledge, 2015 (ebook December 2015; print copies dated 2016)"
+isbn: "9781138909755"
+link: "https://doi.org/10.4324/9781315686561"
+note: "The standard modern survey of the Akkadian empire: the kings from Sargon to Shar-kali-sharri, government and economy, society, art and literature, and the long afterlife of Sargon and Naram-Sin in later legend. Written by a leading Assyriologist for students and serious general readers."
+verified: { date: "2026-12-18", method: "Crossref record for DOI 10.4324/9781315686561 (book, Routledge, author, issued 14 Dec 2015); Open Library edition records (subtitle, ISBN 9781138909755, 456 pages)" }
+language: en
+tags: [politics, administration, economy, art-literature]
+periodCovered: { start: -2350, end: -2150 }
