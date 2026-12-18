@@ -19,6 +19,8 @@ relations:
 silhouette:
   culture: roman
   period: regal
+reigns:
+- { realm: alba-longa, title: king, start: { year: -796, approx: true, dating: traditional }, end: { year: -754, approx: true, dating: traditional } }
 summary: Legendary usurper of the throne of Alba Longa who ordered the infant Romulus and Remus drowned; killed by the twins.
 completeness: full
 confidence: legendary

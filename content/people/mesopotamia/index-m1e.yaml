@@ -14,6 +14,8 @@ records:
   - ruler
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: lagash, title: "ensi (ruler)", start: { year: -2600, approx: true }, end: { year: -2550, approx: true } }
   summary: The earliest known ruler (ensi) of Lagash, in the 26th century BC, named on a mace-head that Mesilim,
     king of Kish, dedicated to Ningirsu at Girsu (RIME 1.8.1.1).
   confidence: medium
@@ -50,6 +52,8 @@ records:
     - mesopotamia-p-enannatum-i
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: lagash, title: "ensi (ruler)", start: { year: -2465, approx: true }, end: { year: -2455, approx: true } }
   summary: Ruler (ensi) of Lagash about 2465–2455 BC, son of Ur-Nanshe and father of Eannatum and Enannatum I; he
     left few inscriptions and probably ruled briefly.
   confidence: medium
@@ -74,6 +78,8 @@ records:
     - mesopotamia-p-enmetena
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: lagash, title: "ensi (ruler)", start: { year: -2425, approx: true }, end: { year: -2405, approx: true } }
   summary: Ruler (ensi) of Lagash about 2425–2405 BC, brother and successor of Eannatum and father of Enmetena; he
     built at Girsu and at Lagash (al-Hiba), where his inscriptions record work on the Ibgal temple of Inanna, and
     the war with Urlumma of Umma began in his reign.
@@ -95,6 +101,8 @@ records:
     father: mesopotamia-p-enmetena
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: lagash, title: "ensi (ruler)", start: { year: -2375, approx: true }, end: { year: -2370, approx: true } }
   summary: Ruler (ensi) of Lagash about 2375–2370 BC, son of Enmetena and the last of Ur-Nanshe's line; known from
     very few inscriptions, he was followed by Enentarzi.
   confidence: medium
@@ -119,6 +127,8 @@ records:
     - mesopotamia-p-lugalanda
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: lagash, title: "ensi (ruler)", start: { year: -2370, approx: true }, end: { year: -2365, approx: true } }
   summary: Temple administrator (sanga) of Ningirsu who became ruler (ensi) of Lagash about 2370–2365 BC after the
     end of Ur-Nanshe's line, for about five years; father of Lugalanda. The Presargonic archive of Girsu begins in
     his reign.
@@ -170,6 +180,8 @@ records:
   - foreign-ruler
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: akshak, title: king, start: { year: -2450, approx: true }, end: { year: -2450, approx: true } }
   summary: King of Akshak in northern Babylonia, who according to an inscription of Eannatum of Lagash (RIME 1.9.3.5)
     'rose up' and was driven back to his city, about 2450 BC.
   confidence: low

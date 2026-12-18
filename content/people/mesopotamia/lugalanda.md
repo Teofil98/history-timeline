@@ -19,6 +19,8 @@ family:
 silhouette:
   culture: near-eastern
   role: ruler
+reigns:
+- { realm: lagash, title: "ensi (ruler)", start: { year: -2365, approx: true }, end: { year: -2358, approx: true } }
 summary: Ruler (ensi) of Lagash about 2365–2358 BC, son of Enentarzi and husband of Baranamtara, whose estate is recorded in the Girsu archive; he was displaced by Uruinimgina.
 tags:
 - administration

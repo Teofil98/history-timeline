@@ -21,6 +21,8 @@ family:
 silhouette:
   culture: near-eastern
   role: ruler
+reigns:
+- { realm: ur, title: king, start: { year: -2500, approx: true }, end: { year: -2470, approx: true } }
 summary: King of Ur at the beginning of Early Dynastic IIIb, about 2500 BC, founder of the First Dynasty of Ur in the Sumerian King List, who called himself "king of Kish"; father of A'annepada, builder of the temple at Tell al-Ubaid.
 tags:
 - politics

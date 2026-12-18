@@ -9,6 +9,8 @@ records:
   gender: male
   roles:
   - ruler
+  reigns:
+  - { realm: ebla, title: king, start: { year: -2350, approx: true }, end: { year: -2343, approx: true } }
   summary: King of Ebla in the 24th century BC, the first ruler whose reign is documented in the palace archive. In his time Ebla was weaker than its rival Mari and sent it tribute.
   confidence: medium
 - id: anatolia-levant-p-irkab-damu
@@ -19,6 +21,8 @@ records:
   gender: male
   roles:
   - ruler
+  reigns:
+  - { realm: ebla, title: king, start: { year: -2342, approx: true }, end: { year: -2336, approx: true } }
   summary: King of Ebla after Igrish-Halam, in the 24th century BC. Under him Ebla recovered against Mari, and a treaty with the city of Abarsal, one of the oldest known, is usually attributed to his reign; the minister Ibrium rose to power in his last years.
   confidence: medium
 - id: anatolia-levant-p-isar-damu
@@ -30,6 +34,8 @@ records:
   gender: male
   roles:
   - ruler
+  reigns:
+  - { realm: ebla, title: king, start: { year: -2335, approx: true }, end: { year: -2300, approx: true } }
   summary: Last king of Ebla documented in the archive of Royal Palace G, about 2300 BC (Middle Chronology). The ministers Ibrium and Ibbi-Zikir directed the state and its wars against Mari until the palace was destroyed.
   confidence: medium
 - id: anatolia-levant-p-ibrium
@@ -44,6 +50,8 @@ records:
   family:
     children:
     - anatolia-levant-p-ibbi-zikir
+  reigns:
+  - { realm: ebla, title: chief minister, start: { year: -2335, approx: true }, end: { year: -2318, approx: true } }
   summary: Chief minister (often called vizier) of Ebla under Irkab-Damu and Isar-Damu, in the 24th century BC. For about eighteen years he ran the administration and led Ebla's armies, and he was succeeded in office by his son Ibbi-Zikir.
   confidence: medium
 - id: anatolia-levant-p-ibbi-zikir
@@ -55,6 +63,8 @@ records:
   roles:
   - official
   - general
+  reigns:
+  - { realm: ebla, title: chief minister, start: { year: -2317, approx: true }, end: { year: -2300, approx: true } }
   summary: Son of Ibrium and his successor as chief minister of Ebla under King Isar-Damu, for the last seventeen years or so before the palace was destroyed about 2300 BC. He led the war in which Ebla defeated Mari, shortly before Ebla's own fall.
   confidence: medium
 - id: anatolia-levant-p-priam

@@ -290,6 +290,8 @@ records:
   roles:
   - legendary
   - foreign-ruler
+  reigns:
+  - { realm: caenina, title: king, start: { year: -750, approx: true, dating: traditional }, end: { year: -750, approx: true, dating: traditional } }
   summary: Legendary king of Caenina, killed by Romulus in single combat; his armour was the first spolia opima, dedicated to Jupiter Feretrius.
   confidence: legendary
 - id: rome-p-hostus-hostilius
@@ -312,6 +314,8 @@ records:
   roles:
   - legendary
   - foreign-ruler
+  reigns:
+  - { realm: alba-longa, title: king, start: { year: -672, approx: true, dating: traditional }, end: { year: -672, approx: true, dating: traditional } }
   summary: Legendary last king of Alba Longa, who died in camp during the war with Rome; the Fossa Cluilia was named after him.
   confidence: legendary
 - id: rome-p-numa-marcius

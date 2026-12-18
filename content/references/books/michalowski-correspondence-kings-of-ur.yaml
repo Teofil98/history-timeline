@@ -1,0 +1,14 @@
+id: michalowski-correspondence-kings-of-ur
+kind: book
+category: scholarly
+title: "The Correspondence of the Kings of Ur: An Epistolary History of an Ancient Mesopotamian Kingdom"
+authors: ["Piotr Michalowski"]
+year: 2011
+edition: "Mesopotamian Civilizations 15, Eisenbrauns, 2011"
+isbn: "9781575061948"
+link: "https://openlibrary.org/works/OL16214805W"
+note: "Edition and English translation of the letters exchanged by the kings of Ur and their officials, preserved in Old Babylonian copies, including the letters of Ishbi-Erra and Ibbi-Sin about the grain crisis and Ishbi-Erra's rise at Isin, with a study of their historical value. Specialist."
+verified: { date: "2026-12-18", method: "Open Library work and edition records (Eisenbrauns 2011, Mesopotamian Civilizations 15, ISBN 9781575061948, 530 pages)" }
+language: en
+tags: [politics, administration]
+periodCovered: { start: -2094, end: -2004 }

@@ -300,6 +300,8 @@ records:
   family:
     father: greece-p-pyrrhus
     mother: greece-p-lanassa
+  reigns:
+  - { realm: epirus, title: king, start: { year: -272 }, end: { year: -240, approx: true } }
   summary: Son of Pyrrhus and Lanassa, king of Epirus after his father's death in 272 BC until about 240 BC.
   confidence: medium
 - id: greece-p-agathocles
@@ -314,6 +316,8 @@ records:
   roles: [ruler, general]
   family:
     children: [greece-p-lanassa]
+  reigns:
+  - { realm: syracuse, title: "tyrant, then king", start: { year: -317 }, end: { year: -289 } }
   summary: Tyrant and then king of Syracuse (317–289 BC) who fought Carthage for Sicily and invaded Africa (310–307 BC); Pyrrhus, his son-in-law, was invited to Sicily partly as his heir in the war against Carthage.
   confidence: high
 - id: greece-p-demetrius-poliorcetes
@@ -373,6 +377,8 @@ records:
   died: { year: -215 }
   gender: male
   roles: [ruler, general]
+  reigns:
+  - { realm: syracuse, title: "ruler, then king", start: { year: -270, approx: true }, end: { year: -215 } }
   summary: Ruler (from about 270 BC) and king of Syracuse until 215 BC. He helped Rome retake Rhegium in 270, fought Rome at the start of the First Punic War and then became its loyal ally.
   confidence: high
 - id: greece-p-milo

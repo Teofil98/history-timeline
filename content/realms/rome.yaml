@@ -34,7 +34,7 @@
   kind: league
   start: { year: -500, approx: true }
   end: { year: -338 }
-  summary: "The alliance of the Latin cities of Latium (Tusculum, Aricia, Lanuvium, Praeneste, Tibur and others), bound to Rome by treaty from 493 BC and dissolved after its defeat in the Latin War."
+  summary: "The alliance of the Latin cities of Latium (Tusculum, Aricia, Lanuvium, Praeneste, Tibur and others), bound to Rome by treaty from 493 BC and dissolved after its defeat in the Latin War. The Latins already met in common under the kings: Livy has Tarquin the Proud summon their leaders to the grove of Ferentina and renew their treaty with Rome there."
   entry: rome-latin-war
 
 - id: carthage
@@ -46,3 +46,319 @@
   end: { year: -146 }
   mapNames: ["Carthage", "Carthaginian Empire"]
   summary: "The Phoenician city on the coast of Tunisia, founded by Tyre according to tradition in 814 BC, which built a sea power reaching Sardinia, western Sicily and southern Spain. It made treaties with Rome long before their wars."
+
+# ---------- Rome's neighbours, 753–264 BC (realms and relations batch, 2026-12-18) ----------
+# Regal-period neighbours are known almost only from Livy book 1 and Dionysius books 2–4: legendary.
+
+- id: latins
+  name: Latins (before the Latin League)
+  altNames: ["Prisci Latini", "Latini"]
+  kind: people
+  start: { year: -1000, approx: true }
+  end: { year: -493 }
+  confidence: legendary
+  summary: "The Latin-speaking towns of Latium before the league of the early Republic. In the tradition the kings of Rome fought them, took their towns and finally, under Tarquin the Proud, led them by treaty."
+
+- id: alba-longa
+  name: Alba Longa
+  altNames: ["Albans"]
+  kind: city-state
+  start: { year: -1000, approx: true }
+  end: { year: -671, approx: true, dating: traditional }
+  capitals: [{ marker: city-alba-longa, start: -1000 }]
+  entry: rome-tullus-hostilius
+  confidence: legendary
+  summary: "The town in the Alban Hills that Roman legend made the mother city of Rome, founded by Ascanius and ruled by the Silvian kings. According to tradition Tullus Hostilius destroyed it and moved its people to Rome."
+
+- id: sabines
+  name: Sabines
+  altNames: ["Sabini"]
+  kind: people
+  start: { year: -800, approx: true }
+  end: { year: -290 }
+  mapNames: ["Sabines"]
+  summary: "An Italic people of the hills north-east of Rome, with towns such as Cures, Eretum and Reate. Part of early Rome's population by tradition, often at war with it in the fifth century, and annexed by Manius Curius Dentatus in 290 BC."
+
+- id: caenina
+  name: Caenina
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -750, approx: true, dating: traditional }
+  confidence: legendary
+  summary: "A small town near Rome, whose site is uncertain. In Livy's legend it was the first to attack Romulus after the rape of the Sabine women, and Romulus took it and dedicated its king's armour to Jupiter Feretrius."
+
+- id: antemnae
+  name: Antemnae
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -750, approx: true, dating: traditional }
+  confidence: legendary
+  summary: "A town at the meeting of the Anio and the Tiber, just north of Rome. According to Livy Romulus took it after the rape of the Sabine women and sent Roman settlers there."
+
+- id: crustumerium
+  name: Crustumerium
+  altNames: ["Crustumeria", "Crustumini"]
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -499, dating: traditional }
+  confidence: low
+  summary: "A town on the hills north of Rome, beyond Fidenae. Romulus, Tarquinius Priscus and the early Republic are all said to have taken it; its land became the Roman tribe Clustumina."
+
+- id: fidenae
+  name: Fidenae
+  altNames: ["Fidenates"]
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -426, dating: traditional }
+  summary: "A town on the Tiber five miles above Rome, Etruscan according to Livy and closely tied to Veii. It changed sides between Rome and Veii many times until Rome took and destroyed it in 426 BC."
+
+- id: veii
+  name: Veii
+  altNames: ["Veientes"]
+  kind: city-state
+  start: { year: -900, approx: true }
+  end: { year: -396, dating: traditional }
+  capitals: [{ marker: city-veii, start: -900 }]
+  entry: rome-wars-with-veii
+  summary: "The southernmost of the great Etruscan cities, just north of Rome across the Tiber, and Rome's rival for the lower Tiber valley. Rome took it in 396 BC after a long siege and annexed its land."
+
+- id: caere
+  name: Caere
+  altNames: ["Caeretans", "Cerveteri", "Agylla"]
+  kind: city-state
+  start: { year: -900, approx: true }
+  end: { year: -89, approx: true }
+  summary: "A rich Etruscan port city north-west of Rome. It sheltered Rome's sacred objects during the Gallic sack and was bound to Rome by public hospitality, though the two fought briefly in 353 BC."
+
+- id: tarquinii
+  name: Tarquinii
+  altNames: ["Tarquinians"]
+  kind: city-state
+  start: { year: -900, approx: true }
+  end: { year: -89, approx: true }
+  capitals: [{ marker: city-tarquinii, start: -900 }]
+  summary: "A leading Etruscan city on the coast north of Caere, home in Roman tradition of the family of the Tarquins. It fought Rome in 358–351 and 311–308 BC and made long truces with it."
+
+- id: clusium
+  name: Clusium
+  altNames: ["Clusines", "Chiusi"]
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -89, approx: true }
+  capitals: [{ marker: city-clusium, start: -800 }]
+  summary: "An inland Etruscan city in the Chiana valley. Its king Lars Porsenna attacked Rome in 508 BC, and its appeal for help against the Gauls in 391 BC drew Rome into its first war with them."
+
+- id: volsinii
+  name: Volsinii
+  altNames: ["Volsinians", "Velzna"]
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -264 }
+  summary: "A powerful Etruscan city near Lake Bolsena, seat of the shrine of Voltumna where the Etruscan cities met. Rome stormed it in 264 BC and moved its people to a new site."
+
+- id: falerii
+  name: Falerii (the Faliscans)
+  altNames: ["Faliscans", "Falisci"]
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -241 }
+  summary: "The chief town of the Faliscans, a people of the right bank of the Tiber who spoke a language close to Latin but shared Etruscan culture. Often Veii's ally against Rome; Rome took the town after a revolt in 241 BC."
+
+- id: capena
+  name: Capena
+  altNames: ["Capenates"]
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -395 }
+  summary: "A small town between Veii and the Tiber, closely tied to the Faliscans. It fought for Veii in the last war and made peace with Rome in 395 BC."
+
+- id: etruscans
+  name: Etruscans
+  altNames: ["Etrurians", "Tyrrhenians", "Tusci"]
+  kind: group
+  start: { year: -800, approx: true }
+  end: { year: -89, approx: true }
+  members: [veii, caere, tarquinii, clusium, volsinii]
+  mapNames: ["Etrurians"]
+  entry: rome-etruscan-influence
+  summary: "The independent city-states of Etruria between the Arno and the Tiber, sharing a language and religion and meeting at the shrine of Voltumna but rarely acting together. Rome fought them one by one and in coalitions until all were its allies by about 280 BC."
+
+- id: gabii
+  name: Gabii
+  altNames: ["Gabini"]
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -89, approx: true }
+  capitals: [{ marker: city-gabii, start: -800 }]
+  summary: "A Latin town east of Rome, on the road to Praeneste. In Livy's story Tarquin the Proud won it by the treachery of his son Sextus; Dionysius says the treaty that followed was still kept in a temple at Rome."
+
+- id: ardea
+  name: Ardea
+  altNames: ["Ardeates", "Rutuli"]
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -442 }
+  summary: "The town of the Rutuli near the coast south of Rome. Tarquin the Proud was besieging it when the monarchy fell; it renewed its treaty with Rome in 444 BC and received a Roman colony in 442."
+
+- id: tusculum
+  name: Tusculum
+  altNames: ["Tusculans"]
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -381 }
+  summary: "A Latin town in the Alban Hills, whose leader Octavius Mamilius married Tarquin the Proud's daughter and led the Latins at Lake Regillus. It became a community of Roman citizens in 381 BC."
+
+- id: tibur
+  name: Tibur
+  altNames: ["Tiburtines", "Tivoli"]
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -89, approx: true }
+  summary: "A strong Latin town on the Anio east of Rome. It fought Rome in 361–354 and in the Latin War, after which it kept its independence as an ally."
+
+- id: praeneste
+  name: Praeneste
+  altNames: ["Praenestines", "Palestrina"]
+  kind: city-state
+  start: { year: -800, approx: true }
+  end: { year: -89, approx: true }
+  summary: "A rich Latin town on a spur of the Apennines east of Rome. It fought Rome in 382–380 BC and in the Latin War, after which it remained an independent ally."
+
+- id: volsci
+  name: Volsci
+  altNames: ["Volscians"]
+  kind: people
+  start: { year: -550, approx: true }
+  end: { year: -329 }
+  summary: "An Italic people who held the southern part of Latium from about 500 BC, with towns such as Antium, Satricum, Velitrae, Anxur and Privernum. Rome and the Latins fought them for two centuries until Antium (338) and Privernum (329) fell."
+
+- id: aequi
+  name: Aequi
+  altNames: ["Aequians"]
+  kind: people
+  start: { year: -550, approx: true }
+  end: { year: -304 }
+  summary: "A hill people of the upper Anio valley who raided Latium through the fifth century, often from the Algidus pass. Rome crushed them in 304 BC."
+
+- id: hernici
+  name: Hernici
+  altNames: ["Hernicans"]
+  kind: people
+  start: { year: -550, approx: true }
+  end: { year: -306 }
+  summary: "A people of the Sacco valley east of Latium, with towns such as Anagnia, Ferentinum and Aletrium. Rome's allies by treaty from 486 BC; after their revolt of 306 BC Anagnia was annexed."
+
+- id: cumae
+  name: Cumae
+  altNames: ["Cumaeans", "Kyme"]
+  lane: greece
+  kind: city-state
+  start: { year: -750, approx: true }
+  end: { year: -420, approx: true }
+  summary: "One of the oldest Greek cities in Italy, on the coast north of the Bay of Naples. Under its tyrant Aristodemus it helped the Latins defeat the Etruscans at Aricia; Livy says the Campanians took it in 420 BC."
+
+- id: senones
+  name: Senones
+  altNames: ["Senonian Gauls", "Gauls"]
+  kind: people
+  start: { year: -400, approx: true }
+  end: { year: -283 }
+  entry: rome-gallic-sack
+  summary: "The last Gallic people to cross the Alps, according to Livy, settling on the Adriatic coast between Ariminum and Ancona. Livy makes them the Gauls who sacked Rome; Rome drove them out of their land in 283 BC."
+
+- id: boii
+  name: Boii
+  kind: people
+  start: { year: -400, approx: true }
+  end: { year: -191 }
+  mapNames: ["Boii"]
+  summary: "A Gallic people settled south of the Po around Felsina (Bologna). They joined the Etruscans against Rome in 283–282 BC and fought Rome again until their conquest in 191 BC."
+
+- id: samnites
+  name: Samnites
+  altNames: ["Samnium"]
+  kind: people
+  start: { year: -500, approx: true }
+  end: { year: -89, approx: true }
+  mapNames: ["Samnites"]
+  entry: rome-samnite-wars
+  summary: "The Oscan-speaking peoples of the central southern Apennines, joined in a league of tribes (Pentri, Caudini, Hirpini, Caraceni). Rome's chief rival for Italy in three wars between 343 and 290 BC."
+
+- id: capua
+  name: Capua (the Campanians)
+  altNames: ["Campanians", "Volturnum"]
+  kind: city-state
+  start: { year: -600, approx: true }
+  end: { year: -211 }
+  capitals: [{ marker: city-capua, start: -600 }]
+  summary: "The chief city of the Campanian plain, founded by Etruscans and taken over by Oscan-speaking settlers in 423 BC, after whom its people were called Campanians. Its surrender to Rome in 343 BC began the First Samnite War."
+
+- id: neapolis
+  name: Neapolis
+  altNames: ["Naples", "Palaepolis", "Neapolitans"]
+  lane: greece
+  kind: city-state
+  start: { year: -470, approx: true }
+  end: { year: -89, approx: true }
+  summary: "The Greek city on the Bay of Naples, founded from Cumae beside the older Palaepolis. After the siege of Palaepolis in 327–326 BC it made a treaty with Rome, and Polybius still counts it among Rome's treaty allies in the second century BC."
+
+- id: lucanians
+  name: Lucanians
+  altNames: ["Lucani", "Lucania"]
+  kind: people
+  start: { year: -420, approx: true }
+  end: { year: -89, approx: true }
+  summary: "An Oscan-speaking people south of Samnium who took Poseidonia and pressed on the Greek cities of the south. Allies of Rome in 326 and 298 BC, then its enemies in the 280s and in the Pyrrhic War."
+
+- id: bruttii
+  name: Bruttians
+  altNames: ["Bruttii", "Brettii"]
+  kind: people
+  start: { year: -356 }
+  end: { year: -89, approx: true }
+  summary: "An Oscan-speaking people of the toe of Italy, formed according to Diodorus in 356 BC from bands of runaway slaves and other outcasts gathered in Lucania, who took Terina, Hipponium and Thurii. They fought Rome with the Samnites, Lucanians and Pyrrhus until 272 BC."
+
+- id: umbrians
+  name: Umbrians
+  altNames: ["Umbri"]
+  kind: people
+  start: { year: -800, approx: true }
+  end: { year: -89, approx: true }
+  summary: "An Italic people of the upper Tiber valley and the central Apennines, with towns such as Camerinum, Mevania, Ocriculum and Nequinum. Bound to Rome by treaties from 310 BC, they joined the coalition against it in 296–295 BC and were finally subdued in 267–266 BC."
+
+- id: tarentum
+  name: Tarentum
+  altNames: ["Taras", "Tarentines"]
+  lane: greece
+  kind: city-state
+  start: { year: -706, dating: traditional }
+  end: { year: -89, approx: true }
+  entry: rome-pyrrhic-war
+  summary: "The Spartan colony on the gulf of Taranto, the richest Greek city of Italy in the fourth century. It called in kings from Greece against its neighbours, Pyrrhus among them against Rome, and surrendered to Rome in 272 BC."
+
+- id: epirus
+  name: Epirus (kingdom of the Molossians)
+  altNames: ["Epirotes", "Molossians"]
+  lane: greece
+  kind: kingdom
+  start: { year: -343, approx: true }
+  end: { year: -232, approx: true }
+  summary: "The kingdom of the Molossian kings in north-western Greece, who led the Epirote alliance. Two of its kings fought in Italy at the call of Tarentum: Alexander I (334–331 BC) and Pyrrhus (280–275 BC)."
+
+- id: syracuse
+  name: Syracuse
+  altNames: ["Syracusans"]
+  lane: greece
+  kind: city-state
+  start: { year: -733, dating: traditional }
+  end: { year: -212 }
+  summary: "The greatest Greek city of Sicily, founded from Corinth, ruled in turn by tyrants, kings and assemblies. Its king Hiero II fought Rome at Messana in 264 BC and then became its ally."
+
+- id: mamertines
+  name: Mamertines
+  altNames: ["Messana", "Mamertini"]
+  kind: city-state
+  start: { year: -288, approx: true }
+  end: { year: -264 }
+  summary: "Campanian mercenaries of Agathocles who seized Messana in Sicily and called themselves Mamertines, sons of Mars. Their appeal to Rome in 264 BC led to the First Punic War, and they put their city in the hands of the Roman consul."
+  entry: rome-first-punic-war

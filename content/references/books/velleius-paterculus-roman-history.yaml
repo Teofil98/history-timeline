@@ -1,0 +1,15 @@
+id: velleius-paterculus-roman-history
+kind: book
+category: ancient
+title: "Compendium of Roman History"
+authors: ["Velleius Paterculus"]
+year: 30
+edition: "Loeb Classical Library 152, trans. Frederick W. Shipley (1924)"
+translator: "Frederick W. Shipley (Loeb)"
+freeOnline: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Velleius_Paterculus/home.html"
+link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Velleius_Paterculus/home.html"
+note: "A short history of Rome in two books by an officer of Tiberius, written about AD 30. Book 1 survives only in part, but its list of Roman colonies and grants of citizenship (1.14–15) dates them year by year from the fourth century BC."
+verified: { date: "2026-12-18", method: "LacusCurtius edition page and book 1 text (Shipley's Loeb translation, 1924), read at 1.14" }
+language: en
+tags: [politics, administration]
+periodCovered: { start: -753, end: 30 }

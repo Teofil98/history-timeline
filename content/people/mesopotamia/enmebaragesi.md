@@ -17,6 +17,8 @@ family:
 silhouette:
   culture: near-eastern
   role: ruler
+reigns:
+- { realm: kish, title: king, start: { year: -2650, approx: true }, end: { year: -2600, approx: true } }
 summary: King of Kish, probably of the 27th or 26th century BC, the earliest ruler in the Sumerian King List whose name (as Mebaragesi) also appears on an object of his own time; in legend the father of Akka, Gilgamesh's opponent.
 tags:
 - politics

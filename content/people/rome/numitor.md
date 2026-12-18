@@ -16,6 +16,8 @@ family:
 silhouette:
   culture: roman
   period: regal
+reigns:
+- { realm: alba-longa, title: king, start: { year: -754, approx: true, dating: traditional }, end: { year: -716, approx: true, dating: traditional } }
 summary: Legendary king of Alba Longa, grandfather of Romulus and Remus, deposed by his brother Amulius and restored by the twins.
 completeness: full
 confidence: legendary

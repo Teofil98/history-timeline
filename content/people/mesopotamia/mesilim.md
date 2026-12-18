@@ -18,6 +18,8 @@ relations:
 silhouette:
   culture: near-eastern
   role: ruler
+reigns:
+- { realm: kish, title: king, start: { year: -2600, approx: true }, end: { year: -2550, approx: true } }
 summary: King of Kish in the 26th century BC (Early Dynastic IIIa), known from a mace-head he dedicated in the temple of Ningirsu at Girsu; according to Enmetena of Lagash he fixed the border between Lagash and Umma as arbiter and set up a stele to mark it.
 tags:
 - diplomacy

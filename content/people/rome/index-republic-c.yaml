@@ -35,6 +35,8 @@ records:
   disambiguation: Latin leader, 340 BC
   gender: male
   roles: [diplomat, foreign-general]
+  reigns:
+  - { realm: latin-league, title: praetor of the Latins, start: { year: -340, dating: traditional }, end: { year: -340, dating: traditional } }
   summary: "One of the two 'praetors' of the Latins in 340 BC, from the Latin colony of Setia. Livy (8.4–6) has him demand one consulship and half the Senate for the Latins; leaving the Capitol in anger, he fell down the temple steps and was knocked senseless."
   confidence: low
 - id: rome-p-lucius-numisius
@@ -46,6 +48,8 @@ records:
   disambiguation: Latin general, 340 BC
   gender: male
   roles: [foreign-general]
+  reigns:
+  - { realm: latin-league, title: praetor of the Latins, start: { year: -340, dating: traditional }, end: { year: -340, dating: traditional } }
   summary: "One of the two 'praetors' of the Latins in 340 BC, from Circeii. After Veseris he raised a new army from Latium and the Volsci, which Titus Manlius Torquatus defeated at Trifanum (Livy 8.11)."
   confidence: low
 - id: rome-p-marcus-valerius-pontifex

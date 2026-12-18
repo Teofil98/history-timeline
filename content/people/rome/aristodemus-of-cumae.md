@@ -21,6 +21,8 @@ silhouette:
   culture: greek
   period: archaic
   role: ruler
+reigns:
+- { realm: cumae, title: tyrant, start: { year: -504, approx: true }, end: { year: -490, approx: true } }
 summary: Greek general and tyrant of Cumae in Campania who defeated the Etruscans at Aricia c. 504 BC and gave refuge to the exiled Tarquinius Superbus.
 completeness: full
 confidence: medium

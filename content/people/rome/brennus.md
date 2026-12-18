@@ -36,6 +36,8 @@ silhouette:
   culture: gallic
   period: early-republic
   role: general
+reigns:
+- { realm: senones, title: leader, start: { year: -391, dating: traditional }, end: { year: -390, dating: traditional } }
 summary: "Leader of the Senonian Gauls who defeated the Romans at the Allia, occupied Rome and, in the Roman story, threw his sword onto the scales of the ransom with the words 'Woe to the vanquished'. Nothing else is known of him."
 tags:
 - warfare

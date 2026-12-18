@@ -497,7 +497,7 @@ const FRAMES: Frame[] = [
         geom: minus(UR3_PERIPHERY, ALLUVIUM, DIYALA),
       },
       susiana('Ur', 'Susa and the Susiana plain, a province of Ur', 'Shulgi rebuilt the temple of Inshushinak at Susa; the lowlands had governors appointed by the king, while the highland states (Anshan, Marhashi, Shimashki) were handled by marriage and war.', 'province', [SRC.rime32]),
-      mari('Mari, allied to Ur by marriage', 'Independent under its shakkanakku governors; Taram-Uram, daughter of Apil-kin of Mari, had married into the royal house of Ur, probably as Shulgi\'s wife.', 'ally'),
+      mari('Mari under its governors (shakkanakku)', 'Independent under its shakkanakku governors. Taram-Uram, daughter of Apil-kin of Mari, had married into the royal house of Ur a generation earlier, probably as Shulgi\'s wife; men of Mari still appear in Ur\'s accounts. No source says whether the tie still amounted to an alliance, so Mari is drawn as independent.'),
     ],
   },
   {

@@ -35,6 +35,8 @@ records:
     father: mesopotamia-p-hishiprashini
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: elam, title: king, start: { year: -2300, approx: true }, end: { year: -2300, approx: true } }
   summary: King of Elam, the eighth king of Awan in the Susa king list, named in an inscription of Sargon of Akkad
     (known from Old Babylonian copies) among the rulers he defeated, c. 2300 BC.
   confidence: medium
@@ -86,6 +88,8 @@ records:
   - foreign-ruler
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: elam, title: king, start: { year: -2275, approx: true }, end: { year: -2275, approx: true } }
   summary: King of Elam captured by Rimush of Akkad (c. 2278–2270 BC) in his war against a coalition of Marhashi,
     Zahara and Elam.
   confidence: medium
@@ -102,6 +106,8 @@ records:
   - foreign-ruler
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: marhashi, title: king, start: { year: -2275, approx: true }, end: { year: -2275, approx: true } }
   summary: King of Marhashi (Parahshum), defeated by Rimush of Akkad in a battle 'between Awan and Susa', according
     to Rimush's own inscription.
   confidence: medium
@@ -171,6 +177,8 @@ records:
   - diplomat
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: elam, title: king, start: { year: -2250, approx: true }, end: { year: -2250, approx: true } }
   summary: Eleventh king of Awan in the Susa king list, generally thought to be the Elamite ruler who swore the treaty
     with Naram-Sin of Akkad found at Susa, although his name is not preserved on it.
   confidence: low
@@ -205,6 +213,8 @@ records:
   - foreign-ruler
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: shimashki, title: king, start: { year: -2040, approx: true }, end: { year: -2040, approx: true } }
   summary: First king of Shimashki in the Susa king list, known from Ur III accounts as a visitor receiving provisions
     at the court of Ur under Amar-Sin and Shu-Sin.
   confidence: medium
@@ -221,6 +231,8 @@ records:
   - foreign-ruler
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: shimashki, title: king, start: { year: -2040, approx: true }, end: { year: -2040, approx: true } }
   summary: Second king of Shimashki in the Susa king list, attested in Ur III documents of the reign of Amar-Sin.
   confidence: medium
 - id: mesopotamia-p-ebarat-i
@@ -243,6 +255,8 @@ records:
     - mesopotamia-p-kindattu
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: shimashki, title: king, start: { year: -2050, approx: true }, end: { year: -2030, approx: true } }
   summary: King of Shimashki, third in the Susa king list, attested in Ur III documents from late in Shulgi's reign to
     Shu-Sin's; an inscribed bowl makes him the father of Kindattu.
   confidence: medium
@@ -264,6 +278,8 @@ records:
     father: mesopotamia-p-kindattu
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: shimashki, title: king, start: { year: -2000, approx: true }, end: { year: -2000, approx: true } }
   summary: King of Shimashki after Kindattu, who built at Susa. An inscribed bronze bowl (Schøyen MS 4476, published by
     Steinkeller in 2007) calls him son of Kindattu and grandson of Ebarat, and king of Anshan, Shimashki and Elam.
   confidence: medium
@@ -285,6 +301,8 @@ records:
     - mesopotamia-p-mekubi
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: shimashki, title: king, start: { year: -1990, approx: true }, end: { year: -1990, approx: true } }
   summary: King of Shimashki in the generation after the fall of Ur, who married Mekubi, daughter of Bilalama of
     Eshnunna, in a diplomatic marriage.
   confidence: medium
@@ -326,6 +344,8 @@ records:
     - mesopotamia-p-mekubi
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: eshnunna, title: "ensi (ruler)", start: { year: -1990, approx: true }, end: { year: -1990, approx: true } }
   summary: Ruler of Eshnunna in the Diyala valley in the early second millennium BC, who married his daughter Mekubi
     to Tan-Ruhuratir of Shimashki.
   confidence: medium
@@ -349,6 +369,8 @@ records:
     - mesopotamia-p-shilhaha
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: elam, title: king, start: { year: -1970, approx: true }, end: { year: -1970, approx: true } }
   summary: Founder of the sukkalmah dynasty of Elam, about 1970 BC, perhaps the same as a late king of Shimashki of
     the same name; father of Shilhaha.
   confidence: low
@@ -367,6 +389,8 @@ records:
     father: mesopotamia-p-ebarat-ii
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: elam, title: sukkalmah, start: { year: -1960, approx: true }, end: { year: -1960, approx: true } }
   summary: Son of Ebarat and one of the first rulers to bear the title sukkalmah ('grand regent') of Elam; later
     rulers traced their descent from him.
   confidence: medium

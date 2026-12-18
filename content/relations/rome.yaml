@@ -1,0 +1,1654 @@
+# Relations of the Rome lane, 753–264 BC: wars, treaties, alliances and subjection between Rome and its
+# neighbours in Italy and the western Mediterranean. Schema: schemas/relations.schema.json.
+# See CONTENT_GUIDE.md, "Realms and relations".
+# The regal period (753–509 BC) is known only from a late literary tradition (Livy book 1, Dionysius
+# books 2–4): its relations are legendary and carry traditional, approximate dates within each reign.
+# Republican dates are Varronian, as in the entries; the Gallic sack is 387/386 BC in Greek reckoning.
+
+covers:
+  - { lane: rome, from: -753, to: -264 }
+
+relations:
+
+  # ---------- Romulus (753–716 BC, traditional) ----------
+
+  - id: romulus-caenina-war
+    type: war
+    parties: [rome-kingdom, caenina]
+    start: { year: -750, approx: true, dating: traditional }
+    end: { year: -750, approx: true, dating: traditional }
+    title: Romulus against Caenina
+    summary: "According to Livy, Caenina was the first town to avenge the rape of the Sabine women by raiding Roman land. Romulus routed its army, killed its king (named Acron by Plutarch) and took the town, dedicating the king's armour as the first spolia opima."
+    confidence: legendary
+    people: [rome-p-romulus, rome-p-acron]
+    entry: rome-romulus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.9–1.10" }
+      - { ref: dionysius-roman-antiquities, passage: "2.32–2.34" }
+      - { ref: plutarch-lives, passage: "Romulus 16" }
+
+  - id: romulus-antemnae-war
+    type: war
+    parties: [rome-kingdom, antemnae]
+    start: { year: -750, approx: true, dating: traditional }
+    end: { year: -750, approx: true, dating: traditional }
+    title: Romulus against Antemnae
+    summary: "In Livy's account the Antemnates raided Roman land while Romulus fought Caenina; a Roman force routed them and took their town. At Hersilia's plea the defeated were admitted as citizens, and Roman settlers were sent to Antemnae."
+    confidence: legendary
+    people: [rome-p-romulus, rome-p-hersilia]
+    entry: rome-romulus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.11" }
+      - { ref: dionysius-roman-antiquities, passage: "2.34–2.35" }
+
+  - id: romulus-crustumerium-war
+    type: war
+    parties: [rome-kingdom, crustumerium]
+    start: { year: -750, approx: true, dating: traditional }
+    end: { year: -750, approx: true, dating: traditional }
+    title: Romulus against Crustumerium
+    summary: "According to Livy, Romulus next defeated the Crustumini, who offered little resistance, and sent settlers to Crustumerium, which was popular for its fertile land."
+    confidence: legendary
+    people: [rome-p-romulus]
+    entry: rome-romulus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.11" }
+      - { ref: dionysius-roman-antiquities, passage: "2.36" }
+
+  - id: romulus-sabine-war
+    type: war
+    parties: [rome-kingdom, sabines]
+    start: { year: -750, approx: true, dating: traditional }
+    end: { year: -750, approx: true, dating: traditional }
+    title: The Sabine war of Romulus
+    summary: "The Sabines of Cures under Titus Tatius took the Capitol through Tarpeia's treachery and fought the Romans in the valley of the later Forum, until the Sabine women ran between the armies. The story is told by Livy and Dionysius and is legend."
+    confidence: legendary
+    people: [rome-p-romulus, rome-p-titus-tatius, rome-p-tarpeia, rome-p-hersilia]
+    entry: rome-romulus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.10; 1.11–1.13" }
+      - { ref: dionysius-roman-antiquities, passage: "2.36–2.46" }
+      - { ref: plutarch-lives, passage: "Romulus 17–19" }
+
+  - id: romulus-tatius-union
+    type: treaty
+    parties: [rome-kingdom, sabines]
+    start: { year: -750, approx: true, dating: traditional }
+    end: { year: -748, approx: true, dating: traditional }
+    title: Romans and Sabines united under two kings
+    summary: "According to Livy, the peace that ended the Sabine war made one state out of two, with its seat at Rome and Romulus and Titus Tatius ruling jointly, until Tatius was killed at Lavinium some years later. The tradition is legendary; Livy uses it to explain the citizens' name Quirites, from the Sabine town of Cures."
+    confidence: legendary
+    people: [rome-p-romulus, rome-p-titus-tatius]
+    entry: rome-romulus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.13; 1.14" }
+      - { ref: dionysius-roman-antiquities, passage: "2.46–2.52" }
+
+  - id: romulus-fidenae-war
+    type: war
+    parties: [rome-kingdom, fidenae]
+    start: { year: -745, approx: true, dating: traditional }
+    end: { year: -745, approx: true, dating: traditional }
+    title: Romulus against Fidenae
+    summary: "Livy says the Fidenates, fearing Rome's growth, ravaged the land between the two towns; Romulus drew them out with a feigned flight and an ambush and took Fidenae."
+    confidence: legendary
+    people: [rome-p-romulus]
+    entry: rome-romulus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.14" }
+      - { ref: dionysius-roman-antiquities, passage: "2.53" }
+
+  - id: romulus-veii-war
+    type: war
+    parties: [rome-kingdom, veii]
+    start: { year: -745, approx: true, dating: traditional }
+    end: { year: -745, approx: true, dating: traditional }
+    title: Romulus against Veii
+    summary: "According to Livy, the Veientes, kin of the Fidenates, raided Roman land; Romulus crossed the Tiber, beat them in the field and ravaged their land, after which they asked for peace and gave up part of their territory."
+    confidence: legendary
+    people: [rome-p-romulus]
+    entry: rome-romulus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.15" }
+      - { ref: dionysius-roman-antiquities, passage: "2.54–2.55" }
+
+  - id: romulus-veii-truce
+    type: treaty
+    parties: [rome-kingdom, veii]
+    start: { year: -745, approx: true, dating: traditional }
+    end: { year: -745, approx: true, dating: traditional }
+    title: Hundred-year truce with Veii
+    summary: "Livy says Veii was granted a truce for a hundred years after losing part of its land to Romulus. Livy himself later has Veii back Fidenae against Tullus Hostilius, yet says it kept the truce in Tullus' Sabine war, and calls the truce expired under Servius Tullius."
+    confidence: legendary
+    people: [rome-p-romulus]
+    references:
+      - { ref: livy-history-of-rome, passage: "1.15; 1.27; 1.30; 1.42" }
+
+  # ---------- Tullus Hostilius (673–642 BC, traditional) ----------
+
+  - id: tullus-alba-longa-war
+    type: war
+    parties: [rome-kingdom, alba-longa]
+    start: { year: -672, approx: true, dating: traditional }
+    end: { year: -672, approx: true, dating: traditional }
+    title: Tullus Hostilius against Alba Longa
+    summary: "In the tradition, raids between Roman and Alban farmers led Tullus to declare war. The Alban king Cluilius died in camp, and his successor Mettius Fufetius agreed to settle the war by the combat of the Horatii and Curiatii, which Rome won."
+    confidence: legendary
+    people: [rome-p-tullus-hostilius, rome-p-cluilius, rome-p-mettius-fufetius, rome-p-publius-horatius]
+    entry: rome-tullus-hostilius
+    references:
+      - { ref: livy-history-of-rome, passage: "1.22–1.26" }
+      - { ref: dionysius-roman-antiquities, passage: "3.2–3.22" }
+
+  - id: alba-longa-subject-to-rome
+    type: subject
+    parties: [rome-kingdom, alba-longa]
+    start: { year: -672, approx: true, dating: traditional }
+    end: { year: -671, approx: true, dating: traditional }
+    title: Alba Longa under Rome, and its destruction
+    summary: "By the treaty sworn before the combat, the losing side was to accept the other's rule, so Alba came under Rome. When Mettius Fufetius betrayed Tullus in the war with Fidenae and Veii, Tullus had him torn apart, razed Alba and moved its people to Rome. Livy's account is legend; he names the Alban families, the Julii among them, whom Tullus enrolled among the Roman patricians."
+    confidence: legendary
+    people: [rome-p-tullus-hostilius, rome-p-mettius-fufetius]
+    entry: rome-tullus-hostilius
+    references:
+      - { ref: livy-history-of-rome, passage: "1.24–1.25; 1.28–1.30" }
+      - { ref: dionysius-roman-antiquities, passage: "3.22; 3.28–3.31" }
+
+  - id: tullus-fidenae-veii-war
+    type: war
+    parties: [rome-kingdom, fidenae, veii]
+    start: { year: -671, approx: true, dating: traditional }
+    end: { year: -671, approx: true, dating: traditional }
+    title: Tullus Hostilius against Fidenae and Veii
+    summary: "According to Livy, Fidenae, a Roman colony, revolted with Veii's support; Tullus defeated both near the meeting of the Anio and the Tiber, despite the desertion of his Alban ally Mettius."
+    confidence: legendary
+    people: [rome-p-tullus-hostilius, rome-p-mettius-fufetius]
+    entry: rome-tullus-hostilius
+    references:
+      - { ref: livy-history-of-rome, passage: "1.27" }
+      - { ref: dionysius-roman-antiquities, passage: "3.23–3.27" }
+
+  - id: tullus-sabine-war
+    type: war
+    parties: [rome-kingdom, sabines]
+    start: { year: -660, approx: true, dating: traditional }
+    end: { year: -660, approx: true, dating: traditional }
+    title: Tullus Hostilius against the Sabines
+    summary: "Livy says Tullus, strengthened by the Albans, made war on the Sabines over Romans seized at the shrine of Feronia, and routed them at the Malitiosa forest."
+    confidence: legendary
+    people: [rome-p-tullus-hostilius]
+    entry: rome-tullus-hostilius
+    references:
+      - { ref: livy-history-of-rome, passage: "1.30" }
+      - { ref: dionysius-roman-antiquities, passage: "3.32–3.33" }
+
+  # ---------- Ancus Marcius (642–617 BC, traditional) ----------
+
+  - id: ancus-latin-war
+    type: war
+    parties: [rome-kingdom, latins]
+    start: { year: -642, approx: true, dating: traditional }
+    end: { year: -637, approx: true, dating: traditional }
+    title: Ancus Marcius against the Latins
+    summary: "According to Livy, the Latins tested the new king, who declared war by the fetial rite and took Politorium, Tellenae, Ficana and Medullia, moving many of their people to the Aventine."
+    confidence: legendary
+    people: [rome-p-ancus-marcius]
+    entry: rome-ancus-marcius
+    references:
+      - { ref: livy-history-of-rome, passage: "1.32; 1.33" }
+      - { ref: dionysius-roman-antiquities, passage: "3.37–3.39, 3.43" }
+
+  - id: ancus-veii-war
+    type: war
+    parties: [rome-kingdom, veii]
+    start: { year: -630, approx: true, dating: traditional }
+    end: { year: -630, approx: true, dating: traditional }
+    title: Ancus Marcius against Veii
+    summary: "Livy reports that under Ancus the Maesian forest was taken from the Veientes and Roman rule reached the sea, where Ostia was founded."
+    confidence: legendary
+    people: [rome-p-ancus-marcius]
+    entry: rome-ancus-marcius
+    references:
+      - { ref: livy-history-of-rome, passage: "1.33" }
+      - { ref: dionysius-roman-antiquities, passage: "3.41" }
+
+  # ---------- Tarquinius Priscus (616–579 BC, traditional) ----------
+
+  - id: priscus-latin-war
+    type: war
+    parties: [rome-kingdom, latins]
+    start: { year: -615, approx: true, dating: traditional }
+    end: { year: -595, approx: true, dating: traditional }
+    title: Tarquinius Priscus against the Latins
+    summary: "Livy says Tarquinius Priscus took Apiolae early in his reign and later subdued the Latin towns of Corniculum, Ficulea, Cameria, Crustumerium, Ameriola, Medullia and Nomentum. Dionysius adds that the Latins asked the Etruscans and Sabines for help."
+    confidence: legendary
+    people: [rome-p-tarquinius-priscus]
+    entry: rome-tarquinius-priscus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.35; 1.38" }
+      - { ref: dionysius-roman-antiquities, passage: "3.49–3.54" }
+
+  - id: priscus-sabine-war
+    type: war
+    parties: [rome-kingdom, sabines]
+    start: { year: -605, approx: true, dating: traditional }
+    end: { year: -600, approx: true, dating: traditional }
+    title: Tarquinius Priscus against the Sabines
+    summary: "According to Livy, the Sabines attacked, were beaten in two battles, and surrendered Collatia and its land; Livy quotes what he takes to be the formula of that surrender."
+    confidence: legendary
+    people: [rome-p-tarquinius-priscus, rome-p-egerius]
+    entry: rome-tarquinius-priscus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.36; 1.37–1.38" }
+      - { ref: dionysius-roman-antiquities, passage: "3.55–3.56, 3.63–3.66" }
+
+  - id: priscus-etruscan-war
+    type: war
+    parties: [rome-kingdom, etruscans]
+    start: { year: -600, approx: true, dating: traditional }
+    end: { year: -595, approx: true, dating: traditional }
+    title: Tarquinius Priscus against the Etruscan cities
+    summary: "Only Dionysius tells of this war: the twelve Etruscan cities fought Tarquinius, were beaten near Veii and elsewhere, and sent him the insignia of their kings as a sign of submission. Livy does not mention it."
+    confidence: legendary
+    people: [rome-p-tarquinius-priscus]
+    entry: rome-tarquinius-priscus
+    references:
+      - { ref: dionysius-roman-antiquities, passage: "3.57–3.61" }
+
+  # ---------- Servius Tullius (578–535 BC, traditional) ----------
+
+  - id: servius-etruscan-war
+    type: war
+    parties: [rome-kingdom, veii, caere, tarquinii]
+    start: { year: -575, approx: true, dating: traditional }
+    end: { year: -555, approx: true, dating: traditional }
+    title: Servius Tullius against Veii and the Etruscans
+    summary: "Livy says Servius fought Veii, whose truce had run out, and other Etruscans. Dionysius describes a twenty-year war led by Veii, Caere and Tarquinii, which ended when the Etruscan cities surrendered and those three lost land to Rome."
+    confidence: legendary
+    people: [rome-p-servius-tullius]
+    entry: rome-servius-tullius
+    references:
+      - { ref: livy-history-of-rome, passage: "1.42" }
+      - { ref: dionysius-roman-antiquities, passage: "4.27.1–6" }
+
+  # ---------- Tarquinius Superbus (535–509 BC, traditional) ----------
+
+  - id: superbus-latin-hegemony
+    type: alliance
+    parties: [rome-kingdom, latins]
+    start: { year: -530, approx: true, dating: traditional }
+    end: { year: -509, dating: traditional }
+    title: Tarquin the Proud leads the Latins
+    summary: "According to Livy, Tarquin summoned the Latins to the grove of Ferentina, had his opponent Turnus Herdonius of Aricia killed, and renewed the treaty on terms favouring Rome, merging Latin and Roman troops into joint units. The first treaty with Carthage (Polybius) also treats several Latin coastal towns as subject to Rome by 509 BC."
+    confidence: low
+    people: [rome-p-tarquinius-superbus, rome-p-turnus-herdonius]
+    entry: rome-tarquinius-superbus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.49–1.52" }
+      - { ref: dionysius-roman-antiquities, passage: "4.45–4.49" }
+      - { ref: polybius-histories, passage: "3.22.11–13" }
+      - { ref: cornell-beginnings-of-rome, note: "Chapter 8: the extent of Roman power in Latium in the sixth century" }
+
+  - id: tarquin-mamilius-marriage
+    type: marriage
+    parties: [rome-kingdom, tusculum]
+    start: { year: -530, approx: true, dating: traditional }
+    end: { year: -530, approx: true, dating: traditional }
+    title: Tarquin's daughter married to Octavius Mamilius of Tusculum
+    summary: "Livy says Tarquin bound the Latin nobility to him by marriages, giving his daughter to Octavius Mamilius of Tusculum, the leading man of the Latins. Mamilius later commanded the Latins for the exiled Tarquins at Lake Regillus."
+    confidence: legendary
+    people: [rome-p-tarquinius-superbus, rome-p-octavius-mamilius]
+    entry: rome-tarquinius-superbus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.49; 2.15; 2.19" }
+
+  - id: superbus-hernici-alliance
+    type: alliance
+    parties: [rome-kingdom, hernici]
+    start: { year: -530, approx: true, dating: traditional }
+    end: { year: -509, dating: traditional }
+    title: Tarquin's alliance with the Hernici
+    summary: "Dionysius says that after winning the lead of the Latins, Tarquin invited the Hernici and the Volsci to alliance; all the Hernici and the Volscian towns of Ecetra and Antium joined, sharing the Latin festival on the Alban Mount. Livy does not report it."
+    confidence: legendary
+    people: [rome-p-tarquinius-superbus]
+    references:
+      - { ref: dionysius-roman-antiquities, passage: "4.49.1–3" }
+
+  - id: superbus-volscian-war
+    type: war
+    parties: [rome-kingdom, volsci]
+    start: { year: -530, approx: true, dating: traditional }
+    end: { year: -525, approx: true, dating: traditional }
+    title: Tarquin the Proud against the Volsci
+    summary: "Livy says Tarquin began the war with the Volsci that lasted two hundred years and stormed Suessa Pometia, whose spoils paid for the foundations of the Capitoline temple."
+    confidence: legendary
+    people: [rome-p-tarquinius-superbus]
+    entry: rome-tarquinius-superbus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.53; 1.55" }
+      - { ref: dionysius-roman-antiquities, passage: "4.50, 4.52" }
+
+  - id: superbus-gabii-war
+    type: war
+    parties: [rome-kingdom, gabii]
+    start: { year: -525, approx: true, dating: traditional }
+    end: { year: -520, approx: true, dating: traditional }
+    title: Tarquin the Proud wins Gabii
+    summary: "Livy tells how Tarquin, failing to take Gabii by force, sent his son Sextus there as a pretended refugee; Sextus became its war leader, had its chief men killed on his father's silent hint and handed the town over. The story borrows from Herodotus and is legend."
+    confidence: legendary
+    people: [rome-p-tarquinius-superbus, rome-p-sextus-tarquinius]
+    entry: rome-tarquinius-superbus
+    references:
+      - { ref: livy-history-of-rome, passage: "1.53–1.54" }
+      - { ref: dionysius-roman-antiquities, passage: "4.53–4.57" }
+
+  - id: superbus-gabii-treaty
+    type: treaty
+    parties: [rome-kingdom, gabii]
+    start: { year: -520, approx: true, dating: traditional }
+    end: { year: -520, approx: true, dating: traditional }
+    title: Treaty of Rome and Gabii
+    summary: "Dionysius says Tarquin made a treaty granting the Gabini the rights of Roman citizens, and that its terms, written on a wooden shield covered with the hide of the sacrificed ox, were still kept in the temple of Sancus (Dius Fidius) at Rome."
+    confidence: low
+    people: [rome-p-tarquinius-superbus]
+    references:
+      - { ref: dionysius-roman-antiquities, passage: "4.58.3–4" }
+
+  - id: superbus-aequi-peace
+    type: treaty
+    parties: [rome-kingdom, aequi]
+    start: { year: -520, approx: true, dating: traditional }
+    end: { year: -520, approx: true, dating: traditional }
+    title: Tarquin's peace with the Aequi
+    summary: "Livy notes in a single sentence that once Gabii was his, Tarquin made peace with the Aequi."
+    confidence: legendary
+    people: [rome-p-tarquinius-superbus]
+    references:
+      - { ref: livy-history-of-rome, passage: "1.55" }
+
+  - id: superbus-etruscan-treaty
+    type: treaty
+    parties: [rome-kingdom, etruscans]
+    start: { year: -520, approx: true, dating: traditional }
+    end: { year: -520, approx: true, dating: traditional }
+    title: Tarquin renews the treaty with the Etruscans
+    summary: "In the same sentence as the Aequian peace, Livy says Tarquin renewed the treaty with the Etruscans. He does not say which cities were party to it."
+    confidence: legendary
+    people: [rome-p-tarquinius-superbus]
+    references:
+      - { ref: livy-history-of-rome, passage: "1.55" }
+
+  - id: superbus-siege-of-ardea
+    type: war
+    parties: [rome-kingdom, ardea]
+    start: { year: -509, dating: traditional }
+    end: { year: -509, dating: traditional }
+    title: Tarquin's siege of Ardea
+    summary: "Livy says Tarquin attacked the rich Rutulian town of Ardea for its wealth and, failing to storm it, besieged it; the outrage on Lucretia and the revolt at Rome happened during this siege, and the army in the camp went over to Brutus."
+    confidence: legendary
+    people: [rome-p-tarquinius-superbus, rome-p-sextus-tarquinius, rome-p-lucius-junius-brutus]
+    entry: rome-fall-of-the-monarchy
+    references:
+      - { ref: livy-history-of-rome, passage: "1.57; 1.59; 1.60" }
+
+  # ---------- The first years of the Republic ----------
+
+  - id: rome-carthage-first-treaty
+    type: treaty
+    parties: [roman-republic, carthage]
+    start: { year: -509, dating: traditional }
+    end: { year: -509, dating: traditional }
+    title: First treaty between Rome and Carthage
+    summary: "Polybius quotes the text from bronze tablets and dates it to the first consuls, Brutus and Horatius: the Romans were not to sail beyond the Fair Promontory, and Carthage was not to harm Ardea, Antium, Laurentum, Circeii, Tarracina or other Latin towns subject to Rome. Diodorus instead calls the treaty of 348 the first, and modern scholars disagree over Polybius' date."
+    confidence: medium
+    people: [rome-p-lucius-junius-brutus]
+    references:
+      - { ref: polybius-histories, passage: "3.22.1–13; 3.23" }
+      - { ref: diodorus-library-of-history, passage: "16.69.1" }
+      - { ref: cornell-beginnings-of-rome }
+
+  - id: battle-silva-arsia
+    type: war
+    parties: [roman-republic, veii, tarquinii]
+    start: { year: -509, dating: traditional }
+    end: { year: -509, dating: traditional }
+    title: Veii and Tarquinii fight for the Tarquins
+    summary: "According to Livy, the exiled Tarquin won over Veii and Tarquinii, whose armies met the Romans at the Arsian wood; Brutus and Tarquin's son Arruns killed each other, and the Etruscans withdrew in the night. The battle is told as legend."
+    confidence: low
+    people: [rome-p-lucius-junius-brutus, rome-p-arruns-son-of-superbus, rome-p-publicola, rome-p-tarquinius-superbus]
+    entry: rome-founding-of-the-republic
+    references:
+      - { ref: livy-history-of-rome, passage: "2.6–2.7" }
+      - { ref: dionysius-roman-antiquities, passage: "5.14–5.17" }
+
+  - id: porsenna-war
+    type: war
+    parties: [roman-republic, clusium]
+    start: { year: -508, dating: traditional }
+    end: { year: -508, dating: traditional }
+    title: Lars Porsenna of Clusium attacks Rome
+    summary: "Livy and Dionysius tell how Porsenna, king of Clusium, took the Janiculum and besieged Rome on behalf of the Tarquins, and of the heroics of Horatius Cocles, Mucius Scaevola and Cloelia that made him give up. Other ancient writers, Tacitus and the elder Pliny, imply that Porsenna in fact took the city."
+    confidence: medium
+    people: [rome-p-lars-porsenna, rome-p-horatius-cocles, rome-p-mucius-scaevola, rome-p-cloelia, rome-p-publicola]
+    entry: rome-founding-of-the-republic
+    references:
+      - { ref: livy-history-of-rome, passage: "2.9–2.13" }
+      - { ref: dionysius-roman-antiquities, passage: "5.21–5.34" }
+      - { ref: plutarch-lives, passage: "Publicola 16–19" }
+      - { ref: cornell-beginnings-of-rome }
+
+  - id: porsenna-peace
+    type: treaty
+    parties: [roman-republic, clusium]
+    start: { year: -508, dating: traditional }
+    end: { year: -506, dating: traditional }
+    title: Peace and friendship with Porsenna
+    summary: "Livy and Dionysius say Porsenna made peace, took hostages and later returned them and the Veientine land he had taken; when he finally gave up the Tarquins' cause, the peace with Rome held."
+    confidence: low
+    people: [rome-p-lars-porsenna]
+    references:
+      - { ref: livy-history-of-rome, passage: "2.13; 2.15" }
+      - { ref: dionysius-roman-antiquities, passage: "5.34.4" }
+
+  - id: battle-of-aricia
+    type: war
+    parties: [clusium, latins, cumae]
+    start: { year: -506, approx: true }
+    end: { year: -506, approx: true }
+    title: Battle of Aricia
+    summary: "Porsenna's son Arruns besieged the Latin town of Aricia, and the Latins, helped by troops from Cumae under Aristodemus, routed and killed him. Dionysius tells the story twice, the second time from the Cumaean side in his account of Aristodemus; the year varies between 508 and 504 BC in the sources."
+    confidence: medium
+    people: [rome-p-arruns-porsenna, rome-p-aristodemus-of-cumae, rome-p-lars-porsenna]
+    references:
+      - { ref: livy-history-of-rome, passage: "2.14" }
+      - { ref: dionysius-roman-antiquities, passage: "5.36.1–2; 7.5–7.6" }
+      - { ref: cornell-beginnings-of-rome }
+
+  - id: sabine-war-505
+    type: war
+    parties: [roman-republic, sabines]
+    start: { year: -505, dating: traditional }
+    end: { year: -504, dating: traditional }
+    title: Sabine war of 505–504 BC
+    summary: "Livy records successful campaigns against the Sabines in 505 and 504 BC, during which the Sabine noble Attus Clausus (Appius Claudius) moved to Rome with a large body of clients."
+    confidence: low
+    people: [rome-p-attus-clausus, rome-p-publicola]
+    references:
+      - { ref: livy-history-of-rome, passage: "2.16" }
+      - { ref: dionysius-roman-antiquities, passage: "5.37–5.47" }
+
+  - id: latin-war-regillus
+    type: war
+    parties: [roman-republic, latin-league]
+    start: { year: -499, dating: traditional }
+    end: { year: -493, dating: traditional }
+    title: War with the Latins and the battle of Lake Regillus
+    summary: "The Latins, led by Octavius Mamilius of Tusculum and backing the exiled Tarquins, fought Rome; the dictator Aulus Postumius beat them at Lake Regillus. Livy himself found the battle dated to 499 or 496 BC in different sources; peace followed in 493."
+    confidence: medium
+    people: [rome-p-aulus-postumius-albus, rome-p-octavius-mamilius, rome-p-tarquinius-superbus]
+    entry: rome-battle-lake-regillus
+    references:
+      - { ref: livy-history-of-rome, passage: "2.18–2.21" }
+      - { ref: dionysius-roman-antiquities, passage: "6.2–6.21" }
+
+  - id: foedus-cassianum
+    type: alliance
+    parties: [roman-republic, latin-league]
+    start: { year: -493, dating: traditional }
+    end: { year: -338 }
+    title: Foedus Cassianum
+    summary: "The treaty negotiated by Spurius Cassius set lasting peace and mutual help between Rome and the Latin cities, with equal shares of booty; Dionysius gives its terms. The alliance was strained after the Gallic sack and renewed in 358 BC, and ended with the Latin War in 338."
+    confidence: high
+    people: [rome-p-spurius-cassius]
+    entry: rome-latin-war
+    references:
+      - { ref: livy-history-of-rome, passage: "2.33; 7.12" }
+      - { ref: dionysius-roman-antiquities, passage: "6.95.1–3" }
+      - { ref: cornell-beginnings-of-rome, note: "Discusses the Latin League and which towns belonged to it" }
+
+  - id: hernici-treaty-486
+    type: alliance
+    parties: [roman-republic, hernici]
+    start: { year: -486, dating: traditional }
+    end: { year: -362, dating: traditional }
+    title: Treaty with the Hernici
+    summary: "Livy says Spurius Cassius made a treaty with the defeated Hernici in 486 BC, taking two-thirds of their land; Dionysius says the terms copied the Latin treaty. The Hernici then fought as Rome's allies against the Volsci and Aequi until they broke away after the Gallic sack."
+    confidence: medium
+    people: [rome-p-spurius-cassius]
+    references:
+      - { ref: livy-history-of-rome, passage: "2.41" }
+      - { ref: dionysius-roman-antiquities, passage: "8.68.3–8.69.2" }
+
+  # ---------- The Volsci and the Aequi ----------
+
+  - id: volscian-war-495-488
+    type: war
+    parties: [roman-republic, volsci]
+    start: { year: -495, dating: traditional }
+    end: { year: -488, dating: traditional }
+    title: Volscian war and Coriolanus
+    summary: "Livy records the capture of Suessa Pometia (495), of Longula, Polusca and Corioli (493), and the march on Rome of the exile Coriolanus at the head of the Volsci under Attius Tullius (491–488). The Coriolanus story is legend; Cornell sets these wars within the wider expansion of the Sabellic peoples across Italy in the fifth century."
+    confidence: low
+    people: [rome-p-coriolanus, rome-p-attius-tullius, rome-p-veturia, rome-p-volumnia, rome-p-spurius-cassius]
+    references:
+      - { ref: livy-history-of-rome, passage: "2.22; 2.25; 2.33; 2.35–2.40" }
+      - { ref: dionysius-roman-antiquities, passage: "6.91–8.62" }
+      - { ref: plutarch-lives, passage: "Coriolanus 8–39" }
+      - { ref: cornell-beginnings-of-rome, note: "Sets the fifth-century wars with the Volsci and Aequi within the expansion of the Sabellic peoples" }
+
+  - id: capture-of-antium-468
+    type: war
+    parties: [roman-republic, volsci]
+    start: { year: -469, dating: traditional }
+    end: { year: -467, dating: traditional }
+    title: Capture of Antium
+    summary: "Livy says the consul Titus Quinctius defeated the Volsci and took Antium in 468 BC, and that a colony was sent there the next year."
+    confidence: low
+    references:
+      - { ref: livy-history-of-rome, passage: "2.63–2.65; 3.1" }
+
+  - id: algidus-458
+    type: war
+    parties: [roman-republic, aequi]
+    start: { year: -458, dating: traditional }
+    end: { year: -458, dating: traditional }
+    title: Cincinnatus and the Aequi on the Algidus
+    summary: "Livy tells how the Aequi trapped a consul's army on the Algidus and the senate called Lucius Quinctius Cincinnatus from his plough to be dictator; he relieved the army, sent the Aequi under the yoke and resigned within sixteen days. Livy tells it as a lesson for those who value nothing but wealth."
+    confidence: low
+    people: [rome-p-cincinnatus]
+    references:
+      - { ref: livy-history-of-rome, passage: "3.26–3.29" }
+      - { ref: dionysius-roman-antiquities, passage: "10.22–10.25" }
+
+  - id: algidus-431
+    type: war
+    parties: [roman-republic, aequi, volsci]
+    start: { year: -431, dating: traditional }
+    end: { year: -431, dating: traditional }
+    title: Battle of the Algidus (431 BC)
+    summary: "Livy describes a hard-won victory of the dictator Aulus Postumius Tubertus over the combined Aequi and Volsci on the Algidus, after which the Aequi got an eight-year truce."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "4.26–4.29; 4.30" }
+      - { ref: cornell-beginnings-of-rome, note: "On the fifth-century wars with the Aequi and Volsci" }
+
+  - id: capture-of-anxur-406
+    type: war
+    parties: [roman-republic, volsci]
+    start: { year: -406, dating: traditional }
+    end: { year: -406, dating: traditional }
+    title: Capture of Anxur (Tarracina)
+    summary: "Livy says that in 406 BC, while the others ravaged Volscian land, Fabius took the coastal town of Anxur, later Tarracina, by a surprise attack."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "4.59" }
+
+  - id: volscian-wars-389-377
+    type: war
+    parties: [roman-republic, volsci]
+    start: { year: -389, dating: traditional }
+    end: { year: -377, dating: traditional }
+    title: Volscian wars after the Gallic sack
+    summary: "Livy reports that the Volsci of Antium, often with Latin and Hernican volunteers, fought Rome repeatedly after the sack, around Satricum in particular, until the Antiates surrendered in 377 BC. Livy himself wondered how the Volsci, beaten so often, still found soldiers."
+    confidence: medium
+    people: [rome-p-camillus]
+    references:
+      - { ref: livy-history-of-rome, passage: "6.2; 6.7–6.8; 6.12–6.13; 6.22–6.24; 6.31–6.33" }
+      - { ref: plutarch-lives, passage: "Camillus 33–37" }
+      - { ref: oakley-commentary-livy-6-10, note: "Volume 1 (Introduction and Book 6)" }
+
+  - id: antium-satricum-346
+    type: war
+    parties: [roman-republic, volsci]
+    start: { year: -346, dating: traditional }
+    end: { year: -346, dating: traditional }
+    title: Valerius Corvus at Satricum
+    summary: "After the Antiates rebuilt Satricum, Livy says the consul Marcus Valerius Corvus defeated them there and burned the town, sparing only the temple of Mater Matuta."
+    confidence: medium
+    people: [rome-p-valerius-corvus]
+    references:
+      - { ref: livy-history-of-rome, passage: "7.27" }
+
+  - id: privernum-war-330-329
+    type: war
+    parties: [roman-republic, volsci]
+    start: { year: -330, dating: traditional }
+    end: { year: -329, dating: traditional }
+    title: Fall of Privernum
+    summary: "Livy reports that Privernum, a Volscian town, raided Roman colonies and was taken in 329 BC; famously its envoy answered that peace would last if its terms were fair, and its people were given Roman citizenship."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "8.19–8.21" }
+
+  - id: aequi-destroyed-304
+    type: war
+    parties: [roman-republic, aequi]
+    start: { year: -304, dating: traditional }
+    end: { year: -304, dating: traditional }
+    title: Destruction of the Aequi
+    summary: "Livy says the Aequi, who had sided with the Hernici, refused a treaty in 304 BC; the consuls stormed thirty-one of their towns in fifty days and nearly wiped out the people. Colonies at Alba Fucens (303) and Carseoli followed."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "9.45; 10.1; 10.3" }
+
+  # ---------- Veii, Fidenae and the Faliscans ----------
+
+  - id: veii-war-483-474
+    type: war
+    parties: [roman-republic, veii]
+    start: { year: -483, dating: traditional }
+    end: { year: -474, dating: traditional }
+    title: First Veientine war and the Fabii at the Cremera
+    summary: "Livy reports a war with Veii from 483 BC, in which the clan of the Fabii fought Veii from a fort on the Cremera until they were wiped out (477). The tale of 306 Fabii is embellished, though Cornell accepts the Fabian disaster as historical; the war ended with a forty-year truce."
+    confidence: medium
+    people: [rome-p-kaeso-fabius-vibulanus, rome-p-marcus-fabius-vibulanus, rome-p-titus-menenius-lanatus]
+    entry: rome-wars-with-veii
+    references:
+      - { ref: livy-history-of-rome, passage: "2.42–2.54" }
+      - { ref: dionysius-roman-antiquities, passage: "9.1–9.36" }
+      - { ref: cornell-beginnings-of-rome, note: "Accepts the historicity of the Fabian defeat at the Cremera in 477 BC" }
+
+  - id: veii-truce-474
+    type: treaty
+    parties: [roman-republic, veii]
+    start: { year: -474, dating: traditional }
+    end: { year: -438, dating: traditional }
+    title: Forty-year truce with Veii
+    summary: "Livy says the Veientes asked for and were granted a forty-year truce in 474 BC; it ended in 438 when Fidenae defected to the Veientine king Tolumnius."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "2.54; 4.17" }
+      - { ref: dionysius-roman-antiquities, passage: "9.36.3" }
+
+  - id: veii-fidenae-alliance
+    type: alliance
+    parties: [veii, fidenae]
+    start: { year: -438, dating: traditional }
+    end: { year: -426, dating: traditional }
+    title: Fidenae goes over to Veii
+    summary: "According to Livy, Fidenae, then a Roman colony, defected to Lars Tolumnius of Veii in 438 BC and at his order killed four Roman envoys; Veii, with Faliscan help, then fought beside Fidenae until it fell."
+    confidence: medium
+    people: [rome-p-lars-tolumnius]
+    references:
+      - { ref: livy-history-of-rome, passage: "4.17; 4.31" }
+
+  - id: veii-fidenae-war-438-425
+    type: war
+    parties: [roman-republic, veii, fidenae]
+    start: { year: -438, dating: traditional }
+    end: { year: -425, dating: traditional }
+    title: "Second Veientine war: Fidenae and Tolumnius"
+    summary: "Rome fought Veii and Fidenae, with the Faliscans helping at first; Aulus Cornelius Cossus killed Lars Tolumnius in single combat (437), and Fidenae was taken and sacked in 426 BC. Livy doubts the date of Cossus' deed because of the inscription Augustus read on the spoils."
+    confidence: medium
+    people: [rome-p-lars-tolumnius, rome-p-aulus-cornelius-cossus, rome-p-mamercus-aemilius-mamercinus]
+    entry: rome-wars-with-veii
+    references:
+      - { ref: livy-history-of-rome, passage: "4.17–4.22; 4.30–4.35" }
+      - { ref: cornell-beginnings-of-rome }
+
+  - id: veii-truce-425
+    type: treaty
+    parties: [roman-republic, veii]
+    start: { year: -425, dating: traditional }
+    end: { year: -406, dating: traditional }
+    title: Twenty-year truce with Veii
+    summary: "Livy says Veii received a twenty-year truce after the fall of Fidenae; when it expired, Rome demanded restitution and the last war began."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "4.35; 4.58" }
+
+  - id: siege-of-veii-war
+    type: war
+    parties: [roman-republic, veii]
+    start: { year: -406, dating: traditional }
+    end: { year: -396, dating: traditional }
+    title: The last war with Veii and the fall of the city
+    summary: "Rome besieged Veii from 406 BC while the Etruscan league declined to help, and Camillus took the city in 396; its land was annexed and later divided into four new tribes. The ten-year siege echoes Troy, but the conquest is historical: Cornell sees it as the end of Rome's first great war and its first large gain of territory."
+    confidence: high
+    people: [rome-p-camillus]
+    entry: rome-siege-of-veii
+    references:
+      - { ref: livy-history-of-rome, passage: "4.58–4.61; 5.1–5.22; 6.4; 6.5" }
+      - { ref: plutarch-lives, passage: "Camillus 2–7" }
+      - { ref: diodorus-library-of-history, passage: "14.93.2" }
+      - { ref: cornell-beginnings-of-rome, note: "On the conquest of Veii as the end of Rome's first great war and its first large territorial gain" }
+
+  - id: veii-capena-falerii-alliance
+    type: alliance
+    parties: [veii, capena, falerii]
+    start: { year: -402, dating: traditional }
+    end: { year: -396, dating: traditional }
+    title: Capena and the Faliscans help Veii
+    summary: "Livy says Capena and Falerii, fearing they would be next, sent armies to relieve Veii in 402 BC and fought for it until its fall, though the Etruscan league as a whole refused to join."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "5.8; 5.12; 5.13; 5.17; 5.19" }
+
+  - id: capena-war
+    type: war
+    parties: [roman-republic, capena]
+    start: { year: -402, dating: traditional }
+    end: { year: -395, dating: traditional }
+    title: War with Capena
+    summary: "Rome ravaged the land of Capena during and after the siege of Veii; in 395 BC, its fields wasted, Capena asked for peace and got it."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "5.12; 5.14; 5.24" }
+
+  - id: falerii-war-402-394
+    type: war
+    parties: [roman-republic, falerii]
+    start: { year: -402, dating: traditional }
+    end: { year: -394, dating: traditional }
+    title: War with Falerii and its surrender
+    summary: "Rome fought the Faliscans as Veii's allies and after its fall. In Livy's story Camillus sent back the Faliscan children whom their schoolmaster had betrayed to him, and Falerii, moved by Roman good faith, surrendered in 394 BC and paid the army's wages."
+    confidence: medium
+    people: [rome-p-camillus]
+    references:
+      - { ref: livy-history-of-rome, passage: "5.8; 5.24; 5.26–5.27" }
+      - { ref: plutarch-lives, passage: "Camillus 9–10" }
+
+  - id: volsinii-war-392-391
+    type: war
+    parties: [roman-republic, volsinii]
+    start: { year: -392, dating: traditional }
+    end: { year: -391, dating: traditional }
+    title: War with Volsinii and Salpinum
+    summary: "Livy says Volsinii and Salpinum raided Roman land in 392 BC; next year the Volsinian army was routed and eight thousand surrendered, and Volsinii received a twenty-year truce on condition of paying the army for a year."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "5.31–5.32" }
+
+  # ---------- The Gauls and the sack of Rome ----------
+
+  - id: senones-clusium-war
+    type: war
+    parties: [senones, clusium]
+    start: { year: -391, dating: traditional }
+    end: { year: -390, dating: traditional }
+    title: The Gauls besiege Clusium
+    summary: "Livy says the Senonian Gauls came to Clusium demanding land, and the Clusines appealed to Rome. Roman envoys, three Fabii, broke the law of nations by fighting for Clusium, which turned the Gauls on Rome."
+    confidence: medium
+    people: [rome-p-quintus-fabius-ambustus, rome-p-arruns-of-clusium]
+    entry: rome-gallic-sack
+    references:
+      - { ref: livy-history-of-rome, passage: "5.33; 5.35–5.36" }
+      - { ref: diodorus-library-of-history, passage: "14.113.3–7" }
+
+  - id: gallic-sack-war
+    type: war
+    parties: [roman-republic, senones]
+    start: { year: -390, month: 7, dating: traditional, display: "July 390 BC (Varronian; 387/386 BC in Greek reckoning)" }
+    end: { year: -389, approx: true, dating: traditional }
+    title: The Allia and the Gallic sack of Rome
+    summary: "The Gauls under Brennus routed the Roman army at the Allia and sacked Rome; only the Capitol held out, and they left after receiving gold. Livy makes them Senones; Polybius dates the sack to 387/386 BC and says the Gauls made a treaty, gave the city back and went home, with no word of Livy's rescue by Camillus."
+    confidence: high
+    people: [rome-p-brennus, rome-p-camillus, rome-p-manlius-capitolinus, rome-p-quintus-sulpicius-longus]
+    entry: rome-gallic-sack
+    references:
+      - { ref: livy-history-of-rome, passage: "5.35; 5.36–5.49" }
+      - { ref: polybius-histories, passage: "1.6.2–3; 2.18.2–3" }
+      - { ref: diodorus-library-of-history, passage: "14.113–14.117" }
+      - { ref: plutarch-lives, passage: "Camillus 17–29" }
+
+  - id: caere-hospitium
+    type: treaty
+    parties: [roman-republic, caere]
+    start: { year: -390, dating: traditional }
+    end: { year: -353, dating: traditional }
+    title: Public hospitality with Caere
+    summary: "During the sack, the Vestals and the sacred objects of Rome found refuge at Caere. Livy says the senate afterwards decreed public hospitality with the people of Caere in thanks; the bond lasted until the brief war of 353 BC."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "5.40; 5.50; 7.20" }
+
+  # ---------- After the sack: Latium, Etruria and the Hernici ----------
+
+  - id: praeneste-war-382-380
+    type: war
+    parties: [roman-republic, praeneste]
+    start: { year: -382, dating: traditional }
+    end: { year: -380, dating: traditional }
+    title: War with Praeneste
+    summary: "Livy reports that Praeneste helped the Volsci and then attacked Rome on its own; in 380 BC the dictator Titus Quinctius Cincinnatus beat the Praenestines at the Allia, took eight of their towns, and Praeneste surrendered."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "6.21; 6.22; 6.27–6.29" }
+      - { ref: oakley-commentary-livy-6-10, note: "Volume 1 (Introduction and Book 6)" }
+
+  - id: tusculum-incorporated-381
+    type: subject
+    parties: [roman-republic, tusculum]
+    start: { year: -381, dating: traditional }
+    end: { year: -381, dating: traditional }
+    title: Tusculum receives Roman citizenship
+    summary: "When Tusculans were found among Volscian prisoners in 381 BC, Camillus marched on Tusculum, which met him with open gates and business as usual; Livy says the Tusculans obtained peace and, not long afterwards, Roman citizenship."
+    confidence: medium
+    people: [rome-p-camillus]
+    references:
+      - { ref: livy-history-of-rome, passage: "6.25–6.26" }
+      - { ref: oakley-commentary-livy-6-10, note: "Volume 1 (Introduction and Book 6)" }
+
+  - id: hernici-war-362-358
+    type: war
+    parties: [roman-republic, hernici]
+    start: { year: -362, dating: traditional }
+    end: { year: -358, dating: traditional }
+    title: War with the Hernici
+    summary: "Livy reports that the Hernici, who had drifted away from Rome after the sack, were declared enemies in 362 BC; after the plebeian consul Lucius Genucius fell in battle and several campaigns, Gaius Plautius subdued them in 358."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "7.6–7.8; 7.9; 7.15" }
+
+  - id: tibur-war-361-354
+    type: war
+    parties: [roman-republic, tibur]
+    start: { year: -361, dating: traditional }
+    end: { year: -354, dating: traditional }
+    title: War with Tibur
+    summary: "Livy says Tibur shut its gates on a Roman army in 361 BC and later let a Gallic host operate from its land; after years of raids and the loss of Empulum and Sassula, the Tiburtines surrendered in 354."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "7.9; 7.11–7.12; 7.18; 7.19" }
+
+  - id: tarquinii-war-358-351
+    type: war
+    parties: [roman-republic, tarquinii, falerii]
+    start: { year: -358, dating: traditional }
+    end: { year: -351, dating: traditional }
+    title: War with Tarquinii and the Faliscans
+    summary: "Tarquinii raided Roman land in 358 BC, defeated the consul Fabius and sacrificed 307 Roman prisoners; the Faliscans joined it. Rome replied in kind, executing Tarquinian nobles in the Forum (Diodorus also records the executions), and the war ended in 351 BC with the two cities exhausted."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "7.12; 7.15; 7.16; 7.17; 7.19; 7.22" }
+      - { ref: diodorus-library-of-history, passage: "16.45.8" }
+      - { ref: oakley-commentary-livy-6-10, note: "Volume 2 (Books 7–8)" }
+
+  - id: tarquinii-falerii-truce-351
+    type: treaty
+    parties: [roman-republic, tarquinii, falerii]
+    start: { year: -351, dating: traditional }
+    end: { year: -311, dating: traditional }
+    title: Forty-year truce with Tarquinii and Falerii
+    summary: "Livy says Tarquinii and the Faliscans, worn out by the raiding, asked for a truce and received one for forty years in 351 BC. Tarquinii was at war with Rome again when the Etruscans rose in 311."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "7.22; 9.32" }
+
+  - id: caere-war-and-truce-353
+    type: treaty
+    parties: [roman-republic, caere]
+    start: { year: -353, dating: traditional }
+    end: { year: -253, approx: true, dating: traditional }
+    title: Caere's hundred-year truce
+    summary: "When Caere joined Tarquinii in 353 BC, Rome declared war, but Caeretan envoys pleaded their help during the Gallic sack. Livy says the people of Caere were pardoned and a hundred-year truce was voted."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "7.19; 7.20" }
+
+  - id: rome-samnite-treaty-354
+    type: treaty
+    parties: [roman-republic, samnites]
+    start: { year: -354, dating: traditional }
+    end: { year: -343, dating: traditional }
+    title: Treaty with the Samnites
+    summary: "Livy says the Samnites, impressed by Rome's victories, asked for friendship and were received into alliance by treaty in 354 BC; Diodorus records the same treaty. It lasted until the First Samnite War."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "7.19" }
+      - { ref: diodorus-library-of-history, passage: "16.45.8" }
+      - { ref: salmon-samnium-and-the-samnites }
+
+  - id: praeneste-truce-354
+    type: treaty
+    parties: [roman-republic, praeneste]
+    start: { year: -354 }
+    end: { year: -354 }
+    title: Truce with Praeneste
+    summary: "Diodorus records, under the same year as the Samnite treaty, that the Romans made a truce with Praeneste."
+    confidence: medium
+    references:
+      - { ref: diodorus-library-of-history, passage: "16.45.8" }
+
+  - id: rome-carthage-treaty-348
+    type: treaty
+    parties: [roman-republic, carthage]
+    start: { year: -348, dating: traditional }
+    end: { year: -348, dating: traditional }
+    title: Second treaty between Rome and Carthage
+    summary: "Livy records a treaty of friendship made with Carthaginian envoys at Rome in 348 BC, and Diodorus dates to the same year what he calls the first treaty between Rome and Carthage. Polybius quotes a second treaty, which also names Tyre and Utica and widens the waters closed to the Romans, and it is usually identified with this one."
+    confidence: high
+    references:
+      - { ref: polybius-histories, passage: "3.24.1–16" }
+      - { ref: livy-history-of-rome, passage: "7.27" }
+      - { ref: diodorus-library-of-history, passage: "16.69.1" }
+
+  # ---------- Campania, the First Samnite War and the Latin War ----------
+
+  - id: samnites-capua-war-343
+    type: war
+    parties: [samnites, capua]
+    start: { year: -343, dating: traditional }
+    end: { year: -341, dating: traditional }
+    title: Samnites against the Sidicini and Campanians
+    summary: "According to Livy, the Samnites attacked the Sidicini of Teanum, and when the Campanians came to their aid, defeated them and besieged Capua from Mount Tifata."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "7.29" }
+
+  - id: capua-deditio-343
+    type: subject
+    parties: [roman-republic, capua]
+    start: { year: -343, dating: traditional }
+    end: { year: -340, dating: traditional }
+    title: Capua surrenders itself to Rome
+    summary: "Livy says the Campanians, refused an alliance because of Rome's treaty with the Samnites, surrendered their city and people unconditionally to Rome, which then had to defend them. Livy adds that the Campanians joined the Latins against Rome in 340."
+    confidence: medium
+    entry: rome-samnite-wars
+    references:
+      - { ref: livy-history-of-rome, passage: "7.29–7.31; 8.2–8.3" }
+      - { ref: oakley-commentary-livy-6-10, note: "Volume 2 (Books 7–8)" }
+
+  - id: first-samnite-war
+    type: war
+    parties: [roman-republic, samnites]
+    start: { year: -343, dating: traditional }
+    end: { year: -341, dating: traditional }
+    title: First Samnite War
+    summary: "Livy describes three Roman victories in 343 BC, at Mount Gaurus, near Saticula and at Suessula, and a peace in 341. Livy is the only full account of the war, and the details of his battle narratives are uncertain."
+    confidence: medium
+    people: [rome-p-valerius-corvus, rome-p-cornelius-cossus-343, rome-p-decius-mus-340]
+    entry: rome-samnite-wars
+    references:
+      - { ref: livy-history-of-rome, passage: "7.32–7.38; 8.1–8.2" }
+      - { ref: oakley-commentary-livy-6-10, note: "Volume 2 (Books 7–8)" }
+      - { ref: salmon-samnium-and-the-samnites }
+
+  - id: samnite-peace-341
+    type: treaty
+    parties: [roman-republic, samnites]
+    start: { year: -341, dating: traditional }
+    end: { year: -326, dating: traditional }
+    title: Renewal of the Samnite treaty
+    summary: "Livy says the Samnites asked for peace in 341 BC, and the senate renewed the earlier treaty, leaving them free to fight the Sidicini. It held until the Second Samnite War."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "8.1–8.2" }
+
+  - id: falerii-treaty-343
+    type: treaty
+    parties: [roman-republic, falerii]
+    start: { year: -343, dating: traditional }
+    end: { year: -293, dating: traditional }
+    title: Falerii's truce turned into a treaty
+    summary: "Livy says Roman successes against the Samnites led the Faliscans, then under the forty-year truce, to ask for a treaty of alliance in 343 BC. They kept it until they joined the Etruscans in 293."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "7.38; 10.45" }
+
+  - id: latin-war-340-338
+    type: war
+    parties: [roman-republic, latin-league, capua, volsci]
+    start: { year: -340, dating: traditional }
+    end: { year: -338, dating: traditional }
+    title: The Latin War
+    summary: "The Latins, joined by the Campanians, the Volsci of Antium and others, demanded equal shares in the Roman state and took up arms when refused. Rome won at the Veseris, where Decius Mus devoted himself, and at Trifanum, then reduced the Latin towns one by one by 338 BC."
+    confidence: high
+    people: [rome-p-titus-manlius-torquatus, rome-p-decius-mus-340, rome-p-titus-manlius-the-younger, rome-p-lucius-annius-setia, rome-p-gaius-maenius, rome-p-lucius-furius-camillus-338]
+    entry: rome-latin-war
+    references:
+      - { ref: livy-history-of-rome, passage: "8.3–8.13" }
+      - { ref: diodorus-library-of-history, passage: "16.90.2" }
+      - { ref: oakley-commentary-livy-6-10, note: "Volume 2 (Books 7–8)" }
+
+  - id: capua-civitas-sine-suffragio
+    type: subject
+    parties: [roman-republic, capua]
+    start: { year: -338, dating: traditional }
+    end: { year: -216 }
+    title: Capua with citizenship without the vote
+    summary: "In the settlement of 338 BC Livy says the Campanians, rewarded because their cavalry had not joined the revolt, received Roman citizenship without the vote, as did Fundi, Formiae, Cumae and Suessula. Capua kept its own government under Rome until it went over to Hannibal in 216 BC."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "8.11; 8.14" }
+      - { ref: cornell-beginnings-of-rome, note: "Chapter 14, The Roman Conquest of Italy" }
+
+  - id: tibur-praeneste-allies-338
+    type: alliance
+    parties: [roman-republic, tibur, praeneste]
+    start: { year: -338, dating: traditional }
+    end: { year: -90, approx: true }
+    title: Tibur and Praeneste as independent allies
+    summary: "In the settlement after the Latin War, Livy says Tibur and Praeneste were punished with the loss of land, but unlike Lanuvium, Aricia, Nomentum and Pedum they were not taken into the Roman citizenship. They remained separate states bound to Rome by treaty: Polybius names them, with Naples, as allied towns where Roman exiles could live safely."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "8.14" }
+      - { ref: polybius-histories, passage: "6.14.8" }
+      - { ref: cornell-beginnings-of-rome, note: "Chapter 14, The Roman Conquest of Italy" }
+
+  - id: antium-annexed-338
+    type: subject
+    parties: [roman-republic, volsci]
+    start: { year: -338, dating: traditional }
+    end: { year: -338, dating: traditional }
+    title: Antium annexed
+    summary: "Livy says a colony was sent to Antium in 338 BC, its warships were taken away (their rams decorated the speakers' platform in the Forum) and its people received Roman citizenship."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "8.14" }
+
+  # ---------- Alexander of Epirus ----------
+
+  - id: tarentum-alexander-alliance
+    type: alliance
+    parties: [tarentum, epirus]
+    start: { year: -334, approx: true }
+    end: { year: -331, approx: true }
+    title: Tarentum calls in Alexander of Epirus
+    summary: "Livy says Alexander, king of Epirus and uncle of Alexander the Great, came to Italy at the call of the Tarentines and fought their Italian neighbours until a Lucanian exile killed him at Pandosia. Livy puts his landing in 340 BC and his death in 326, but also says he died in the year Alexandria was founded (331 BC); the years here follow the Greek date."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "8.3; 8.17; 8.24" }
+
+  - id: alexander-epirus-italian-war
+    type: war
+    parties: [epirus, lucanians, samnites, bruttii]
+    start: { year: -334, approx: true }
+    end: { year: -331, approx: true }
+    title: Alexander of Epirus against the Lucanians, Samnites and Bruttians
+    summary: "Livy reports that Alexander landed near Paestum and beat the Samnites and Lucanians in a pitched battle, then often defeated Bruttian and Lucanian armies and took Heraclea, Consentia, Terina and other towns until a Lucanian exile killed him."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "8.17; 8.24" }
+
+  - id: rome-alexander-peace
+    type: treaty
+    parties: [roman-republic, epirus]
+    start: { year: -332, dating: traditional }
+    end: { year: -332, dating: traditional }
+    title: Alexander of Epirus makes peace with Rome
+    summary: "Livy says that after his victory over the Samnites and Lucanians, Alexander made peace with the Romans, adding that it is uncertain how faithfully he would have kept it had his war gone on as well."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "8.17.10" }
+
+  # ---------- The Second Samnite War ----------
+
+  - id: palaepolis-war
+    type: war
+    parties: [roman-republic, neapolis]
+    start: { year: -327, dating: traditional }
+    end: { year: -326, dating: traditional }
+    title: Siege of Palaepolis
+    summary: "Livy says the Greeks of Palaepolis raided Roman settlers and took in Samnite and Nolan garrisons; Rome besieged them, and in 326 BC Greek leaders let the Romans in and the Samnite garrison was driven out."
+    confidence: high
+    people: [rome-p-quintus-publilius-philo]
+    references:
+      - { ref: livy-history-of-rome, passage: "8.22–8.23; 8.25–8.26" }
+
+  - id: foedus-neapolitanum
+    type: alliance
+    parties: [roman-republic, neapolis]
+    start: { year: -326, dating: traditional }
+    end: { year: -90, approx: true }
+    title: Treaty of Neapolis
+    summary: "After the fall of Palaepolis, Livy says, the Greeks moved their government to Neapolis, and the existence of the 'Neapolitan treaty' with Rome convinced him that they had come over willingly. Polybius still names Naples among the towns bound to Rome by treaty in the second century BC."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "8.26" }
+      - { ref: polybius-histories, passage: "6.14.8" }
+      - { ref: cornell-beginnings-of-rome, note: "Chapter 14, The Roman Conquest of Italy" }
+
+  - id: lucanian-alliance-326
+    type: alliance
+    parties: [roman-republic, lucanians]
+    start: { year: -326, dating: traditional }
+    end: { year: -326, dating: traditional }
+    title: Short-lived alliance with the Lucanians
+    summary: "Livy says the Lucanians and Apulians offered Rome men and arms in 326 BC and were received in friendship, but Tarentine agents soon turned the Lucanians to the Samnite side."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "8.25; 8.27" }
+
+  - id: second-samnite-war
+    type: war
+    parties: [roman-republic, samnites]
+    start: { year: -326, dating: traditional }
+    end: { year: -304, dating: traditional }
+    title: Second Samnite War
+    summary: "The war began over Palaepolis and the Liris valley and was fought across Campania, Apulia and Samnium. Rome suffered the disaster of the Caudine Forks (321) and a defeat at Lautulae (315) but won through roads, colonies and alliances, while Etruscan and Hernican revolts came and went."
+    confidence: high
+    people: [rome-p-gaius-pontius, rome-p-papirius-cursor, rome-p-fabius-rullianus, rome-p-veturius-calvinus, rome-p-spurius-postumius-albinus, rome-p-brutulus-papius, rome-p-statius-gellius]
+    entry: rome-samnite-wars
+    references:
+      - { ref: livy-history-of-rome, passage: "8.23–8.40; 9.1–9.45" }
+      - { ref: diodorus-library-of-history, passage: "19.72; 19.101; 20.80; 20.90" }
+      - { ref: salmon-samnium-and-the-samnites }
+      - { ref: oakley-commentary-livy-6-10, note: "Volumes 2–3 (Books 8–9)" }
+
+  - id: caudine-peace-321
+    type: treaty
+    parties: [roman-republic, samnites]
+    start: { year: -321, dating: traditional }
+    end: { year: -316, approx: true, dating: traditional }
+    title: The Caudine peace
+    summary: "Trapped at the Caudine Forks, the consuls swore a peace with Gaius Pontius and the army passed under the yoke. Livy says the senate repudiated the oath and won revenge at once, but Salmon argued that Livy's war of revenge is fictitious and that the peace was kept until fighting resumed about 316/315 BC."
+    confidence: medium
+    people: [rome-p-gaius-pontius, rome-p-herennius-pontius, rome-p-veturius-calvinus, rome-p-spurius-postumius-albinus]
+    entry: rome-battle-caudine-forks
+    references:
+      - { ref: livy-history-of-rome, passage: "9.1–9.12" }
+      - { ref: appian-roman-history, passage: "Samnite History 4 (Livius.org 3.6–3.11)" }
+      - { ref: salmon-1929-pax-caudina }
+      - { ref: salmon-samnium-and-the-samnites }
+      - { ref: oakley-commentary-livy-6-10, note: "Volume 3 (Book 9)" }
+
+  - id: samnite-peace-304
+    type: treaty
+    parties: [roman-republic, samnites]
+    start: { year: -304, dating: traditional }
+    end: { year: -298, dating: traditional }
+    title: Peace of 304 BC
+    summary: "After the Samnite defeat at Bovianum, Livy says their envoys asked for peace and the old treaty was restored to them in 304 BC. It lasted until Rome declared war in 298."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "9.45" }
+      - { ref: diodorus-library-of-history, passage: "20.101.5" }
+
+  - id: hernici-revolt-306
+    type: war
+    parties: [roman-republic, hernici]
+    start: { year: -306, dating: traditional }
+    end: { year: -306, dating: traditional }
+    title: Revolt of Anagnia and the Hernici
+    summary: "Livy says Hernici were captured serving with the Samnites and, when Rome inquired, most Hernican towns led by Anagnia declared war in 306 BC; the consul Quintus Marcius Tremulus subdued them quickly. Anagnia received citizenship without the vote, while loyal Aletrium, Ferentinum and Verulae kept their own laws."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "9.42–9.43" }
+
+  - id: rome-carthage-treaty-306
+    type: treaty
+    parties: [roman-republic, carthage]
+    start: { year: -306, dating: traditional }
+    end: { year: -306, dating: traditional }
+    title: Third renewal of the Carthage treaty (the Philinus treaty?)
+    summary: "Livy says the treaty with Carthage was renewed for the third time in 306 BC. The Greek historian Philinus claimed a treaty barring Romans from Sicily and Carthaginians from Italy, which Polybius flatly denies ever existed; whether the treaty of 306 contained such a clause is disputed."
+    confidence: low
+    references:
+      - { ref: livy-history-of-rome, passage: "9.43" }
+      - { ref: polybius-histories, passage: "3.26.1–5" }
+
+  # ---------- Etruria and Umbria, 311–294 BC ----------
+
+  - id: etruscan-war-311-308
+    type: war
+    parties: [roman-republic, etruscans, tarquinii, volsinii]
+    start: { year: -311, dating: traditional }
+    end: { year: -308, dating: traditional }
+    title: Etruscan war of 311–308 BC
+    summary: "Livy says all the Etruscan cities except Arretium attacked Sutrium in 311 BC; Fabius Rullianus crossed the Ciminian forest and beat them. Perusia, Cortona and Arretium then got a thirty-year truce (310), and in 308 Tarquinii was forced to ask for a forty-year truce and several Volsinian forts were taken."
+    confidence: medium
+    people: [rome-p-fabius-rullianus]
+    references:
+      - { ref: livy-history-of-rome, passage: "9.32–9.37; 9.39; 9.40; 9.41" }
+      - { ref: oakley-commentary-livy-6-10, note: "Volume 3 (Book 9)" }
+
+  - id: tarquinii-truce-308
+    type: treaty
+    parties: [roman-republic, tarquinii]
+    start: { year: -308, dating: traditional }
+    end: { year: -268, dating: traditional }
+    title: Second forty-year truce with Tarquinii
+    summary: "Livy says that in 308 BC the consul Decius frightened Tarquinii into supplying his army with grain and asking for a forty-year truce."
+    confidence: medium
+    people: [rome-p-decius-mus-295]
+    references:
+      - { ref: livy-history-of-rome, passage: "9.41" }
+
+  - id: camerinum-treaty-310
+    type: treaty
+    parties: [roman-republic, umbrians]
+    start: { year: -310, dating: traditional }
+    end: { year: -310, dating: traditional }
+    title: Treaty with the Umbrians of Camerinum
+    summary: "Livy says Roman scouts sent through the Ciminian forest reached the Umbrians of Camerinum, whose senate promised friendship and supplies to the Roman army."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "9.36" }
+
+  - id: umbrian-war-308
+    type: war
+    parties: [roman-republic, umbrians]
+    start: { year: -308, dating: traditional }
+    end: { year: -308, dating: traditional }
+    title: Umbrian war of 308 BC
+    summary: "Livy reports that the Umbrians rose and threatened to march on Rome; Fabius Rullianus defeated them near Mevania, the other Umbrian peoples surrendered, and Ocriculum was received into friendship by a sworn pledge."
+    confidence: medium
+    people: [rome-p-fabius-rullianus]
+    references:
+      - { ref: livy-history-of-rome, passage: "9.41" }
+
+  - id: nequinum-300-299
+    type: war
+    parties: [roman-republic, umbrians]
+    start: { year: -300, dating: traditional }
+    end: { year: -299, dating: traditional }
+    title: Siege of Nequinum
+    summary: "Livy says the Umbrian town of Nequinum was besieged in 300 BC and taken through treachery in 299, and that a colony named Narnia was planted there as a bulwark against the Umbrians."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "10.9; 10.10" }
+
+  - id: etruscan-war-302-294
+    type: war
+    parties: [roman-republic, etruscans, volsinii]
+    start: { year: -302, dating: traditional }
+    end: { year: -294, dating: traditional }
+    title: Etruscan war of the Third Samnite War
+    summary: "Fighting in Etruria flared from 302 BC (Arretium) and joined the Samnite war in 296, when the Samnite general Gellius Egnatius brought his army north; the Senones destroyed a Roman legion near Clusium in 295. In 294 Volsinii, Perusia and Arretium bought forty-year truces."
+    confidence: medium
+    people: [rome-p-gellius-egnatius, rome-p-fabius-rullianus, rome-p-volumnius-flamma, rome-p-postumius-megellus]
+    references:
+      - { ref: livy-history-of-rome, passage: "10.3–10.5; 10.11; 10.16–10.19; 10.26; 10.30; 10.37" }
+      - { ref: oakley-commentary-livy-6-10, note: "Volume 4 (Book 10)" }
+
+  - id: volsinii-truce-294
+    type: treaty
+    parties: [roman-republic, volsinii]
+    start: { year: -294, dating: traditional }
+    end: { year: -294, dating: traditional }
+    title: Forty-year truce with Volsinii, Perusia and Arretium
+    summary: "Livy says the three strongest cities of Etruria, Volsinii, Perusia and Arretium, asked for peace in 294 BC and, after paying the army's clothing and grain, obtained a forty-year truce and a fine of 500,000 asses each."
+    confidence: medium
+    people: [rome-p-postumius-megellus]
+    references:
+      - { ref: livy-history-of-rome, passage: "10.37" }
+
+  - id: falerii-war-293
+    type: war
+    parties: [roman-republic, falerii]
+    start: { year: -293, dating: traditional }
+    end: { year: -293, dating: traditional }
+    title: War with the Faliscans (293 BC)
+    summary: "Livy says the Faliscans, friends of Rome for many years, joined the Etruscans in 293 BC; the consul Carvilius took Troilum and other forts and granted them a one-year truce in return for 100,000 asses and a year's pay for the army."
+    confidence: medium
+    people: [rome-p-carvilius-maximus]
+    references:
+      - { ref: livy-history-of-rome, passage: "10.45; 10.46" }
+
+  # ---------- The Third Samnite War and Sentinum ----------
+
+  - id: lucanian-alliance-298
+    type: alliance
+    parties: [roman-republic, lucanians]
+    start: { year: -298, dating: traditional }
+    end: { year: -285, approx: true }
+    title: Alliance with the Lucanians
+    summary: "Livy says Lucanian envoys complained of a Samnite invasion in 298 BC and offered hostages; the senate made a treaty with them and sent fetials to order the Samnites out, which began the Third Samnite War. The Lucanians were again at war with Rome by the late 280s."
+    confidence: high
+    references:
+      - { ref: livy-history-of-rome, passage: "10.11–10.12; Periochae 11–12" }
+
+  - id: third-samnite-war
+    type: war
+    parties: [roman-republic, samnites]
+    start: { year: -298, dating: traditional }
+    end: { year: -290 }
+    title: Third Samnite War
+    summary: "Rome declared war in 298 BC to protect the Lucanians. The Samnites carried the war into Etruria and were beaten at Sentinum (295) and Aquilonia (293); Manius Curius Dentatus forced them to make peace in 290."
+    confidence: high
+    people: [rome-p-gellius-egnatius, rome-p-fabius-rullianus, rome-p-decius-mus-295, rome-p-volumnius-flamma, rome-p-papirius-cursor-293, rome-p-carvilius-maximus, rome-p-fabius-gurges, rome-p-gaius-pontius, rome-p-curius-dentatus, rome-p-scipio-barbatus]
+    entry: rome-samnite-wars
+    references:
+      - { ref: livy-history-of-rome, passage: "10.11–10.47; Periocha 11" }
+      - { ref: roberts-third-samnite-war }
+      - { ref: salmon-samnium-and-the-samnites }
+
+  - id: sentinum-coalition
+    type: alliance
+    parties: [samnites, etruscans, umbrians, senones]
+    start: { year: -296, dating: traditional }
+    end: { year: -295 }
+    title: The coalition of Sentinum
+    summary: "Livy says Gellius Egnatius led a Samnite army into Etruria in 296 BC and drew the Etruscans, the Umbrians and hired Gallic troops into a common war against Rome; at Sentinum the Samnites and Gauls fought while the Etruscans and Umbrians were kept away by a Roman diversion. Polybius speaks of a league of Gauls and Samnites."
+    confidence: high
+    people: [rome-p-gellius-egnatius]
+    entry: rome-battle-sentinum
+    references:
+      - { ref: livy-history-of-rome, passage: "10.16; 10.18; 10.21; 10.27" }
+      - { ref: polybius-histories, passage: "2.19.5–6" }
+
+  - id: sentinum-war
+    type: war
+    parties: [roman-republic, senones, umbrians]
+    start: { year: -295 }
+    end: { year: -295 }
+    title: Senones and Umbrians at Sentinum
+    summary: "In 295 BC the Senones destroyed a Roman legion near Clusium (some of Livy's sources said the attackers were Umbrians) and then fought beside the Samnites at Sentinum, where Rome won after the consul Decius Mus devoted himself; the Umbrians had joined the coalition but were drawn away before the battle."
+    confidence: high
+    people: [rome-p-fabius-rullianus, rome-p-decius-mus-295, rome-p-gellius-egnatius]
+    entry: rome-battle-sentinum
+    references:
+      - { ref: livy-history-of-rome, passage: "10.26; 10.27–10.30" }
+      - { ref: polybius-histories, passage: "2.19.5–6" }
+      - { ref: diodorus-library-of-history, passage: "21.6.1–2" }
+
+  - id: samnite-peace-290
+    type: treaty
+    parties: [roman-republic, samnites]
+    start: { year: -290 }
+    end: { year: -282, approx: true }
+    title: Samnite peace of 290 BC
+    summary: "The Periocha of Livy's lost book 11 records that Manius Curius Dentatus defeated the Samnites in 290 BC, ending the Third Samnite War, and that at their request their treaty was renewed for the fourth time; the Periocha of book 12 has them in arms again from 282, when war with Tarentum began."
+    confidence: medium
+    people: [rome-p-curius-dentatus]
+    references:
+      - { ref: livy-history-of-rome, passage: "Periochae 11–12" }
+
+  - id: sabine-conquest-290
+    type: subject
+    parties: [roman-republic, sabines]
+    start: { year: -290 }
+    end: { year: -290 }
+    title: The Sabines annexed
+    summary: "The Periocha of Livy's book 11 says Curius Dentatus defeated the Sabines, who had rebelled, and accepted their surrender in 290 BC. Velleius Paterculus says the Sabines were given Roman citizenship without the vote in the same year, and the full vote in 268 BC."
+    confidence: high
+    people: [rome-p-curius-dentatus]
+    references:
+      - { ref: livy-history-of-rome, passage: "Periocha 11" }
+      - { ref: velleius-paterculus-roman-history, passage: "1.14.6–7" }
+      - { ref: cornell-beginnings-of-rome, note: "Chapter 14, The Roman Conquest of Italy" }
+
+  # ---------- The Senones and the Boii, 284–282 BC ----------
+
+  - id: senones-war-284-283
+    type: war
+    parties: [roman-republic, senones]
+    start: { year: -284 }
+    end: { year: -283 }
+    title: War with the Senones
+    summary: "Polybius says Gauls besieging Arretium destroyed a Roman army and killed its commander Lucius Caecilius; after the Senones also killed Roman envoys, Rome invaded their land, drove them out and founded the colony of Sena. Polybius and Livy's Periochae differ on details and the exact year."
+    confidence: high
+    people: [rome-p-caecilius-metellus-denter]
+    references:
+      - { ref: polybius-histories, passage: "2.19.7–12" }
+      - { ref: livy-history-of-rome, passage: "Periocha 12" }
+      - { ref: appian-roman-history, passage: "Samnite History 6 (Livius.org 3.13–3.14)" }
+
+  - id: boii-etruscan-alliance
+    type: alliance
+    parties: [boii, etruscans]
+    start: { year: -283 }
+    end: { year: -282 }
+    title: Boii and Etruscans against Rome
+    summary: "Polybius says the Boii, fearing the Senones' fate, called on the Etruscans; their joint army was routed at Lake Vadimon, and they fought together once more the next year."
+    confidence: high
+    references:
+      - { ref: polybius-histories, passage: "2.20.1–4" }
+
+  - id: vadimon-war-283-282
+    type: war
+    parties: [roman-republic, boii, etruscans]
+    start: { year: -283 }
+    end: { year: -282 }
+    title: Lake Vadimon
+    summary: "Rome crushed the Boii and Etruscans at Lake Vadimon in 283 BC and beat them again the next year, after which, Polybius says, the Boii sued for terms and made a treaty with Rome."
+    confidence: high
+    references:
+      - { ref: polybius-histories, passage: "2.20.1–5" }
+
+  - id: boii-treaty-282
+    type: treaty
+    parties: [roman-republic, boii]
+    start: { year: -282, approx: true }
+    end: { year: -238, approx: true }
+    title: Treaty with the Boii
+    summary: "Polybius says the Boii made a treaty with Rome three years before Pyrrhus crossed to Italy, and that the Gauls kept quiet for forty-five years afterwards."
+    confidence: high
+    references:
+      - { ref: polybius-histories, passage: "2.20.5–6; 2.21.1" }
+
+  # ---------- Tarentum, Pyrrhus and the south ----------
+
+  - id: tarentum-lacinium-treaty
+    type: treaty
+    parties: [roman-republic, tarentum]
+    start: { year: -303, approx: true }
+    end: { year: -282 }
+    title: Treaty with Tarentum (the Lacinian clause)
+    summary: "Appian says a Tarentine demagogue reminded his people of an old treaty by which the Romans had promised not to sail beyond the Lacinian promontory, and that this led them to attack a Roman squadron in 282 BC. Appian gives no date; P. R. Franke in the Cambridge Ancient History dates it to 303–302 BC at the latest, and perhaps as early as 332/331."
+    confidence: low
+    references:
+      - { ref: appian-roman-history, passage: "Samnite History 7.1 (Livius.org 3.15)" }
+      - { ref: cah-vii-2-rise-of-rome, note: "Chapter 10, P. R. Franke, 'Pyrrhus': the treaty dated 'certainly from 303–302 B.C., perhaps even as early as 332/1' (chapter abstract on Cambridge Core)" }
+
+  - id: tarentum-war-282-272
+    type: war
+    parties: [roman-republic, tarentum]
+    start: { year: -282 }
+    end: { year: -272 }
+    title: War with Tarentum
+    summary: "The Tarentines sank Roman ships that had entered their gulf, drove the Roman garrison out of Thurii and insulted the envoy Postumius, and Rome declared war. Tarentum called in Pyrrhus and held out with his garrison until 272 BC."
+    confidence: high
+    people: [rome-p-postumius-megellus, rome-p-aemilius-barbula, greece-p-philonides-of-tarentum, greece-p-milo]
+    entry: rome-pyrrhic-war
+    references:
+      - { ref: appian-roman-history, passage: "Samnite History 7 (Livius.org 3.15–3.17)" }
+      - { ref: livy-history-of-rome, passage: "Periochae 12–15" }
+      - { ref: dionysius-roman-antiquities, passage: "19.5–19.6" }
+      - { ref: cassius-dio-roman-history, passage: "Book 9, fragment 39, with Zonaras 8.2" }
+
+  - id: southern-italian-war-282-272
+    type: war
+    parties: [roman-republic, samnites, lucanians, bruttii]
+    start: { year: -282 }
+    end: { year: -272 }
+    title: War with the Samnites, Lucanians and Bruttians
+    summary: "The Periochae of Livy's books 12–14 record that the Samnites rose again and fought Rome together with the Lucanians and Bruttians from 282 BC, through the Pyrrhic War, until their final defeats in 272."
+    confidence: high
+    people: [rome-p-fabricius, rome-p-curius-dentatus]
+    references:
+      - { ref: livy-history-of-rome, passage: "Periochae 12–14" }
+      - { ref: plutarch-lives, passage: "Pyrrhus 13; 17" }
+
+  - id: tarentum-pyrrhus-alliance
+    type: alliance
+    parties: [tarentum, epirus]
+    start: { year: -281 }
+    end: { year: -272 }
+    title: Tarentum and Pyrrhus
+    summary: "Plutarch says the Tarentines, with other Italians, invited Pyrrhus as their commander against Rome; he sent Cineas ahead with troops, crossed in 280 BC and treated Tarentum as a garrison town. His officer Milo held the citadel until 272."
+    confidence: high
+    people: [greece-p-pyrrhus, greece-p-cineas, greece-p-milo]
+    entry: rome-pyrrhic-war
+    references:
+      - { ref: plutarch-lives, passage: "Pyrrhus 13–16" }
+      - { ref: appian-roman-history, passage: "Samnite History, fragments on the summons of Pyrrhus (Livius.org 3.17–3.18)" }
+      - { ref: livy-history-of-rome, passage: "Periochae 12, 14" }
+
+  - id: pyrrhic-war-rome-epirus
+    type: war
+    parties: [roman-republic, epirus]
+    start: { year: -280 }
+    end: { year: -275 }
+    title: Pyrrhus against Rome
+    summary: "Pyrrhus beat the Romans at Heraclea (280) and Asculum (279) at great cost, while Rome refused the peace Cineas offered, on the speech of Appius Claudius Caecus. After his Sicilian campaign he was checked near Beneventum in 275 BC and went back to Epirus."
+    confidence: high
+    people: [greece-p-pyrrhus, greece-p-cineas, rome-p-publius-valerius-laevinus, rome-p-decius-mus-279, rome-p-sulpicius-saverrio, rome-p-fabricius, rome-p-appius-claudius-caecus, rome-p-curius-dentatus, rome-p-cornelius-lentulus-caudinus]
+    entry: rome-pyrrhic-war
+    references:
+      - { ref: plutarch-lives, passage: "Pyrrhus 16–21, 25" }
+      - { ref: dionysius-roman-antiquities, passage: "Fragments of books 19–20" }
+      - { ref: livy-history-of-rome, passage: "Periochae 13–14" }
+      - { ref: kent-history-pyrrhic-war }
+      - { ref: champion-pyrrhus-of-epirus }
+
+  - id: rome-carthage-treaty-279
+    type: treaty
+    parties: [roman-republic, carthage]
+    start: { year: -279 }
+    end: { year: -279 }
+    title: Treaty against Pyrrhus
+    summary: "Polybius quotes a final treaty made at the time of Pyrrhus' invasion: both sides kept the earlier terms, and whichever made an alliance with Pyrrhus would do so only on terms allowing it to help the other; Carthage would supply ships. Livy's Periocha 13 records it as the fourth renewal."
+    confidence: high
+    people: [carthage-p-mago-279]
+    references:
+      - { ref: polybius-histories, passage: "3.25.1–5" }
+      - { ref: livy-history-of-rome, passage: "Periocha 13" }
+
+  - id: syracuse-pyrrhus-alliance
+    type: alliance
+    parties: [syracuse, epirus]
+    start: { year: -278 }
+    end: { year: -276 }
+    title: Syracuse calls in Pyrrhus
+    summary: "Plutarch and Diodorus say the rival Syracusan leaders Thoenon and Sosistratus, hard pressed by Carthage, invited Pyrrhus, whose wife Lanassa was the daughter of Agathocles; he entered Syracuse in 278 BC, but his harsh rule turned the Sicilian Greeks against him."
+    confidence: high
+    people: [greece-p-pyrrhus, greece-p-thoenon, greece-p-sosistratus]
+    references:
+      - { ref: plutarch-lives, passage: "Pyrrhus 22–23" }
+      - { ref: diodorus-library-of-history, passage: "22.7.3–6; 22.8.1–5" }
+
+  - id: pyrrhus-carthage-war
+    type: war
+    parties: [epirus, carthage]
+    start: { year: -278 }
+    end: { year: -276 }
+    title: Pyrrhus against Carthage in Sicily
+    summary: "Pyrrhus took most of Carthage's Sicilian territory, including Eryx, but failed before Lilybaeum and refused Carthage's offer of money and ships for peace; he left Sicily in 276 BC, losing ships to a Carthaginian fleet in the Strait."
+    confidence: high
+    people: [greece-p-pyrrhus]
+    references:
+      - { ref: plutarch-lives, passage: "Pyrrhus 22–24" }
+      - { ref: diodorus-library-of-history, passage: "22.10" }
+
+  - id: mamertines-carthage-alliance-278
+    type: alliance
+    parties: [mamertines, carthage]
+    start: { year: -278 }
+    end: { year: -276 }
+    title: Mamertines and Carthage against Pyrrhus
+    summary: "Diodorus says the Mamertines made an alliance with the Carthaginians and together they guarded the Strait against Pyrrhus' crossing."
+    confidence: medium
+    references:
+      - { ref: diodorus-library-of-history, passage: "22.7.4–5" }
+
+  - id: tarentum-surrender-272
+    type: alliance
+    parties: [roman-republic, tarentum]
+    start: { year: -272 }
+    end: { year: -212 }
+    title: Tarentum becomes Rome's ally
+    summary: "After Pyrrhus' death his commander Milo gave Tarentum up in 272 BC; the Periochae say the Tarentines were granted peace and freedom, that is, an alliance under Rome, and that a Carthaginian fleet seen off Tarentum that year broke the treaty with Rome. Tarentum stayed allied until it went over to Hannibal in 212 BC."
+    confidence: high
+    people: [greece-p-milo, rome-p-papirius-cursor-293]
+    references:
+      - { ref: livy-history-of-rome, passage: "Periochae 14–15" }
+      - { ref: cassius-dio-roman-history, passage: "Book 10 fragments, with Zonaras 8.6" }
+
+  - id: umbrians-subdued-267
+    type: war
+    parties: [roman-republic, umbrians]
+    start: { year: -267 }
+    end: { year: -266 }
+    title: The Umbrians subdued
+    summary: "The Periocha of Livy's book 15 records that the Umbrians and the Sallentines were defeated and accepted in surrender, in the years 267–266 BC."
+    confidence: medium
+    references:
+      - { ref: livy-history-of-rome, passage: "Periocha 15" }
+
+  # ---------- 265–264 BC: Volsinii and Messana ----------
+
+  - id: volsinii-war-265-264
+    type: war
+    parties: [roman-republic, volsinii]
+    start: { year: -265 }
+    end: { year: -264 }
+    title: The fall of Volsinii
+    summary: "Zonaras says the old ruling class of Volsinii, overthrown by their former slaves, secretly asked Rome for help under their treaty; Quintus Fabius Gurges was killed in the siege, and Marcus Fulvius Flaccus took the city in 264 BC, razed it and resettled its people on a new site."
+    confidence: high
+    people: [rome-p-fabius-gurges, rome-p-fulvius-flaccus-264]
+    references:
+      - { ref: cassius-dio-roman-history, passage: "Book 10, fr. 42, with Zonaras 8.7" }
+      - { ref: livy-history-of-rome, passage: "Periocha 16" }
+
+  - id: syracuse-mamertine-war
+    type: war
+    parties: [syracuse, mamertines]
+    start: { year: -269, approx: true }
+    end: { year: -264 }
+    title: Hiero against the Mamertines
+    summary: "Polybius says Hiero, then general of Syracuse, crushed the Mamertines at the Longanus river and was hailed as king; he besieged Messana again with Carthage in 264 BC. The date of the Longanus battle is disputed (269 or 265 BC)."
+    confidence: high
+    people: [greece-p-hiero-ii]
+    entry: rome-first-punic-war
+    references:
+      - { ref: polybius-histories, passage: "1.8.1–1.9.8; 1.11.7–8" }
+      - { ref: diodorus-library-of-history, passage: "22.13" }
+
+  - id: carthage-messana-garrison
+    type: alliance
+    parties: [carthage, mamertines]
+    start: { year: -265, approx: true }
+    end: { year: -264 }
+    title: A Carthaginian garrison in Messana
+    summary: "Polybius says that after their defeat by Hiero one party of the Mamertines handed their citadel to the Carthaginians, while the other appealed to Rome; when the Romans came, the Mamertines forced the Carthaginian commander out."
+    confidence: high
+    references:
+      - { ref: polybius-histories, passage: "1.10.1–2; 1.11.4" }
+
+  - id: rome-mamertine-alliance
+    type: alliance
+    parties: [roman-republic, mamertines]
+    start: { year: -264 }
+    end: { year: -264 }
+    title: Rome answers the Mamertines' appeal
+    summary: "Polybius says the senate hesitated to help men guilty of the same crime Rome had just punished at Rhegium, but the people voted to send help, fearing Carthage would hold the Strait; the consul Appius Claudius crossed to Messana. The Periocha of Livy's book 16 credits the decision to the senate, after a debate."
+    confidence: high
+    people: [rome-p-appius-claudius-caudex]
+    entry: rome-first-punic-war
+    references:
+      - { ref: polybius-histories, passage: "1.10.1–1.11.3; 1.11.9" }
+      - { ref: livy-history-of-rome, passage: "Periocha 16" }
+      - { ref: harris-war-and-imperialism }
+
+  - id: carthage-syracuse-alliance-264
+    type: alliance
+    parties: [carthage, syracuse]
+    start: { year: -264 }
+    end: { year: -263 }
+    title: Hiero joins Carthage against Messana
+    summary: "Polybius and Diodorus say Hiero, seeing his chance to drive the Mamertines from Sicily, made an alliance with Carthage and besieged Messana with it in 264 BC. Beaten by the Romans, he made peace with Rome the next year."
+    confidence: high
+    people: [greece-p-hiero-ii]
+    references:
+      - { ref: polybius-histories, passage: "1.11.7–8; 1.16.4–10" }
+      - { ref: diodorus-library-of-history, passage: "23.1.2–4" }
+
+  - id: rome-syracuse-war-264
+    type: war
+    parties: [roman-republic, syracuse]
+    start: { year: -264 }
+    end: { year: -263 }
+    title: Rome against Hiero
+    summary: "Appius Claudius defeated Hiero outside Messana, and Hiero withdrew to Syracuse; when Roman armies arrived in force in 263 BC he made peace and became Rome's ally."
+    confidence: high
+    people: [rome-p-appius-claudius-caudex, greece-p-hiero-ii]
+    entry: rome-first-punic-war
+    references:
+      - { ref: polybius-histories, passage: "1.11.9–15; 1.16.1–10" }
+      - { ref: livy-history-of-rome, passage: "Periocha 16" }
+
+  - id: first-punic-war-start
+    type: war
+    parties: [roman-republic, carthage]
+    start: { year: -264 }
+    end: { year: -241 }
+    title: First Punic War
+    summary: "The crossing of Appius Claudius to Messana in 264 BC and his attack on the Carthaginian besiegers began the first war between Rome and Carthage, fought for Sicily until 241 BC."
+    confidence: high
+    people: [rome-p-appius-claudius-caudex]
+    entry: rome-first-punic-war
+    references:
+      - { ref: polybius-histories, passage: "1.11.9–1.12.4" }
+      - { ref: diodorus-library-of-history, passage: "23.1.2–4" }

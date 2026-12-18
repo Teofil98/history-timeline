@@ -5,7 +5,7 @@ tier: C
 importance: 2
 name: Mettius Fufetius
 died:
-  year: -665
+  year: -671
   approx: true
   dating: traditional
 gender: male
@@ -20,6 +20,8 @@ relations:
 silhouette:
   culture: roman
   period: regal
+reigns:
+- { realm: alba-longa, title: dictator, start: { year: -672, approx: true, dating: traditional }, end: { year: -671, approx: true, dating: traditional } }
 summary: Legendary dictator of Alba Longa who submitted to Rome after the duel of the Horatii and Curiatii, betrayed Tullus Hostilius and was torn apart by chariots.
 completeness: full
 confidence: legendary

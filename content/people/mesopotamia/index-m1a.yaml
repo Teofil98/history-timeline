@@ -13,6 +13,9 @@ records:
   - ruler
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: uruk, title: king, start: { year: -2400, approx: true }, end: { year: -2400, approx: true } }
+  - { realm: ur, title: king, start: { year: -2400, approx: true }, end: { year: -2400, approx: true } }
   summary: King of Uruk around 2400 BC who also ruled Ur; an inscription of Enmetena of Lagash records a treaty of
     brotherhood between the two rulers.
   confidence: medium
@@ -29,6 +32,8 @@ records:
   - ruler
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: uruk, title: king, start: { year: -2380, approx: true }, end: { year: -2353, approx: true } }
   summary: King of Uruk in the late Early Dynastic period, before Lugalzagesi; a stone bowl he dedicated to Enlil at
     Nippur records that he destroyed Kish and captured its king Enbi-Ishtar. He called himself "lord of Sumer and king
     of the land".
@@ -62,6 +67,8 @@ records:
   - ruler
   silhouette:
     culture: near-eastern
+  reigns:
+  - { realm: nagar, title: king, start: { year: -2100, approx: true }, end: { year: -2100, approx: true } }
   summary: Hurrian ruler of Nagar (Tell Brak) at the end of the third millennium BC, after the fall of Akkad, known from
     impressions of his seal found at Brak, which call him "sun of the land of Nagar"; the reading of his name varies.
   confidence: medium

@@ -15,6 +15,8 @@ roles:
 silhouette:
   culture: near-eastern
   role: ruler
+reigns:
+- { realm: kish, title: king, start: { year: -2450, approx: true }, end: { year: -2400, approx: true } }
 summary: According to the Sumerian King List, a tavern-keeper who became king of Kish and ruled for 100 years, the only woman ruler in the list; her son Puzur-Suen and grandson Ur-Zababa followed her. No inscription of her own is known.
 tags:
 - women

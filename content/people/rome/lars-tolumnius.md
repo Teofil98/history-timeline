@@ -20,6 +20,8 @@ relations:
 - type: enemy
   person: rome-p-aulus-cornelius-cossus
   note: "Killed by Cossus in single combat"
+reigns:
+- { realm: veii, title: king, start: { year: -438, approx: true, dating: traditional }, end: { year: -437, dating: traditional } }
 summary: "King of Veii in the 430s BC who supported the revolt of Fidenae and had four Roman envoys killed; Aulus Cornelius Cossus killed him in battle and dedicated his armour as the spolia opima."
 completeness: full
 confidence: low

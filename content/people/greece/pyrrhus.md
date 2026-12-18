@@ -71,6 +71,9 @@ silhouette:
   culture: greek
   period: hellenistic
   role: ruler
+reigns:
+- { realm: epirus, title: king, start: { year: -307, approx: true }, end: { year: -302 } }
+- { realm: epirus, title: king, start: { year: -297 }, end: { year: -272 } }
 summary: 'King of Epirus (c. 319–272 BC) and one of the great generals of the Hellenistic age. Invited by Tarentum, he fought Rome in 280–275 BC, winning costly victories at Heraclea and Asculum (the original "Pyrrhic victories"), campaigned against Carthage in Sicily, and left Italy after Beneventum; he was killed at Argos.'
 tags:
 - warfare

@@ -22,6 +22,8 @@ silhouette:
   culture: etruscan
   period: archaic
   role: ruler
+reigns:
+- { realm: clusium, title: king, start: { year: -510, approx: true, dating: traditional }, end: { year: -504, approx: true, dating: traditional } }
 summary: Etruscan king of Clusium who attacked Rome around 508 BC; Roman legend says he withdrew in admiration, but other sources suggest he captured the city.
 completeness: full
 confidence: medium

@@ -56,9 +56,9 @@
   lane: mesopotamia
   kind: city-state
   start: { year: -2900, approx: true }
-  end: { year: -2334, approx: true }
+  end: { year: -2250, approx: true }
   capitals: [{ marker: city-kish, start: -2900 }]
-  summary: "The leading city of the northern alluvium in the Early Dynastic period. Its kingship was so prestigious that 'king of Kish' came to mean overlord of the whole land."
+  summary: "The leading city of the northern alluvium in the Early Dynastic period. Its kingship was so prestigious that 'king of Kish' came to mean overlord of the whole land. Under Akkad it rose once more, leading the great revolt against Naram-Sin."
   entry: mesopotamia-kish
 
 - id: ur
@@ -123,8 +123,8 @@
   lane: mesopotamia
   kind: kingdom
   start: { year: -2500, approx: true }
-  end: { year: -2250, approx: true }
-  summary: "The kingdom of Nagar (Tell Brak) in the Khabur plains of north-eastern Syria, a leading power of the north in the age of the Ebla archives, until the Akkadian kings took it."
+  end: { year: -2000, approx: true }
+  summary: "The kingdom of Nagar (Tell Brak) in the Khabur plains of north-eastern Syria, a leading power of the north in the age of the Ebla archives. The Akkadian kings took it and Naram-Sin built a fortress there; after Akkad fell it had Hurrian rulers again."
   entry: mesopotamia-tell-brak
 
 - id: elam
@@ -144,15 +144,15 @@
   kind: empire
   start: { year: -2334 }
   end: { year: -2154 }
-  summary: "The empire founded by Sargon from Agade, a city whose site is still unknown. It united Sumer and the north under one king for the first time and reached from Elam to Syria."
+  summary: "The empire founded by Sargon from Agade, a city whose site is still unknown. It was the first lasting state to rule all of Sumer and the north together, and it reached from Elam to Syria."
   entry: mesopotamia-akkadian-empire
 
 - id: gutians
   name: Gutians
   lane: mesopotamia
   kind: people
-  start: { year: -2200, approx: true }
-  end: { year: -2110, approx: true }
+  start: { year: -2220, approx: true }
+  end: { year: -2116, approx: true }
   summary: "A people from the Zagros mountains whose kings held parts of Mesopotamia after the fall of Akkad; later tradition remembered them as barbarians. Their territory cannot be mapped."
   entry: mesopotamia-gutian-period
 
@@ -181,5 +181,178 @@
   lane: mesopotamia
   kind: kingdom
   start: { year: -2026, approx: true }
-  end: { year: -1762 }
+  end: { year: -1762, approx: true }
   summary: "A city of the Diyala valley that broke away from Ur near the end of the Third Dynasty and became an independent kingdom, until Hammurabi conquered it."
+
+# ---- Neighbours that appear in the relations of 4400–2000 BC (content/relations/mesopotamia.yaml) ----
+
+- id: ebla
+  name: Ebla
+  altNames: ["Tell Mardikh"]
+  lane: anatolia-levant
+  kind: kingdom
+  start: { year: -2500, approx: true }
+  end: { year: -1600, approx: true }
+  capitals: [{ marker: city-ebla, start: -2500 }]
+  summary: "A kingdom of north-western Syria whose palace archive of about 2350–2300 BC records its kings, viziers, wars with Mari and treaties with its neighbours. The palace burned about 2300 BC; the city recovered and lasted until a Hittite king destroyed it about 1600 BC."
+  entry: anatolia-levant-ebla
+  confidence: medium
+
+- id: abarsal
+  name: Abarsal
+  lane: anatolia-levant
+  kind: city-state
+  start: { year: -2400, approx: true }
+  end: { year: -2300, approx: true }
+  summary: "A Syrian city known only from the Ebla archive, above all from its treaty with Ebla. Where it lay is unknown; proposals range along the Euphrates and into the Khabur region."
+  confidence: low
+
+- id: urkesh
+  name: Urkesh
+  altNames: ["Tell Mozan"]
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2300, approx: true }
+  end: { year: -1700, approx: true }
+  summary: "A Hurrian city and kingdom in the Khabur plains of north-eastern Syria (Tell Mozan), whose rulers bore the title endan. In the Akkadian period a daughter of Naram-Sin lived there, probably as its queen."
+  confidence: medium
+
+- id: hamazi
+  name: Hamazi
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2500, approx: true }
+  end: { year: -2000, approx: true }
+  summary: "A land east of the Tigris, in or near the Zagros foothills; the Sumerian King List gives it one king, and a letter from Ebla deals with its envoys. Its exact location is unknown."
+  confidence: low
+
+- id: akshak
+  name: Akshak
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2500, approx: true }
+  end: { year: -2300, approx: true }
+  summary: "A city of northern Babylonia, probably near the Tigris, whose site has not been identified. Its kings fought Lagash and Uruk, and the Sumerian King List gives it a dynasty."
+  confidence: medium
+
+- id: dilmun
+  name: Dilmun
+  kind: kingdom
+  start: { year: -2500, approx: true }
+  end: { year: -500, approx: true }
+  summary: "The land of Bahrain and the nearby Arabian coast, the great trading station of the Gulf between Mesopotamia, Magan and Meluhha. Mesopotamian texts name it from the archaic tablets of Uruk to the first millennium BC."
+  entry: mesopotamia-long-distance-trade
+  confidence: medium
+
+- id: magan
+  name: Magan
+  kind: kingdom
+  start: { year: -2500, approx: true }
+  end: { year: -1700, approx: true }
+  summary: "The land of the Oman peninsula (the Umm an-Nar culture), which shipped copper and diorite to Mesopotamia. Naram-Sin of Akkad claimed to have captured its lord, Manium."
+  entry: mesopotamia-long-distance-trade
+  confidence: medium
+
+- id: meluhha
+  name: Meluhha
+  altNames: ["Indus civilization"]
+  lane: india
+  kind: culture
+  start: { year: -2600, approx: true }
+  end: { year: -1900, approx: true }
+  mapNames: ["Indus valley civilization"]
+  summary: "The Mesopotamian name for the land of the Indus civilization, the source of carnelian, ebony and other luxuries; its ships reached Agade and Meluhhans lived in Babylonia. The name stands for a region, not a known state."
+  entry: mesopotamia-long-distance-trade
+  confidence: medium
+
+- id: marhashi
+  name: Marhashi
+  altNames: ["Parahshum", "Barahshum"]
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2350, approx: true }
+  end: { year: -1800, approx: true }
+  summary: "A powerful kingdom of south-eastern Iran, beyond Elam, which fought Sargon and Rimush of Akkad and was later allied to Ur by a royal marriage. It is often linked with the Jiroft culture of Kerman."
+  entry: mesopotamia-jiroft-culture
+  confidence: medium
+
+- id: shimashki
+  name: Shimashki
+  altNames: ["Šimaški"]
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2150, approx: true }
+  end: { year: -1970, approx: true }
+  summary: "A group of highland lands north and east of Anshan in Iran, among which Zabshali was the most important. Under the kings Ebarat and Kindattu it became a power that took Anshan and Susa and in 2004 BC sacked Ur."
+  entry: mesopotamia-early-elam
+  confidence: medium
+
+- id: anshan
+  name: Anshan
+  altNames: ["Tal-i Malyan"]
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2300, approx: true }
+  end: { year: -2004, approx: true }
+  capitals: [{ marker: city-anshan, start: -2300 }]
+  summary: "The highland land of Fars around Tal-i Malyan, part of the Elamite world but ruled apart from Susa in the Akkadian and Ur III periods: Manishtushu and Gudea fought it, and Shulgi married a daughter to its governor and then destroyed it. It later passed to the kings of Shimashki."
+  entry: mesopotamia-early-elam
+  confidence: medium
+
+- id: simurrum
+  name: Simurrum
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2100, approx: true }
+  end: { year: -1950, approx: true }
+  summary: "A kingdom of the Zagros foothills east of the Tigris, probably on the upper Diyala (Sirwan), which Shulgi of Ur attacked again and again."
+  confidence: medium
+
+- id: lullubi
+  name: Lullubi
+  altNames: ["Lullubum"]
+  lane: mesopotamia
+  kind: people
+  start: { year: -2250, approx: true }
+  end: { year: -1000, approx: true }
+  summary: "A mountain people of the central Zagros, around the Shahrizor plain and the Diyala headwaters, defeated by Naram-Sin of Akkad and by Shulgi of Ur; they appear in texts until the first millennium BC."
+  confidence: medium
+
+- id: amorites
+  name: Amorites
+  altNames: ["Martu", "Amurrum", "Tidnum"]
+  lane: mesopotamia
+  kind: people
+  start: { year: -2400, approx: true }
+  end: { year: -1600, approx: true }
+  summary: "The Martu of the Sumerian texts: Semitic-speaking pastoralists of the Syrian steppe whom the kings of Akkad fought and the kings of Ur tried to keep out with a wall. After the fall of Ur their leaders founded kingdoms across Mesopotamia."
+  confidence: medium
+
+- id: simanum
+  name: Simanum
+  altNames: ["Šimanum"]
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2100, approx: true }
+  end: { year: -2000, approx: true }
+  summary: "A kingdom on the upper Tigris in northern Mesopotamia, whose ruling house was tied to Ur by the marriage of a daughter of Shu-Sin; when it rebelled, Shu-Sin conquered it."
+  confidence: medium
+
+- id: urbilum
+  name: Urbilum
+  altNames: ["Arbela", "Erbil"]
+  lane: mesopotamia
+  kind: city-state
+  start: { year: -2100, approx: true }
+  end: { year: -2050, approx: true }
+  summary: "The city of Erbil east of the Tigris, independent until Shulgi of Ur conquered it about 2050 BC."
+  confidence: medium
+
+- id: kimash
+  name: Kimash
+  lane: mesopotamia
+  kind: kingdom
+  start: { year: -2150, approx: true }
+  end: { year: -2000, approx: true }
+  summary: "A land in the Zagros, east of the Tigris, known for its copper mines; with neighbouring Hurti and Harshi it was a target of Shulgi's last campaigns. Its exact location and form of rule are unknown."
+  confidence: low

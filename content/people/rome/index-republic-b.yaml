@@ -344,5 +344,7 @@ records:
   died: { year: -367 }
   gender: male
   roles: [foreign-ruler]
+  reigns:
+  - { realm: syracuse, title: tyrant, start: { year: -405 }, end: { year: -367 } }
   summary: "Tyrant of Syracuse from 405 to 367 BC, who fought Carthage in Sicily and the Italiot Greeks in southern Italy; Polybius dates the Gallic sack of Rome to the year of his siege of Rhegium (387/386 BC). He hired Celtic mercenaries."
   confidence: high

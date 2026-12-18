@@ -22,6 +22,9 @@ relations:
 silhouette:
   culture: roman
   period: regal
+reigns:
+- { realm: sabines, title: king of Cures, start: { year: -752, approx: true, dating: traditional }, end: { year: -750, approx: true, dating: traditional } }
+- { realm: rome-kingdom, title: co-king with Romulus, start: { year: -750, approx: true, dating: traditional }, end: { year: -748, dating: traditional } }
 summary: Legendary Sabine king of Cures who made war on Rome after the abduction of the Sabine women, then ruled jointly with Romulus.
 completeness: full
 confidence: legendary

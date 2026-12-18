@@ -20,6 +20,8 @@ family:
 silhouette:
   culture: near-eastern
   role: ruler
+reigns:
+- { realm: lagash, title: "king (lugal)", start: { year: -2495, approx: true }, end: { year: -2465, approx: true } }
 summary: Founder of the First Dynasty of Lagash (c. 2495–2465 BC), a builder of temples and canals whose inscriptions record that ships of Dilmun brought him timber; grandfather of Eannatum.
 tags:
 - building-architecture

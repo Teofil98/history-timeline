@@ -1,0 +1,15 @@
+id: salmon-1929-pax-caudina
+kind: article
+category: research
+title: "The Pax Caudina"
+authors: ["E. T. Salmon"]
+journal: "The Journal of Roman Studies 19: 12–18"
+year: 1929
+doi: "10.2307/297313"
+openAccess: false
+link: "https://doi.org/10.2307/297313"
+note: "Argues from Livy's own inconsistencies that the peace sworn after the Caudine Forks (321 BC) was real and that Livy's Roman war of revenge is fictitious; fighting resumed only about 316/315 BC. Specialist."
+verified: { date: "2026-12-18", method: "Crossref record for the DOI (author, title, journal, vol. 19, 1929, pp. 12–18); Cambridge Core article page with its first-page extract and footnotes (\"the fictitious Revenge Expedition\"; no reliable notice of hostilities for 316, so 315 preferred for the fresh outbreak)" }
+language: en
+tags: [warfare, diplomacy]
+periodCovered: { start: -321, end: -315 }
