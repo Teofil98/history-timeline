@@ -38,7 +38,7 @@
             "items": { "$ref": "common.schema.json#/$defs/id" },
             "minItems": 2,
             "uniqueItems": true,
-            "description": "Realm ids (content/realms/). Two for subject; two or more otherwise."
+            "description": "Realm ids (content/realms/). Two for subject; two or more otherwise. A war of more than two parties lists one side first and then all its opponents, who fought together (e.g. [akkad, elam, marhashi])."
           },
           "start": { "$ref": "common.schema.json#/$defs/histDate" },
           "end": { "$ref": "common.schema.json#/$defs/histDate" },

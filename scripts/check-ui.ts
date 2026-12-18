@@ -204,6 +204,37 @@ async function sweep(year: number, lon: number, lat: number, z: number): Promise
   check(franks.has('TERRITORY | Franks'), `AD 450, before the France lane begins: the Franks are drawn uncoloured`);
 }
 
+// 7. Country windows list the sourced relations (content/relations/): Mari as Sargon's subject in 2300 BC
+// (Sargon's inscription), and the Latin League bound to Rome by the Foedus Cassianum in 396 BC.
+/** Hovers a grid of the map until the hover card's title matches, clicks there, returns the window text. */
+async function countryText(year: number, lon: number, lat: number, z: number, title: RegExp): Promise<string> {
+  await go(`#year=${year}&map=${lon},${lat},${z}`, 2500);
+  const box = await page.locator('canvas.interactive').boundingBox();
+  if (box)
+    for (let fy = 0.25; fy <= 0.75; fy += 0.03)
+      for (let fx = 0.45; fx <= 0.8; fx += 0.02) {
+        const x = box.x + box.width * fx;
+        const y = box.y + box.height * fy;
+        await page.mouse.move(x, y);
+        await page.waitForTimeout(60);
+        const card = (await page.locator('.hovercard').allInnerTexts())[0] ?? '';
+        if (!title.test(card.split('\n')[1]?.trim() ?? '')) continue;
+        await page.mouse.click(x, y);
+        await page.waitForTimeout(800);
+        const text = (await page.locator('.window .country').allInnerTexts()).join('\n');
+        await page.keyboard.press('Escape');
+        await page.keyboard.press('Escape');
+        return text;
+      }
+  return '';
+}
+{
+  const mari = await countryText(-2300, 40.9, 34.55, 40, /^Mari/);
+  check(/Subject of\s+Akkad/.test(mari), `2300 BC: Mari's country window says it is subject of Akkad${mari ? '' : ' (window not found)'}`);
+  const latins = await countryText(-396, 12.7, 41.8, 22, /Latin/);
+  check(/Foedus Cassianum/.test(latins), `396 BC: the Latin League's country window lists the Foedus Cassianum${latins ? '' : ' (window not found)'}`);
+}
+
 check(errors.length === 0, `no page errors${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
 await browser.close();
 console.log(`\n${passed} passed, ${failures.length} failed.`);

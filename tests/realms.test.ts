@@ -109,6 +109,13 @@ describe('relationsOf', () => {
       ['Treaties', ['uruk'], true],
     ]);
   });
+  it('reads a war of more than two parties as the first against all the others', () => {
+    const war = [rel('ur-war', 'war', ['ur-iii', 'mari', 'elam'], -2050, -2050)];
+    const first = relationsOf(war, realms[1]!, at(-2050))[0]!;
+    expect([first.others, first.with]).toEqual([['mari', 'elam'], []]);
+    const other = relationsOf(war, realms[6]!, at(-2050))[0]!;
+    expect([other.others, other.with]).toEqual([['ur-iii'], ['mari']]);
+  });
 });
 
 describe('relationsCovered and capitalAt', () => {

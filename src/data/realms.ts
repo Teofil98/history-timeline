@@ -85,8 +85,10 @@ export function relationRecent(r: Relation, t: number, years: number): boolean {
 
 export interface RelationLine {
   relation: Relation;
-  /** The other realms in the relation. */
+  /** The other realms in the relation: for a war, the enemies. */
   others: string[];
+  /** For a war of more than two parties, the realms on this realm's side. */
+  with: string[];
   /** How the relation reads from this realm's side. */
   label: string;
   group: RelationGroup;
@@ -141,9 +143,17 @@ export function relationsOf(
       group = overlordIsMine ? 'Subjects' : 'Overlord';
       label = r.title;
     }
+    // A war of more than two parties: the first fought all the others, who were on one side.
+    let enemies = others.length ? others : r.parties.filter((p) => p !== realm.id);
+    let allies: string[] = [];
+    if (r.type === 'war' && r.parties.length > 2 && others.length && !self.has(r.parties[0]!)) {
+      enemies = [r.parties[0]!];
+      allies = others.filter((p) => p !== r.parties[0]);
+    }
     out.push({
       relation: r,
-      others: others.length ? others : r.parties.filter((p) => p !== realm.id),
+      others: enemies,
+      with: allies,
       label,
       group,
       active,

@@ -211,8 +211,7 @@
       <div class="standing">
         {#each overlords as l (l.relation.id)}
           <div>
-            Subject of {#each l.others as o, i (o)}{#if i},
-              {/if}<button
+            Subject of {#each l.others as o, i (o)}{i ? ', ' : ''}<button
                 class="realm"
                 onclick={(ev) => app.openCountry({ realm: o }, { x: ev.clientX, y: ev.clientY })}
               >
@@ -251,8 +250,10 @@
       {#each holders as g (g.name)}
         <div>
           <span class="dim">{g.name}:</span>
-          {#each g.people as h, i (h.person.id)}{#if i},
-            {/if}<button class="link" onclick={(ev) => openPerson(h.person.id, ev)}>
+          {#each g.people as h, i (h.person.id)}{i ? ', ' : ''}<button
+              class="link"
+              onclick={(ev) => openPerson(h.person.id, ev)}
+            >
               {personName(h.person)}
             </button>{/each}
         </div>
@@ -310,14 +311,23 @@
             {#each g.lines as l (l.relation.id)}
               <div class="rel" class:faded={!l.active}>
                 <div>
-                  {#each l.others as o, i (o)}{#if i},
-                    {/if}<button
+                  {#each l.others as o, i (o)}{i ? ', ' : ''}<button
                       class="realm"
                       onclick={(ev) =>
                         app.openCountry({ realm: o }, { x: ev.clientX, y: ev.clientY })}
                     >
                       {realmName(o)}
-                    </button>{/each}
+                    </button>{/each}{#if l.with.length}<span class="dim">
+                      {l.with.length ? ' · on the same side: ' : ''}{#each l.with as o, i (o)}{i
+                          ? ', '
+                          : ''}<button
+                          class="realm"
+                          onclick={(ev) =>
+                            app.openCountry({ realm: o }, { x: ev.clientX, y: ev.clientY })}
+                        >
+                          {realmName(o)}
+                        </button>{/each}
+                    </span>{/if}
                   <span class="dim small">
                     {formatRange(l.relation.start, l.relation.end)}{l.active ? '' : ' · ended'}
                   </span>
